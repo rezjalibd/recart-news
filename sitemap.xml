@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانیال-نیازی-معترض-۱۹-ساله-به-زندان-و-شلاق-محکوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آنفلوآنزا-مدارس-کردستان-را-تعطیل-کرد-نگرانی-خانواده-ها-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-نگرانی-مقام-های-جمهوری-اسلامی-از-اعتراضات-تازه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-فشارهای-بین-المللی-بر-تهران-پیامدهای-حمله-به-زیرساخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
