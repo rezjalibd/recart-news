@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-دریافت-هشدار-درباره-دوربین-های-سرعت-در-اندروید-اتو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ios-27-دارای-زیرنویس-های-خودکار-است-اما-می-توانید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/30-بهترین-پیشنهاد-جمعه-سیاه-آمازون-2026-تا-60-تخفیف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نحوه-دسترسی-به-منوی-برنامه-نویس-مخفی-در-apple-tv/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-جمعه-سیاه-هچ-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-مادرید-۱-۲-آلاوس-این-بار-خبری-از-کامبک-نبود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دنی-ترجو-می-گوید-سعی-کرده-از-فیلم-pro-ice-pun/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/raye-با-joy-حال-و-هوای-رژه-روز-شکرگزاری-میسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میکی-گایتون-و-بریتنی-اسپنسر-در-مراسم-soul-train-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
