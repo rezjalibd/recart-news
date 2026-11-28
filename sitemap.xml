@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-صدای-بلندگوهای-تبلت-شما-خفه-می-شود-و-چگونه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلاهبرداران-در-وهله-اول-چگونه-آدرس-ایمیل-شما-را-دریافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بابالنگ-دراز-قطار-شگفت-انگیزی-که-ناخدا-داشت-و-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارشناسان-معتقدند-آزمایشگاه-های-هوش-مصنوعی-بر-روی-افشاگری-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهمترین-تنظیمات-امنیتی-gemini-که-احتمالا-باید-از-آنها-استفاده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-لحظه-آخری-جمعه-سیاه-2026-در-تلفن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیستم-نظارت-بر-محتوا-در-متا-پس-از-جایگزینی-نیروی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پوچتینو-پس-از-شکست-۴-بر-صفر-منچستریونایتد-هیچ-توجیهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رژه-روز-شکرگزاری-میسی-به-دالی-پارتون-ادای-احترام-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زدوخورد-میان-هواداران-فوتبال-ترکیه-و-اسرائیل-به-فرودگاه-باتومی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-۳---۱-ژاپن-تیم-ملی-فوتبال-ساحلی-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
