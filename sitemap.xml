@@ -411,12 +411,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقتصاد-در-آیینه-شبکه-های-اجتماعی-مالیات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دلار-آمریکا-در-ایران-به-قیمت-تاریخی-۳۰۰-هزار-تومان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۷-آذر-۱۴۰۵-۲۸-نوامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-می-توانید-تبلیغات-کلاهبرداری-را-در-رسانه-های-اجتماعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنون-قیمت-در-بازار-فروش-اقساطی-خودرو-ریسپکت-۵-۸/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انجمن-بلاکچین-ایران-توقف-هماهنگ-معاملات-تتر-تومان-را-اعلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نسبت-طلا-به-نقره-چیست-و-چگونه-از-آن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ملیتا-توسکان-دو-پلانتیه-جشنواره-فیلم-مراکش-در-مورد-سرپیچی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راب-لو-ادعا-می-کند-که-کارگردان-هتل-نیوهمپشایر-تونی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سریال-دانمارکی-پسا-آخرالزمانی-همچنان-بینندگان-نتفلیکس-را-شگفت-زده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سعید-روستایی-کارگردان-سینما-بازداشت-در-پی-رانندگی-در-حالت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-اکشن-فرانسوی-با-قسمت-های-جدید-بازمی-گردد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رژه-روز-شکرگزاری-میسی-آغاز-می-شود-تاریخ-سازی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
