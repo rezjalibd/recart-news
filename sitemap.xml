@@ -121,6 +121,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-شده-است-که-ایران-از-استارلینک-در-عملیات-نظامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-شده-است-که-پلیس-به-معترضان-در-خارج-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تهدیدهای-دریایی-سپاه-و-ارتش-سنتکام-ادعاهایشان-دروغ-و-ساختگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-مجوز-پخش-تلویزیونی-شبکه-اللولوه-مرتبط-با-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دنی-ترجو-می-گوید-که-سیم-روزانه-بن-شاپیرو-تهدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رومئو-بکهام-اولین-فیلم-در-فیلم-عاشقانه-تنیس-همجنس-گرایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/میکی-گایتون-و-بریتنی-اسپنسر-در-مراسم-soul-train-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-ضعیف-ترین-مخلوقات-او-در-ارائه-امید-به-مصری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
