@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نقشه-مرعشی-برای-شکست-پیمان-ابراهیم-آتش-بس-میان-حوثی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیشنهاد-تازه-نتانیاهو-برای-برای-باقی-ماندن-در-دولت-آیزنکوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیشنهاد-جدید-نتانیاهو-برای-تقسیم-قدرت-در-دولت-اسرائیل-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-فرهنگی-مجلس-دشمن-برای-کاهش-جمعیت-شیعه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارتش-آمریکا-پهپادهای-نزدیک-شده-به-یک-پایگاه-نظامی-در-bbf734/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایتالیا-در-آستانۀ-تبدیل-شدن-به-قدرتی-خورشیدی-است-وقتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آنتروپیک-انکار-می-کند-که-کلود-برای-خرابکاری-کار-آموزش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نماد-کره-در-صفحه-کلید-مک-بوک-شما-برای-چه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشف-منظومه-ناممکن-ترکیب-عجیب-دو-ستاره-مرده-و-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راهنمای-جمعه-سیاه-یک-دختر-تکنولوژی-برای-ناخن-های-شگفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مردی-خودش-را-زنده-دفن-کرد-و-۹-روز-زیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صدای-بلندگوهای-ماشین-قبل-از-تماس-با-مکانیک-این-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-برنامه-ورزشی-جدید-به-طور-خاص-برای-ورزش-بانوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پوچتینو-پس-از-شکست-۴-بر-صفر-منچستریونایتد-هیچ-توجیهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-مراکش-درام-کامرونی-خانه-باد-برنده-جایزه-برتر-جشنواره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهنمای-نهایی-هدیه-تعطیلات-هالیوود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریشاب-شتی-برنده-بهترین-بازیگر-مرد-برای-کانتارا-یک-افسانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
