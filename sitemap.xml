@@ -426,6 +426,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پاکستان-آن-قدر-پنل-خورشیدی-نصب-کرده-که-شبکه-برقش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-می-توانید-تبلیغات-کلاهبرداری-را-در-رسانه-های-اجتماعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-این-تخفیف-های-جمعه-سیاه-2026-می-توانید-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنون-قیمت-در-بازار-فروش-اقساطی-خودرو-ریسپکت-۵-۸/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اینجا-جایی-است-که-می-توان-سریال-wwe-survivor-wargames/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لس-آنجلس-با-دومین-زلزله-روز-لرزید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ملیتا-توسکان-دو-پلانتیه-جشنواره-فیلم-مراکش-در-مورد-سرپیچی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سعید-روستایی-خبر-بازداشت-به-دلیل-مستی-و-تصادف-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تراکتور-۰-۲-ذوب-آهن-روزهای-تیره-و-تار-نکونام-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سعید-روستایی-کارگردان-سینما-بازداشت-در-پی-رانندگی-در-حالت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
