@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-مراسم-صداهای-ایرانی-در-پاریس-چه-گذشت-و-چرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محبوبه-رحمانی-راد-شهروند-ساکن-پردیس-به-یک-سال-حبس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیروی-دریایی-جمهوری-اسلامی-وقتی-به-جای-زیردریایی-تراکتور-خواستند/</loc>
+    <loc>https://recart.ir/news/پیشنهاد-جدید-نتانیاهو-برای-تقسیم-قدرت-در-دولت-اسرائیل-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,12 +411,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-مکان-ها-در-اروپا-برای-مشاهده-انقلاب-زمستانی-کجاست/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۷-آذر-۱۴۰۵-۲۸-نوامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجله-خبری-۷-آذر-۱۴۰۵-۲۸-نوامبر-۲۰۲۶---شامگاهی/</loc>
+    <loc>https://recart.ir/news/فروش-جمعه-سیاه-quince-هر-روز-معاملات-جدیدی-دارد-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-تخفیف-های-تلفن-جمعه-سیاه-شامل-قیمت-پایین-همیشه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-وکیوم-جمعه-سیاه-همچنان-فعال-هستند-و-تا-63/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/باکس-آفیس-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-با/</loc>
+    <loc>https://recart.ir/news/سامسونگ-در-حال-آزمایش-قابلیتی-است-که-زاویه-عکس-هایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/sunrise-on-the-reaping-83-میلیون-دلار-5-روز-گرم/</loc>
+    <loc>https://recart.ir/news/ایمن-ترین-راه-برای-بیرون-آوردن-دیسک-گیر-کرده-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-افغانستان-برای-استخراج-معادن-از-چه-نوع-مواد-منفجره/</loc>
+    <loc>https://recart.ir/news/ابراز-نگرانی-عمیق-اخترشناسان-از-برنامه-پرتاب-یک-میلیون-ماهواره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ضربه-تازه-آمریکا-به-صنعت-هوش-مصنوعی-آسیا-دسترسی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-فناوری-لحظه-آخری-از-فروش-جمعه-سیاه-c86da3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-airdrop-روی-دستگاه-های-اپل-شما-کار-نمی-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پوچتینو-پس-از-شکست-۴-بر-صفر-منچستریونایتد-هیچ-توجیهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افسانه-انیمه-masaaki-yuasa-درباره-رمان-موز-یوشیموتو-در-زندگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فصل-سوم-سریال-the-hunting-wives-چه-زمانی-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زدوخورد-میان-هواداران-فوتبال-ترکیه-و-اسرائیل-به-فرودگاه-باتومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
