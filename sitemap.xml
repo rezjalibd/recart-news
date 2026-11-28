@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سوار-شدن-به-همراه-دوو-در-صدمین-رژه-روز-شکرگزاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-خواهر-دالی-پارتون-به-دوئت-جولین-از-جوایز-soul/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زمین-لرزه-شدید-منطقه-لس-آنجلس-را-لرزاند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/devo-whip-it-را-به-رژه-روز-شکرگزاری-بیاورید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
