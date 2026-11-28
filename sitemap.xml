@@ -816,6 +816,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-دوربین-های-امنیتی-مقرون-به-صرفه-هزینه-اشتراک-ماهانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/infinity-vision-در-مقابل-imax-تفاوت-چیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ملکه-لطیفه-در-رژه-روز-شکرگزاری-u-n-i-t/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-فیلم-آسیایی-jogja-netpac-با-شب-های-خاموش-به-کارگردانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
