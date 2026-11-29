@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ائتلاف-به-رهبری-عربستان-سعودی-در-واکنش-به-حملات-حوثی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشنگتن-پست-جمهوری-اسلامی-از-استارلینک-در-عملیات-نظامی-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تمدید-قرارداد-تیاگو-سیلوا-با-فلومیننزه-تا-پایان-۲۰۲۷-در/</loc>
+    <loc>https://recart.ir/news/دلار-به-مرز-۳۰۲-هزار-تومان-رسید-عبور-از-پیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهای-دلار-از-۳۰۰-هزار-تومان-گذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-فیدرهای-هوشمند-birdbuddy-همچنان-با-قیمت-های-پایین-جمعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-جمعه-سیاه-quince-هر-روز-معاملات-جدیدی-دارد-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-تلفن-جمعه-سیاه-شامل-قیمت-پایین-همیشه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-سینمایی-رضا-رهادیان-از-کارگردانی-سال-دوم-او-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جوهرهای-cinekita-پس-از-تولید-فرانسوی-عاج-با-دولت-ساحل-عاج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/katseye-کنسرت-مکزیکوسیتی-را-به-دلیل-بیماری-به-تعویق-انداخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رقابت-داغ-در-اولین-سالگرد-نمایش-فصل-اول-را-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
