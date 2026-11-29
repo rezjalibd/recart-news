@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جهنم-در-جوار-حرم-گرسنگی-سرما-و-بیماری-در-زندان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجلس-با-کلیات-حذف-شرط-اجتهاد-وزیر-اطلاعات-و-تشکیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ظن-ارتباط-ایران-با-فعالیت-پهپادی-مشکوک-اطراف-پایگاه-نظامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سوخت-گیری-با-کارت-جایگاه-در-تهران-به-۴۰-لیتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سایت-رکنا-کژال-صادقی-زن-اهل-سقز-به-دست-همسرش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قتل-آیلار-دختر-۱۰ساله-دارای-معلولیت-به-دست-پدرش-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عربستان-سعودی-از-سال-۲۰۱۹-بیشترین-رشد-ورود-گردشگر-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-دلار-در-ایران-از-۳۰۰-هزار-تومان-گذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزارت-خارجه-آمریکا-تهران-دیگر-نمی-تواند-روایت-هایش-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +452,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۷-آذر-۱۴۰۵-۲۸-نوامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-گروه-دیجی-کالا-بزرگ-ترین-ریسک-تحریم-از-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سقف-سوخت-گیری-با-کارت-جایگاه-در-تهران-به-۴۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,22 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پخش-کنندگان-روی-ویدیوهای-کوتاه-شرط-بندی-می-کنند-تا/</loc>
+    <loc>https://recart.ir/news/تغییر-زاویه-دوربین-در-عکس-های-ثبت-شده-ویژگی-بعدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معامله-جمعه-سیاه-دیزنی-پلاس-و-هولو-تنها-فروش-اشتراکی/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-دیپ-سیک-در-۴۰-درصد-آزمایش-ها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/66-بهترین-فروش-مبلمان-جمعه-سیاه-از-wayfair-west-elm/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-لباس-مردانه-جمعه-سیاه-ارزش-خرید-در-levi-s/</loc>
+    <loc>https://recart.ir/news/آنتروپیک-ادعای-آموزش-claude-برای-خرابکاری-عمدی-در-پروژه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/6-ابزار-اضطراری-که-باید-در-این-زمستان-در-ماشین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتروپیک-انکار-می-کند-که-کلود-برای-خرابکاری-کار-آموزش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نماد-کره-در-صفحه-کلید-مک-بوک-شما-برای-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-منظومه-ناممکن-ترکیب-عجیب-دو-ستاره-مرده-و-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
