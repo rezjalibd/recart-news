@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشینگتن-پست-طرح-ناکام-حمله-به-پایگاه-فرفورد-از-گسترش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازنشستگان-در-دست-کم-شش-شهر-ایران-تجمع-کردند-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پس-از-بستن-گذرگاه-های-مرزی-عراق-در-هورالعظیم-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشدید-فضای-امنیتی-در-آرامستان-شهر-قدس-فشار-بر-خانواده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -796,6 +796,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رادیو-کالج-خارج-از-الگوریتم-زندگی-جدیدی-پیدا-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادای-احترام-مایک-لاو-جان-استاموس-با-پرتره-ای-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایک-لاو-خواننده-بیچ-بویز-و-نویسنده-همکار-ارتعاشات-خوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیو-jumbo-visinema-از-نگاه-جدیدی-به-انیمیشن-فولکلور-علمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
