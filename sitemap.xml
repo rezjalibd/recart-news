@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فاجعه-الکل-غیراستاندارد-در-ایران-۹۹۳-مسموم-۴۷-جان-باخته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-اعدام-سودا-ابراهیمی-در-دیوان-عالی-ارسال-تصویر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عراق-گذرگاه-مرزی-شیخ-صله-در-استان-کرمانشاه-را-هم/</loc>
+    <loc>https://recart.ir/news/عراقچی-تحول-تازه-ای-در-مذاکرات-با-آمریکا-رخ-نداده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادعای-واشنگتن-پست-ایران-در-جنگ-با-آمریکا-از-اینترنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۸-آذر-۱۴۰۵-۲۹-نوامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/8-بهترین-پیشنهاد-جمعه-سیاه-در-لپ-تاپ-های-آزمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-هدفون-های-skullcandy-با-قابلیت-حذف-نویز-قبل-از/</loc>
+    <loc>https://recart.ir/news/آیا-مک-مینی-انتخاب-خوبی-برای-هوش-مصنوعی-محلی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لازم-نیست-به-tsa-اجازه-دهید-صورت-شما-را-اسکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/توضیح-قانون-جدید-داوری-در-لیگ-برتر-چرا-تیمبر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mastodon-s-brann-dailor-به-روزرسانی-سلامتی-پس-از-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بلیط-یک-طرفه-ساخته-یوسپ-آنگی-نوئن-یک-به-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-اندونزیایی-ازدواج-خونین-که-به-رنگ-قرمز-کمرنگ-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
