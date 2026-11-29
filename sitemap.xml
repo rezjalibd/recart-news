@@ -821,6 +821,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جودی-دنچ-به-فشار-m-بودن-در-فیلم-های-جیمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جودی-دنچ-می-گوید-که-به-عنوان-اولین-زن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بازیگر-gen-z-از-آذربایجان-بزرگترین-سورپرایز-فصل-جوایز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رادیو-کالج-خارج-از-الگوریتم-زندگی-جدیدی-پیدا-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
