@@ -31,12 +31,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
+    <loc>https://recart.ir/news/حکم-اعدام-سودا-ابراهیمی-شمس-آبادی-بلاگر-۳۳-ساله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حکم-اعدام-سودا-ابراهیمی-شمس-آبادی-بلاگر-۳۳-ساله-در/</loc>
+    <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -217,6 +217,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-مراسم-صداهای-ایرانی-در-پاریس-چه-گذشت-و-چرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اورتون-۱---۱-لیورپول-توقف-سرخ-ها-در-دربی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-پسرانم-را-در-آمریکا-و-انگلیس-بزرگ-کردم-من/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-از-شیکاگو-به-تورنتو-نقل-مکان-کردم-من-فکر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کلون-اینستاگرام-gta-vi-یک-اتلاف-وقت-است-که-ارزش/</loc>
+    <loc>https://recart.ir/news/ارتش-لهستان-به-هوش-مصنوعی-آمریکایی-مجهز-می-شود-همکاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/پلاگین-رسمی-پلتفرم-هوشا-در-چت-جی-پی-تی-منتشر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلون-اینستاگرام-gta-vi-یک-اتلاف-وقت-است-که-ارزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شاسی-بلند-جدید-چری-را-مهندسان-سابق-مرسدس-بنز-طراحی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهنمای-کامل-سرکوب-جهانی-عینک-های-هوشمند-متا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
