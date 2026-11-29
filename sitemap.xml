@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-اعدام-سودا-ابراهیمی-در-دیوان-عالی-ارسال-تصویر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-کوروش-کرامتی-نوکیش-مسیحی-در-دادگاه-تجدیدنظر-تایید-عینا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-۱۲-دندانساز-تجربی-در-سقز-روایت-یک-محرومیت-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتراض-بیش-از-۸۰-هنرمند-کرد-به-کشتار-کولبران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-تنظیم-محدودیت-شارژ-آیفون-روی-80-و-چرا-ممکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اختراع-جدید-پورشه-فرمانی-که-حین-رانندگی-تغییر-شکل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-اتاق-عمل-تا-راهروهای-بیمارستان-۷-ربات-پزشکی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-و-مقایسه-گلکسی-a08-و-گلکسی-a07s-درباره-ارزش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/31-بسیار-بهترین-معاملات-جمعه-سیاه-آمازون-2026-تا-50/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تنظیم-نادیده-گرفته-شده-samsung-one-ui-که-اسکرین-شات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-متون-اسپم-را-در-آیفون-و-اندروید-مسدود-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حتی-موش-ها-هم-فریب-ترفندهای-بازاریابی-را-می-خورند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناسا-نخستین-سیستم-کشاورزی-فضایی-چندکشتی-را-به-ایستگاه-فضایی/</loc>
+    <loc>https://recart.ir/news/توضیح-قانون-جدید-داوری-در-لیگ-برتر-چرا-تیمبر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوهرهای-cinekita-پس-از-تولید-فرانسوی-عاج-با-دولت-ساحل-عاج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمایت-هیئت-مدیره-پرسپولیس-از-تارتار-خبری-از-گزینه-جانشینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
