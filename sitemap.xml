@@ -856,6 +856,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایک-لاو-بنیانگذار-و-بنیانگذار-بیچ-بویز-برای-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/katseye-کنسرت-مکزیکوسیتی-را-به-دلیل-بیماری-به-تعویق-انداخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینجا-جایی-است-که-می-توان-سریال-wwe-survivor-wargames/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لس-آنجلس-با-دومین-زلزله-روز-لرزید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
