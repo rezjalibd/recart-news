@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زن-کشی-در-ایران-از-سوگند-و-صدف-تا-مونا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجار-گاز-در-کرمان-هفت-کشته-و-دو-مصدوم-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قالیباف-اصلاح-قانون-تاسیس-وزارت-اطلاعات-دستور-رهبری-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-می-توانم-مغازه-ای-را-که-به-نام-پدرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتخابات-اسپانیا-سانچز-شکست-را-پذیرفت-ائتلاف-محافظه-کاران-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتخابات-اسپانیا-سانچز-شکست-را-پذیرفت-اتئلاف-محافظه-کاران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-جاروبرقی-و-جاروبرقی-roborock-با-مشخصات-پایین-500-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-سیستم-wi-fi-7-mesh-netgear-تا-قبل-از-سایبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
