@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرز-ایران-و-عراق-ادامه-ساخت-استحکامات-امنیتی-در-هورالعظیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوان-عالی-کشور-حکم-اعدام-سودا-ابراهیمی-شمس-آبادی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وایکینگ-لیبرا-نخستین-کشتی-تفریحی-با-پیشرانه-هیبریدی-هیدروژنی-آماده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علی-قره-گوزلو-و-امیر-سرخوش-برنزی-های-جام-جهانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/می-توانید-حافظه-های-اسنپ-چت-خود-را-به-صورت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-قفل-رمزنگاری-ها-را-می-شکند-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کادیلاک-ویستیک-یک-معامله-لوکس-خوب-است-اما-شاید-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,22 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-جمعه-سیاه-2026-تخفیف-های-عمیق-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نظارت-بر-عملکرد-خودروی-خود-با-carplay-ساده-تر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دپورتیوو-آکرونیا-۱-۵-بارسلونا-تیم-هانسی-فلیک-آتش-بازی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/تصمیمی-با-نگاه-به-آینده-بایرن-مانوئل-نویر-در-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mastodon-drummer-brann-dailor-در-حال-بهبودی-پس-از-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ملخ-اندونزیایی-ترسناک-محل-کشتارگاه-یک-انتخاب-شگفت-انگیز-7/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شبح-در-سلول-چگونه-قبل-از-مرگ-مادربزرگ-میلیون-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
