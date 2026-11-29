@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وتوی-دستور-خامنه-ای-تصمیم-آخر-در-مورد-اسراییل-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشینگتن-با-اشاره-به-گرانی-و-کمبود-انرژی-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-جمهوری-اسلامی-به-عراق-در-پی-بسته-شدن-گذرگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسانه-های-اسرائیلی-نتانیاهو-طرحی-دیوانه-وار-برای-نابودی-زیرساخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -476,6 +476,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازار-تتر-تومان-نوبیتکس-و-والکس-بازگشایی-شد-معاملات-والکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بی-ام-و-۱۶-میلیون-خودرو-را-در-۸۸-کشور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آخرین-فیدرهای-هوشمند-birdbuddy-همچنان-با-قیمت-های-پایین-جمعه/</loc>
+    <loc>https://recart.ir/news/آقامیری-خواستار-تغییرات-ملموس-در-حفاظت-از-حریم-خصوصی-کاربران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تحقیق-جدید-رانندگی-روزانه-به-محل-کار-ممکن-است-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/6-ابزار-اضطراری-که-باید-در-این-زمستان-در-ماشین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
