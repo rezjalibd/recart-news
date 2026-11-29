@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پشت-پرده-موافقت-نتانیاهو-با-واگذاری-نخست-وزیری-به-آیزنکوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-فروش-گاز-به-ترکیه-را-تمدید-کرد-اما-ممکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غیر-حضوری-شدن-مدارس-کرمان-در-پی-مرگ-دو-دانش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نبود-مددکاران-اجتماعی-در-مدارس-دانش-آموزان-در-معرض-خشونت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
