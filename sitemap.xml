@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-به-دستور-رهبر-سوم-اختیارات-او-در-وزارت-اطلاعات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسکتبال-انتخابی-جام-جهانی-برتری-ایران-برابر-فیلیپین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعتصاب-سراسری-کامیون-داران-در-هشتمین-روز-با-پیوستن-۸/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عراق-گذرگاه-مرزی-شیخ-صله-در-استان-کرمانشاه-را-هم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-هیات-امنیتی-بلندپایه-عراقی-وارد-تهران-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-تهران-به-اقدامات-مرزی-عراق-مشاور-خامنه-ای-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میلاد-پورگی-شهروند-زندانی-در-دهدشت-به-۳۷-ماه-حبس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استقرار-و-آموزش-تیربار-به-دانش-آموزان-مدرسه-در-کرج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ورزشکاران-چه-مکمل-هایی-مصرف-می-کنند-و-چرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۸-آذر-۱۴۰۵-۲۹-نوامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راهکار-توقف-پیامک-های-تبلیغاتی-اعلام-شد-ارزش-۲-۴/</loc>
+    <loc>https://recart.ir/news/من-44-بهترین-تخفیف-فنی-جمعه-سیاه-را-پیدا-کردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشجوی-باستان-شناسی-در-نخستین-حفاری-خود-زنجیر-طلای-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-امور-مالیاتی-اطلاعات-درگاه-های-پرداخت-را-روزانه-رصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-بعضی-ها-از-اسپارتینا-نتیجه-متفاوتی-می-گیرند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایک-لاو-هم-بنیان-گذار-بیچ-بویز-و-خواننده-سرفین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیشنهادات-بازار-فیلم-iffi-و-waves-هند-نسخه-اول-آشوتوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایک-لاو-خواننده-بیچ-بویز-و-نویسنده-همکار-ارتعاشات-خوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیو-jumbo-visinema-از-نگاه-جدیدی-به-انیمیشن-فولکلور-علمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
