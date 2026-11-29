@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-های-زندان-وکیل-آباد-مشهد-از-عمل-جراحی-فاطمه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-کشی-در-ایران-از-سوگند-و-صدف-تا-مونا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قالیباف-اصلاح-قانون-تاسیس-وزارت-اطلاعات-دستور-رهبری-بود/</loc>
+    <loc>https://recart.ir/news/سانچز-شکست-را-پذیرفت-و-احزاب-راست-اسپانیا-به-اکثریت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -277,6 +282,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دو-برابر-بزرگ-تر-از-عظیم-ترین-ناو-امروز-روزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دونالد-ترامپ-به-مایک-لاو-از-پسران-ساحل-ادای-احترام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارتش-اتریش-ورود-خودروهای-تسلا-و-ولوو-را-به-پایگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیشنهاد-اقتصاددان-آلمانی-شرکت-خودروسازی-فولکس-واگن-را-به-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واشنگتن-پست-مدعی-استفاده-ایران-از-استارلینک-در-جنگ-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
