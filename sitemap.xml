@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پول-به-جای-ایدئولوژی-روش-جمهوری-اسلامی-برای-جذب-عوامل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عکاس-جوان-مهابادی-برنده-عنوان-بهترین-عکس-در-رقابت-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشته-شدن-روحانی-اهل-سنت-نزدیک-به-سپاه-پاسداران-در/</loc>
+    <loc>https://recart.ir/news/مذاکره-نتانیاهو-و-آیزنکوت-اختلاف-های-اساسی-حل-نشدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ائتلاف-به-رهبری-عربستان-سعودی-پذیرش-طرح-صلح-از-سوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادعای-واشنگتن-پست-ایران-در-جنگ-با-آمریکا-از-اینترنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-یک-آمریکایی-هستم-که-در-آلمان-زندگی-می-کنم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آغاز-انتخابات-سرنوشت-ساز-در-اسپانیا-بحران-مسکن-و-احتمال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -516,6 +516,51 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-تخفیف-های-جمعه-سیاه-nintendo-switch-2-2026-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-تخفیف-های-هدفون-سایبری-دوشنبه-تا-160-دلار-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-پیشنهادهای-فناوری-اولیه-از-فروش-سایبری-دوشنبه-کلاب-sam/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینها-بهترین-معاملات-اولیه-ابزار-دوشنبه-سایبری-در-lowe-s/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-دوشنبه-سایبری-اولیه-در-ابزارهای-برقی-بی-سیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-زمان-عالی-برای-خرید-kindle-است-با-این-مدل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساعت-های-گارمین-تا-44-درصد-تخفیف-در-این-فروش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-مک-بوک-ها-ایرپادها-آیپدها-و-موارد-دیگر-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-پیشنهادهای-فناوری-اولیه-از-فروش-سایبری-دوشنبه-2026-آمازون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیرعامل-bending-spoons-به-ما-گفت-که-از-کتاب-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -556,47 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-شش-چهره-می-سازم-که-در-یک-کار-fifo/</loc>
+    <loc>https://recart.ir/news/من-به-مافیای-muse-پیوستم-اما-دستیار-جدید-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-home-depot-1-5-میلیون-درخت-کریسمس-تازه-بریده/</loc>
+    <loc>https://recart.ir/news/قطع-شدن-ao3-که-دنیای-طرفداران-را-به-آشوب-کشاند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رکود-چین-در-حال-تبدیل-شدن-به-مشکل-آمریکاست/</loc>
+    <loc>https://recart.ir/news/ایرپاد-پرو-3-اپل-قبل-از-دوشنبه-سایبری-100-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-سرمایه-گذاری-امسال-s-p-500-را-زیر-پا/</loc>
+    <loc>https://recart.ir/news/این-تلویزیون-های-oled-جدید-سامسونگ-تا-800-دلار-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-یک-برنامه-آموزشی-حرفه-ای-اجرا-می-کنم-ما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-پدرم-مرا-آماده-نکرد-وقتی-تشخیص-داده-شد-سرطان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-ایالت-برتر-که-بیشترین-مسکن-را-می-سازند-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/7-بهترین-پیشنهاد-جمعه-سیاه-در-لپ-تاپ-های-آزمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-ارز-تا-سقف-۲۰-هزار-دلار-برای-صاحبان-کارت/</loc>
+    <loc>https://recart.ir/news/بهترین-تخفیف-های-دوشنبه-سایبری-اولیه-۲۰۲۶-در-گوشی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-جمعه-سیاه-2026-عمیق-ترین-تخفیف-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عکاسی-شبانه-گلکسی-s27-اولترا-تقویت-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-جمعه-سیاه-2026-ما-از-ساعت-4-صبح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وان-پلاس-توربو-6xs-با-باتری-۷۰۰۰-میلی-آمپرساعتی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لنوو-نصب-پیش-فرض-chatgpt-را-روی-برخی-کامپیوترهای-ویندوز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سیاوشی-نماینده-مجلس-اگر-در-کنسرت-ها-ولنگاری-و-مسائل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/او-در-کودکی-شاهد-چیز-وحشتناکی-بود-فیلم-او-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جان-استاموس-به-مایک-لاو-ادای-احترام-می-کند-امتیاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-استاموس-عزادار-هم-گروه-مایک-لاو-است-امشب-خودم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
