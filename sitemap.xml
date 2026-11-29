@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-شرط-اجتهاد-برای-تصدی-وزارت-اطلاعات-را-حذف-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیکر-کژال-صادقی-در-سقز-به-خاک-سپرده-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ضربات-متقابل-ایران-و-آمریکا-در-هرمز/</loc>
+    <loc>https://recart.ir/news/از-ترور-مخالفان-تا-استخدام-تبهکاران-جمهوری-اسلامی-چگونه-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینتر-۴-۰-جنوا-دبل-تورام-در-شب-برد-پر-گل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقشه-مرعشی-برای-شکست-پیمان-ابراهیم-آتش-بس-میان-حوثی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-وسایل-برای-هدیه-دادن-به-خوانندگان-زندگی-شما-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معمای-انرژی-تاریک-شاید-همین-حالا-بدون-نیاز-به-فیزیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-کسب-و-کار-کوچک-آمریکایی-در-بیش-از-75/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-معاملات-دوشنبه-سایبری-که-می-توانید-از-قبل-خرید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-این-تخفیف-های-دوشنبه-سایبری-اولیه-2026-می-توانید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-پیشنهادهای-فناوری-اولیه-از-فروش-دوشنبه-سایبری-walmart-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
