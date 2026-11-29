@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-امور-مالیاتی-اطلاعات-درگاه-های-پرداخت-را-روزانه-رصد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-بعضی-ها-از-اسپارتینا-نتیجه-متفاوتی-می-گیرند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرک-ظاهر-جدیدی-به-خود-گرفت-و-حالا-همه-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استفاده-از-تلفن-خود-برای-اسکن-بارکد-و-شناسایی-محصولات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/5-ویژگی-قابل-توجه-ios-27-که-نمی-توانید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ترانه-رحیمی-معترض-۲۱-ساله-محکوم-به-اعدام-به-بیمارستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیوی-بالی-که-مالایا-پس-از-جنگ-را-برای-شبح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-ماجراهای-اشتباه-بعدی-کلیف-بوث-می-96978f/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صندوق-تولید-مشترک-بین-المللی-اندونزی-به-سمت-اجرا-حرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
