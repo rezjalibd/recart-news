@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/11-تنظیمات-googlebook-که-ممکن-است-بخواهید-پس-از-تنظیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-مرورگر-پیش-فرض-را-در-مک-خود-تغییر-دهید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ائتلاف-هم-آفرینی-با-وعده-تغییر-رویکرد-و-شفافیت-وارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دپورتیوو-آکرونیا-۱-۵-بارسلونا-تیم-هانسی-فلیک-آتش-بازی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دکتر-هاو-ادواردز-مجری-اخبار-رسوا-می-گوید-که-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استودیوی-بالی-که-مالایا-پس-از-جنگ-را-برای-شبح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-استاموس-کارنی-ویلسون-و-بیشتر-مایک-لاو-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
