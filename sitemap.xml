@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتقال-ترانه-رحیمی-از-بازداشت-شدگان-اعتراضات-دی-ماه-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پشت-پرده-موافقت-نتانیاهو-با-واگذاری-نخست-وزیری-به-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شرکت-ترکیه-ای-پس-از-تحریم-آمریکا-به-دلیل-ارائه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غیر-حضوری-شدن-مدارس-کرمان-در-پی-مرگ-دو-دانش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -856,6 +856,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جان-استاموس-کارنی-ویلسون-مایک-عشق-پسران-ساحل-سوگواری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tiktok-منتقدان-را-شکست-می-دهد-زیرا-تماشاگران-فیلم-اندونزیایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-افزایش-واردات-هالیوود-پذیرش-فیلم-های-اندونزی-در-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنی-ترجو-می-گوید-سعی-کرده-فیلم-pro-ice-دیلی-وایر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنی-ترجو-ادعا-می-کند-که-او-تلاش-کرده-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوار-شدن-به-همراه-دوو-در-صدمین-رژه-روز-شکرگزاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
