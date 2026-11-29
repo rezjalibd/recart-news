@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیکر-کژال-صادقی-در-سقز-به-خاک-سپرده-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجلس-حذف-شرط-اجتهاد-برای-وزیر-اطلاعات-را-تصویب-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رایگان-بودن-مترو-و-اتوبوس-های-تندرو-تهران-دو-ماه/</loc>
+    <loc>https://recart.ir/news/پایان-باشکوه-یک-ستاره-مارک-مارکز-با-کسب-مقام-دومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لغو-کنسرت-علیرضا-قربانی-مخالفت-علم-الهدی-بار-دیگر-بر/</loc>
+    <loc>https://recart.ir/news/چاک-شومر-باید-سنا-را-رهبری-کند---و-سپس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیشنهاد-تازه-نتانیاهو-برای-برای-باقی-ماندن-در-دولت-آیزنکوت/</loc>
+    <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیشنهاد-جدید-نتانیاهو-برای-تقسیم-قدرت-در-دولت-اسرائیل-آیزنکوت/</loc>
+    <loc>https://recart.ir/news/رقابت-تبلیغاتی-دیجی-کالا-و-اسنپ-پی-در-بلک-فرایدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اینها-بهترین-معاملات-اولیه-ابزار-دوشنبه-سایبری-در-خانه-انبار/</loc>
+    <loc>https://recart.ir/news/این-کسب-و-کار-کوچک-آمریکایی-در-بیش-از-75/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/nintendo-switch-2-تا-دوشنبه-سایبر-تا-50-دلار-تخفیف/</loc>
+    <loc>https://recart.ir/news/چگونه-کارت-گرافیک-را-در-رایانه-شخصی-خود-ارتقا-دهیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-می-خواهید-iphone-duo-خود-را-برگردانید-در-اینجا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-بهترین-پیشنهادهای-پخش-جریانی-جمعه-سیاه-2026-را-پیدا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-پیشنهادهای-فناوری-اولیه-از-فروش-دوشنبه-سایبری-walmart-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشانه-های-حمله-قلبی-و-سکته-مغزی-را-می-توان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-محافظ-های-صفحه-نمایش-قدیمی-دهه-1990-مورد-علاقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جی-پلاس-از-ماشین-ظرفشویی-۱۵-نفره-ر-زت-رونمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-برای-توسعه-ربات-های-انسان-نما-سراغ-خرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
