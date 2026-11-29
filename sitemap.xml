@@ -81,6 +81,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/منفورترین-زن-در-آمریکا-در-جنایت-واقعی-جدید-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-زوج-وفرد-در-تهران-فردا-اجرا-نمی-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واشینگتن-با-اشاره-به-گرانی-و-کمبود-انرژی-در-ایران/</loc>
+    <loc>https://recart.ir/news/پیمان-دفاعی-مکه-با-تشدید-حملات-حوثی-ها-پاکستان-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فناوری-آمریکایی-علیه-آمریکا-واشنگتن-پست-ایران-در-حملات-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -462,6 +462,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-شرایط-فروش-جتا-vs8-اعلام-شد-کراس-اوور-۹/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باکس-آفیس-شکرگزاری-بازی-های-گرسنگی-طلوع-آفتاب-در-درو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اینها-بهترین-معاملات-اولیه-ابزار-دوشنبه-سایبری-در-lowe-s/</loc>
+    <loc>https://recart.ir/news/چگونه-متون-اسپم-را-در-آیفون-و-اندروید-مسدود-کنیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/31-بسیار-بهترین-معاملات-جمعه-سیاه-آمازون-2026-تا-50/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حتی-موش-ها-هم-فریب-ترفندهای-بازاریابی-را-می-خورند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ناسا-نخستین-سیستم-کشاورزی-فضایی-چندکشتی-را-به-ایستگاه-فضایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ائتلاف-هم-آفرینی-با-وعده-تغییر-رویکرد-و-شفافیت-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,32 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آسمان-بالای-سر-ما-تغییر-ظاهر-می-دهد-طرح-جنجالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-به-مافیای-muse-پیوستم-اما-دستیار-جدید-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطع-شدن-ao3-که-دنیای-طرفداران-را-به-آشوب-کشاند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایرپاد-پرو-3-اپل-قبل-از-دوشنبه-سایبری-100-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-تلویزیون-های-oled-جدید-سامسونگ-تا-800-دلار-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تصمیمی-با-نگاه-به-آینده-بایرن-مانوئل-نویر-در-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سخنرانی-تالار-مشاهیر-راک-اند-رول-مایک-لاو-همانقدر-وحشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mike-love-dies-beach-boys-یکی-از-بنیانگذاران-که-آهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-لاو-بنیانگذار-beach-boys-که-گروه-را-به-مدت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
