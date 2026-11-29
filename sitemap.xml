@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محسن-رضایی-در-دبیرخانه-شورای-عالی-امنیت-ملی-کابینه-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهای-دلار-از-۳۰۵-هزار-تومان-گذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معامله-جمعه-سیاه-masterclass-50-صرفه-جویی-در-یک-سال/</loc>
+    <loc>https://recart.ir/news/از-اعتراض-بخش-خصوصی-تا-وعده-اصلاح-مصوبه-اپراتورهای-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-اشتباه-در-شارژ-کردن-که-می-تواند-عمر-باتری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مزایا-و-معایب-استفاده-از-کیبوردهای-مکانیکی-در-مقابل-ممبران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
