@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-الیزابت-هولمز-بنیان-گذار-ترانوس-همچنان-جذاب-ترین-کلاهبردار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ضربات-متقابل-ایران-و-آمریکا-در-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جایگزین-ایرانی-hamachi-و-radmin-vpn-ساخت-شبکه-خصوصی-بین/</loc>
+    <loc>https://recart.ir/news/ارتش-اتریش-ورود-خودروهای-تسلا-و-ولوو-را-به-پایگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لغو-مجوز-پخش-تلویزیونی-شبکه-متهم-به-تبلیغ-برای-سپاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ده-سال-پس-از-سقوط-مرگبار-هواپیما-بازسازی-چاپه-کوئنزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سخنگوی-سازمان-امور-مالیاتی-فروشگاه-های-اینترنتی-رصد-می-شوند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-امور-مالیاتی-اطلاعات-درگاه-های-پرداخت-را-روزانه-رصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فروش-دستگاه-تصفیه-هوا-در-جمعه-سیاه-levoit-blueair-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-راهی-عجیب-برای-ارتباط-مخفیانه-مدل-های-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
