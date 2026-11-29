@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کومو-۳-۰-یوونتوس-شب-تلخ-بانوی-پیر-مقابل-پسران-فابرگاس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-مرگبار-روسیه-به-ساختمان-های-مسکونی-در-زاپوریژیا-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واشنگتن-پست-مدعی-استفاده-ایران-از-استارلینک-در-جنگ-علیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شراب-های-اروپا-طعم-خود-را-از-دست-می-دهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-لنزهای-تماسی-هوشمند-گرفته-تا-بانداژهای-هوشمند-فناوری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-مینی-پلیر-ios-27-یک-تغییر-دهنده-بازی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-قرار-است-این-هفته-در-مقابل-کنگره-شهادت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-معاملات-cyber-monday-کمک-می-کند-تا-بخشی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوانه-های-حذف-نویز-quieton-4-در-محیط-های-پر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-بفهمیم-پورت-usb-c-آسیب-دیده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
