@@ -281,7 +281,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رد-پیشنهاد-عواقب-دارد-افشاگری-تازه-درباره-معامله-ترامپ-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دو-برابر-بزرگ-تر-از-عظیم-ترین-ناو-امروز-روزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادای-احترام-دونالد-ترامپ-به-مایک-لاو-از-پسران-ساحلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واشنگتن-پست-جمهوری-اسلامی-از-استارلینک-در-عملیات-نظامی-علیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قهوه-سرد-سالم-تر-است-یا-قهوه-داغ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارتش-اتریش-ورود-خودروهای-تسلا-و-ولوو-را-به-پایگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-اینجا-مواردی-است-که-باید-قبل-از-خرید-آمازون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-iphone-duo-دارای-دو-مقدار-سلامت-باتری-در-تنظیمات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-visionquest-یک-پایان-رضایت-بخش-برای-سه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-زمانی-ارزش-سرمایه-گذاری-در-تعمیر-کارت-گرافیک-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
