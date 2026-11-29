@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-از-انفجار-و-آتش-سوزی-دو-نفتکش-بر-اثر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/علی-قره-گوزلو-و-امیر-سرخوش-برنزی-های-جام-جهانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -196,6 +201,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وایکینگ-لیبرا-نخستین-کشتی-تفریحی-با-پیشرانه-هیبریدی-هیدروژنی-آماده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رایگان-بودن-مترو-و-اتوبوس-های-تندرو-تهران-دو-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-شده-است-که-پلیس-به-معترضان-در-خارج-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-ها-حاکی-از-آن-است-که-پلیس-هند-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-میلاد-آرمون-و-نوید-نجاران-به-بند-عمومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -486,6 +486,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/7-بهترین-پیشنهاد-جمعه-سیاه-در-لپ-تاپ-های-آزمایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خرید-ارز-تا-سقف-۲۰-هزار-دلار-برای-صاحبان-کارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-جدید-روغن-موتور-بهران-اعلام-شد-روغن-موتور-پنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-تتر-در-صرافی-های-رمزارزی-از-سر-گرفته-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-جتا-vs8-اعلام-شد-کراس-اوور-جدید-ماموت-خودرو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۶-برگزیده-تورنمنت-mon-نامداران-گروپ-بیش-از-۵۰-هزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کلاهبرداری-۱۲-میلیارد-تومانی-با-ادعای-نفوذ-در-دستگاه-قضایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -571,32 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-بلک-فرایدی-lululemon-تا-40-درصد-تخفیف-برای-شلوارهای/</loc>
+    <loc>https://recart.ir/news/هوشا-به-اکوسیستم-رسمی-openai-راه-یافت-انتشار-پلاگین-رسمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معامله-جمعه-سیاه-crunchyroll-نیم-سال-پخش-انیمه-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چراغ-های-هوشمند-بیرونی-govee-دقیقا-به-موقع-برای-تعطیلات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-تابه-های-hexclad-black-friday-تا-70-دلار-صرفه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/oura-ring-5-در-این-جمعه-سیاه-و-هفته-سایبری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-steam-deck-در-سال-2022-در-مقایسه-با-2026/</loc>
+    <loc>https://recart.ir/news/پیش-بینی-تحلیلگران-بحران-کمبود-حافظه-زودتر-از-ادعای-سازندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واقعا-قرار-است-یک-تلویزیون-هوشمند-جدید-چقدر-دوام-بیاورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-پردازنده-های-گرافیکی-arc-اینتل-در-سال-2026-هنوز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/11-روش-مفید-برای-استفاده-مجدد-از-ipad-قدیمی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
