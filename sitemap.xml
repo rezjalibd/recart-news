@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بوسنی-و-هرزگوین-سه-دیپلمات-جمهوری-اسلامی-و-یک-ایرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ثبت-نام-ساکنان-ایران-در-آزمون-های-تافل-و-gre/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -57,6 +62,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-شده-است-که-ایران-از-استارلینک-در-جنگ-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واشینگتن-با-اشاره-به-گرانی-و-کمبود-انرژی-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جهنم-در-جوار-حرم-گرسنگی-سرما-و-بیماری-در-زندان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-با-کلیات-حذف-شرط-اجتهاد-وزیر-اطلاعات-و-تشکیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -466,6 +466,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/sunrise-on-the-reaping-83-میلیون-دلار-5-روز-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آسیاب-اسپرسو-قابل-حمل-منتخب-وبلاگ-نویس-فناوری-در-فروش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-دوشنبه-سایبری-اولیه-در-ابزارهای-برقی-بی-سیم/</loc>
+    <loc>https://recart.ir/news/سارقان-با-بیل-مکانیکی-به-بانک-حمله-کردند-و-دستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-تلویزیون-های-oled-جدید-سامسونگ-تا-800-دلار-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-دوشنبه-سایبری-اولیه-۲۰۲۶-در-گوشی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
