@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صابرین-نیوز-با-انتشار-سه-دست-نوشته-مرجعیت-مجتبی-خامنه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قالیباف-اصلاح-قانون-تاسیس-وزارت-اطلاعات-دستور-رهبری-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-می-توانم-مغازه-ای-را-که-به-نام-پدرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادستانی-تهران-علیه-ارسال-کنندگان-ویدیو-به-ساسی-مانکن-اعلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سپاهان-۵-۱-نساجی-آتش-بازی-تیم-محرم-نویدکیا-پیش-از/</loc>
+    <loc>https://recart.ir/news/کاستاریکا-مانع-ورود-فرانچسکا-آلبانزه-برای-دریافت-جایزه-حقوق-بشرش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-نیویورک-را-پس-از-اخراج-از-شغل-فنی-ام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیسان-خودروهای-ساخت-چین-را-به-ژاپن-می-آورد-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نشانه-های-حمله-قلبی-و-سکته-مغزی-را-می-توان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-محافظ-های-صفحه-نمایش-قدیمی-دهه-1990-مورد-علاقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مانیتور-جدید-شیائومی-با-وضوح-4k-و-نرخ-نوسازی-۱۲۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-برای-رفع-مشکل-نمایشگر-آیفون-دو-لولا-و-هر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
