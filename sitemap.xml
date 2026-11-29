@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-هزاران-نفر-در-ایران-هم-زمان-با-تداوم-مسمومیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صابرین-نیوز-با-انتشار-سه-دست-نوشته-مرجعیت-مجتبی-خامنه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادستانی-تهران-موضوع-موزیک-ویدیو-تازه-ساسی-را-با-حساسیت/</loc>
+    <loc>https://recart.ir/news/بحران-در-ملوان-دستیاران-زارع-هم-استعفا-دادند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -366,6 +371,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-سازنده-کلیدی-هواپیماهای-بدون-سرنشین-نیروی-دریایی-اوکراین-انتظار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/توافق-رئیس-جمهور-آمریکا-و-چین-هوش-مصنوعی-نباید-تصمیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عکس-های-قبل-و-بعد-تغییرات-دکوری-که-ترامپ-تاکنون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-نیویورک-را-پس-از-اخراج-از-شغل-فنی-ام/</loc>
+    <loc>https://recart.ir/news/آغاز-انتخابات-سرنوشت-ساز-در-اسپانیا-بحران-مسکن-و-احتمال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -511,6 +516,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-bending-spoons-به-ما-گفت-که-از-کتاب-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-فنی-از-فروش-زودهنگام-دوشنبه-سایبری-costco/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اینها-بهترین-معاملات-اولیه-ابزار-دوشنبه-سایبری-در-خانه-انبار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خرید-ارز-تا-سقف-۲۰-هزار-دلار-برای-صاحبان-کارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-جدید-روغن-موتور-بهران-اعلام-شد-روغن-موتور-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-تتر-در-صرافی-های-رمزارزی-از-سر-گرفته-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-جتا-vs8-اعلام-شد-کراس-اوور-جدید-ماموت-خودرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
