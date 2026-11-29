@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتراض-بیش-از-۸۰-هنرمند-کرد-به-کشتار-کولبران-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-از-انفجار-و-آتش-سوزی-دو-نفتکش-بر-اثر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -201,6 +206,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قالیباف-نماینده-حق-بردن-تبلت-به-زندان-را-ندارند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وایکینگ-لیبرا-نخستین-کشتی-تفریحی-با-پیشرانه-هیبریدی-هیدروژنی-آماده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-شده-است-که-ایران-از-استارلینک-در-عملیات-نظامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-شده-است-که-پلیس-به-معترضان-در-خارج-از/</loc>
+    <loc>https://recart.ir/news/سلیمی-مصدوم-شد-طلای-۱۰۰-امتیازی-زندی-در-گرندپری-قزاقستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوکراین-از-روبات-ها-پهپادها-و-سربازان-در-زنجیره-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مالک-یک-شبکه-خبری-پرمخاطب-ترکیه-دولت-شبکه-ما-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راه-اندازی-کنترل-های-جدید-والدین-اپل-یک-کابوس-خونین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوشا-به-اکوسیستم-رسمی-openai-راه-یافت-انتشار-پلاگین-رسمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واقعا-قرار-است-یک-تلویزیون-هوشمند-جدید-چقدر-دوام-بیاورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایک-لاو-هم-بنیان-گذار-بیچ-بویز-و-خواننده-سرفین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عروسک-بچه-ساخته-جیمی-میلر-طولانی-ترین-فیلم-بریتانیایی-شماره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امتیاز-دهمین-آلبوم-بریتانیا-با-dreamers-با-افتتاحیه-عظیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استودیو-jumbo-visinema-از-نگاه-جدیدی-به-انیمیشن-فولکلور-علمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mike-love-dies-beach-boys-یکی-از-بنیانگذاران-که-آهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-لاو-بنیانگذار-beach-boys-که-گروه-را-به-مدت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
