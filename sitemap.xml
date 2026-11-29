@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-بستن-گذرگاه-های-مرزی-عراق-در-هورالعظیم-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشدید-فضای-امنیتی-در-آرامستان-شهر-قدس-فشار-بر-خانواده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-گلستان-تا-سعدآباد-تاریخچه-لباس-مجلسی-مدرن-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-بین-المللی-دریانوردی-شش-هزار-ملوان-همچنان-در-خلیج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهای-دلار-از-۳۰۵-هزار-تومان-گذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دلار-آزاد-در-ایران-با-عبور-از-۳۰۰-هزار-تومان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قیمت-steam-deck-در-سال-2022-در-مقایسه-با-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-مک-بوک-جمعه-سیاه-تا-300-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
