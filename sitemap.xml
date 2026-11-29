@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهروندان-خطاب-به-عبدالناصر-همتی-پاییز-تمام-نشده-و-داریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رکوردشکنی-دلار-۳۰۰-هزار-تومانی-وزارت-خارجه-آمریکا-نشانه-فروپاشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مانیتور-خود-را-با-مانیتورهای-گیمینگ-ال-جی-سامسونگ-و/</loc>
+    <loc>https://recart.ir/news/پلاگین-رسمی-پلتفرم-هوشا-در-چت-جی-پی-تی-منتشر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسته-۱۰-گیگابایت-اینترنت-و-۱۰-ساعت-مکالمه-ایرانسل-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-سالانه-بیش-از-400000-دلار-در-یک-شغل-فنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-دانش-آموزان-ریاضی-از-هوش-مصنوعی-فرار-نمی-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سیاوشی-نماینده-مجلس-اگر-در-کنسرت-ها-ولنگاری-و-مسائل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-های-جنایی-تاریک-هلندی-یک-نکته-تماشایی-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایک-لاو-از-جان-استاموس-سوگوار-پسران-ساحلی-است-هرچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-استاموس-به-مایک-لاو-ادای-احترام-می-کند-امتیاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
