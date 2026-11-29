@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-استفاده-ایران-از-استارلینک-برای-حمله-به-نیروهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مرز-ایران-و-عراق-ادامه-ساخت-استحکامات-امنیتی-در-هورالعظیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سپاه-از-انفجار-و-آتش-سوزی-دو-نفتکش-بر-اثر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وایکینگ-لیبرا-نخستین-کشتی-تفریحی-با-پیشرانه-هیبریدی-هیدروژنی-آماده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -426,6 +426,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تلویزیون-ارزان-قیمت-جدید-شیائومی-با-پنل-سریع-۱۶۵-هرتز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برخی-از-تلویزیون-های-مورد-علاقه-ما-سونی-ال-جی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اکنون-بهترین-زمان-برای-خرید-یک-دوربین-حلقه-جدید-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-تلویزیون-های-شگفت-انگیز-hisense-با-50-تخفیف-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,6 +806,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-تلماسه-3-آنقدر-اقتباس-رایگان-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/mastodon-drummer-brann-dailor-در-حال-بهبودی-پس-از-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ببینید-مایک-لاو-و-برایان-ویلسون-آخرین-کنسرت-های-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اطلس-یتیم-فانتزی-اندونزیایی-با-اقتدارگرایی-و-بازنویسی-گذشته-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
