@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازنشستگان-در-دست-کم-شش-شهر-ایران-تجمع-کردند-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بوسنی-و-هرزگوین-سه-دیپلمات-جمهوری-اسلامی-و-یک-ایرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -62,6 +67,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-یک-شرکت-می-خواهد-با-هواپیما-از-حیاط-خانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تشدید-فضای-امنیتی-در-آرامستان-شهر-قدس-فشار-بر-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دادستانی-تهران-علیه-توزیع-کنندگان-بسته-های-تبلیغاتی-ساسی-مانکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وتوی-دستور-خامنه-ای-تصمیم-آخر-در-مورد-اسراییل-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,7 +411,62 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قیمت-دلار-در-بازار-آزاد-ایران-به-۳۰۰-هزار-تومان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/shokz-openrun-pro-2-نزدیک-به-60-دلار-تخفیف-قبل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-آی-پد-برنده-جایزه-هدیه-سال-لایف-هکر-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همه-این-پروژکتورهای-سحابی-بزرگ-تا-700-دلار-برای-دوشنبه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سخنرانان-مهمانی-هاستینگ-را-به-سطح-بعدی-می-برند-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/aipaper-reader-viwoods-به-شکل-تلفن-تا-قبل-از-دوشنبه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینها-بهترین-تخفیف-های-اولیه-زنگ-در-در-طول-دوشنبه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-تلویزیون-ها-و-دستگاه-های-پخش-جریانی-roku-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-روترهای-tp-link-در-فروش-اولیه-دوشنبه-سایبری-آمازون-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/می-توانید-یکی-از-این-کتابخوان-های-الکترونیکی-جیبی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-هدفون-bose-quietcomfort-45-تخفیف-برای-دوشنبه-سایبری-زودهنگام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -546,57 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-پیشنهادهای-بازی-در-اوایل-سایبر-دوشنبه-۲۰۲۶-در-لپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سال-جدید-را-با-بهترین-ساعت-های-هوشمند-و-ردیاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینها-بهترین-معاملات-دوشنبه-سایبری-اولیه-در-مورد-تجهیزات-تناسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/xteink-x4-pro-با-اندازه-کیف-پول-هدیه-سال-کتابخوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تخفیف-های-تلویزیونی-دوشنبه-سایبری-زودهنگام-2026-تا-1300-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مانیتور-خود-را-با-مانیتورهای-گیمینگ-ال-جی-سامسونگ-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-اسنپ-مارکت-از-ثبت-۴۰۲-هزار-سفارش-روزانه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینها-بهترین-معاملات-دوشنبه-سایبری-اولیه-2026-در-dewalt-tools/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-جمعه-سیاه-nintendo-switch-2-2026-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-هدفون-سایبری-دوشنبه-تا-160-دلار-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-پیشنهادهای-فناوری-اولیه-از-فروش-سایبری-دوشنبه-کلاب-sam/</loc>
+    <loc>https://recart.ir/news/تنظیم-نادیده-گرفته-شده-samsung-one-ui-که-اسکرین-شات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پاستاکلود-اگر-اینترنت-بین-الملل-قطع-شود-چه-بر-سر/</loc>
+    <loc>https://recart.ir/news/تصمیمی-با-نگاه-به-آینده-بایرن-مانوئل-نویر-در-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تصمیمی-با-نگاه-به-آینده-بایرن-مانوئل-نویر-در-پایان/</loc>
+    <loc>https://recart.ir/news/ادای-احترام-مایک-لاو-جان-استاموس-با-پرتره-ای-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استودیو-jumbo-visinema-از-نگاه-جدیدی-به-انیمیشن-فولکلور-علمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mike-love-dies-beach-boys-یکی-از-بنیانگذاران-که-آهنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
