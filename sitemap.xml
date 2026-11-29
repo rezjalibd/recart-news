@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ثبت-نام-ساکنان-ایران-در-آزمون-های-تافل-و-gre/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بوسنی-و-هرزگوین-سه-دیپلمات-جمهوری-اسلامی-را-اخراج-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجلس-با-کلیات-حذف-شرط-اجتهاد-وزیر-اطلاعات-و-تشکیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ظن-ارتباط-ایران-با-فعالیت-پهپادی-مشکوک-اطراف-پایگاه-نظامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -796,6 +796,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جلد-شیکاگو-اثر-سافجان-استیونز-را-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/katseye-نمایش-مکزیکو-سیتی-را-به-دلیل-بیماری-به-تعویق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جان-استاموس-به-مایک-لاو-بنیانگذار-گروه-بیچ-بویز-ادای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایک-لاو-بنیانگذار-beach-boys-که-گروه-را-به-مدت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-لاو-یکی-از-بنیانگذاران-بیچ-بویز-در-۸۵-سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-لاو-بنیانگذار-و-بنیانگذار-بیچ-بویز-برای-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
