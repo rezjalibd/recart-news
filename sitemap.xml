@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آلبانی-دومین-روز-درگیری-ها-همزمان-با-درخواست-معترضان-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتایج-اولیۀ-انتخابات-اسپانیا-برتری-راست-میانه-راست-افراطی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-می-توانم-مغازه-ای-را-که-به-نام-پدرم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-به-دستور-رهبر-سوم-اختیاراتش-در-وزارت-اطلاعات-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هر-کاری-که-با-هوش-مصنوعی-انجام-می-دهید-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هدفون-های-یادداشت-برداری-با-هوش-مصنوعی-چگونه-کار-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-قفل-رمزنگاری-ها-را-می-شکند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/توضیح-قانون-جدید-داوری-در-لیگ-برتر-چرا-تیمبر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -806,12 +806,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سیستم-صوتی-خانه-قدیمی-خود-را-رها-نکنید---در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/apple-tv-4k-شما-ممکن-است-فیلم-های-شما-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اریک-وینتر-ستاره-تازه-کار-طرفداران-بی-احترامی-را-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راجر-واترز-به-زمین-سوخته-تر-می-رود-درباره-دیوید-گیلمور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-شفا-شاهزاده-کیت-بینش-بی-سابقه-ای-در-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جلد-شیکاگو-اثر-سافجان-استیونز-را-تماشا-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/katseye-نمایش-مکزیکو-سیتی-را-به-دلیل-بیماری-به-تعویق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-استاموس-به-مایک-لاو-بنیانگذار-گروه-بیچ-بویز-ادای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مخای-لی-فیلمساز-آنها-که-نیستند-اهمیت-عشق-به-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موسیقی-ممنوع-و-سازها-در-آتش-وداع-با-وحید-صابری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
