@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشنگتن-پست-جمهوری-اسلامی-از-استارلینک-در-عملیات-نظامی-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قهوه-سرد-سالم-تر-است-یا-قهوه-داغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عربستان-از-انهدام-موشک-حوثی-ها-به-سوی-ریاض-خبر/</loc>
+    <loc>https://recart.ir/news/سقوط-تاریخی-ارزش-ریال-قیمت-دلار-در-بازار-آزاد-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۷-آذر-۱۴۰۵-۲۸-نوامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بی-ام-و-۱۶-میلیون-خودرو-را-در-۸۸-کشور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معاملات-وکیوم-جمعه-سیاه-همچنان-فعال-هستند-و-تا-63/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/می-توانید-در-حال-حاضر-20-دلار-در-پاوربانک-10000/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دلیل-اینکه-اولین-gpu-nvidia-بسیار-نمادین-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایک-لاو-هم-بنیان-گذار-بیچ-بویز-و-خواننده-سرفین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمایت-هیئت-مدیره-پرسپولیس-از-تارتار-خبری-از-گزینه-جانشینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رقابت-داغ-در-اولین-سالگرد-نمایش-فصل-اول-را-دریافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-ماجراهای-اشتباه-بعدی-کلیف-بوث-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
