@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شراب-های-اروپا-طعم-خود-را-از-دست-می-دهند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اقامت-در-بوتل-های-اروپا-۱۰-هتل-شناور-برتر-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیشروی-حوثی-ها-چه-معنایی-برای-ایران-و-درگیری-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-روسیه-از-سرنگونی-صدها-پهپاد-اوکراین-از-نخستین-انهدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چندین-کودک-در-انفجار-مدرسه-ای-در-افغانستان-کشته-یا/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۸-آذر-۱۴۰۵-۲۹-نوامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-7-ایالت-به-شما-پول-می-دهند-تا-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معامله-داده-نامحدود-جمعه-سیاه-mint-mobile-با-15-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
