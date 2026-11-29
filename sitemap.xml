@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زمین-لرزه-ای-به-بزرگی-۵-جنوب-کالیفرنیا-را-لرزاند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-ایران-یک-نفتکش-در-شرق-تنگه-هرمز-با-مین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اختراع-یک-دانش-آموز-پایه-یازدهم-سامانه-هدایت-پهپاد-بدون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حاجی-موسایی-با-برد-آغاز-کرد-حذف-ناهید-کیانی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترانه-رحیمی-معترض-۲۱-ساله-محکوم-به-اعدام-به-بیمارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رئال-مادرید-۱-۲-آلاوس-این-بار-خبری-از-کامبک-نبود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لس-آنجلس-با-دومین-زلزله-روز-لرزید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملیتا-توسکان-دو-پلانتیه-جشنواره-فیلم-مراکش-در-مورد-سرپیچی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
