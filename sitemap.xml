@@ -306,6 +306,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشنگتن-پست-مدعی-استفاده-ایران-از-استارلینک-در-جنگ-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-واشنگتن-پست-ایران-در-جنگ-با-آمریکا-از-اینترنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارتش-آمریکا-پهپادهای-نزدیک-شده-به-یک-پایگاه-نظامی-بریتانیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وزارت-خارجه-آمریکا-تهران-دیگر-نمی-تواند-روایت-هایش-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۷-آذر-۱۴۰۵-۲۸-نوامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاخص-کل-بورس-تهران-۹-میلیونی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلک-فرایدی-۲۰۲۶-با-فروش-آنلاین-۱۳-۱-میلیارد-دلاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-چیزی-است-که-سایر-خوانندگان-verge-در-جمعه-سیاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوربین-جاکلیدی-شایان-ستایش-charmera-کداک-تنها-با-قیمت-30/</loc>
+    <loc>https://recart.ir/news/اولین-ربات-انسان-نمای-سامسونگ-در-نمایشگاه-ces-2027-رونمایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارتش-آمریکا-به-دنبال-تبدیل-پایگاه-های-نظامی-خود-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مردم-از-ظاهر-جدید-شرک-5-عصبانی-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
