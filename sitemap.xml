@@ -36,6 +36,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-خودرو-در-ماجرای-فروش-۱۰-هزار-خودرو-منتقدان-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-از-دوم-دی-ماه-به-صورت-حضوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لغو-کنسرت-علیرضا-قربانی-مخالفت-علم-الهدی-بار-دیگر-بر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقال-ترانه-رحیمی-از-بازداشت-شدگان-اعتراضات-دی-ماه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهام-دار-پنهان-تتر-لو-رفت-میلیاردر-روسی-با-سرمایه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-شرایط-فروش-جتا-vs8-اعلام-شد-کراس-اوور-۹/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آسیاب-اسپرسو-قابل-حمل-منتخب-وبلاگ-نویس-فناوری-در-فروش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افزایش-فشار-اقتصادی-بر-خانوارهای-ایرانی-تورم-سالانه-از-۷۴/</loc>
+    <loc>https://recart.ir/news/بهترین-معاملات-cyber-monday-در-مورد-وسایل-خانه-هوشمند-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-هر-کیلو-مرغ-در-ایران-به-حدود-۴۰۰-هزار/</loc>
+    <loc>https://recart.ir/news/پاول-دورف-تحقیقات-اسپانیا-علیه-تلگرام-ما-را-ساکت-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایلان-ماسک-برای-توسعه-ربات-های-انسان-نما-سراغ-خرید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جزئیات-بسته-هدیه-و-خدمات-شاتل-موبایل-به-مناسبت-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوییک-وانت-هم-از-راه-رسید-آغاز-تولید-آزمایشی-سایپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
