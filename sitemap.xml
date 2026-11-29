@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حکم-اعدام-سودا-ابراهیمی-شمس-آبادی-بلاگر-۳۳-ساله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محبوبه-رحمانی-راد-شهروند-ساکن-پردیس-به-یک-سال-حبس/</loc>
+    <loc>https://recart.ir/news/مذاکرات-نتانیاهو-و-آیزنکوت-برای-تشکیل-دولت-وحدت-ملی-بدون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیشنهاد-اقتصاددان-آلمانی-شرکت-خودروسازی-فولکس-واگن-را-به-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رکوردشکنی-دلار-۳۰۰-هزار-تومانی-وزارت-خارجه-آمریکا-نشانه-فروپاشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +526,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قیمت-روز-انواع-خودرو-در-بازار-۸-آذر-۱۴۰۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تنور-داغ-رقابت-بلک-فرایدی-اسنپ-پی-آمار-سفارش-هایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شوک-مالیاتی-به-مالکان-خودروهای-لوکس-مالیات-بی-ام-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/9-راه-برای-دریافت-spotify-premium-به-صورت-رایگان-یا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,17 +601,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-اسنپ-مارکت-از-ثبت-۴۰۲-هزار-سفارش-روزانه-و/</loc>
+    <loc>https://recart.ir/news/چرا-هرگز-نباید-مواد-شوینده-خانگی-را-با-هم-ترکیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اینها-بهترین-معاملات-دوشنبه-سایبری-اولیه-2026-در-dewalt-tools/</loc>
+    <loc>https://recart.ir/news/از-هوش-مصنوعی-تا-ارز-دیجیتال-محورهای-هیأت-ایرانی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-جمعه-سیاه-nintendo-switch-2-2026-تا/</loc>
+    <loc>https://recart.ir/news/گلکسی-a58-احتمالا-با-همان-تراشه-اگزینوس-۱۶۸۰-نسل-قبل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تویوتا-به-موتورهای-بنزینی-جان-دوباره-می-بخشد-چرا-دوران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-گوگل-به-اجاره-ظرفیت-پردازشی-بیشتر-از-اسپیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نسل-جدید-چری-تیگو-۸-پلاس-معرفی-شد-فاصله-محوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سامسونگ-روی-قابلیتی-برای-تغییر-زاویه-تصاویر-پس-از-عکاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -752,41 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-دانش-آموزان-ریاضی-از-هوش-مصنوعی-فرار-نمی-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-اجازه-نمی-دهم-پسر-11-ساله-ام-به-تنهایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-یک-دانشمند-داده-آمازون-هستم-که-در-3-مرکز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-چهره-سگ-من-را-روی-قهوه-چاپ-کرد-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-مهندس-openai-و-یک-رهبر-محصول-نشان-می-دهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-کسی-ثروت-عصر-طلایی-هوش-مصنوعی-را-درو-خواهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-اعتراض-بخش-خصوصی-تا-وعده-اصلاح-مصوبه-اپراتورهای-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راه-اندازی-کنترل-های-جدید-والدین-اپل-یک-کابوس-خونین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
