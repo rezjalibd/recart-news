@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-از-دوم-دی-ماه-به-صورت-حضوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-زوج-وفرد-در-تهران-فردا-اجرا-نمی-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -42,11 +52,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اجرای-طرح-زوج-وفرد-پایتخت-برای-فردا-منتفی-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقال-ترانه-رحیمی-از-بازداشت-شدگان-اعتراضات-دی-ماه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پشت-پرده-موافقت-نتانیاهو-با-واگذاری-نخست-وزیری-به-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
