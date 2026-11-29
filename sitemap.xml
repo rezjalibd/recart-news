@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کادیلاک-ویستیک-یک-معامله-لوکس-خوب-است-اما-شاید-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-رایانه-رومیزی-شما-به-خودی-خود-بیدار-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نظارت-بر-عملکرد-خودروی-خود-با-carplay-ساده-تر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-ساختن-یا-خرید-کامپیوتر-بازی-ارزانتر-است-در-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
