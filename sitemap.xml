@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-می-توانم-مغازه-ای-را-که-به-نام-پدرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجلس-به-دستور-رهبر-سوم-اختیاراتش-در-وزارت-اطلاعات-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هیئت-امنیتی-بلندپایه-عراقی-در-میانه-فشار-آمریکا-بر-مسیرهای/</loc>
+    <loc>https://recart.ir/news/ارتش-پاکستان-از-اعزام-نیروی-نظامی-به-عربستان-سعودی-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بیم-نشت-۷-هزار-تن-گازوئیل-در-مدیترانه-اسپانیا-نفتکش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هلند-در-برابر-آمریکا-ایستاد-مخالفت-با-محدودیت-های-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-برای-توسعه-ربات-های-انسان-نما-سراغ-خرید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جزئیات-بسته-هدیه-و-خدمات-شاتل-موبایل-به-مناسبت-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تغییر-زاویه-دوربین-در-عکس-های-ثبت-شده-ویژگی-بعدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-دیپ-سیک-در-۴۰-درصد-آزمایش-ها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
