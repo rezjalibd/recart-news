@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مزایا-و-معایب-استفاده-از-کیبوردهای-مکانیکی-در-مقابل-ممبران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واقعا-قرار-است-یک-تلویزیون-هوشمند-جدید-چقدر-دوام-بیاورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کلاهبرداران-در-وهله-اول-چگونه-آدرس-ایمیل-شما-را-دریافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-مادرید-۱-۲-آلاوس-این-بار-خبری-از-کامبک-نبود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رقابت-داغ-در-اولین-سالگرد-نمایش-فصل-اول-را-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راب-لو-ادعا-می-کند-که-کارگردان-هتل-نیوهمپشایر-تونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-دانمارکی-پسا-آخرالزمانی-همچنان-بینندگان-نتفلیکس-را-شگفت-زده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
