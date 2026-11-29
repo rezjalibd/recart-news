@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزارت-خارجه-آمریکا-تهران-دیگر-نمی-تواند-روایت-هایش-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۸-آذر-۱۴۰۵-۲۹-نوامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دوربین-جاکلیدی-شایان-ستایش-charmera-کداک-تنها-با-قیمت-30/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-پخش-جریانی-جمعه-سیاه-که-هنوز-هم-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -856,6 +856,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ببینید-مایک-لاو-و-برایان-ویلسون-آخرین-کنسرت-های-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اطلس-یتیم-فانتزی-اندونزیایی-با-اقتدارگرایی-و-بازنویسی-گذشته-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ملخ-اندونزیایی-ترسناک-محل-کشتارگاه-یک-انتخاب-شگفت-انگیز-7/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واکنش-خواهر-دالی-پارتون-به-دوئت-جولین-از-جوایز-soul/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-فینچر-فاش-کرد-که-ماجراهای-اشتباه-بعدی-کلیف-بوث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/40-سریال-جنایی-واقعی-که-در-حال-حاضر-پرخوری-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
