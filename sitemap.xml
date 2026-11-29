@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیگو-۸-پلاس-جدید-معرفی-شد-شاسی-بلند-خوش-چهره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیفون-ایر-۲-باریک-تر-نمی-شود-و-احتمالا-خبری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سخنگوی-سازمان-امور-مالیاتی-فروشگاه-های-اینترنتی-رصد-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راهنمای-جمعه-سیاه-یک-دختر-تکنولوژی-برای-ناخن-های-شگفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-دستگاه-تصفیه-هوا-در-جمعه-سیاه-levoit-blueair-2026/</loc>
+    <loc>https://recart.ir/news/حمایت-هیئت-مدیره-پرسپولیس-از-تارتار-خبری-از-گزینه-جانشینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -852,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/kunle-afolayan-فیلمساز-aníkúlápó-در-مورد-حفظ-گذشته-سینمای-آفریقا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رقابت-تند-به-مناسبت-سالگرد-یک-سالگی-نمایش-فصل-اول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خدمه-فیلم-اندونزی-بانک-آمار-با-شکاف-های-جریان-نقدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-ماجراهای-اشتباه-بعدی-کلیف-بوث-می-96978f/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
