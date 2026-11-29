@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپانیا-در-آستانه-انتخابی-سرنوشت-ساز-ادامه-حاکمیت-چپ-یا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمارش-معکوس-دلار-۳۰۰-هزار-تومانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-فنی-لحظه-آخری-از-فروش-جمعه-سیاه/</loc>
+    <loc>https://recart.ir/news/در-اینجا-هزینه-ساخت-رایانه-شخصی-مشابه-پلی-استیشن-5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-تخفیف-های-کیت-غذای-جمعه-سیاه-cookunity-سرآشپز-سبز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیا-به-کدام-سمت-می-رود-تک-تاک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
