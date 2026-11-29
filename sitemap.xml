@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجار-گاز-در-کرمان-هفت-کشته-و-دو-مصدوم-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-از-انفجار-۳-نفتکش-دیگر-در-تنگه-هرمز-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجلس-به-دستور-رهبر-سوم-اختیارات-او-در-وزارت-اطلاعات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بسکتبال-انتخابی-جام-جهانی-برتری-ایران-برابر-فیلیپین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -426,6 +426,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نویسنده-نسل-مضطرب-دو-نکته-را-برای-والدین-به-اشتراک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-گاوصندوق-های-خانگی-برای-محافظت-در-برابر-سیل-آتش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مادربزرگ-و-مادرم-همان-لباس-عروسی-را-از-سال-1957/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-مجوری-تست-و-بررسی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-میزهای-ایستاده-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,22 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیشتر-سفرهایم-را-به-تنهایی-انجام-می-دهم-6-چیز/</loc>
+    <loc>https://recart.ir/news/نحوه-استفاده-از-gemini-در-carplay-اپل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-مادر-70-ساله-ام-را-به-سفری-پر-از/</loc>
+    <loc>https://recart.ir/news/هدف-جدیدی-از-ipad-قدیمی-خود-را-به-عنوان-ایستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/17-شرکتی-که-در-طول-سال-ها-به-خارج-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فکر-می-کردم-تبدیل-شدن-به-یک-وکیل-موفق-باعث/</loc>
+    <loc>https://recart.ir/news/شرط-بندی-بزرگ-بعدی-لئوپولد-اشنبرنر-میلیاردها-ربات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/10-کاربرد-تگ-های-nfc-در-داخل-و-اطراف-خانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیدا-کردن-یک-جاروبرقی-خوب-برای-ربات-سخت-است-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-gopro-یک-دوربین-اکشن-بهتر-در-زمان-دقیق-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/توضیح-قانون-جدید-داوری-در-لیگ-برتر-چرا-تیمبر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اریک-وینتر-تازه-کار-از-طرفداران-می-خواهد-با-رابطه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوک-ویلسون-می-گوید-سارا-جسیکا-پارکر-کمک-کرد-دنباله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/او-در-کودکی-شاهد-چیز-وحشتناکی-بود-فیلم-او-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیاوشی-نماینده-مجلس-اگر-در-کنسرت-ها-ولنگاری-و-مسائل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-مرموز-بینندگان-نتفلیکس-را-مجذوب-خود-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
