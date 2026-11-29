@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ظن-ارتباط-ایران-با-فعالیت-پهپادی-مشکوک-اطراف-پایگاه-نظامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-الیزابت-هولمز-بنیان-گذار-ترانوس-همچنان-جذاب-ترین-کلاهبردار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رویترز-حکم-شلاق-پرستو-احمدی-در-سایه-نگرانی-حکومت-از/</loc>
+    <loc>https://recart.ir/news/قهوه-سرد-سالم-تر-است-یا-قهوه-داغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عربستان-از-انهدام-موشک-حوثی-ها-به-سوی-ریاض-خبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لغو-مجوز-پخش-تلویزیونی-شبکه-متهم-به-تبلیغ-برای-سپاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -861,6 +861,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جوهرهای-cinekita-پس-از-تولید-فرانسوی-عاج-با-دولت-ساحل-عاج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/kunle-afolayan-فیلمساز-aníkúlápó-در-مورد-حفظ-گذشته-سینمای-آفریقا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-ماجراهای-اشتباه-بعدی-کلیف-بوث-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رقابت-تند-به-مناسبت-سالگرد-یک-سالگی-نمایش-فصل-اول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
