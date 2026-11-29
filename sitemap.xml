@@ -31,17 +31,17 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجار-گاز-در-کرمان-هفت-کشته-و-دو-مصدوم-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آلبانی-دومین-روز-درگیری-ها-همزمان-با-درخواست-معترضان-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/نتایج-اولیۀ-انتخابات-اسپانیا-برتری-راست-میانه-راست-افراطی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجار-گاز-در-کرمان-هفت-کشته-و-دو-مصدوم-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-لئوناردو-دی-کاپریو-از-حضور-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اریک-وینتر-ستاره-تازه-کار-طرفداران-بی-احترامی-را-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سخنرانی-تالار-مشاهیر-راک-اند-رول-مایک-لاو-همانقدر-وحشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جلد-شیکاگو-اثر-سافجان-استیونز-را-تماشا-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
