@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشینگتن-با-اشاره-به-گرانی-و-کمبود-انرژی-در-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جهنم-در-جوار-حرم-گرسنگی-سرما-و-بیماری-در-زندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رسانه-های-اسرائیلی-نتانیاهو-طرحی-دیوانه-وار-برای-نابودی-زیرساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوخت-گیری-با-کارت-جایگاه-در-تهران-به-۴۰-لیتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نبرد-بزرگ-آرسنال-و-منچسترسیتی-زیر-سایه-۱۱۵-تخلف-مالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سقوط-تاریخی-ارزش-ریال-قیمت-دلار-در-بازار-آزاد-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-تخفیف-های-تلفن-جمعه-سیاه-شامل-قیمت-پایین-همیشه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-وکیوم-جمعه-سیاه-همچنان-فعال-هستند-و-تا-63/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
