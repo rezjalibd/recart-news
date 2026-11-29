@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپانیا-پای-صندوق-های-رای-می-رود-و-جریان-راست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-دولت-های-جدید-آمریکای-لاتین-به-اسرائیل-نزدیک-تر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پایش-فاضلاب-چگونه-می-تواند-به-دانشمندان-در-شناسایی-همه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بابا-می-ترسم-روایت-زندگی-در-ریاض-هم-زمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
