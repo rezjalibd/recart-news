@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیوان-عالی-کشور-حکم-اعدام-سودا-ابراهیمی-شمس-آبادی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشینگتن-پست-طرح-ناکام-حمله-به-پایگاه-فرفورد-از-گسترش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پس-از-بستن-گذرگاه-های-مرزی-عراق-در-هورالعظیم-هم/</loc>
+    <loc>https://recart.ir/news/آیزنکوت-تشکیل-دولت-وحدت-ملی-اسرائیل-با-حضور-نتانیاهو-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,17 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-دولت-های-جدید-آمریکای-لاتین-به-اسرائیل-نزدیک-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/قیمت-دلار-در-بازار-آزاد-ایران-به-۳۰۰-هزار-تومان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اختصاص-بیش-از-۵۰-هزار-دلار-سرمایه-به-برگزیدگان-رقابت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-هدفون-beats-solo-4-قبل-از-دوشنبه-سایبر-در/</loc>
+    <loc>https://recart.ir/news/لازم-نیست-به-tsa-اجازه-دهید-صورت-شما-را-اسکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تخفیف-های-دوشنبه-سایبری-به-صورت-زنده-توسط-کارشناسان-ما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-اپل-واچ-برنده-جایزه-هدیه-سال-lifehacker-است-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-بهترین-تخفیف-های-جمعه-سیاه-را-برای-تلفن-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-اسباب-بازی-جمعه-سیاه-2026-تا-50-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
