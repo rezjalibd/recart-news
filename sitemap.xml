@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادستانی-تهران-علیه-توزیع-کنندگان-بسته-های-تبلیغاتی-ساسی-مانکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وتوی-دستور-خامنه-ای-تصمیم-آخر-در-مورد-اسراییل-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-مناطق-شیراز-برای-رزرو-هتل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-جمهوری-اسلامی-به-عراق-در-پی-بسته-شدن-گذرگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مانیتور-جدید-شیائومی-با-وضوح-4k-و-نرخ-نوسازی-۱۲۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اپل-برای-رفع-مشکل-نمایشگر-آیفون-دو-لولا-و-هر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/peak-design-gear-مورد-علاقه-ما-تا-40-درصد-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایک-لاو-هم-بنیان-گذار-بیچ-بویز-و-خواننده-سرفین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلیط-یک-طرفه-ساخته-یوسپ-آنگی-نوئن-یک-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایک-لاو-یکی-از-بنیانگذاران-بیچ-بویز-در-۸۵-سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-لاو-بنیانگذار-و-بنیانگذار-بیچ-بویز-برای-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
