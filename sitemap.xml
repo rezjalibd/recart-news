@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چت-جی-پی-تی-به-نرم-افزار-پیش-فرض-لپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سالگرد-فتح-هوایی-قطب-جنوب-و-تولد-کنکورد-۸-آذر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-احتمالا-۱۰-هزار-شغل-دیگر-را-در-غول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-تنظیمات-می-توانند-نمایشگر-گوشی-سامسونگ-شما-را-مطابق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-جمعه-سیاه-jbl-2026-در-jbl-flip-7/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ترانه-رحیمی-معترض-۲۱-ساله-محکوم-به-اعدام-به-بیمارستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایک-لاو-از-جان-استاموس-سوگوار-پسران-ساحلی-است-هرچه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنی-ترجو-می-گوید-که-سیم-روزانه-بن-شاپیرو-تهدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رومئو-بکهام-اولین-فیلم-در-فیلم-عاشقانه-تنیس-همجنس-گرایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
