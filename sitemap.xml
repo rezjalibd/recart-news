@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اشک-و-سرپیچی-ریاضیدانان-پس-از-هجوم-راه-حل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چت-جی-پی-تی-به-نرم-افزار-پیش-فرض-لپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-برنامه-ناوبری-android-auto-که-می-توانید-به-جای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ترانه-رحیمی-معترض-۲۱-ساله-محکوم-به-اعدام-به-بیمارستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-سرویس-پخش-موسیقی-که-به-شما-امکان-گوش-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شبح-در-سلول-چگونه-قبل-از-مرگ-مادربزرگ-میلیون-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنی-ترجو-می-گوید-سعی-کرده-از-فیلم-pro-ice-pun/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنی-ترجو-می-گوید-که-سیم-روزانه-بن-شاپیرو-تهدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
