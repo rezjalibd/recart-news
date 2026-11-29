@@ -291,6 +291,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-واشنگتن-پست-ایران-در-جنگ-با-آمریکا-از-اینترنت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-یک-آمریکایی-هستم-که-در-آلمان-زندگی-می-کنم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلمان-و-اتریش-رسما-خواستار-تغییر-مالکیت-بخش-اروپایی-تیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختراع-یک-دانش-آموز-پایه-یازدهم-سامانه-هدایت-پهپاد-بدون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
