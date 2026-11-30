@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-سقوط-تاریخی-ریال-ایران-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بقایی-تجهیزات-استارلینک-آمریکا-را-به-عنوان-غنیمت-حلال-گرفتیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوان-عالی-کشور-حکم-اعدام-سودا-ابراهیمی-شمس-آبادی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واشینگتن-پست-طرح-ناکام-حمله-به-پایگاه-فرفورد-از-گسترش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گفت-وگوی-محسن-رضایی-با-سی-ان-ان-از-تهدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مخاطبان-تهدید-محسن-رضایی-به-ایجاد-بحران-اقتصادی-در-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -476,6 +481,76 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کارگران-فنی-فکر-می-کردند-سال-ها-باقی-مانده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-قطارهای-جدید-و-قدیمی-amtrak-cascades-سوار-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وال-استریت-درگیر-کشمکشی-است-که-سهام-بعد-از-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-شوهرم-مشغول-والدین-شاغل-هستیم-ما-از-3/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-شریک-تجاری-خود-را-در-زمین-بازی-ملاقات-کردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-برای-کارمندانم-ناهار-می-خرم-و-هر-روز-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-افرادی-که-آماده-خرید-کامیون-ev-25000-دلاری-slate/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-مک-بوک-cyber-monday-از-599-دلار-شروع-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-قهوه-ساز-و-اسپرسوساز-cyber-monday/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-با-استفاده-از-این-استراتژی-مذاکره-سه-گزینه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیران-عامل-مشترک-در-حال-افزایش-هستند-رهبران-warby-parker/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-جدیدترین-و-ناامیدکننده-ترین-واسطه-آمریکا-آشنا-شوید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-cyber-monday-ipad-شامل-160-دلار-تخفیف-برای-pro/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تا-60-درصد-در-تشک-های-آزمایش-شده-برای-cyber/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/kindle-جدید-آمازون-در-فروش-است-20-تخفیف-برای-cyber/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,87 +601,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/همکاری-طلاسی-و-بیمه-آسیا-برای-ارائه-بیمه-عمر-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آسیاتک-برای-توسعه-مرکز-داده-پیام-افزایش-سرمایه-۱۱۷-درصدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چین-از-تیم-ملی-خود-خواست-تا-سهام-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-cyber-monday-airpods-قیمت-های-کم-سابقه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-تلویزیون-سایبر-دوشنبه-قیمت-های-پایین-تری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تخفیف-های-وکیوم-dyson-cyber-monday-تا-55-تخفیف-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-ساعت-هوشمند-امروز-دوشنبه-۹-آذر-جهش-قیمت-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-زنگ-ویدیویی-سایبر-دوشنبه-از-ring-nest-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-مدیر-عامل-یک-هتل-زنجیره-ای-هستم-در-اینجا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-ملافه-های-دوشنبه-سایبر-قیمت-ملحفه-ها-و-بالش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-سایبر-دوشنبه-vuori-دارای-معاملات-جدید-در-مورد-عرق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-مک-بوک-cyber-monday-تا-300-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-از-تمام-کشورهای-دنیا-دیدن-کردم-سپس-در-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/astrobase-هند-75-میلیون-دلار-برای-ساخت-موشک-های-قابل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-پخش-جریانی-cyber-monday-hulu-disney-apple-tv/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مداخله-ترامپ-در-پرونده-انویدیا-جنسن-هوانگ-را-زیر-ذره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ال-جی-سولوشن-نمایندگی-ال-جی-برای-تعمیر-و-خدمات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-بقائی-به-ادعای-استفاده-نظامی-از-استارلینک-این-تجهیزات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درون-برنامه-گوگل-برای-تبدیل-جستجو-به-یک-عامل-دانش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-خرید-بازنشستگی-مایکروسافت-را-در-56-سالگی-انجام-دادم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-معکوس-اعتراضات-مرکز-داده-هوش-مصنوعی-به-شرکت-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,27 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادغام-اسپیس-ایکس-و-تسلا-شاید-تا-پایان-سال-۲۰۲۶/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مثل-اینکه-با-فروشنده-مواد-مخدر-خود-دوست-باشید-داخل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-پرحاشیه-انویدیا-این-هفته-به-کنگره-آمریکا-می-رود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امپراتوری-۳-۴-تریلیون-دلاری-ایلان-ماسک-در-آستانه-ادغام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بشنوید-که-ربات-های-هوش-مصنوعی-انسانی-وهم-آور-با/</loc>
+    <loc>https://recart.ir/news/لوکیشن-های-اروپایی-بازی-های-گرسنگی-در-آستانه-رونق-گردشگری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -832,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دن-بورلی-مدیر-اجرایی-موسیقی-sky-names-اولین-رئیس-گروه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زو-جینگ-کارگردان-دختری-ناشناس-درباره-چرا-دوران-کودکی-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طوفان-رسانه-ای-آرون-راجرز-استیلرز-وارد-هفته-دوم-شد-و-feea5e/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-سابق-زیر-عرشه-پس-از-اخراج-ادعای-آزار-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
