@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-خانه-تا-فضای-مجازی-روایت-زنانی-که-خشونت-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زلنسکی-می-گوید-روسیه-در-حال-برنامه-ریزی-برای-حملات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -302,6 +307,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-پرداخت-با-بوی-بد-دهان-تا-پنیر-کرم-زده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-نگاهی-به-تزیینات-کریسمس-ملانیا-ترامپ-در-کاخ-سفید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-اسرائیل-نباید-پیش-از-تشکیل-دولت-جدید-به-جمهوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-رویکرد-اسرائیل-را-در-قبال-حمله-به-ایران-تغییر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/در-۱۲۵-کیلوگرم-کشتی-نمی-گیرم-حسن-یزدانی-پیشنهاد-۱۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دلیا-اسمیت-به-کمپین-1-2-میلیارد-پوندی-مرکز-داده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-ردیاب-تناسب-اندام-سایبر-دوشنبه-تا-40-تخفیف-ارائه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معامله-تلو-سایبر-دوشنبه-40-صرفه-جویی-در-یک-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-ninja-cyber-monday-در-crispi-slushi-و-prepi/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,32 +601,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/13-بهترین-پیشنهاد-تلویزیونی-cyber-monday-در-بهترین-مدل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-20-دلار-در-domino-s-papa-john-s-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سال-جدید-را-با-بهترین-ساعت-های-هوشمند-و-ردیاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-بهترین-زمان-برای-خرید-یک-دوربین-حلقه-جدید-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عینک-های-هوشمند-آسمان-خراش-های-سبز-و-تاکسی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گیجی-با-شکایت-دسته-جمعی-در-مورد-نقص-حریم-خصوصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/wine-برای-تمام-نیازهای-شبیه-سازی-ویندوز-شما-از-پشتیبانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رم-ddr6-در-راه-است-و-به-نظر-نمی-رسد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-در-حال-تغییر-نحوه-استفاده-از-تاریخچه-جستجوی-شما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-سایبری-دوشنبه-lululemon-تا-40-تخفیف-برای-پرفروش-ترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-دوران-برنامه-نویس-ها-اگر-هوش-مصنوعی-کد-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-گوشی-سامسونگ-گلکسی-a08-باتری-غول-پیکر-در-سایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -756,41 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازگشت-رپتور-لیک-اینتل-تولید-پردازنده-های-raptor-lake-s-next/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکروسافت-در-حال-کشتن-to-do-است-بنابراین-این-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-cyber-monday-اپل-در-مورد-ساعت-ipad-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-می-گوید-حمله-سایبری-به-وزارت-رفاه-با-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-آموزش-مدل-هوش-مصنوعی-را-برای-رسیدگی-به-نگرانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/apple-music-replay-26-همراه-با-آمار-گوش-دادن-تمام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-ناسا-هنوز-با-وویجر-1-صحبت-می-کند-حتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/katseye-از-بازی-jingle-ball-2026-به-دستور-پزشکان-مگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/la-bola-negra-فیلمنامه-را-برای-ورود-اسپانیایی-به-اسکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکل-گرینبرگ-فعال-تمام-وقت-در-زمینه-آب-و-هوا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آهنگ-کامل-we-are-south-america-از-برد-پیزلی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کتاب-هنری-تلماسه-قسمت-سوم-لوازم-جانبی-واقعی-کرم-شنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
