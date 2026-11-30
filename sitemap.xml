@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادگاه-انقلاب-سبزوار-سه-شهروند-را-به-حضور-اجباری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ردای-زهد-یا-رخت-ورشکستگی-پزشکیان-در-نقش-سلبریتی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بسنت-بانک-سپه-در-بریتانیا-پس-از-تحریم-های-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگاه-انقلاب-تهران-اکرم-فردوسی-را-به-سه-سال-حبس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دادگاهی-در-آمریکا-در-پی-اختلال-امنیتی-تمام-پرونده-ها/</loc>
+    <loc>https://recart.ir/news/در-خیابان-های-فرانسه-با-چپ-افراطی-هدف-ما-نابودی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راجر-واترز-مدعی-شد-که-لابی-اسرائیل-مانع-از-اجرای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسیه-قرارداد-گاز-با-ترکیه-را-تمدید-کرد-اتحادیه-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کوئنتین-تارانتینو-پس-از-کارگردانی-دهمین-فیلم-بازنشسته-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلم-holiday-spectacular-دیزنی-با-بازیگران-dwts-aespa-kelly-clarkson/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tonatiuh-elizabeth-yu-و-ty-simpkins-برای-رهبری-فیلم-indie/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-فاش-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
