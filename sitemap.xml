@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بقایی-دشمن-نمی-تواند-کربلا-و-مشهد-را-از-ایرانیان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پروازهای-شرکت-کاسپین-به-ترکیه-متوقف-شد-ایران-فشارهای-سیاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سخنگوی-نیروهای-مسلح-از-آماده-سازی-طرح-هایی-علیه-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-امیر-وقاری-از-فعالان-مطالبه-گران-کف-خیابان-گیلان/</loc>
+    <loc>https://recart.ir/news/گنجینه-های-پنهان-بیزانس-در-استانبول-۴۰-اثر-تاریخی-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اجرای-گروه-کر-مادران-در-ایران-مال-رویدادی-برای-تکریم/</loc>
+    <loc>https://recart.ir/news/رونق-مراکز-داده-در-اروپا-با-مخالفت-فزاینده-جوامع-محلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حملات-مرگبار-روسیه-به-ساختمان-های-مسکونی-در-زاپوریژیا-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عراقچی-تحول-تازه-ای-در-مذاکرات-با-آمریکا-رخ-نداده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-روز-و-نیم-مرا-در-فرودگاه-نگه-داشتند-چرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/31-بسیار-بهترین-معاملات-دوشنبه-سایبری-آمازون-2026-تا-50/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-گلکسی-اس-۲۵-سامسونگ-در-آمریکا-ممنوع-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-تخفیف-های-dyson-vacuum-cyber-monday-2026-تا-400/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-xbox-series-x-خود-را-بدون-آسیب-رساندن-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرفتار-کلاهبرداری-نشوید---در-اینجا-اعلان-های-تهدید-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لوح-طلایی-وویجر-موجودات-فرازمینی-چگونه-پیام-زمین-و-شعر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتخابات-اسپانیا-شکست-حزب-سوسیالیست-اولین-اعضای-راست-افراطی-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جسی-ور-جیمز-نورتون-را-در-بزرگترین-نمایش-تاریخ-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/gta-vi-اولین-موسیقی-متن-بازی-ویدیویی-شد-که-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
