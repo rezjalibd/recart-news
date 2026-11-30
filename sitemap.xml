@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-محدودیت-های-تازه-برای-دانشجویان-ایرانی-سفر-به-خارج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شنیده-شدن-صدای-انفجار-در-چابهار-و-جاسک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-سقوط-تاریخی-ریال-ایران-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعطیلی-بانک-های-تهران-در-روز-چهارشنبه-شعب-کشیک-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -431,6 +431,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معامله-nordvpn-cyber-monday-تا-78-تخفیف-به-علاوه-سه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/oura-ring-5-برای-cyber-monday-100-دلار-تخفیف-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کمیته-اینتل-مجلس-نمایندگان-از-جلسه-استماع-جنسن-هوانگ-کنار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-اجاق-گاز-انفرادی-سایبر-دوشنبه-250-دلار-تخفیف-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-شاخص-آرام-بازار-سهام-که-پول-هوشمند-را-ردیابی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-پروژکتورهای-xgimi-تا-40-تخفیف-برای-دوشنبه-سایبر-دارند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -576,37 +601,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-دستگاه-های-پخش-جریانی-fire-tv-برای-دوشنبه-سایبری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-نکته-ای-که-هنگام-انتخاب-درخت-کریسمس-زنده-باید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معرفی-olmicro-مدل-های-کوچک-و-کارآمد-هیبریدی-ساخته-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-معاملات-cyber-monday-باعث-می-شود-قیمت-فعلی-لپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-تلویزیون-65-اینچی-ال-جی-با-تخفیف-53-درصدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عینک-های-هوشمند-آسمان-خراش-های-سبز-و-تاکسی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-تحت-فشار-قرار-گرفت-تا-متن-نامه-ترامپ-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یوتیوبر-آمریکایی-یک-ابرخودرو-را-با-رضایت-مالک-تخریب-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامه-سرمایه-گذار-لئوپولد-اشنبرنر-نشان-می-دهد-که-صندوق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-گوگل-پس-از-شیوع-ویروسی-شدن-ممنوعیت-حساب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-سایبری-دوشنبه-کوچ-دارای-چمدان-ها-تا-40-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حذف-سوئیچ-2-اصلاح-شده-توسط-ifixit-نشان-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-رمزنگاری-اطلاعات-محرمانه-را-بشکند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-سگ-رباتیک-آتش-نشان-می-تواند-حرارت-هزار-درجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-برای-بهبود-پاسخ-های-سیری-با-چندین-ناشر-خبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-موزیک-حالا-از-محبوب-ترین-آهنگ-های-تمام-دوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/fuerza-regida-از-سونی-موزیک-شکایت-کرد-تا-از-قرارداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلی-آزبورن-درباره-عود-الکل-و-تلاش-برای-خوردن-بعد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ری-نیکلسون-در-کاسه-پشه-چگونه-عفونت-mrsa-او-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/cinema-united-مگ-میشیلز-را-به-عنوان-مدیر-امور-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/amores-perros-عمودی-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاملا-عبدی-و-مایکل-دی-لوکا-به-نتفلیکس-ملحق-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-دی-لوکا-و-پم-عبدی-برای-رهبری-برچسب-تولید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
