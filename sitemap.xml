@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بابا-نوئل-های-شرور-و-استاپ-موشن-خیره-کننده-بهترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسرائیل-تحت-فشار-آمریکا-با-استقرار-اولیه-نیروی-بین-المللی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محسن-رضایی-قلب-اقتصاد-آمریکا-در-منطقه-زیر-پای-ماست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیستم-رانندگی-خودکار-تسلا-یک-قدم-به-عرضه-گسترده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بلانشت-وینسلت-و-مک-کلن-خواستار-اقدام-علیه-دیپ-فیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-اپراتور-هوش-مصنوعی-زیرساخت-مشترکی-برای-توسعه-اقتصاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-سایبری-به-یکی-از-قدیمی-ترین-بازی-های-آنلاین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/theft-world-از-lip-critic-یک-انفجار-مهیج-از-الکترو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-استفاده-از-gemini-در-carplay-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هدف-جدیدی-از-ipad-قدیمی-خود-را-به-عنوان-ایستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
