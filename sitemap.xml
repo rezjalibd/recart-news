@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شنیده-شدن-صدای-انفجار-در-چابهار-و-جاسک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمار-مسمومان-الکلی-در-ایران-به-۱۰۴۵-نفر-و-تعداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بقایی-تجهیزات-استارلینک-آمریکا-را-به-عنوان-غنیمت-حلال-گرفتیم/</loc>
+    <loc>https://recart.ir/news/چرا-راست-افراطی-اسپانیا-فعلا-دردسر-بزرگی-برای-بروکسل-نخواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استونی-مرز-خود-با-روسیه-را-به-مدت-شش-ماه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تنگ-تر-شدن-حلقه-محاصره-از-بستن-گذرگاه-های-عراق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تویوتا-با-شاسی-بلند-جدید-هایلندر-9x-وارد-بازار-خودروهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آرام-باشید-آنتروپیک-احتمالا-رمزگذاری-را-خراب-نکرده-است-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انویدیا-با-استخدام-های-جدید-و-الزامات-ردیابی-کنترل-های/</loc>
+    <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
+    <loc>https://recart.ir/news/تیزر-the-star-wars-starfighter-بالاخره-آمد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-بالاخره-یک-تریلر-از-فیلم-مرموز-جنگ-ستارگان-starfighter/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -812,6 +822,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-سابرینا-فرانسیس-کارائیب-نوازنده-تاریخ-سوکای-گرانادایی-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/7-بهترین-چمدان-دستی-که-سردبیران-ما-در-حال-حاضر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cinema-united-مدیر-جدید-امور-دولت-ایالتی-را-استخدام-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جولیا-گارنر-می-گوید-کارگردانی-او-و-بازیگر-زن-دیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سیان-هدر-کارگردان-هیومن-بودن-درباره-بازیگری-بازیگران-معلول-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گفتگوی-مدونا-با-bts-v-کایلی-مینوگ-و-سابرینا-کارپنتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آریانا-گرانده-آلبوم-زنده-eternal-sunshine-را-معرفی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-جنگ-ستارگان-جنگنده-ستارگان-رایان-گاسلینگ-را-در-کهکشانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقال-موزیکال-مایکل-جکسون-که-مایکل-را-بدون-از-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-جنگ-ستارگان-جنگنده-ستارگان-رایان-گاسلینگ-یک-خلبان-داغ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خواننده-نقابدار-سریال-های-بریتنی-اسپیرز-کلدپلی-و-الویس-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
