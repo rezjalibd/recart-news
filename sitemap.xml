@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شمار-مسمومان-الکلی-در-ایران-به-۱۰۴۵-نفر-و-تعداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهدی-کریمی-معترض-اهل-ملکشاهی-به-سه-سال-زندان-محکوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -87,6 +92,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یکی-از-دیپلمات-های-اخراج-شده-از-بوسنی-عضو-وزارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پشت-پرده-۲۰۰-هفته-اعتراض-بازنشستگان-مخابرات-مطالبات-کارمندان-قدیمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عبدالله-مومنی-فعال-سیاسی-برای-اجرای-حکم-۱۸-ماه-حبس/</loc>
+    <loc>https://recart.ir/news/احتمال-اینکه-روسیه-ماهواره-ای-هسته-ای-داشته-باشد-چقدر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-پیروزی-برابر-قزاقستان-میزبان-تیم-ملی-هندبال-زنان-ایران/</loc>
+    <loc>https://recart.ir/news/تجربه-های-اروپایی-ابتکاری-به-نام-کتابخانه-ابزار-برای-کاهش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مقامات-یونان-از-روز-جمعه-حدود-۲۰۰۰-مهاجر-با-قایق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسانه-های-ترامپ-در-دنیایی-از-مشکل-قرار-دارند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-اختلافی-با-ریشه-در-دوران-نازی-ها-تا-حراج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-پروژکتورهای-xgimi-تا-40-تخفیف-برای-دوشنبه-سایبر-دارند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سخنرانان-مهمانی-هاستینگ-را-به-سطح-بعدی-می-برند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عینک-های-هوشمند-آسمان-خراش-های-سبز-و-تاکسی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکروسافت-در-حال-کشتن-to-do-است-بنابراین-این-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-پیشنهادهای-پخش-جریانی-سایبری-دوشنبه-2026-تا-62-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنگ-ستارگان-starfighter-اولین-تریلر-معرفی-کهکشانی-rogue-رایان-گاسلینگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-کروتزمن-گیلیان-ولش-دیوید-رالینگ-را-در-اجرای-آهنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ventana-sur-10-takes-از-سینما-تحت-تهدید-بیشتر-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ventana-sur-از-نامزدهای-جشنواره-a-list-آمریکای-لاتین-2027-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/cece-winans-پیشتاز-نمودارهای-انجیل-پایان-سال-بیلبورد-در-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-های-هیجان-انگیز-فلاندری-همچنان-در-نتفلیکس-جذاب-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بی-تی-اس-و-تیلور-سوئیفت-در-جدول-2026-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فارست-فرانک-پیشتاز-نمودارهای-مسیحی-پایان-سال-۲۰۲۶-بیلبورد-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مورگان-والن-و-الا-لنگلی-در-نمودارهای-کشوری-پایان-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
