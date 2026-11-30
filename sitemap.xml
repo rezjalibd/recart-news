@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/باکتری-های-روده-واکنش-بدن-را-به-استرس-تنظیم-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خلبانی-که-ناآگاهانه-اسامه-بن-لادن-را-از-سودان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-پسرانم-را-در-آمریکا-و-انگلیس-بزرگ-کردم-من/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-از-شیکاگو-به-تورنتو-نقل-مکان-کردم-من-فکر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
