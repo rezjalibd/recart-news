@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بسنت-بانک-سپه-در-بریتانیا-پس-از-تحریم-های-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-حزب-الله-برای-حضور-در-اردن-و-گسترش-نفوذ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهروز-عطایی-درباره-نیمکت-تیم-ملی-سعید-معروف-باید-سلسله/</loc>
+    <loc>https://recart.ir/news/حمله-حوثی-ها-به-تاسیسات-گازی-عربستان-هم-زمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -371,6 +376,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انکار-ترامپ-بدون-سفر-به-کاخ-سفید-صاحبان-تیم-خطا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کتاب-پادشاهی-یاسوهیسا-هارا-جلد-81-کتاب-برتر-بیلبورد-ژاپن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسیه-قرارداد-گاز-با-ترکیه-را-تمدید-کرد-اتحادیه-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمایت-آیزنکوت-از-موضع-ترامپ-حمله-به-ایران-به-تعویق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندگان-و-بازندگان-انتخابات-اسپانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/valve-جشنواره-steam-next-fest-بعدی-خود-را-در-میان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-تلویزیون-ها-در-دوشنبه-سایبری-کمتر-از-نصف-قیمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مکان-نما-به-طور-رسمی-grok-ified-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قوانین-صادرات-جدید-چین-ممکن-است-دسترسی-ایالات-متحده-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-دوران-برنامه-نویس-ها-اگر-هوش-مصنوعی-کد-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-گوشی-سامسونگ-گلکسی-a08-باتری-غول-پیکر-در-سایه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-می-گوید-حمله-سایبری-به-بخش-بازنشستگی-با-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تغییر-سرمربی-در-دستور-کار-نیست-حمایت-مدیران-باشگاه-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تمدید-میمون-بد-در-اوایل-فصل-3-در-اپل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طوفان-خطرناک-و-نادر-مناطق-آسیب-پذیر-لس-آنجلس-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/توماس-نوگوچی-پزشکی-قانونی-برای-ستارگان-از-جمله-مرلین-مونرو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bad-monkey-قبل-از-پخش-فصل-دوم-برای-فصل-3/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایش-تلماسه-3-به-دلیل-هشدارهای-سیل-در-لس-آنجلس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پدرو-پاسکال-به-عنوان-یک-بازیگر-جوان-نام-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکران-dune-part-3-به-دلیل-پیش-بینی-هوای-شدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پل-مک-گینس-مدیر-سابق-u2-در-سن-75-سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/molly-santana-chuquimamani-condori-و-بیشتر-این-هفته-pitchfork-لیست-پخش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
