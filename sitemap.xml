@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بانک-مرکزی-بریتانیا-بانک-سپه-اینترنشنال-در-آستانه-ورود-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سفر-شهباز-شریف-به-روسیه-پاکستان-به-دنبال-افزایش-حجم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-این-معاملات-cyber-monday-با-قیمت-کمتری-وارد-وینیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,22 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-سایبر-دوشنبه-آریتزیا-20-تا-50-درصد-تخفیف-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قرارداد-crunchyroll-cyber-monday-بیش-از-50-درصد-در-انیمه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عینک-های-هوشمند-آسمان-خراش-های-سبز-و-تاکسی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیاه-چاله-ای-به-اندازه-یک-اتم-می-تواند-ستاره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-حل-مسئله-شماره-1-در-ریاضیات-کمک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آزمایش-های-اتمی-۷۰-سال-پیش-طول-عمر-واقعی-نهنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
