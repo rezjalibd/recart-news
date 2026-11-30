@@ -821,6 +821,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-پس-از-اینکه-فهمید-که-باید-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جودی-دنچ-به-فشار-m-بودن-در-فیلم-های-جیمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ادای-احترام-مایک-لاو-جان-استاموس-با-پرتره-ای-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-بازیگر-gen-z-از-آذربایجان-بزرگترین-سورپرایز-فصل-جوایز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
