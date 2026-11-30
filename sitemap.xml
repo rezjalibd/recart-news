@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واکنش-وزیر-خزانه-داری-آمریکا-به-دلار-۳۰۰هزار-تومانی-فشار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نرخ-تورم-در-ایران-به-بالاترین-میزان-از-زمان-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/21-بهترین-مکان-برای-خرید-لباس-کار-زنانه-برای-دفتر/</loc>
+    <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <loc>https://recart.ir/news/یک-چت-بات-رمزگذاری-شده-واقعی-از-انتها-به-انتها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مداخله-ترامپ-در-انویدیا-وال-استریت-را-وارد-هفته-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-کاری-که-با-هوش-مصنوعی-انجام-می-دهید-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هدفون-های-یادداشت-برداری-با-هوش-مصنوعی-چگونه-کار-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/theft-world-از-lip-critic-یک-انفجار-مهیج-از-الکترو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
