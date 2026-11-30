@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شش-زن-بهائی-در-اصفهان-بازداشت-و-به-زندان-دولت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-محدودیت-های-تازه-برای-ایرانیان-سفر-به-خارج-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-محدودیت-های-تازه-برای-دانشجویان-ایرانی-سفر-به-خارج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پنج-دانشگاه-برتر-آمریکا-رسما-پذیرش-متقاضیان-مقیم-ایران-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خشم-منچسترسیتی-از-داوری-شکایت-سیتیزن-ها-به-کمیته-داوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-سقوط-تاریخی-ریال-ایران-را-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -431,6 +431,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کنسول-نینتندو-سوییچ-2-برای-cyber-monday-50-دلار-تخفیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معامله-nordvpn-cyber-monday-تا-78-تخفیف-به-علاوه-سه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-دوشنبه-سایبری-در-دوچرخه-های-پلوتون-آج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عینک-های-هوشمند-آسمان-خراش-های-سبز-و-تاکسی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/anthropic-اعلام-کرد-که-رمزگذاری-پیشرفته-حفاظت-از-داده-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آپدیت-جدید-تسلا-نمایشگر-خودرو-را-شبیه-بازی-های-ویدیویی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیامد-ربع-قرن-خشونت-مجازی-آیا-بازی-gta-واقعا-ما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/3-تنظیمات-google-photos-که-ممکن-است-بخواهید-تغییر-دهید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-از-سیاست-بحث-برانگیز-آموزش-هوش-مصنوعی-عقب-نشینی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-کنترل-های-تراشه-را-با-مدیر-ارشد-سازگاری-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/choosin-texas-از-الا-لنگلی-برای-سی-امین-هفته-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تقویم-رویدادهای-صنعت-موسیقی-بیلبورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-چنین-پدیده-ای-تبدیل-شده-است-verve-on-the/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاسخ-پسر-جان-وین-در-حالی-که-اورنج-کانتی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقش-مخفی-dave-bautista-در-جنگ-ستارگان-starfighter-در-تریلر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنگ-ستارگان-starfighter-اولین-تریلر-معرفی-کهکشانی-rogue-رایان-گاسلینگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-کروتزمن-گیلیان-ولش-دیوید-رالینگ-را-در-اجرای-آهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ventana-sur-10-takes-از-سینما-تحت-تهدید-بیشتر-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ventana-sur-از-نامزدهای-جشنواره-a-list-آمریکای-لاتین-2027-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-یک-معجزه-است-اندرو-استنلی-کمدین-برای-اولین-بار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/morfydd-clark-on-making-noise-درباره-نوازنده-تکنوازی-evelyn-glennie/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
