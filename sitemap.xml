@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-اتهام-تمجید-تروریسم-ریما-حسن-نماینده-فرانسوی-پارلمان-اروپا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برف-سنگین-در-سراسر-بلغارستان-رفت-وآمد-را-مختل-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پایان-عملیات-در-یخچال-لومر-دماوند-پیکر-کوهنورد-تهرانی-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عراق-هفت-شهروند-فرانسوی-دیگر-را-به-حبس-ابد-محکوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/openai-می-گوید-اپل-در-تلاش-است-تا-جاه-طلبی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شش-سوال-جنسن-هوانگ-فردا-در-کنگره-مطرح-خواهد-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آمازون-برای-به-چالش-کشیدن-مایکروسافت-و-گوگل-اپلیکیشن-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-پیشنهادهای-فنی-از-فروش-سایبری-دوشنبه-2026-walmart/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
