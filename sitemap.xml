@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آواره-شخصی-شهروند-اهل-سردشت-برای-اجرای-حکم-حبس-زندانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نامه-مهدی-محمودیان-به-قوه-قضاییه-با-جوانان-بی-نام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بوسنی-و-هرزگوین-سه-دیپلمات-جمهوری-اسلامی-را-اخراج-کرد/</loc>
+    <loc>https://recart.ir/news/شیوع-ابولا-در-جمهوری-دموکراتیک-کنگو-جان-بیش-از-۶هزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مداخله-ترامپ-در-انویدیا-جنسن-هوانگ-را-در-کنگره-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سانچز-شکست-را-پذیرفت-و-احزاب-راست-اسپانیا-به-اکثریت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کومو-۳-۰-یوونتوس-شب-تلخ-بانوی-پیر-مقابل-پسران-فابرگاس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/چرا-پدرو-سانچز-پس-از-هشت-سال-حضور-در-قدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -467,6 +467,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعداد-کنتورهای-هوشمند-نصب-شده-در-کشور-از-مرز-۸/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-ظروف-تیتانیومی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مداخله-ترامپ-در-پرونده-انویدیا-جنسن-هوانگ-را-زیر-ذره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-اسباب-بازی-دوشنبه-سایبری-2026-تا-50-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-مدل-جدید-به-هوش-مصنوعی-و-انسان-ها-کمک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لوح-طلایی-وویجر-موجودات-فرازمینی-چگونه-پیام-زمین-و-شعر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sky-اولین-رئیس-youtube-را-استخدام-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارنی-ویلسون-پس-از-مرگش-به-مایک-لاو-پسر-عمویش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترکیب-the-veronicas-amy-shark-و-violent-soho-lead-bassinthegrass/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
