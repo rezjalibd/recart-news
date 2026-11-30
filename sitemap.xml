@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محاکمه-رئیس-جمهوری-پیشین-فیلیپین-در-لاهه-جنگ-با-مواد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افشاگری-رسانه-اسرائیلی-از-ناگفته-های-جنگ-با-ایران-هدف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-هزاران-نفر-در-ایران-هم-زمان-با-تداوم-مسمومیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سد-جدید-برابر-متقاضیان-تافل-و-gre-دیگر-خروج-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-مدل-جدید-به-هوش-مصنوعی-و-انسان-ها-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اختراع-جدید-پورشه-فرمانی-که-حین-رانندگی-تغییر-شکل-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وقتی-تب-زیبایی-به-استخوان-می-رسد-رواج-جراحی-تغییر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -826,12 +826,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/طوفان-رسانه-ای-آرون-راجرز-استیلرز-وارد-هفته-دوم-شد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زو-جینگ-کارگردان-دختری-ناشناس-درباره-چرا-دوران-کودکی-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/طوفان-رسانه-ای-آرون-راجرز-استیلرز-وارد-هفته-دوم-شد-و/</loc>
+    <loc>https://recart.ir/news/طوفان-رسانه-ای-آرون-راجرز-استیلرز-وارد-هفته-دوم-شد-و-feea5e/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-لئوناردو-دی-کاپریو-از-بازی-مجدد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mastodon-s-brann-dailor-به-روزرسانی-سلامتی-پس-از-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
