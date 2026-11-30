@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمایت-سه-روحانی-دیگر-از-مرجعیت-مجتبی-خامنه-ای-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-شورای-عالی-امنیت-ملی-تا-وزارت-اطلاعات-حلقه-قدرت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سه-روحانی-دیگر-از-مرجعیت-مجتبی-خامنه-ای-حمایت-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زن-کشی-در-ایران-از-سوگند-و-صدف-تا-مونا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجار-گاز-در-کرمان-هفت-کشته-و-دو-مصدوم-بر/</loc>
+    <loc>https://recart.ir/news/دونالد-ترامپ-اسراییل-تا-تشکیل-دولت-جدید-به-ایران-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آلوده-ترین-بندرهای-اروپا-معرفی-شدند-آیا-برقی-سازی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ازبکستان-برای-جذب-سرمایه-گذاران-سهام-شرکت-های-دارای-مشارکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -501,6 +501,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-فنی-از-فروش-سایبری-دوشنبه-آمازون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-دوشنبه-سایبری-در-dewalt-tools/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-ابزارهای-فروش-در-خانه-انبار-برای-cyber-monday/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-معاملات-فنی-از-فروش-سایبری-دوشنبه-costco/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,27 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-افرادی-که-آماده-خرید-کامیون-ev-25000-دلاری-slate/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-مک-بوک-cyber-monday-از-599-دلار-شروع-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-قهوه-ساز-و-اسپرسوساز-cyber-monday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مداخله-ترامپ-در-پرونده-انویدیا-جنسن-هوانگ-را-زیر-ذره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-کشور-کمبود-گاز-جدی-است-۱۵-تا-۲۰-درصد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-سایبری-دوشنبه-2026-walmart-در-حال-اجراست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-این-تخفیف-های-دوشنبه-سایبری-می-توانید-تا-50/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایندیم-فسفید-ماده-ای-حیاتی-که-کمبودش-صنعت-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/31-بسیار-بهترین-معاملات-دوشنبه-سایبری-آمازون-2026-تا-50/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-گلکسی-اس-۲۵-سامسونگ-در-آمریکا-ممنوع-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یک-قدم-تا-هم-تیمی-شدن-رونالدو-و-پسرش-دعوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیروزی-جناح-راست-اسپانیا-در-انتخابات-فرهنگ-را-در-تلاقی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آن-ویلسون-پس-از-شکستن-پایش-کنسرت-های-سیدنی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلی-آزبورن-به-واکنش-عمومی-به-کاهش-وزن-خود-پاسخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
