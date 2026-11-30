@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشنواره-steam-next-fest-فوریه-لغو-شد-زیرا-valve-توسط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/valve-جشنواره-steam-next-fest-بعدی-خود-را-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-سایبری-دوشنبه-lululemon-تا-40-تخفیف-برای-پرفروش-ترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تغییر-سرمربی-در-دستور-کار-نیست-حمایت-مدیران-باشگاه-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -831,12 +831,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تمدید-میمون-بد-در-اوایل-فصل-3-در-اپل/</loc>
+    <loc>https://recart.ir/news/الا-لنگلی-با-شکستن-رکورد-شماره-1-هفته-های-چوسین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آریانا-گرانده-بهترین-جایزه-گرمی-شخصی-خود-را-در-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/طوفان-خطرناک-و-نادر-مناطق-آسیب-پذیر-لس-آنجلس-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میمون-بد-در-اپل-تی-وی-فصل-3-اولیه-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تمدید-میمون-بد-در-اوایل-فصل-3-در-اپل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طوفان-خطرناک-و-نادر-مناطق-آسیب-پذیر-لس-آنجلس-را-97a399/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پل-مک-گینس-مدیر-قدیمی-u2-در-75-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیریت-سکسی-رد-دعوای-حقوقی-86000-دلاری-برای-گارد-امنیتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-جهانی-dune-part-three-به-دلیل-شرایط-جوی-شدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پل-مک-گینس-درگذشت-مدیر-قدیمی-u2-75-ساله-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-تلماسه-3-به-دلیل-هشدارهای-سیل-در-لس-آنجلس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
