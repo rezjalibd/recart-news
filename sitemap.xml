@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فعالیت-تولیدی-چین-برای-دومین-ماه-پیاپی-پشت-سرهم-کاهش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هم-بنیان-گذار-یکی-از-موفق-ترین-استارتاپ-های-اروپا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پایان-هشت-سال-حکومت-سوسیالیست-ها-در-اسپانیا-راست-گرایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کاستاریکا-مانع-ورود-فرانچسکا-آلبانزه-برای-دریافت-جایزه-حقوق-بشرش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-پی-کشته-شدن-بیش-از-۳۰-کودک-در-افغانستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارتش-پاکستان-از-اعزام-نیروی-نظامی-به-عربستان-سعودی-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
