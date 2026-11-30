@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زندگی-در-انتظار-فاجعه-بعدی-وقتی-آینده-از-مردم-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسنت-حکومت-را-مسئول-هدررفت-ظرفیت-اقتصاد-ایران-دانست-رضایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرونده-پول-های-لیبی-دادگاه-تجدیدنظر-فرانسه-امروز-درباره-سرنوشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -191,6 +201,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پژو-۲۰۷های-اتوپلازا-برگشتند-چند-دستگاه-به-فروش-عمومی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسپیس-ایکس-گزارشی-مبنی-بر-کمک-سرویس-های-استارلینک-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-اتحادیه-فروشندگان-تلفن-همراه-فروش-گوشی-های-بدون-رجیستری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپیس-ایکس-استفاده-از-استارلینک-توسط-ارتش-ایران-علیه-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طبق-گزارش-ها-از-استارلینک-در-حملات-پهپادی-ایران-علیه/</loc>
+    <loc>https://recart.ir/news/هشدار-سازمان-ملل-قاچاقچیان-انسان-چگونه-دختران-را-به-صورت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محسن-رضایی-قلب-اقتصاد-آمریکا-در-منطقه-زیر-پای-ماست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/واکنش-وزیر-خزانه-داری-آمریکا-به-دلار-۳۰۰هزار-تومانی-فشار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +457,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نزدک-از-۶-دسامبر-معاملات-سهام-را-به-۲۳-ساعت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادعای-جنجالی-نماینده-مجلس-علیه-ایران-خودرو-از-اخلال-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مشاور-اقتصادی-ترامپ-می-گوید-رونق-هوش-مصنوعی-مانند-حباب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/14-بهترین-تی-شرت-مردانه-پس-از-تست-پوشیدن-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-اتحادیه-به-فروشندگان-موبایل-از-خرید-و-فروش-گوشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/chatgpt-چهار-ساله-شد-ابزار-شگفت-انگیزی-که-آینده-فناوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عارف-امیدواریم-در-هوش-مصنوعی-رتبه-اول-دنیا-شویم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آخرین-تماس-برای-معاملات-جمعه-سیاه-ipad-2026-تا-100/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-چین-۹-ماه-از-آمریکا-عقب-می-افتد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هر-کاری-که-با-هوش-مصنوعی-انجام-می-دهید-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لوح-طلایی-وویجر-موجودات-فرازمینی-چگونه-پیام-زمین-و-شعر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلمسازان-زن-اندونزیایی-داستان-های-خاستگاه-صنعت-خود-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جودی-دنچ-به-فشار-m-بودن-در-فیلم-های-جیمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جودی-دنچ-می-گوید-که-به-عنوان-اولین-زن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
