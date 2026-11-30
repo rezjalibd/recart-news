@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عبدالله-مومنی-فعال-سیاسی-برای-اجرای-حکم-بازداشت-و-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سازمان-هواپیمایی-کشوری-ترکیه-پرواز-برخی-ایرلاین-های-ایرانی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بقایی-دشمن-نمی-تواند-کربلا-و-مشهد-را-از-ایرانیان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجلس-شرط-اجتهاد-برای-تصدی-وزارت-اطلاعات-را-حذف-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیکر-کژال-صادقی-در-سقز-به-خاک-سپرده-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-حذف-شرط-اجتهاد-برای-وزیر-اطلاعات-را-تصویب-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-پدرو-سانچز-پس-از-هشت-سال-حضور-در-قدرت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاخص-اصلی-بورس-اسپانیا-پس-از-پیروزی-احزاب-راست-گرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-وزیر-خزانه-داری-آمریکا-به-دلار-۳۰۰هزار-تومانی-فشار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بررسی-cuyana-حقیقت-در-مورد-چگونگی-ماندگاری-آنها-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/12-لباس-گرمکن-شیک-که-برای-مسافرت-انجام-وظایف-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایندیم-فسفید-ماده-ای-حیاتی-که-کمبودش-صنعت-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تراشه-ساختارشکن-مایکروسافت-واقعا-کار-می-کند-دولت-آمریکا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-روز-دوشنبه-سایبری-اپل-2026-airpods-ipads-macbooks-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
