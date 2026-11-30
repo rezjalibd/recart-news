@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهروز-عطایی-درباره-نیمکت-تیم-ملی-سعید-معروف-باید-سلسله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکیان-مسخره-ام-کردند-ولی-افتخار-می-کنم-با-چراغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تایید-حکم-اعدام-سودا-ابراهیمی-در-دیوان-عالی-ارسال-تصویر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محکومیت-کوروش-کرامتی-نوکیش-مسیحی-در-دادگاه-تجدیدنظر-تایید-عینا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کندال-می-گوید-برنهام-باید-هوش-مصنوعی-را-برای-محافظت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرواز-بدون-نیاز-به-گوشی-جزئیات-جدید-از-پهپاد-dji/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-معاملات-cyber-monday-nintendo-switch-2-2026-تخفیف-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آواژنگ-برای-یازدهمین-سال-پیاپی-تندیس-طلایی-رعایت-حقوق-مصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/193-بهترین-معاملات-دوشنبه-سایبری-2026-برای-خرید-قبل-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لوکیشن-های-اروپایی-بازی-های-گرسنگی-در-آستانه-رونق-گردشگری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تهیه-کننده-plan-b-kotv-میشا-سولومون-را-برای-فیلمنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سام-هیوگان-ستاره-فیلم-outlander-در-فیلم-the-hunt-for/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایلندی-ترسناک-به-زودی-بازسازی-اندونزیایی-از-visinema-کارگردان-kkn/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
