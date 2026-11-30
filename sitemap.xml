@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فداحسین-مالکی-بودجه-پاداش-کارکنان-سپاه-و-ارتش-تامین-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیدار-مقام-امنیتی-عراق-با-عراقچی-همزمان-با-انتشار-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زندگی-در-انتظار-فاجعه-بعدی-وقتی-آینده-از-مردم-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جزئیات-خاموشی-برق-در-تهران-اعلام-شد-قطعی-ها-حداکثر/</loc>
+    <loc>https://recart.ir/news/مذاکرات-نتانیاهو-و-آیزنکوت-برای-تشکیل-دولت-اسرائیل-شکست-خورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جزئیات-تعطیلی-تهران-در-روز-چهارشنبه-اعلام-شد/</loc>
+    <loc>https://recart.ir/news/پایان-عملیات-در-یخچال-لومر-دماوند-پیکر-کوهنورد-تهرانی-پس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیمان-دفاعی-مکه-با-تشدید-حملات-حوثی-ها-پاکستان-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مذاکرات-نتانیاهو-و-آیزنکوت-بی-نتیجه-ماند-شبکه-۱۴-نتانیاهو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-ترور-مخالفان-تا-استخدام-تبهکاران-جمهوری-اسلامی-چگونه-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/193-بهترین-معاملات-دوشنبه-سایبری-2026-برای-خرید-قبل-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/kindle-جدید-آمازون-برای-دوشنبه-سایبری-2026-به-فروش-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-لنزهای-تماسی-هوشمند-گرفته-تا-بانداژهای-هوشمند-فناوری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مینی-پلیر-ios-27-یک-تغییر-دهنده-بازی-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
