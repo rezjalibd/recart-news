@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیام-کتبی-مجتبی-خامنه-ای-زنان-و-دختران-ایران-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمایت-سه-روحانی-دیگر-از-مرجعیت-مجتبی-خامنه-ای-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/افشاگری-رسانه-اسرائیلی-از-ناگفته-های-جنگ-با-ایران-هدف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مقام-های-زندان-وکیل-آباد-مشهد-از-عمل-جراحی-فاطمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کره-شمالی-چگونه-قدرتمندترین-ارتش-هکری-جهان-را-تشکیل-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایرانیان-خسته-از-جنگ-در-آستانه-زمستان-با-قطع-برق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ازبکستان-برای-جذب-سرمایه-گذاران-سهام-شرکت-های-دارای-مشارکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -501,6 +511,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دستگاه-تصفیه-آب-اقتصادی-شیائومی-با-فیلتراسیون-۱۱-مرحله-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیست-قیمت-لپ-تاپ-های-پرفروش-بازار-ایران-از-مدل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-معاملات-فنی-از-فروش-سایبری-دوشنبه-آمازون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,32 +601,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وال-استریت-درگیر-کشمکشی-است-که-سهام-بعد-از-آن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-و-شوهرم-مشغول-والدین-شاغل-هستیم-ما-از-3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-شریک-تجاری-خود-را-در-زمین-بازی-ملاقات-کردم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-برای-کارمندانم-ناهار-می-خرم-و-هر-روز-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مداخله-ترامپ-در-پرونده-انویدیا-جنسن-هوانگ-را-زیر-ذره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاملات-مانیتورهای-بازی-oled-در-روز-دوشنبه-سایبری-فراوان-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-برای-به-چالش-کشیدن-مایکروسافت-و-گوگل-اپلیکیشن-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-پیشنهادهای-فنی-از-فروش-سایبری-دوشنبه-2026-walmart/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-احتمالا-عرضه-کارت-های-گرافیک-گیمینگ-را-تا-۳۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-چت-بات-هوش-مصنوعی-با-قابلیت-رمزنگاری-سرتاسری-پیام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگاه-منطقه-ای-ایالات-متحده-اکنون-فقط-کاغذی-را-دنبال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تقریبا-هر-چیزی-را-به-کیف-پول-اپل-یا-google/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-از-ما-یاد-می-گیرد-چگونه-می-توانیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-اسباب-بازی-دوشنبه-سایبری-2026-تا-50-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-دوشنبه-سایبری-که-تاکنون-پیدا-کرده-ایم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یک-قدم-تا-هم-تیمی-شدن-رونالدو-و-پسرش-دعوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تصمیمی-با-نگاه-به-آینده-بایرن-مانوئل-نویر-در-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قابلیت-فیلم-برداری-open-gate-احتمالا-به-تمام-مدل-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلمسازان-زن-اندونزیایی-داستان-های-خاستگاه-صنعت-خود-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آن-ویلسون-پس-از-شکستن-پایش-کنسرت-های-سیدنی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
