@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ابوالفضل-قدیانی-زندانی-سیاسی-مجتبی-خامنه-ای-را-تبهکار-جنایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دبیر-انجمن-کشتیرانی-هزینه-حمل-بار-از-چین-سه-برابر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتایج-اولیۀ-انتخابات-اسپانیا-برتری-راست-میانه-راست-افراطی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سپاه-از-انفجار-۳-نفتکش-دیگر-در-تنگه-هرمز-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تصاویر-ماهواره-ای-ابعاد-غیرمنتظره-فرونشست-در-شهرهای-پرجمعیت-آفریقا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تشکیل-کارگروه-تسهیل-استفاده-از-هوش-مصنوعی-در-دولت-تصویب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-غرب-مردم-فکر-می-کنند-هوش-مصنوعی-جهان-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-dyson-vacuum-cyber-monday-2026-تا-400/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-افزونه-های-هوش-مصنوعی-تا-نسخه-جعلی-gta-6/</loc>
+    <loc>https://recart.ir/news/یک-قدم-تا-هم-تیمی-شدن-رونالدو-و-پسرش-دعوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -837,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داک-هوو-ادواردز-با-واکنش-های-شدیدتری-مواجه-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ستاره-های-نیلوفر-سفید-ایمی-لو-وود-و-لزلی-بیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مویاد-علایان-درباره-مکالمه-با-دریا-صحبت-می-کند-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مویاد-علایان-درباره-مکالمه-با-دریا-صحبت-می-کند-در-545db8/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
