@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رژه-کاراکاس-رکورد-گینس-را-با-پیوستن-۱۳-۹۱۹-نفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-خانه-تا-فضای-مجازی-روایت-زنانی-که-خشونت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-خودروسازان-لوکس-اروپایی-نمی-توانند-جلوی-سقوط-فروش-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-اسراییل-تا-تشکیل-دولت-جدید-به-ایران-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمازون-این-بار-با-عوامل-هوش-مصنوعی-یک-شات-دیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدفون-مورد-علاقه-ما-برای-cyber-monday-112-دلار-کاهش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آخرین-مدل-openai-یک-راز-تاریخی-را-کشف-کرد-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تویوتا-با-شاسی-بلند-جدید-هایلندر-9x-وارد-بازار-خودروهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آرام-باشید-آنتروپیک-احتمالا-رمزگذاری-را-خراب-نکرده-است-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تغییر-سرمربی-در-دستور-کار-نیست-حمایت-مدیران-باشگاه-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -831,6 +831,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیریت-سکسی-رد-دعوای-حقوقی-86000-دلاری-برای-گارد-امنیتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایش-جهانی-dune-part-three-به-دلیل-شرایط-جوی-شدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پل-مک-گینس-درگذشت-مدیر-قدیمی-u2-75-ساله-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایش-تلماسه-3-به-دلیل-هشدارهای-سیل-در-لس-آنجلس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-فاش-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پدرو-پاسکال-به-عنوان-یک-بازیگر-جوان-نام-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکران-dune-part-3-به-دلیل-پیش-بینی-هوای-شدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پل-مک-گینس-مدیر-سابق-u2-در-سن-75-سالگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -841,7 +876,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-فاش-شد/</loc>
+    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-فاش-شد-e48ad7/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پل-مک-گینس-مدیر-قدیمی-u2-در-۷۵-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fuerza-regida-از-سونی-موزیک-شکایت-کرد-تا-از-قرارداد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلی-آزبورن-درباره-عود-الکل-و-تلاش-برای-خوردن-بعد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ری-نیکلسون-در-کاسه-پشه-چگونه-عفونت-mrsa-او-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رایان-گاسلینگ-کالای-داغ-کید-اوبرون-در-تریلر-جنگ-ستارگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-هیجان-انگیز-پزشکی-دانبار-در-حال-ساخت-در-abc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نائومی-واتس-سم-ورتینگتون-و-جورج-میلر-به-رز-بایرن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-سابرینا-فرانسیس-کارائیب-نوازنده-تاریخ-سوکای-گرانادایی-را-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
