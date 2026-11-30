@@ -161,6 +161,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-اتحادیه-فروشندگان-تلفن-همراه-فروش-گوشی-های-بدون-رجیستری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسپیس-ایکس-استفاده-از-استارلینک-توسط-ارتش-ایران-علیه-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پول-به-جای-ایدئولوژی-روش-جمهوری-اسلامی-برای-جذب-عوامل/</loc>
+    <loc>https://recart.ir/news/کیم-جونگ-اون-در-راه-چین-نخستین-سفر-دولتی-رهبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-استفاده-ایران-از-استارلینک-برای-حمله-به-نیروهای-4a30dc/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آینده-قدرت-در-اسپانیا-آیا-راست-گرایان-افراطی-وارد-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مذاکرات-نتانیاهو-و-آیزنکوت-برای-تشکیل-دولت-وحدت-ملی-بدون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-ژاپن-ریشه-های-سمی-را-به-نودل-معجزه-آسا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مذاکره-نتانیاهو-و-آیزنکوت-اختلاف-های-اساسی-حل-نشدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ائتلاف-به-رهبری-عربستان-سعودی-پذیرش-طرح-صلح-از-سوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کمدی-ارواح-مالزیایی-kisah-underground-با-انیمیشن-astro-shaw-komet/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سام-هیوگان-ستاره-فیلم-outlander-در-فیلم-the-hunt-for/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زنی-پس-از-سقوط-از-بالکن-در-کنسرت-ملبورن-هری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-اتفاقی-برای-نام-پسران-ساحلی-با-رفتن-مایک-لاو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
