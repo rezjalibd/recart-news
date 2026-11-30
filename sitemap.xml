@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تقریبا-نیمی-از-مبتلایان-به-اچ-آی-وی-در-اروپا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سنتکام-می-گوید-یک-شناور-بدون-سرنشین-سپاه-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ده-ها-هزار-نفر-در-گرجستان-خواستار-بازگشت-کشورشان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توافق-رئیس-جمهور-آمریکا-و-چین-هوش-مصنوعی-نباید-تصمیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-مدل-جدید-به-هوش-مصنوعی-و-انسان-ها-کمک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اینتل-می-توانست-انویدیا-را-با-۲۰-میلیارد-دلار-بخرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-اتاق-عمل-تا-راهروهای-بیمارستان-۷-ربات-پزشکی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وقتی-تب-زیبایی-به-استخوان-می-رسد-رواج-جراحی-تغییر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زو-جینگ-کارگردان-دختری-ناشناس-درباره-چرا-دوران-کودکی-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mastodon-s-brann-dailor-به-روزرسانی-سلامتی-پس-از-جراحی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راب-لو-مدعی-شد-کارگردان-هتل-نیوهمپشایر-بازیگران-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
