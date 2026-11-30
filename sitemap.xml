@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استونی-مرز-خود-با-روسیه-را-به-مدت-شش-ماه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تنگ-تر-شدن-حلقه-محاصره-از-بستن-گذرگاه-های-عراق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سنتکام-می-گوید-یک-شناور-بدون-سرنشین-سپاه-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکتری-های-روده-واکنش-بدن-را-به-استرس-تنظیم-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کندال-می-گوید-برنهام-باید-استراتژی-هوش-مصنوعی-را-تغییر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بعد-از-15-ماه-با-grapheneos-دیگر-به-اندروید-موجود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کندال-می-گوید-برنهام-باید-هوش-مصنوعی-را-برای-محافظت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سامسونگ-نام-one-ui-را-به-galaxy-os-تغییر-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-ربات-جاروبرقی-سایبر-دوشنبه-از-roborock-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لوکیشن-های-اروپایی-بازی-های-گرسنگی-در-آستانه-رونق-گردشگری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/adéla-slayyyter-و-بیشتر-پیشروترین-آهنگ-های-بی-بی-سی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کمدی-ارواح-مالزیایی-kisah-underground-با-انیمیشن-astro-shaw-komet/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سام-هیوگان-ستاره-فیلم-outlander-در-فیلم-the-hunt-for/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
