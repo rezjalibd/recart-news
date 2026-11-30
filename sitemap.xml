@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسرائیل-تحت-فشار-آمریکا-با-استقرار-اولیه-نیروی-بین-المللی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشنگتن-پست-طرح-منتسب-به-ایران-برای-حمله-به-پایگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سیستم-رانندگی-خودکار-تسلا-یک-قدم-به-عرضه-گسترده-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رد-پیشنهاد-عواقب-دارد-افشاگری-تازه-درباره-معامله-ترامپ-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کلی-آزبورن-به-واکنش-عمومی-به-کاهش-وزن-خود-پاسخ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ستاره-های-نیلوفر-سفید-ایمی-لو-وود-و-لزلی-بیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/gta-vi-رسما-بزرگترین-موسیقی-متن-بازی-ویدیویی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-لئوناردو-دی-کاپریو-از-حضور-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
