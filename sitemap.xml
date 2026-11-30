@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازنشستگان-فولاد-و-مخابرات-در-تهران-و-شماری-دیگر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سه-مسیر-پیش-روی-جنگ-ایران-و-آمریکا-بن-بست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عبدالله-مومنی-فعال-سیاسی-برای-اجرای-حکم-بازداشت-و-به/</loc>
+    <loc>https://recart.ir/news/شکست-سانچز-چپ-اروپا-یکی-از-آخرین-سنگرهایش-را-واگذار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -287,6 +292,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/granite-embedding-vision-r2-جستجوی-اسناد-بصری-سریع-و-انعطاف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/chuquimamani-condori-آهنگ-جدید-starting-up-را-به-اشتراک-می-گذارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دعواهای-حقوقی-بیشتری-برای-کاهش-بدهی-دانشجویان-در-حال-شکل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-یک-شرکت-اینترنتی-مرتبط-با-روسیه-را-از-شبکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیوع-ابولا-در-جمهوری-دموکراتیک-کنگو-جان-بیش-از-۶هزار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانشمندان-ماده-ای-ساخته-اند-که-هرچه-بیشتر-استفاده-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشف-جدید-شیمی-مبتنی-بر-هوش-مصنوعی-راه-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,17 +791,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-با-یک-مقاله-جدید-4300-کلمه-ای-بازگشته-29ab44/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-تریلر-star-wars-starfighter-یک-عصر-کاملا-جدید-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هر-چهار-فیلم-rebuild-of-evangelion-در-18-دسامبر-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-دی-لوکا-و-پم-عبدی-برای-رهبری-برچسب-تولید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایک-دی-لوکا-و-پم-عبدی-به-نتفلیکس-نقل-مکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-شب-های-خاموش-جنگ-دوترته-علیه-مواد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیان-هدر-کارگردان-هیومن-بودن-درباره-بازیگری-بازیگران-معلول-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/40-بزرگترین-100-بازدید-داغ-بیلبورد-the-beach-boys/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-کسی-در-r-b-و-هیپ-هاپ-در-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سم-هیگان-ستاره-outlander-حضور-در-فیلم-جدید-ارباب-حلقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رکوردشکن-الا-لنگلی-choosin-texas-شماره-1-در-100-بیلبورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/i-m-the-problem-مورگان-والن-برترین-آلبوم-بیلبورد-200/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سویفت-برترین-هنرمند-بیلبورد-در-سال-2026-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلاه-ایمنی-یکی-از-بدنام-ترین-سارقان-بانک-فلوریدا-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
