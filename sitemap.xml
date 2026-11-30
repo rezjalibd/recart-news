@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتراض-خانه-موسیقی-به-پزشکیان-پس-از-لغو-کنسرت-علیرضا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیام-کتبی-مجتبی-خامنه-ای-زنان-و-دختران-ایران-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افشاگری-رسانه-اسرائیلی-از-ناگفته-های-جنگ-با-ایران-هدف/</loc>
+    <loc>https://recart.ir/news/ترامپ-می-گوید-پیش-از-تشکیل-دولت-جدید-اسرائیل-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گربه-های-بافتنی-و-عروسک-ها-ویترین-های-کریسمس-پاریس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آینده-قدرت-در-اسپانیا-آیا-راست-گرایان-افراطی-وارد-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هواپیمایی-کاسپین-همه-پروازهای-خود-در-مسیر-ترکیه-را-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کره-شمالی-چگونه-قدرتمندترین-ارتش-هکری-جهان-را-تشکیل-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -511,6 +511,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-بازی-cyber-monday-شامل-لوازم-جانبی-رایانه-شخصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فوربس-این-میم-ها-را-با-تالار-شرم-30-ساله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-تخفیف-های-cyber-monday-و-صفحه-های-گردان-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-فرصت-برای-صرفه-جویی-1500-دلاری-در-مبل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدفون-ها-و-هدفون-های-سایبر-دوشنبه-تا-50/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دستگاه-تصفیه-آب-اقتصادی-شیائومی-با-فیلتراسیون-۱۱-مرحله-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -576,37 +601,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-9-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-قیمت-خودروهای-وارداتی-گک-گران-ترین-محصول-به-۱۳/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۲۵-هزار-یا-۴۵-هزار-خودرو-دو-عدد-واردات-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگران-فنی-فکر-می-کردند-سال-ها-باقی-مانده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-در-قطارهای-جدید-و-قدیمی-amtrak-cascades-سوار-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مداخله-ترامپ-در-پرونده-انویدیا-جنسن-هوانگ-را-زیر-ذره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جدیدترین-محصولات-قرمز-اپل-شامل-homepod-mini-2-airpods-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/7-بهترین-پیشنهاد-سایبری-دوشنبه-در-لپ-تاپ-های-آزمایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-انقلاب-پیش-بینی-هوش-مصنوعی-و-جنجال-استارلینک-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زوریخ-بزرگ-یک-آزمایشگاه-مرزی-برای-هوش-مصنوعی-فیزیکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طلوع-خورشید-در-درو-هشداری-برای-عصر-هوش-مصنوعی-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیران-عامل-و-مربیان-حرفه-ای-می-گویند-اینها-مشاغل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -761,32 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-a-i-آیا-مدارس-را-در-برابر-گوگل-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ال-جی-سولوشن-نمایندگی-ال-جی-برای-تعمیر-و-خدمات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-بقائی-به-ادعای-استفاده-نظامی-از-استارلینک-این-تجهیزات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درون-برنامه-گوگل-برای-تبدیل-جستجو-به-یک-عامل-دانش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-خرید-بازنشستگی-مایکروسافت-را-در-56-سالگی-انجام-دادم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-معکوس-اعتراضات-مرکز-داده-هوش-مصنوعی-به-شرکت-های/</loc>
+    <loc>https://recart.ir/news/خبری-از-طارمی-نیست-مهاجم-الجزایری-مارسی-در-فهرست-خرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/awi-suryadi-کارگردان-فیلم-kkn-the-dancing-village-فیلم-ترسناک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلمسازان-زن-اندونزیایی-داستان-های-خاستگاه-صنعت-خود-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
