@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سه-روحانی-دیگر-از-مرجعیت-مجتبی-خامنه-ای-حمایت-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مهدی-محمودیان-پس-از-افشای-شکنجه-خود-درباره-سرنوشت-بازداشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ابوالفضل-قدیانی-زندانی-سیاسی-مجتبی-خامنه-ای-را-تبهکار-جنایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آلبانی-دومین-روز-درگیری-ها-همزمان-با-درخواست-معترضان-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتایج-اولیۀ-انتخابات-اسپانیا-برتری-راست-میانه-راست-افراطی-در/</loc>
+    <loc>https://recart.ir/news/اعتصاب-۲۴-ساعته-مشارکت-۸۰-در-بخش-سلامت-و-۷۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خورشیدگرفتگی-قرن-و-چهار-جام-جهانی-مهم-ترین-رویدادهای-۲۰۲۷/</loc>
+    <loc>https://recart.ir/news/ازبکستان-برای-جذب-سرمایه-گذاران-سهام-شرکت-های-دارای-مشارکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-معاملات-قهوه-ساز-و-اسپرسوساز-cyber-monday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-با-استفاده-از-این-استراتژی-مذاکره-سه-گزینه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ریحانا-تیراندازی-تروماتیک-در-خانه-لس-آنجلس-و-ترس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/داک-هوو-ادواردز-با-واکنش-های-شدیدتری-مواجه-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلی-آزبورن-به-واکنش-عمومی-به-کاهش-وزن-خود-پاسخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-های-نیلوفر-سفید-ایمی-لو-وود-و-لزلی-بیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
