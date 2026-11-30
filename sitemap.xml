@@ -251,6 +251,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/متا-با-تسهیل-گزارش-محتوای-غیرقانونی-از-جریمه-سنگین-اتحادیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-از-گذرنامه-راه-آهن-آمتراک-آمریکا-برای-سفر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشف-غافلگیرکننده-انسان-های-باستان-از-روی-ناچاری-هر-چیزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکه-تازی-ومبانیاما-در-ان-بی-ای-پیروزی-سن-آنتونیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آنتروپیک-مدل-بعدی-هوش-مصنوعی-خود-را-به-تعویق-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیشتر-بزرگسالان-رسانه-های-اجتماعی-را-به-جای-پیروی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-اسناد-word-حذف-شده-یا-ذخیره-نشده-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-پیشنهادهای-پخش-جریانی-سایبری-دوشنبه-2026-تا-62-درصد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چهار-دندان-در-یک-حفره-وضعیت-نادر-دهان-زنی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گیگابایت-تایوان-می-گوید-سرور-انویدیا-در-چین-به-مالزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -766,37 +791,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بلاگ-زنده-جمعه-سیاه-و-دوشنبه-سایبری-2026-بهترین-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-استارت-آپ-از-هوش-مصنوعی-برای-پیش-بینی-فروریختن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-از-فایل-های-آیفون-یا-آیپد-خود-در-فلش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/30-بهترین-معاملات-دوشنبه-سایبری-زیر-100-دلار-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/18-بهترین-پیشنهادهای-تلویزیونی-دوشنبه-سایبری-2026-تا-60-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بی-تی-اس-و-تیلور-سوئیفت-در-جدول-2026-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فارست-فرانک-پیشتاز-نمودارهای-مسیحی-پایان-سال-۲۰۲۶-بیلبورد-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مورگان-والن-و-الا-لنگلی-در-نمودارهای-کشوری-پایان-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نوح-کاهان-در-سال-2026-با-قرار-گرفتن-در-صدر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمی-فاکس-قبل-از-super-bowl-lxi-میزبان-nfl-honors/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فصل-3-landman-آلوم-baywatch-را-دیوید-چوکاچی-در-نقش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-قدم-تا-هم-تیمی-شدن-رونالدو-و-پسرش-دعوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داک-هوو-ادواردز-با-واکنش-های-شدیدتری-مواجه-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-نوشته-است-که-در-حال-کار-بر-روی-قانون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلانا-گلیزر-و-درو-تارور-به-سریال-روم-کام-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رضا-رهادیان-نقش-کشاورز-نابینا-را-در-گایو-درام-قهوه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-برادران-شیمیایی-برای-اسلات-عنوان-در-2027-all-points/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایزابل-هوپرت-استاد-ترسناک-داریو-آرجنتو-شیوه-منحصر-به-فرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
