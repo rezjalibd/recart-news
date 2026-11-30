@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواپیمایی-کاسپین-همه-پروازهای-رفت-وبرگشت-به-ترکیه-را-متوقف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عبدالله-مومنی-فعال-سیاسی-در-ایران-بازداشت-و-برای-اجرای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جرات-ادامه-دادن-درباره-سعید-مدنی-و-اندیشه-هایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایران-خودرو-در-ماجرای-فروش-۱۰-هزار-خودرو-منتقدان-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-از-دوم-دی-ماه-به-صورت-حضوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/منفورترین-زن-در-آمریکا-در-جنایت-واقعی-جدید-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عارف-ایران-باید-در-افق-پیش-رو-به-رتبه-نخست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زیرمجموعه-لنوو-از-گوشی-قابل-شستشو-با-اتصال-ماهواره-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/197-بهترین-تخفیف-جمعه-سیاه-2026-تخفیف-در-مورد-علاقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لوح-طلایی-وویجر-موجودات-فرازمینی-چگونه-پیام-زمین-و-شعر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستاره-های-نیلوفر-سفید-ایمی-لو-وود-و-لزلی-بیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-فینچر-می-گوید-لئوناردو-دی-کاپریو-از-حضور-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اریک-وینتر-ستاره-تازه-کار-طرفداران-بی-احترامی-را-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
