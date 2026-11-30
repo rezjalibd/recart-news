@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادامه-بازداشت-شهروندان-بهایی-بازداشت-شش-نفر-در-اصفهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ابوالفضل-قدیانی-زندانی-سیاسی-مجتبی-خامنه-ای-را-تبهکار-جنایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جان-مردم-و-تعلل-حکومت-از-ممنوعیت-واردات-واکسن-کرونا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -102,11 +112,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مهدی-محمودیان-پس-از-افشای-شکنجه-خود-درباره-سرنوشت-بازداشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ابوالفضل-قدیانی-زندانی-سیاسی-مجتبی-خامنه-ای-را-تبهکار-جنایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سخنگوی-نیروهای-مسلح-از-آماده-سازی-طرح-هایی-علیه-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اجرای-گروه-کر-مادران-در-ایران-مال-رویدادی-برای-تکریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -421,6 +421,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/garmin-forerunner-265-برای-cyber-monday-150-دلار-تخفیف-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/cyber-monday-آخرین-فرصت-شما-برای-صرفه-جویی-در-hulu/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-هدفون-ها-و-هدفون-های-سایبر-دوشنبه-تا-50/</loc>
+    <loc>https://recart.ir/news/اپل-پاسخ-های-هوش-مصنوعی-سیری-را-از-طریق-قراردادهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سشوار-فانتزی-لورآل-برای-سایبر-دوشنبه-۲۵-درصد-تخفیف-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-دوشنبه-سایبری-فعلی-بدن-20-درصد-صرفه-جویی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مانیتور-جدید-لنوو-بدون-اتصال-به-برق-و-کامپیوتر-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,32 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-جایگزین-مرورگر-وب-برای-کسانی-که-به-دنبال-حذف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-apple-icloud-keychain-لاگین-و-کلیدهای-عبور-شما-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-با-مجموعه-جدید-محصولات-قرمزرنگ-خود-به-استقبال-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپیس-ایکس-استفاده-نظامی-ایران-از-اینترنت-استارلینک-را-تکذیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلاه-ایمنی-یکی-از-بدنام-ترین-سارقان-بانک-فلوریدا-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دن-بورلی-مدیر-اجرایی-موسیقی-sky-names-اولین-رئیس-گروه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بی-بی-سی-اولین-میکرودرام-را-با-تریلر-آشپزی-بوسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
