@@ -296,6 +296,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ممکن-است-نام-جان-وین-از-فرودگاه-اورنج-کانتی-حذف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-دونالد-ترامپ-به-مرگ-دوست-خوب-مایک-لاو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-تلاش-نتانیاهو-برای-حفظ-قدرت-و-پیامدهایی-که-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حملات-هوایی-روسیه-و-اوکراین-ادامه-دارد-کی-یف-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
