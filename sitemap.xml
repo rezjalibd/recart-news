@@ -436,6 +436,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-از-تمام-کشورهای-دنیا-دیدن-کردم-سپس-در-اولین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/astrobase-هند-75-میلیون-دلار-برای-ساخت-موشک-های-قابل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-نوارهای-صوتی-amazon-fire-tv-برای-اوایل-دوشنبه-سایبری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روترهای-مسافرتی-وای-فای-عمومی-را-به-شبکه-خصوصی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/candace-cameron-bure-پس-از-پیوستن-به-the-view-احساس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موسیقی-متن-grand-theft-auto-iv-در-رتبه-اول-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جودی-دنچ-به-فشار-بازی-m-در-فیلم-های-جیمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mastodon-drummer-brann-dailor-در-حال-بهبودی-پس-از-جراحی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عبدالرحمن-سیساکو-درباره-فیلم-همهجانبه-artou-و-سرمایه-گذاری-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوین-مک-هیل-از-راکی-وحشت-در-مارپیچ-خشم-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
