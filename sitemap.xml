@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/طبق-گزارش-ها-انویدیا-در-حال-بررسی-تغییرات-گسترده-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-در-حال-اضافه-کردن-روش-جدیدی-برای-انصراف-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برنهام-بریتانیا-هک-دولت-را-با-قابلیت-هوش-مصنوعی-تأیید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدیر-عامل-گوگل-پس-از-شیوع-ویروسی-شدن-ممنوعیت-حساب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-سایبری-دوشنبه-کوچ-دارای-چمدان-ها-تا-40-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-اعلام-می-کند-که-رمزگذاری-شکسته-شده-ای-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
