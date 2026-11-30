@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/درخواست-برکناری-فرمانده-سنتکام-مقام-پیشین-دولت-ترامپ-روبیو-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تثبیت-صدرنشینی-سپاهان-در-هفته-چهاردهم-فرصت-سوزی-پرسپولیس-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-راست-افراطی-اسپانیا-فعلا-دردسر-بزرگی-برای-بروکسل-نخواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-کیم-جونگ-اون-به-چین-در-آستانه-دیدار-شی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-اسرائیل-تا-زمان-تشکیل-دولتی-باثبات-نباید-به-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استونی-مرز-خود-با-روسیه-را-به-مدت-شش-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پل-مک-گینس-مدیر-قدیمی-u2-در-۷۵-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/fuerza-regida-از-سونی-موزیک-شکایت-کرد-تا-از-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/morfydd-clark-on-making-noise-درباره-نوازنده-تکنوازی-evelyn-glennie/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/cinema-united-مگ-میشیلز-را-به-عنوان-مدیر-امور-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
