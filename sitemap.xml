@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آلوده-ترین-بندرهای-اروپا-معرفی-شدند-آیا-برقی-سازی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خورشیدگرفتگی-قرن-و-چهار-جام-جهانی-مهم-ترین-رویدادهای-۲۰۲۷/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فعالیت-تولیدی-چین-برای-دومین-ماه-پیاپی-پشت-سرهم-کاهش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-سازنده-کلیدی-هواپیماهای-بدون-سرنشین-نیروی-دریایی-اوکراین-انتظار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاستاریکا-مانع-ورود-فرانچسکا-آلبانزه-برای-دریافت-جایزه-حقوق-بشرش/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۹-آذر-۱۴۰۵-۳۰-نوامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-از-نگهداری-از-5-نوه-ام-غرق-بودم-من/</loc>
+    <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رشد-بازارها-ادامه-یافت-شرکت-های-فناوری-بر-روند-بهبود/</loc>
+    <loc>https://recart.ir/news/بشنوید-که-ربات-های-هوش-مصنوعی-انسانی-وهم-آور-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-ادعای-شکستن-رمزنگاری-rsa-توسط-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/runescape-نقض-شد-توسعه-دهنده-می-گوید-رمز-عبور-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-حملات-سایبری-و-اختلال-های-گسترده-زیرساخت-آمریکا-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وقتی-تب-زیبایی-به-استخوان-می-رسد-رواج-جراحی-تغییر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-و-بدترین-لباس-هایی-که-الا-لنگلی-پوشیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سام-هیوگان-ستاره-فیلم-outlander-در-فیلم-the-hunt-for/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چه-اتفاقی-برای-نام-پسران-ساحلی-با-رفتن-مایک-لاو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/grand-theft-auto-vi-the-album-اولین-موسیقی-متن-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
