@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-یک-دوره-پرخاطره-باشگاه-ملوان-با-استعفای-مازیار-زارع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هواپیمایی-کاسپین-همه-پروازهای-رفت-وبرگشت-به-ترکیه-را-متوقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-خودرو-در-ماجرای-فروش-۱۰-هزار-خودرو-منتقدان-را/</loc>
+    <loc>https://recart.ir/news/واشنگتن-پست-طرح-منتسب-به-ایران-برای-حمله-به-پایگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محسن-رضایی-قلب-اقتصاد-آمریکا-زیر-پای-ماست-ترامپ-دوباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محافظه-کاران-اسپانیا-موفقیت-انتخاباتی-خود-در-مادرید-را-جشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رد-پیشنهاد-عواقب-دارد-افشاگری-تازه-درباره-معامله-ترامپ-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دو-برابر-بزرگ-تر-از-عظیم-ترین-ناو-امروز-روزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممکن-است-نام-جان-وین-از-فرودگاه-اورنج-کانتی-حذف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممکن-است-نام-جان-وین-از-فرودگاه-اورنج-کانتی-حذف-85c755/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-سایبری-به-یکی-از-قدیمی-ترین-بازی-های-آنلاین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عارف-ایران-باید-در-افق-پیش-رو-به-رتبه-نخست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هدف-جدیدی-از-ipad-قدیمی-خود-را-به-عنوان-ایستگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرط-بندی-بزرگ-بعدی-لئوپولد-اشنبرنر-میلیاردها-ربات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
