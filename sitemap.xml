@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دبیر-انجمن-کشتیرانی-هزینه-حمل-بار-از-چین-سه-برابر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادگاه-انقلاب-تهران-اکرم-فردوسی-را-به-سه-سال-حبس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فاجعه-الکل-غیراستاندارد-در-ایران-۹۹۳-مسموم-۴۷-جان-باخته/</loc>
+    <loc>https://recart.ir/news/ترامپ-اسرائیل-نباید-پیش-از-تشکیل-دولت-جدید-به-جمهوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فعالیت-تولیدی-چین-برای-دومین-ماه-پیاپی-پشت-سرهم-کاهش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شیوع-گسترده-آنفلوانزا-در-سایه-بحران-دارو-و-معیشت-مردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -492,6 +492,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خودروهای-جدید-باید-با-قانون-اروپایی-تنظیم-ترمز-لاستیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-فنی-از-فروش-سایبری-دوشنبه-costco/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nintendo-switch-2-برای-cyber-monday-تا-50-دلار-تخفیف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-با-استفاده-از-این-استراتژی-مذاکره-سه-گزینه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیران-عامل-مشترک-در-حال-افزایش-هستند-رهبران-warby-parker/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-جدیدترین-و-ناامیدکننده-ترین-واسطه-آمریکا-آشنا-شوید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-نوشته-است-که-در-حال-کار-بر-روی-قانون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایلانا-گلیزر-و-درو-تارور-به-سریال-روم-کام-بی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مویاد-علایان-درباره-مکالمه-با-دریا-صحبت-می-کند-در-545db8/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درام-خانوادگی-اندونزیایی-جایی-بین-به-بررسی-ایمان-مرگ-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
