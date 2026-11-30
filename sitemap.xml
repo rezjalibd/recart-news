@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ابوالفضل-کاکایی-شهروند-اهل-آبدانان-توسط-نیروهای-امنیتی-دستگیر-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشگاه-بلژیکی-به-اکرم-امام-اوغلو-رقیب-زندانی-اردوغان-مدرک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سی-ان-ان-نتانیاهو-برای-جلب-موافقت-آیزنکوت-به-منظور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادامه-بازداشت-شهروندان-بهایی-بازداشت-شش-نفر-در-اصفهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بقایی-دشمن-نمی-تواند-کربلا-و-مشهد-را-از-ایرانیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پروازهای-شرکت-کاسپین-به-ترکیه-متوقف-شد-ایران-فشارهای-سیاسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سخنگوی-نیروهای-مسلح-از-آماده-سازی-طرح-هایی-علیه-آمریکا/</loc>
+    <loc>https://recart.ir/news/فرستاده-اتحادیه-اروپا-برای-جبران-فاصله-با-آمریکا-و-چین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -272,6 +277,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/granite-embedding-vision-r2-جستجوی-اسناد-بصری-سریع-و-انعطاف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راجر-واترز-مدعی-شد-که-لابی-اسرائیل-او-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موج-ساخت-مراکز-داده-در-اروپا-با-مخالفت-فزاینده-جوامع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گنجینه-های-پنهان-بیزانس-در-استانبول-۴۰-اثر-تاریخی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونق-مراکز-داده-در-اروپا-با-مخالفت-فزاینده-جوامع-محلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برنهام-خواستار-اقدام-جهانی-در-زمینه-هوش-مصنوعی-برای-جلوگیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیشتر-بزرگسالان-ترجیح-می-دهند-رسانه-های-اجتماعی-را-کنار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-ارشد-جدید-انویدیا-به-طور-مستقیم-به-جنسن-هوانگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-یک-آدرس-ایمیل-اختصاصی-برای-muse-خود-تنظیم-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انویدیا-با-استخدام-های-جدید-و-الزامات-ردیابی-کنترل-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,32 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اپل-در-آستانه-روز-جهانی-ایدز-از-سری-red-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ابداع-دانشمندان-بلژیکی-رنگ-موی-رسانا-که-سیگنال-های-مغزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمام-رندرهای-گلکسی-s27-اولترا-یک-بخش-از-ماژول-دوربین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سامسونگ-احتمالا-برخلاف-شایعات-نام-one-ui-را-به-galaxy/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-ساپینتو-در-پافوس-اخراج-سرمربی-پیشین-استقلال-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترانه-choosin-تگزاس-از-الا-لنگلی-ترانه-شماره-1-استریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تایلا-و-شنل-با-برنده-شدن-نمودارهای-پایان-سال-۲۰۲۶/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دن-نیگرو-برترین-سازنده-100-بیلبورد-داغ-سال-2026-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-جنایی-با-بازیگران-ستاره-به-نتفلیکس-می-آید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حالی-که-scrubs-در-200-قسمت-پخش-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آن-ویلسون-تاریخ-های-باقیمانده-استرالیا-را-پس-از-شکستن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سالی-نیومن-از-ادای-احترام-فصل-دوم-the-hunting-wives/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
