@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ژنرال-های-بازنشسته-اسرائیلی-که-فلسطینیان-کرانه-باختری-را-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-دیدار-ترامپ-و-علی-اف-محدودیت-های-همکاری-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-و-علی-اف-بر-گسترش-روابط-واشینگتن-و-باکو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مادر-maha-و-متحد-rfk-جونیور-پس-از-افشای-انتخاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-برای-جبران-فاصله-خود-با-آمریکا-و-چین-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سنتکام-محاصره-دریایی-جمهوری-اسلامی-را-از-بیش-از-۳۳/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-خانه-های-گربه-در-فضای-باز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/54-جوراب-ساق-بلند-برای-بزرگسالان-از-وسایل-جیبی-گرفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-هکر-با-حدس-زدن-رمز-عبور-به-اطلاعات-۱۹۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خودرو-جذابی-که-در-۴۸-ساعت-۲۰-هزار-سفارش-دریافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گوگل-در-پی-تبدیل-موتور-جست-وجوی-خود-به-دستیار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محققی-که-آنتروپیک-را-ترک-کرده-است-از-داریو-آمودی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-سال-2026-خلاصه-های-سالانه-برنامه-دوباره-بازگشته-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سینا-اسپیرو-برای-پایان-دنیا-با-کاور-جدیدی-برای-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-فیلم-جنایی-واقعی-کورتنی-کاکس-نابغه-شیطانی-با-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستاره-بازمانده-51-مگی-نستور-در-کنار-کوری-ناامیدی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتفلیکس-پس-از-نمایش-tiff-تریلر-جنایی-واقعی-کورتنی-کاکس-4ed5a5/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-برای-کریسمس-این-غذای-شیرین-برزیلی-را-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستوفر-نولان-به-مایکل-کین-احترام-می-گذارد-چقدر-خوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قدرت-میراث-بازگشت-کارملا-زومبادو-را-به-عنوان-سریالی-معمولی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
