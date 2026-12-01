@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیش-نویس-قانون-اساسی-جدید-ارمنستان-سندی-که-کنار-گذاشتن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افزایش-تدریجی-قند-خون-حتی-در-محدوده-طبیعی-زنگ-خطری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هواپیمای-جنگی-آمریکا-یک-پهپاد-نیروی-دریایی-ایران-را-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سقوط-آزاد-ارزش-پول-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-لحظه-آخری-قبل-از-پایان-cyber-monday/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لباس-های-مردانه-cyber-monday-با-تخفیف-های-جدید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-تلفن-سایبر-دوشنبه-در-samsung-galaxy-google-pixel/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سال-جدید-را-با-بهترین-ساعت-های-هوشمند-و-ردیاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دلیا-اسمیت-به-کمپین-1-2-میلیارد-پوندی-مرکز-داده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-ردیاب-تناسب-اندام-سایبر-دوشنبه-تا-40-تخفیف-ارائه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسلوپاگاندا-به-عنوان-واژه-سال-۲۰۲۶-آکسفورد-انتخاب-شد-حتما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اینها-معاملات-سوییچ-2-هستند-که-ما-قبل-از-بسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-دوشنبه-سایبری-آمازون-قبل-از-پایان-مهلت-امشب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانادا-هشدار-می-دهد-که-ممکن-است-برخی-از-وب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -626,7 +636,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اینها-معاملات-سوییچ-2-هستند-که-ما-قبل-از-بسته/</loc>
+    <loc>https://recart.ir/news/اینها-معاملات-سوییچ-2-هستند-که-ما-قبل-از-بسته-3eda53/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-هک-حریم-خصوصی-که-هر-کاربر-فایرفاکس-باید-بداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-steam-next-fest-فوریه-لغو-شد-زیرا-valve-توسط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/valve-جشنواره-steam-next-fest-بعدی-خود-را-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
