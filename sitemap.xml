@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تالاب-زخمی-هورالعظیم-میان-آتش-و-جنگ-از-نبرد-مجنون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-افزایش-موارد-ابتلا-به-بیماری-آنفلوآنزا-مدارس-در-بسیاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سه-روحانی-دیگر-از-مرجعیت-مجتبی-خامنه-ای-حمایت-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مهدی-محمودیان-پس-از-افشای-شکنجه-خود-درباره-سرنوشت-بازداشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
