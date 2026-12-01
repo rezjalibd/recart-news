@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فضای-مبهم-گفتگوهای-اربیل-و-بغداد-همه-چیز-نامشخص-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسیدپاشی-دو-مغازه-دار-در-تهران-به-مجروح-شدن-شش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-درباره-خطر-سیلاب-در-موزه-هنرهای-معاصر-تهران/</loc>
+    <loc>https://recart.ir/news/توافق-تجاری-اتحادیه-اروپا-و-آمریکا-زیر-فشار-تعرفه-فولاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایگاه-فضایی-نروژ-در-پی-گسترش-فعالیت-ها-با-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-می-گوید-او-نتانیاهو-و-آیزنکوت-در-قبال-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -316,6 +331,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مادر-maha-و-متحد-rfk-جونیور-پس-از-افشای-انتخاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اروپا-برای-جبران-فاصله-خود-با-آمریکا-و-چین-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ماریو-آدریون-تور-کمدی-برتر-را-با-تاریخ-های-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سفر-رهبران-پاکستان-به-مسکو-آزمون-روسیه-در-توازن-میان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مه-دود-سمی-خیابان-ها-و-بناهای-شاخص-هانوی-پایتخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لتونی-نجات-معجزه-آسای-دختر-نوجوان-پس-از-افتادن-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهرک-نشینان-اسرائیلی-کلیساها-و-خودروهای-کشیشان-را-در-کرانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/muse-charm-این-هفته-راه-اندازی-می-شود-و-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-می-گوید-مدل-با-وزن-باز-ergo-ai-قادرترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-از-انویدیا-به-کنگره-می-گوید-که-فکر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برنامه-meta-s-threads-در-حال-ورود-به-جوامع-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-انویدیا-با-سوالات-قانونگذاران-در-جلسه-استماع-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-محبوب-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیلی-استرینگ-گروه-دیو-متیوز-به-عنوان-سرفصل-جشنواره-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/coco-könig-به-bailee-madison-در-darkly-comic-thriller-in/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جریمه-بیش-از-400-هزار-دلاری-نتفلیکس-برای-شوخی-6/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/espn-و-omaha-productions-تیم-همه-دیوانه-را-پیش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هدف-هالیوود-hiv-collective-افزایش-داستان-های-hiv-در-تلویزیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
