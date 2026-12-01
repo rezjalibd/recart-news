@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوگل-بازیابی-حساب-های-مسدودشده-را-با-پیامک-آسان-تر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ابزار-برنامه-نویسی-کرسر-به-گراک-بیلد-تغییر-نام-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-معامله-برتر-سایبر-دوشنبه-از-فروش-هرمان-میلر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تغییر-سرمربی-در-دستور-کار-نیست-حمایت-مدیران-باشگاه-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بریتنی-اسنو-و-مالین-اکرمن-در-فینال-فصل-دوم-شکار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افشاگری-های-کتاب-باب-ایگر-نقدهای-فیلم-مارول-او-رنجش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتایج-انتخابات-اسپانیا-صنعت-فیلم-از-تهدید-وکس-راست-افراطی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-طوفان-هالیوود-استودیوها-پخش-کننده-ها-و-آژانس-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-داخل-جنگ-حقوقی-fuerza-regida-با-رانچو-هومیلد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
