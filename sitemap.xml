@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مادر-امیرحسین-موسوی-از-ممنوع-الملاقاتی-فرزند-محکوم-به-اعدامش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-مخاطبان-به-سخنان-پزشکیان-به-جای-خاموش-کردن-چراغ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-دلال-نعیمی-شهروند-بهایی-در-کرج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پشت-پرده-۲۰۰-هفته-اعتراض-بازنشستگان-مخابرات-مطالبات-کارمندان-قدیمی/</loc>
+    <loc>https://recart.ir/news/اروپا-برای-رقابت-با-چین-و-آمریکا-در-تولید-مواد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متهم-برند-راسل-برای-بازگویی-تجربه-وحشتناک-دادگاه-از-ناشناس/</loc>
+    <loc>https://recart.ir/news/پایان-دولت-چپ-گرای-سانچز-پیروزی-محافظه-کاران-چه-پیامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سپه-در-آستانه-ورشکستگی-وزارت-دارایی-بریتانیا-شانسی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-خیابان-های-فرانسه-با-چپ-افراطی-هدف-ما-نابودی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-حوثی-ها-به-تاسیسات-گازی-عربستان-هم-زمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تفکیک-نظارت-محتوایی-از-مجوزدهی-مسیر-تازه-تنظیم-گری-اتاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازی-gta-6-روی-کارت-گرافیک-اقتصادی-هفت-سال-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزی-که-جهان-علیه-ایدز-متحد-شد-۱۰-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-فوری-به-خریداران-آیفون-این-نرم-افزار-را-فعلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
