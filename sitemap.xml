@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدل-مرزی-openai-پیچیده-ترین-آزمایش-سایبری-بریتانیا-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/powerbeats-pro-2-با-تمرکز-بر-تناسب-اندام-beats-همچنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سخنان-افتتاحیه-جنسن-هوانگ-به-کنگره-را-بخوانید-من-اشتباهات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/معماری-با-طعم-شیرینی-زنجبیلی-لندن-میزبان-نمایشگاه-شهر-مینیاتوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-فیلم-کنسرت-عاطفی-eternal-sunshine-tour-آریانا-گرانده-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-های-گرسنگی-طلوع-آفتاب-در-درو-با-نسخه-محدود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خالق-phony-توضیح-می-دهد-که-واقعا-در-برنامه-hulu/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-فیلم-پالم-اسپرینگز-از-ترکیب-2027-رونمایی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارا-دلوین-و-مایک-کولتر-نامزدهای-گلدن-گلوب-2027-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
