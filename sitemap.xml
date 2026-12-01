@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سفر-رهبران-پاکستان-به-مسکو-آزمون-روسیه-در-توازن-میان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مه-دود-سمی-خیابان-ها-و-بناهای-شاخص-هانوی-پایتخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لتونی-نجات-معجزه-آسای-دختر-نوجوان-پس-از-افتادن-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شهرک-نشینان-اسرائیلی-کلیساها-و-خودروهای-کشیشان-را-در-کرانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-چراغ-سبز-نداد-اختلاف-بر-سر-زمان-حمله-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لحظه-نصب-تابلوی-بسته-همزمان-با-بسته-شدن-مرز-استونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-اندی-برنهم-چراغ-های-کریسمس-داونینگ-استریت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درباره-قطار-زرهی-رهبر-کره-شمالی-که-او-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانلود-تاثیرات-هوش-مصنوعی-بر-رمزنگاری-و-پزشکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/5-ویژگی-دسترسی-ios-که-همه-باید-درباره-آن-بدانند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/openai-و-anthropic-بهای-گزافی-را-برای-کنترل-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اقامت-در-کلبه-غرور-و-تعصب-تجربه-زندگی-به-سبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -896,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عضو-هیئت-مدیره-کانال-4-به-دلیل-مستند-هاو-ادواردز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فکر-می-کردم-این-اتفاق-برای-من-نمی-افتد-الکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشاگران-نتفلیکس-از-تریلر-تند-لذت-می-برند-شاهکار-مطلق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویلم-دافو-ریاست-هیئت-داوران-جشنواره-فیلم-برلین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
