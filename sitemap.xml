@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-دلال-نعیمی-شهروند-بهایی-در-کرج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رد-فرجام-خواهی-گل-گهر-فیفا-باید-درباره-انتقال-کسری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روز-مادر-به-یاد-مادرانی-که-جان-دادند-مادرانی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +216,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تاریخ-آزادی-زندان-دیدی-دوباره-بالا-رفت-نماینده-می-گوید/</loc>
+    <loc>https://recart.ir/news/متهم-برند-راسل-برای-بازگویی-تجربه-وحشتناک-دادگاه-از-ناشناس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-دموکرات-ها-می-توانند-موج-آبی-را-به-سوی/</loc>
+    <loc>https://recart.ir/news/حمله-موشکی-حوثی-ها-به-جنوب-عربستان-سعودی-۶۰-نظامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-دفتر-علم-الهدی-به-لغو-کنسرت-قربانی-پاسدار-حرمت/</loc>
+    <loc>https://recart.ir/news/کاخ-سفید-ترامپ-همچنان-به-اجرای-طرح-صلح-غزه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-چراغ-سبز-نداد-اختلاف-بر-سر-زمان-حمله-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-حوثی-ها-به-تاسیسات-گازی-عربستان-هم-زمان-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کالیاری-۰---۱-میلان-گل-ربیو-سه-امتیاز-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-صحنه-زیر-ذره-بین-شکایت-رسمی-منچسترسیتی-از-داوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بسام-حسن-مشاور-ارشد-بشار-اسد-و-مسئول-برنامه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازی-gta-6-روی-کارت-گرافیک-اقتصادی-هفت-سال-پیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-gpt-6-2-astra-یک-معمای-تاریخی-کانادا-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/271-بهترین-معاملات-دوشنبه-سایبری-که-در-نیمه-شب-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیر-عامل-هوش-مصنوعی-مایکروسافت-می-گوید-تلاش-های-anthropic/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-می-گوید-openai-حداقل-481-راز-تجاری-را-در/</loc>
+    <loc>https://recart.ir/news/دیوید-بکام-در-گفت-وگو-با-یورونیوز-محبوب-ترین-جاهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ویولونیست-آنچه-اسپانیا-در-یک-فیلم-انیمیشن-غرق-در-تاریخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-اندونزیایی-نیکلاس-ساپوترا-بایم-ونگ-آچا-سپتریاسا-و-امای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
