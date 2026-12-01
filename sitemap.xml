@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-در-ایران-مدارس-چند-استان-غیرحضوری-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادستان-کرج-قتل-باران-به-دست-پدرش-را-تایید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ابوالفضل-کاکایی-شهروند-اهل-آبدانان-توسط-نیروهای-امنیتی-دستگیر-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشگاه-بلژیکی-به-اکرم-امام-اوغلو-رقیب-زندانی-اردوغان-مدرک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-۲۰-درصدی-قیمت-نهاده-های-تولید-مسکن-در-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پلیس-اسپانیا-۲۳-نفر-را-به-اتهام-قاچاق-زنان-مهاجر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مذاکرات-امارات-برای-خرید-دست-کم-۵-سامانه-موشکی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -491,12 +501,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سلطان-رمزارز-تایلند-به-دنبال-کسب-درآمد-از-رؤیای-جاودانگی/</loc>
+    <loc>https://recart.ir/news/گره-از-ترخیص-تویوتا-لندکروزر-و-نیسان-پاترول-باز-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شرایط-فروش-سانگ-یانگ-تورس-اعلام-شد-تغییر-ساعت-عرضه/</loc>
+    <loc>https://recart.ir/news/تتر-زیر-۳۰۰-هزار-تومان-ماند-آیا-دلار-هم-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سلطان-رمزارز-تایلند-به-دنبال-کسب-درآمد-از-رؤیای-جاودانگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-cyber-monday-kindle-شامل-تخفیف-در-کتابخوان-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/easy-tote-cuyana-در-ساعات-پایانی-cyber-monday-20-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملافه-های-cyber-monday-تا-80-تخفیف-برای-ملحفه-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-هوش-مصنوعی-کلود-آنتروپیک-راهی-نظری-برای-شکستن-رمزگذاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-openai-را-به-سرقت-۴۸۱-راز-تجاری-مهم-متهم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-قابلیت-replay-2026-در-اپل-موزیک-و-اپل-پادکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مصطفی-سلیمان-رویکرد-آنتروپیک-برای-محافظت-از-احساسات-claude-بسیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرایط-فروش-سانگ-یانگ-تورس-اعلام-شد-تغییر-ساعت-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واژه-سال-آکسفورد-انتخاب-شد-اسلوپاگاندا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-مسائل-دشوار-ریاضی-را-حل-می-کند-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/30-تخفیف-کدهای-تبلیغاتی-tempur-pedic-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مخابرات-افزایش-سه-برابری-قیمت-اینترنت-را-رد-کرد-تعرفه/</loc>
+    <loc>https://recart.ir/news/پاداش-حضور-در-تجمعات-حکومتی-محمد-برزگر-رییس-هیئت-فوتبال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-دعوت-بهترین-فیلم-را-می-گیرد-چهار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعطیلی-ان-بی-سی-یونیورسال-استودیوی-یونیورسال-هالیوود-سه-شنبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
