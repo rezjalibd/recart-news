@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امیر-مسکنی-سردبیر-مجله-سبزوار-امروز-بازداشت-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نیویورک-تایمز-نتانیاهو-به-دنبال-حمله-مجدد-به-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فهرست-اولیه-هم-آفرینی-برای-انتخابات-نصر-تهران-اعلام-شد/</loc>
+    <loc>https://recart.ir/news/جنسن-هوانگ-به-قانون-گذاران-آمریکا-گفت-باور-ندارد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-netflix-emea-فقدان-مقررات-یوتیوب-در-اروپا-را-هدف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خلاقان-اسب-وحشی-نه-بزدل-و-حیوان-برای-شرکت-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باشگاه-پرسپولیس-دریافت-هرگونه-وجه-و-کمک-مالی-از-وزارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -861,6 +866,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شما-می-توانید-همه-چیز-را-ببینید-به-عنوان-بهترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیلاری-داف-در-مورد-بازگشت-موسیقی-خود-ایجاد-تعادل-بین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوید-اویلوو-ساندرا-بولاک-مایک-مایرز-زک-براف-و-دیگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -926,7 +941,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هیلاری-داف-در-مورد-بازگشت-موسیقی-خود-ایجاد-تعادل-بین/</loc>
+    <loc>https://recart.ir/news/هیلاری-داف-در-مورد-بازگشت-موسیقی-خود-ایجاد-تعادل-بین-66c588/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشا-کنید-که-کیم-گوردون-از-میز-کوچک-npr-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ال-وودز-به-مناسبت-بیست-و-پنجمین-سالگرد-بلوند-قانونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/grand-theft-auto-vi-الا-لنگلی-ماریا-کری-و-موارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-فیلم-کنسرت-عاطفی-eternal-sunshine-tour-آریانا-گرانده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
