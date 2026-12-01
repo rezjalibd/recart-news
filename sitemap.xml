@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-سه-پهپاد-تازه-را-به-نمایش-گذاشت-کارشناس-آمریکایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-خاموشی-خانه-ها-و-توقف-تولید-تا-چراغانی-مراسم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رد-فرجام-خواهی-گل-گهر-فیفا-باید-درباره-انتقال-کسری/</loc>
+    <loc>https://recart.ir/news/آیا-آماده-جوان-شدن-با-آکوا-اسپلش-رنگ-سال-۲۰۲۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حملات-شهرک-نشینان-به-سه-کلیسا-در-کرانه-باختری-سفیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فروش-فوق-العاده-۴-هزار-دستگاه-کوییک-s-با-قیمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/khosla-ventures-برای-جمع-آوری-بیش-از-6-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیو-buzzfeed-کانر-دی-گرگوریو-تهیه-کننده-اجرایی-the-housemaid/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تورم-منطقه-یورو-به-۳-۷-کاهش-یافت-کدام-کشورها/</loc>
+    <loc>https://recart.ir/news/جنسن-هوانگ-انویدیا-با-سوالات-قانونگذاران-در-جلسه-استماع-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوربین-اکشن-8k-جدید-insta360-دارای-فوکوس-خودکار-لنزهای-قابل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساخت-شبکه-شناختی-بعدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایمن-سازی-شرکت-با-تشخیص-و-پاسخ-ai/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-به-نقطه-ای-از-هوش-مصنوعی-رسیده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-از-مدل-های-nemotron-4-و-سیستم-دیتاسنتر-مداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/voltron-هنری-کاویل-در-اولین-تریلر-فیلم-علمی-تخیلی-لایو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریس-جانسینگ-پس-از-28-سال-کار-در-شبکه-کابلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-تلویزیونی-هری-پاتر-و-سنگ-فیلسوف-تاریخ-و-زمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hurray-for-the-riff-raff-آلبوم-جدید-utopian-impulse-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریس-جانسینگ-در-حال-خروج-از-ام-اس-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-voltron-اولین-نگاه-به-ریبوت-لایو-اکشن-سریال-دهه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شگی-می-گوید-که-موسیقی-دانان-باید-از-ابزارهای-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریس-جانسینگ-کهنه-سرباز-ms-now-برای-خروج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سلود-موریست-کوتاه-ویتنامی-برنده-جایزه-رویا-حلزون-است-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آهنگ-انفرادی-my-bloody-valentine-s-deb-googe-talks-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیو-به-ونیز-می-رود-تاریخ-پخش-در-تیزر-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انیماتورها-می-توانند-خدایان-خیرخواه-با-کمردرد-باشند-میزگرد-انیمیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-the-take-رابرت-پتینسون-دیزی-ادگار-جونز-و-دنزل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیک-کلارک-در-شب-سال-نو-با-رایان-سیکرست-ترکیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیت-ابوت-ابتدایی-خرس-و-برنامه-های-تلویزیونی-دیگر-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندگان-حلقه-منتقدان-فیلم-نیویورک-2026-در-حال-به-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-انتشار-فصل-2-استودیو-به-عنوان-تیزر-نشان-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
