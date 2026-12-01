@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-نتانیاهو-خواهان-حمله-فوری-به-جمهوری-اسلامی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قالیباف-جمهوری-اسلامی-در-برابر-ادامه-محاصره-دریایی-منفعل-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-مهدی-محمودیان-به-تکذیب-خبر-شکنجه-اش-با-جوانان/</loc>
+    <loc>https://recart.ir/news/جت-لگ-ایتالیا-و-سیسی-فرانسه-قهرمان-جهان-برک-دنس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -287,6 +292,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-از-تکمیل-توافق-با-متحدانش-برای-تشکیل-دولت-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-انویدیا-به-کنگره-آمریکا-رفت-از-اعتراف-به-اشتباهات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رکورد-تاریخی-در-سری-آ-ایتالیا-پس-از-۹۷-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چین-معافیت-ویزا-برای-شهروندان-اروپایی-را-تا-پایان-۲۰۲۸/</loc>
+    <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سایپا-رسما-قیمت-محصولات-خود-را-افزایش-داد-ابلاغ-نرخ/</loc>
+    <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/موضوعات-به-شما-امکان-می-دهند-انجمن-های-جدید-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-باگ-authenticator-را-که-کاربران-آیفون-را-از-دسترسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-فینچر-آلانیس-موریست-و-مارگارت-اتوود-با-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/gta-vi-آنقدر-بزرگ-است-که-من-به-کشف-چیزهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-boox-note-air6-c-خوب-است-اما-از-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-در-کاپیتول-هیل-را-بخوانید-باور-نمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پیروزی-۴-بر-۱-در-نخستین-مسابقه-تاریخ-سازی-زینب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برادران-مارتینز-اولین-پخش-رقص-شماره-1-را-با-اولین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لانا-دل-ری-اولین-آهنگ-تعطیلات-calico-christmas-را-قبل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جک-لودن-درباره-بازی-در-نقش-سمبل-جنسی-آقای-دارسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روز-افشا-ناظر-و-طراح-تولید-vfx-شکستن-فرار-نامرئی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیو-جکمن-و-سونیا-فریدمن-شرکت-تئاتر-با-هم-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snail-mail-تور-انفرادی-آمریکای-شمالی-را-برنامه-ریزی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سباستین-للیو-کارگردان-زن-شگفت-انگیز-مورد-تجلیل-بین-المللی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
