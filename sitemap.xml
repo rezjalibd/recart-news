@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-تدریجی-قند-خون-حتی-در-محدوده-طبیعی-زنگ-خطری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شعبه-بانک-سپه-در-بریتانیا-در-آستانه-ورشکستگی-بسنت-طی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هواپیمای-جنگی-آمریکا-یک-پهپاد-نیروی-دریایی-ایران-را-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/granite-embedding-vision-r2-جستجوی-اسناد-بصری-سریع-و-انعطاف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/طرفداران-موسیقی-و-ورزش-شاد-باشید-قانون-fast-tracks-در-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-با-بالاترین-ریسک-هایی-که-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-عشق-احتمالی-برنده-مضاعف-upset-in-doc/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-وعده-نخست-وزیری-برای-تسریع-قانون-جدید-بریتانیا-فروش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-بریتانیا-سریعا-فروش-بلیت-را-ممنوع-می-کند-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-خیلی-با-احساسات-غلبه-کردم-پیشروان-thr-با-بهشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
