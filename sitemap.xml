@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقوط-آزاد-ارزش-پول-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-سقوط-ارزش-ریال-معیاری-برای-سنجش-آسیبی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معاملات-ninja-cyber-monday-در-crispi-slushi-و-prepi/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لامپ-های-govee-مورد-علاقه-من-امروز-بیش-از-30/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,12 +831,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-نظر-می-رسد-انتقام-جویان-روز-قیامت-یک-تخم/</loc>
+    <loc>https://recart.ir/news/یانس-فورد-نامزد-اسکار-به-تیم-buckskin-پیوست-فیلم-برنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/i-e-سرگرمی-ها-برای-درام-های-تایلندی-جهانی-bec/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-عشق-احتمالی-و-کلاریسا-در-میان-برندگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-نظر-می-رسد-انتقام-جویان-روز-قیامت-یک-تخم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-عشق-احتمالی-و-کلاریسا-در-میان-برندگان-f37d70/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کوئنتین-تارانتینو-پس-از-کارگردانی-دهمین-فیلم-بازنشسته-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-holiday-spectacular-دیزنی-با-بازیگران-dwts-aespa-kelly-clarkson/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/demon-slayer-cyberpunk-edgerunners-2-نمودار-انیمه-ماهانه-جدید-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-دنی-د-لا-اوردن-می-گوید-ویراستار-یک-درام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
