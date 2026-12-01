@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-چهار-پیوند-شامل-بهترین-اجرا-و-کارگردانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-طراح-صحنه-و-لباس-la-bola-negra-برای-سه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-فهرست-برندگان-به-روز-رسانی-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-قهوه-سیاه-رضا-رهادیان-و-شا-اینه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
