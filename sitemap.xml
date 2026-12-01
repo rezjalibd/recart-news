@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معاون-دانشگاه-علوم-پزشکی-یزد-هفت-نفر-بر-اثر-آنفلوانزا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-درباره-خطر-سیلاب-در-موزه-هنرهای-معاصر-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادامه-بازداشت-شهروندان-بهایی-بازداشت-شش-نفر-در-اصفهان/</loc>
+    <loc>https://recart.ir/news/تلاش-نتانیاهو-برای-حفظ-قدرت-در-اسرائیل-آیزنکوت-از-گفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانواده-های-افغان-در-چنگال-گرسنگی-روایت-مادرانی-که-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طعنه-نخست-وزیران-پیشین-کانادا-به-ترامپ-به-پاس-متحد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گفت-وگوی-اختصاصی-با-دیوید-بکام-درباره-فوتبال-مد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ویدئو-سقوط-هوادار-هری-استایلز-از-بالکن-هنگام-عکس-گرفتن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +852,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-اخبار-کانال-4-می-گوید-شبکه-عمیقا-به-بازماندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-بهترین-کارگردان-یکی-از-سه-پیوند-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یونیورسال-استودیو-هالیوود-روز-سه-شنبه-به-دلیل-آب-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/11-هدیه-شیک-از-نایک-برای-همه-افرادی-که-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
