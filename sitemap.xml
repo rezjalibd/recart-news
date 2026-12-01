@@ -371,6 +371,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هکرها-سیستم-مجوز-دولت-کانادا-را-نقض-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/rfk-جونیور-اعلام-کرد-maha-mom-به-عنوان-کمیسر-موقت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زمین-برای-اولین-بار-یک-هفته-کامل-را-بالای-2/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-درگیری-عربستان-و-حوثی-ها-افت-بازارهای-حوزه-خلیج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باربارا-کورکوران-می-گوید-این-کار-را-قبل-از-درخواست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شرکت-پادکست-acast-با-خرید-libsyn-در-معامله-103-میلیون/</loc>
+    <loc>https://recart.ir/news/گوگل-در-پی-تبدیل-موتور-جست-وجوی-خود-به-دستیار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -607,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-اولین-مدل-با-وزن-باز-هوش-مصنوعی-ergo-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنچه-ubs-می-گوید-لئوپولد-اشنبرنر-در-3-پیش-بینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-نباید-به-توانایی-outlook-برای-فراخوانی-ایمیل-ها-تکیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییر-نام-مکان-نمای-ایلان-ماسک-در-میان-متخصصان-فنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قاضی-ایالات-متحده-به-وکیلی-که-تقریبا-به-طور-کامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیارا-به-راسل-ویلسون-می-گوید-که-پس-از-اینکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طوفان-اتمسفری-که-از-طریق-رودخانه-تغذیه-می-شود-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستوفر-نولان-بعد-از-شکست-تاریخی-فیلم-تام-کروز-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارباب-حلقه-ها-شکار-گولوم-هر-آنچه-تاکنون-می-دانیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-هاربر-در-مورد-بازگشت-در-لباس-بابانوئل-برای-شب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیلاری-داف-در-مورد-بازگشت-موسیقی-خود-ایجاد-تعادل-بین-66c588/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساندرا-بولاک-مایک-مایرز-ماپت-ها-و-بیشتر-به-مایکل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
