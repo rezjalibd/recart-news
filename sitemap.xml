@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواداران-حزب-الله-در-اعتراض-به-پرونده-قاچاق-مواد-منفجره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پشت-پرده-علاقه-اسطوره-آرژانتین-به-انگلیس-مارادونا-در-آستانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-می-گوید-با-آیزنکوت-درباره-ایران-هم-نظر-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,22 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بررسی-پیشنهاد-تغییر-نام-به-دلیل-اظهارات-نژادپرستانه-نام-جان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اصرار-مارسکا-بر-شفاف-سازی-تمام-دنیا-منتظر-شنیدن-توضیحات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۰-آذر-۱۴۰۵-۱-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-سال-2026-یک-سال-بی-رحمانه-برای-سهام-خصوصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -487,6 +492,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/khosla-ventures-برای-جمع-آوری-بیش-از-6-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-پادکست-acast-با-خرید-libsyn-در-معامله-103-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-زندگی-ام-را-به-عنوان-یک-عشایر-دیجیتال-رها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-می-خواهد-یک-میلیون-مرکز-داده-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-از-انویدیا-به-کنگره-می-گوید-که-فکر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-نباید-به-توانایی-outlook-برای-فراخوانی-ایمیل-ها-تکیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تغییر-نام-مکان-نمای-ایلان-ماسک-در-میان-متخصصان-فنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دوربین-اکشن-8k-جدید-insta360-دارای-فوکوس-خودکار-لنزهای-قابل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخت-شبکه-شناختی-بعدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-با-بررسی-دقیق-کنگره-روبرو-می-شود-زیرا/</loc>
+    <loc>https://recart.ir/news/مایکل-کین-بازیگر-محبوب-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,12 +811,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/7-فیلم-برتر-که-در-ماه-دسامبر-به-نتفلیکس-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-حرفه-هالیوودی-ام-را-به-تعویق-انداختم-تا-5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-بلیط-های-کنسرت-هزینه-اضافی-دارند-آنچه-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/paramount-primal-از-masha-ko-بازی-فوق-العاده-ترسناک-last/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مینی-سریال-ترکی-هیجان-انگیز-در-نتفلیکس-آماده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارگو-لوئیس-نوازنده-کیبورد-راک-و-مدیر-قدیمی-موسیقی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هدف-هالیوود-hiv-collective-افزایش-داستان-های-hiv-در-تلویزیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-کولمن-می-خواهد-نقش-ام-را-در-فیلم-باند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برادران-مارتینز-اولین-پخش-رقص-شماره-1-را-با-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لانا-دل-ری-اولین-آهنگ-تعطیلات-calico-christmas-را-قبل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جک-لودن-درباره-بازی-در-نقش-سمبل-جنسی-آقای-دارسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-voltron-هنری-کاویل-در-اولین-نگاه-به-فیلم-علمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-نسخه-gta-vi-فاکس-نیوز-را-تماشا-کردم-بنابراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
