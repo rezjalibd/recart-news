@@ -301,6 +301,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اروپا-برای-جبران-فاصله-خود-با-آمریکا-و-چین-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ناوگان-روسی-از-قبل-تحت-فشار-قرار-داشت-یک-مقام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تماس-ترامپ-با-رقیب-نتانیاهو-ایران-در-کانون-تحولات-سیاسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -477,6 +477,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/khosla-ventures-برای-جمع-آوری-بیش-از-6-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کیت-های-ancestrydna-با-این-تخفیف-تعطیلات-فقط-25-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/میلیون-ها-والدین-حساب-های-ترامپ-را-برای-فرزندان-خود/</loc>
+    <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/رئیس-تنظیم-کننده-مالی-بریتانیا-می-گوید-تهدید-حملات-سایبری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایکس-باکس-راهی-به-جلو-برای-بازی-blade-و-arkane/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-برنامه-افزودنی-سافاری-مشکل-فضای-تلف-شده-آیفون-duo/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاون-رئیس-جمهور-برای-صرفه-جویی-در-رفت-وآمد-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-خودرو-ایتالیایی-چگونه-متولد-می-شود-رازهای-طراحی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-حالا-کنترل-های-صادراتی-آمریکا-را-سخت-گیرانه-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-از-هوش-مصنوعی-جدیدی-برای-کشف-عمیق-ترین-باگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رنگ-بندی-گوشی-های-گلکسی-s27-و-s27-پلاس-سامسونگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بازگشت-به-لیگ-برتر-با-هدایت-ملوان-افشین-قطبی-جانشین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -816,7 +816,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/illenium-the-chainsmokers-سرفصل-بازی-shaquille-o-neal-s-super/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nbcuniversal-رقیب-اسکار-the-second-life-of-freddie-nole-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایکل-کین-درگذشت-ستاره-برنده-اسکار-هانا-و-خواهرانش-الفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-phony-توضیح-می-دهد-که-واقعا-در-برنامه-hulu/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-پالم-اسپرینگز-از-ترکیب-2027-رونمایی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارا-دلوین-و-مایک-کولتر-نامزدهای-گلدن-گلوب-2027-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مکانی-برای-بودن-و-فرانک-و-پرسی-برای-افتتاح-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حس-و-حساسیت-دیزی-ادگار-جونز-تاریخ-اکران-فیلم-طاووس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دموکرات-ها-نسبت-به-چاک-شومر-دوبرابر-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسانه-جهانی-a-e-به-سمت-حمایت-های-تجربی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هر-نسلی-دارسی-مورد-نیاز-خود-را-بدست-می-آورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یافته-های-مطالعه-فرصت-های-زنان-در-تلویزیون-در-طول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلیشیا-کیز-برای-اجرا-در-مراسم-افتتاحیه-super-bowl-lxi/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-محتوا-می-گوید-بی-بی-سی-هرگز-یک-داکتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
