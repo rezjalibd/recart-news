@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زوج-بریتانیایی-زندانی-در-ایران-بار-دیگر-اعتصاب-غذا-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نیویورک-تایمز-نتانیاهو-خواهان-حمله-فوری-به-جمهوری-اسلامی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پخشان-عزیزی-برنده-جایزه-زندانی-عقیدتی-بنیاد-دانیل-سینگر/</loc>
+    <loc>https://recart.ir/news/بودجه-جدید-روسیه-رکورد-هزینه-های-نظامی-برای-جنگ-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/توکن-رمزارزی-ترامپ-نزدیک-به-۷۰-سقوط-کرد-زیر-ذره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کتی-پین-مدیر-اجرایی-حقوق-بانیجی-درباره-اشتهای-خریداران-ایالات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/a-i-هنوز-رمزگذاری-کرک-نشده-است-اما-داره-نزدیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-پلی-استیشن-5-کاملا-مشکی-350-دلاری-موجود-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-از-انویدیا-می-گوید-باور-نداشت-که-آلیس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پیروزی-۴-بر-۱-در-نخستین-مسابقه-تاریخ-سازی-زینب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتونیو-اوروزکو-نینا-پاستوری-آبراهام-متئو-و-سایرین-در-بیلبورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hbo-max-قرار-است-به-زودی-اولین-نمایش-فیلمنامه-نوردیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وسلی-وانگ-تیم-فیلم-جمهوری-برای-گسترش-فرانچایز-ویولت-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hbo-max-از-تریلر-فصل-دوم-سریال-جاسوسی-لهستانی-the/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میز-کوچک-کیم-گوردون-با-یک-صدا-پنج-دقیقه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاریخ-پخش-تلویزیونی-2026-راهنمای-کامل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایند-ناوارت-اندرو-گارفیلد-و-گیتاریکادالفوئنته-در-مراسم-جوایز-گاتهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/میشل-فاین-اسمیت-به-عنوان-svp-رئیس-اسپانسرهای-تجربی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-ارشد-محتوا-می-گوید-دکتر-هاو-ادواردز-در-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-محتوای-بی-بی-سی-می-گوید-که-آنها-هیچ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حلقه-منتقدان-فیلم-نیویورک-برندگان-2026-را-فاش-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سباستین-للیو-کارگردان-فقید-یک-زن-شگفت-انگیز-در-نمایشگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رستوران-الهام-گرفته-از-بلیک-شلتون-ole-red-برای-بستن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رای-گیری-حلقه-منتقدان-فیلم-نیویورک-برای-بهترین-های-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لری-تانز-از-نتفلیکس-برای-رویدادهای-زنده-و-ورزش-بیشتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
