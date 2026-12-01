@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/توقف-فعالیت-بانک-سپه-شعبه-لندن-آمریکا-می-گوید-فشار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محرومیت-فاطمه-سپهری-زندانی-سیاسی-از-عمل-جراحی-با-واکنش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-دومین-برادر-شکوفه-عبدی-ادامه-فشار-امنیتی-بر-خانواده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فرانسه-یک-زن-عضو-داعش-را-به-۱۶-سال-زندان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-به-وزیر-ورزش-و-جوانان-کارت-زرد-داد/</loc>
+    <loc>https://recart.ir/news/مرگ-دونده-۲۵-ساله-پس-از-ماراتن-فیلادلفیا-تکرار-حادثه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/طالبان-در-افغانستان-کنترل-پوشش-و-ریش-و-موی-دانشجویان/</loc>
+    <loc>https://recart.ir/news/مایکل-بری-در-حال-کوتاه-کردن-سهام-کیست---از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نابودی-کونیگزگ-رگرا-۳-۲-میلیون-دلاری-به-دست-یوتیوبر/</loc>
+    <loc>https://recart.ir/news/جنسن-هوانگ-به-قانونگذاران-آمریکایی-می-گوید-که-اطلاعات-حساسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-از-انویدیا-می-گوید-باور-نداشت-که-آلیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/valve-نمایش-بازی-های-مستقل-را-در-میان-سیلابی-از/</loc>
+    <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پردازنده-های-گرافیکی-kyber-galaxy-انویدیا-برای-مراکز-داده-های/</loc>
+    <loc>https://recart.ir/news/تریلر-the-take-بعدی-جیمز-باند-رابرت-پتینسون-نقش-افسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لینی-ویلسون-برای-تیتر-شب-سال-نوی-دیک-کلارک-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنا-کولمن-تیم-مایکل-شین-برای-درام-تودور-majesty-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقامت-در-کلبه-غرور-و-تعصب-تجربه-زندگی-به-سبک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشارات-جدید-نتفلیکس-در-دسامبر-2026-منتشر-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-کولمن-خواهان-بازی-در-نقش-ام-در-فیلم-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
