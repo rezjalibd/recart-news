@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-نوفدی-خواهان-رفع-محدودیت-شرکت-ساکنان-ایران-در-آزمون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/امیر-مسکنی-سردبیر-مجله-سبزوار-امروز-بازداشت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازگشت-مازوت-سوزی-به-اصفهان-هم-زمان-با-خاموشی-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-در-ایران-مدارس-چند-استان-غیرحضوری-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -426,6 +426,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استارتاپ-داده-های-هوش-مصنوعی-eon-با-ارزش-۷-میلیارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعضای-پرایم-آمازون-می-توانند-در-ماه-دسامبر-دو-کتاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیزنی-در-حال-تکان-دادن-تیم-های-کلیدی-مهندسی-استریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -571,6 +581,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برادوی-بهترین-هفته-شکرگزاری-را-با-درآمد-ناخالص-49-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برادوی-شاهد-پردرآمدترین-و-پرحضورترین-هفته-شکرگزاری-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,27 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کیت-های-ancestrydna-با-این-تخفیف-تعطیلات-فقط-25-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستین-دولان-مدیرعامل-رسانه-جهانی-amc-از-merger-mania-نگران-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-یورو-نتفلیکس-قرارداد-دیگری-با-استودیو-را-رد-نمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-باور-ندارم-اسراری-به-فرد-متهم-به-جاسوسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-و-بست-بای-فروش-بازی-های-ویدیویی-دو-بخرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-به-قانونگذاران-می-گوید-انویدیا-هیچ-قانونی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-توس-لذت-بردید-سپس-این-3-سریال-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کیسی-مک-کویستون-درباره-پیش-بینی-موج-آبی-تگزاس-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حلقه-منتقدان-فیلم-نیویورک-شما-می-توانید-همه-چیز-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آزادی-لیل-دورک-برای-باند-مشروط-اعطا-شد-اما-قاضی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-تیک-تاک-ساعت-متحدان-بعید-در-کنگره-برای-تصویب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متهم-تجاوز-جنسی-تایلر-پری-از-شکایت-77-میلیون-دلاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشا-کنید-که-کیم-گوردون-از-میز-کوچک-npr-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
