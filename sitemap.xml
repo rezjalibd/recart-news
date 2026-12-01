@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-دومین-برادر-شکوفه-عبدی-ادامه-فشار-امنیتی-بر-خانواده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-بزرگ-عربستان-با-کارت-افغانستان-جنگ-ایران-چگونه-نقشه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعزام-نیرو-به-عربستان-و-حفظ-ارتباط-با-ایران-نگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,22 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-کامران-دیبا-درباره-خطر-سیلاب-در-موزه-هنرهای-معاصر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلک-فرایدی-در-ایران-وقتی-جمعه-سیاه-رنگ-دیگری-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وعده-حمایت-قاطع-شی-از-کیم-در-سفر-تاریخی-رهبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-از-تکمیل-توافق-با-متحدانش-برای-تشکیل-دولت-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فورد-قصد-دارد-تقریبا-پس-از-یک-قرن-دیگر-تولید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رهبر-کره-شمالی-برای-نخستین-سفر-دولتی-در-بیش-از/</loc>
+    <loc>https://recart.ir/news/معاملات-cyber-monday-هنوز-فعال-هستند-همه-بهترین-معاملاتی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ریاضیات-پشت-یک-ادغام-بزرگ-آنچه-سهامداران-اسپیس-ایکس-و/</loc>
+    <loc>https://recart.ir/news/از-یک-نسخه-ی-آزمایشی-تا-۱-۲-میلیارد-کاربر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اگر-فقط-یک-کتاب-درباره-مردان-شیطون-می-خوانید-این/</loc>
+    <loc>https://recart.ir/news/سریال-تلویزیونی-هری-پاتر-و-سنگ-فیلسوف-زمان-پریمیر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دادگاه-ایتالیایی-نتفلیکس-را-به-خاطر-شوخی-آلت-تناسلی-میکل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باربارا-بروکلی-تهیه-کننده-جیمز-باند-فیلم-بیوگرافی-ساختن-صدا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولیویا-کولمن-خواهان-بازی-در-نقش-ام-در-فیلم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ال-ژاردین-به-هم-گروه-late-beach-boys-مایک-لاو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگ-کردن-خائنان-در-میان-برنامه-های-جاه-طلبانه-بانیجی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-شین-و-جنا-کولمن-با-بازی-هنری-هشتم-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
