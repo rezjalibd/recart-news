@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازار-گوشت-دوران-ملکه-ویکتوریا-به-موزه-لندن-تبدیل-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشدید-درگیری-عربستان-و-حوثی-ها-افت-بازارهای-حوزه-خلیج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پلتفرم-پادکست-acast-برای-خرید-رقیب-libsyn-به-قیمت-106/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گوگل-در-پی-تبدیل-موتور-جست-وجوی-خود-به-دستیار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/110-بهترین-پیشنهاد-دوشنبه-سایبری-2026-برای-خرید-قبل-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارت-گرافیک-جدید-گیگابایت-با-معماری-rdna-4-و-فرکانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمازون-می-گوید-مدل-با-وزن-باز-ergo-ai-قادرترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-از-انویدیا-به-کنگره-می-گوید-که-فکر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیزنی-سام-هارتمن-لیسانس-جدید-را-در-super-bowl-push/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیو-a-e-در-پیشتاز-تلویزیون-مستقل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاش-سافدی-جایزه-یک-عمر-دستاورد-را-از-آبل-فرارا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/bts-adorably-celebrate-jung-kook-s-birthdays-backstage-and-rm/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنجلا-روسو-اوتستوت-به-عنوان-رئیس-agbo-انتخاب-شد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هر-آنچه-که-تاکنون-درباره-the-pitt-فصل-3-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارباب-حلقه-ها-شکار-گولوم-هر-آنچه-تاکنون-می-دانیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
