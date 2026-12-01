@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-درباره-خطر-سیلاب-در-موزه-هنرهای-معاصر-تهران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عباس-آخوندی-زیستن-مردم-در-جهان-پلتفرمی-را-به-رسمیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ابوالفضل-قدیانی-زندانی-سیاسی-مجتبی-خامنه-ای-را-تبهکار-جنایت/</loc>
+    <loc>https://recart.ir/news/پیمان-مکه-چگونه-بازدارندگی-در-برابر-حوثی-ها-را-تقویت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انفجار-کشتی-حامل-کپسول-های-گاز-در-کلمبیا-۶-نفر/</loc>
+    <loc>https://recart.ir/news/اینترپل-اعلان-نقره-ای-را-دائمی-کرد-ابزاری-برای-ردیابی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لباس-های-مردانه-cyber-monday-با-تخفیف-های-جدید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-هوش-مصنوعی-کلود-آنتروپیک-راهی-نظری-برای-شکستن-رمزگذاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-نهایی-آکسفورد-برای-کلمه-سال-همانقدر-که-انتظار-دارید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنتروپیک-هوش-مصنوعی-رمزنگاری-های-فعلی-را-نشکسته-است/</loc>
+    <loc>https://recart.ir/news/ویدئو-سقوط-هوادار-هری-استایلز-از-بالکن-هنگام-عکس-گرفتن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -842,6 +847,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسنوپی-داگ-می-گوید-که-اولین-مفصل-خود-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستارگان-maxton-hall-the-world-between-us-برای-اولین-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-پیلین-هفته-ها-پس-از-شکستن-دنده-هایش-گل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/11-هدیه-شیک-از-نایک-برای-همه-افرادی-که-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرفداران-موسیقی-و-ورزش-شاد-باشید-قانون-fast-tracks-در-بریتانیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-با-بالاترین-ریسک-هایی-که-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-عشق-احتمالی-برنده-مضاعف-upset-in-doc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتخاب-های-ویراستاران-رولینگ-استون-نوامبر-2026-محصولات-جرعه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
