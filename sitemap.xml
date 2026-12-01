@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گرمایش-فرانسوی-ها-از-گاز-روی-گردان-شده-و-پمپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترکیه-و-آمریکا-در-مسیر-آشتی-نظامی-وزیران-دفاع-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-با-اعضای-هیات-صلح-درباره-اجرای-طرح-غزه-دیدار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جدل-بسنت-و-همتی-بر-سر-سقوط-ریال-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۳۵۰-هزار-سکه-طلا-در-دریا-پنهان-شدند-مسابقه-واقعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بسیاری-از-هدایای-تعطیلات-مورد-علاقه-ما-برای-دوشنبه-سایبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-کانادا-هدف-حمله-سایبری-با-کمک-هوش-مصنوعی-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هماهنگی-میان-وزارت-ارشاد-و-وزارت-ورزش-چارچوب-ساماندهی-ورزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تله-جدید-کلاهبرداران-اینترنتی-در-قالب-آگهی-ترحیم-و-مراسم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روزی-که-جهان-علیه-ایدز-متحد-شد-۱۰-آذر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
