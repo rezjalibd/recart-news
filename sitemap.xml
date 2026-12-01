@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اصرار-مارسکا-بر-شفاف-سازی-تمام-دنیا-منتظر-شنیدن-توضیحات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخست-وزیر-بعدی-اسپانیا-انگلیسی-بلد-نیست-آیا-در-بروکسل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-بهداشت-مجلس-اگر-تجمعات-ادامه-یابد-آنفلوانزا-منجر/</loc>
+    <loc>https://recart.ir/news/هفت-جان-باخته-آنفلوانزا-در-یزد-خانواده-ها-از-گرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اروپا-در-رقابت-جهانی-توسعه-داروهای-جدید-عقب-افتاده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تک-شاخ-ها-را-فراموش-کنید-عصر-هوش-مصنوعی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مزایای-بازپرداخت-موقت-وام-دانشجویی-برای-میلیون-ها-وام-گیرنده/</loc>
+    <loc>https://recart.ir/news/پاسخ-ربات-نوازنده-به-یک-پرسش-آیا-ربات-ها-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پژوهشگاه-ارتباطات-شتاب-دهنده-امنیت-راه-اندازی-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنگره-می-خواهد-بداند-جنسن-هوانگ-چه-می-دانست-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
