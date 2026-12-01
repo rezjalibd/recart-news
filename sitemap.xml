@@ -171,6 +171,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بلک-فرایدی-در-ایران-وقتی-جمعه-سیاه-رنگ-دیگری-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مرد-۲۱-ساله-آمریکایی-پس-از-ارتکاب-چند-جرم-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیام-کتبی-مجتبی-خامنه-ای-زنان-و-دختران-ایران-از/</loc>
+    <loc>https://recart.ir/news/از-اوج-قدرت-تا-کناره-گیری-چگونه-هشت-سال-نخست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نزدیکی-ایتالیا-و-آلمان-بر-سر-دفاع-و-اوکراین-رم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زلنسکی-در-گفت-وگو-با-فرمانده-ارشد-ناتو-خواستار-تضمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درباره-برنامه-همکاری-نظامی-میان-مراکش-و-اسرائیل-چه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-رایان-شرکی-از-ترکیب-منچسترسیتی-پیش-از-بازی-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمایت-حزب-آیزنکوت-از-موضع-ترامپ-درباره-تعویق-حمله-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشایی-ترین-چراغانی-های-خیابانی-کریسمس-در-اروپا-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-اتهام-تمجید-تروریسم-ریما-حسن-نماینده-فرانسوی-پارلمان-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برف-سنگین-در-سراسر-بلغارستان-رفت-وآمد-را-مختل-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/30-تخفیف-کدهای-تبلیغاتی-tempur-pedic-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مخابرات-افزایش-سه-برابری-قیمت-اینترنت-را-رد-کرد-تعرفه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ردپای-هوش-مصنوعی-در-هک-یکی-از-بزرگ-ترین-مؤسسه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cursor-به-grok-build-تبدیل-شد-ادغام-ابزارهای-کدنویسی-اسپیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عرضه-مدل-جدید-claude-عقب-افتاد-آنتروپیک-و-openai-خواستار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتروپیک-هوش-مصنوعی-رمزنگاری-های-فعلی-را-نشکسته-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-معاملات-لحظه-آخری-برای-سایبر-دوشنبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-تماس-برای-بهترین-تخفیف-های-کیت-وعده-غذایی-دوشنبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/8-بهترین-پیشنهاد-سایبری-دوشنبه-در-لپ-تاپ-2026-آخرین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/8-ویژگی-مفید-chrome-157-برای-googlebook-که-باید-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لس-آنجلس-با-میزان-بسیار-زیاد-آب-از-یک-طوفان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-می-گوید-که-هوش-مصنوعی-استانداردهای-رمزگذاری-فعلی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/3-راه-برای-آماده-کردن-تلفن-خود-برای-یک-سفر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تا-40-درصد-در-مورد-وسایل-مورد-علاقه-wired-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
