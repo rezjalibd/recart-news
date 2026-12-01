@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خشم-مخاطبان-از-سخنان-پزشکیان-درباره-زنان-جمهوری-اسلامی-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجسمه-داوود-میکل-آنژ-دادگاه-ایتالیا-نتفلیکس-را-به-خاطر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-محدودیت-های-تازه-برای-ایرانیان-سفر-به-خارج-هم/</loc>
+    <loc>https://recart.ir/news/تماس-ترامپ-با-رقیب-نتانیاهو-ایران-در-کانون-تحولات-سیاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/توکن-رمزارزی-ترامپ-نزدیک-به-۷۰-سقوط-کرد-زیر-ذره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کیم-جونگ-اون-برای-نخستین-سفر-رسمی-دولتی-به-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-تودی-استعفای-پدرو-سانچس-و-بسته-شدن-مرز-استونی/</loc>
+    <loc>https://recart.ir/news/موج-جدید-گرانی-با-عنوان-اصلاح-مصرف-از-بنزین-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گره-از-ترخیص-تویوتا-لندکروزر-و-نیسان-پاترول-باز-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تتر-زیر-۳۰۰-هزار-تومان-ماند-آیا-دلار-هم-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایکل-شین-و-جنا-کولمن-با-بازی-هنری-هشتم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-تلویزیون-پلوتو-فکر-می-کند-که-کانال-های-fast/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلتفرم-میکرودرام-اروپایی-پیشگام-snäxx-پخش-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ستارگان-maxton-hall-the-world-between-us-برای-اولین-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-پیلین-هفته-ها-پس-از-شکستن-دنده-هایش-گل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-strokes-یک-جفت-سرفصل-عظیم-در-بریتانیا-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
