@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-دیگر-به-دنبال-هیچ-نوع-توافقی-با-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-می-گوید-آمریکا-دیگر-به-دنبال-توافق-با-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دمای-هوا-در-صوفیه-به-منفی-۱۴-درجه-رسید-برف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,22 +411,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استقبال-از-شهباز-شریف-در-مسکو-چرا-سفر-نخست-وزیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-به-تشکیل-دولت-نزدیک-تر-شد-توافق-با-بنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۰-آذر-۱۴۰۵-۱-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/12-عمومی-برتر-بازار-بری-سرمایه-گذار-big-short-سهامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-کارمند-سابق-mrbeast-پرونده-فسخ-نادرست-خود-را-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-جزیره-ای-با-زیر-50-نفر-زندگی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,27 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شاسی-بلند-اقتصادی-جیلی-با-صندلی-های-مجهز-به-گرم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وال-استریت-ژورنال-و-روپرت-مرداک-پس-از-رد-دعوای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-خبری-روپرت-مرداک-از-ترامپ-می-خواهد-تا-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-باور-ندارم-اسراری-به-فرد-متهم-به-جاسوسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-گوشی-های-گلکسی-سامسونگ-تا-سال-2033-پشتیبانی-نرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساعت-جدید-کاسیو-با-بند-ضدگلوله-و-طراحی-الهام-گرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-مالی-انویدیا-پیامی-برای-نئوکلودهای-آسیب-دیده-دارد-دنیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-جعبه-سیاه-جستجوی-هوش-مصنوعی-را-باز-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرسدس-بنز-برای-ادغام-بهتر-عینک-های-هوشمند-با-خودروی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/disney-و-hulu-رسما-در-یک-برنامه-استریم-ادغام-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جدیدترین-اسپیکر-بلوتوث-ایکیا-بدون-نقطه-مانند-یک-علامت-سوال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تنظیمات-ios-کم-ارزشی-که-به-شما-امکان-می-دهد/</loc>
+    <loc>https://recart.ir/news/مایکل-کین-بازیگر-محبوب-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,11 +802,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-و-برندۀ-دو-جایزۀ-اسکار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-کین-بازیگر-محبوب-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ببینید-تریلر-فیلم-لایو-اکشن-voltron-از-آمازون-mgm/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-اولین-تریلر-از-فیلم-لایو-اکشن-voltron-است-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-کین-بازیگر-برنده-اسکار-در-۹۳-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/7-فیلم-برتر-که-در-ماه-دسامبر-به-نتفلیکس-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/grand-theft-auto-vi-الا-لنگلی-ماریا-کری-و-موارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارگردانان-فقط-به-بالا-نگاه-کن-و-چه-کسی-هنوز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/illenium-the-chainsmokers-سرفصل-بازی-shaquille-o-neal-s-super/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nbcuniversal-رقیب-اسکار-the-second-life-of-freddie-nole-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-کین-درگذشت-ستاره-برنده-اسکار-هانا-و-خواهرانش-الفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-phony-توضیح-می-دهد-که-واقعا-در-برنامه-hulu/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
