@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ابزار-برنامه-نویسی-کرسر-به-گراک-بیلد-تغییر-نام-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اجرای-هوش-مصنوعی-با-سیستم-عامل-۲۴-کیلوبایتی-افزایش-سرعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-معامله-برتر-سایبر-دوشنبه-از-فروش-هرمان-میلر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/275-معامله-سایبری-دوشنبه-که-از-آنها-پشیمان-خواهید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
