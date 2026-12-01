@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجسمه-داوود-میکل-آنژ-دادگاه-ایتالیا-نتفلیکس-را-به-خاطر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرانسه-در-آستانه-اعتراض-های-گسترده-اتحادیه-ها-افزایش-حداقل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-محدودیت-های-تازه-برای-ایرانیان-سفر-به-خارج-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-محدودیت-های-تازه-برای-دانشجویان-ایرانی-سفر-به-خارج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقامت-در-کلبه-غرور-و-تعصب-به-سبک-خواهران-بنت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فدراسیون-فوتبال-تکذیب-کرد-آگهی-جذب-مربی-ایتالیایی-برای-تیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جایزه-بهترین-فیلم-مستند-بلند-گاتهام-به-روباه-و-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -876,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پلتفرم-میکرودرام-اروپایی-پیشگام-snäxx-پخش-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنا-کولمن-و-مایکل-شین-در-سریال-majesty-در-آی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جولیا-گارنر-می-گوید-زمانی-کارگردانی-او-و-بازیگر-دیگری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-strokes-یک-جفت-سرفصل-عظیم-در-بریتانیا-را-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیشنهادات-درجه-جدید-لانچ-پد-را-برای-نسل-بعدی-حرفه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقتباس-jason-isaacs-joe-locke-leading-audible-s-the-name/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-فیلم-trinity-gugu-mbatha-raw-و-richard-madden-در-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-ترینیتی-ریچارد-مدن-و-گوگو-امباتا-راو-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
