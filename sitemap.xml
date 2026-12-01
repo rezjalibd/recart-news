@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-مانع-تصاحب-و-انتقال-اموال-پدرم-توسط-یکی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قتل-دست-کم-۲۲۰-زن-به-دست-مردان-خانواده-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-ها-از-مرگ-۱۳-نفر-هم-زمان-با-عبور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-می-توانم-مانع-تصاحب-و-انتقال-اموال-پدرم-توسط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ردای-زهد-یا-رخت-ورشکستگی-پزشکیان-در-نقش-سلبریتی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بسنت-بانک-سپه-در-بریتانیا-پس-از-تحریم-های-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-حزب-الله-برای-حضور-در-اردن-و-گسترش-نفوذ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ابوالفضل-قدیانی-مجتبی-خامنه-ای-تبهکاری-جنایت-پیشه-است-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیوید-فینچر-در-فیلم-the-further-mis-adventures-of-cliff-booth/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیفون-۱۸-احتمالا-با-۹-گیگابایت-رم-عرضه-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-ماشین-واقعا-افتضاحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راه-بعدی-برای-صحبت-با-a-i-شاید-اصلا-حرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپیکر-بلوتوث-جدید-ikea-شبیه-یک-مجسمه-منحنی-است-که/</loc>
+    <loc>https://recart.ir/news/اقامت-در-کلبه-غرور-و-تعصب-تجربه-زندگی-به-سبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -891,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتشارات-جدید-نتفلیکس-در-دسامبر-2026-منتشر-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ال-ژاردین-به-هم-گروه-late-beach-boys-مایک-لاو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جک-لودن-پاسخ-خنده-داری-به-سؤالات-مصاحبه-گر-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-نای-برای-دریافت-جایزه-ریچارد-هریس-در-bifas/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-توسط-دادگاه-ایتالیا-به-دلیل-شوخی-آلت-تناسلی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
