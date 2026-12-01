@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پخشان-عزیزی-برنده-جایزه-زندانی-عقیدتی-بنیاد-دانیل-سینگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-مهدی-محمودیان-به-تکذیب-خبر-شکنجه-اش-با-جوانان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مادر-امیرحسین-موسوی-از-ممنوع-الملاقاتی-فرزند-محکوم-به-اعدامش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بلک-فرایدی-در-ایران-وقتی-جمعه-سیاه-رنگ-دیگری-دارد/</loc>
+    <loc>https://recart.ir/news/ترکیه-و-آمریکا-در-مسیر-آشتی-نظامی-وزیران-دفاع-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرد-۲۱-ساله-آمریکایی-پس-از-ارتکاب-چند-جرم-خود/</loc>
+    <loc>https://recart.ir/news/وزارت-بهداشت-۲۸-استان-بالاتر-از-آستانه-هشدار-آنفلوانزا-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نتانیاهو-هر-روز-تعلل-ترامپ-در-حمله-به-ایران-عملا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بانک-سپه-در-آستانه-ورشکستگی-وزارت-دارایی-بریتانیا-شانسی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جدل-بسنت-و-همتی-بر-سر-سقوط-ریال-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پس-از-اینکه-vc-ها-از-جاه-طلبی-های-مدل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بسیاری-از-هدایای-تعطیلات-مورد-علاقه-ما-برای-دوشنبه-سایبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-سایبر-دوشنبه-هوکا-دارای-تخفیف-های-جدیدی-در-کفش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
