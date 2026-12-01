@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شکل-جدیدی-از-حافظه-به-ربات-ها-کمک-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسپیس-ایکس-قصد-دارد-سالانه-19-میلیارد-دلار-تراشه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آزمایش-های-جدید-نشان-می-دهد-که-عوامل-openai-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبدیل-زبان-اشاره-آمریکایی-به-متن-به-دستگاه-های-اندرویدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
