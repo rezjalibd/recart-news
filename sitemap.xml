@@ -31,12 +31,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تشدید-فشار-بر-دانشجویان-بهشتی-از-محرومیت-خوابگاهی-تا-تهدید/</loc>
+    <loc>https://recart.ir/news/هفته-۱۴۹-کارزار-سه-شنبه-های-نه-به-اعدام-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هفته-۱۴۹-کارزار-سه-شنبه-های-نه-به-اعدام-با/</loc>
+    <loc>https://recart.ir/news/تشدید-فشار-بر-دانشجویان-بهشتی-از-محرومیت-خوابگاهی-تا-تهدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -217,6 +217,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شمار-مسمومان-الکلی-در-ایران-به-۱۰۴۵-نفر-و-تعداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رکورد-تاریخی-در-سری-آ-ایتالیا-پس-از-۹۷-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپا-تودی-استعفای-پدرو-سانچس-و-بسته-شدن-مرز-استونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-یک-فرودگاه-نظامی-در-نزدیکی-برلین-چرا-با-وجود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/valve-نمایش-بازی-های-مستقل-را-در-میان-سیلابی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پردازنده-های-گرافیکی-kyber-galaxy-انویدیا-برای-مراکز-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-فقط-یک-کتاب-درباره-مردان-شیطون-می-خوانید-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واژه-سال-۲۰۲۶-آکسفورد-معرفی-شد-slopaganda/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-لپ-تاپ-و-کامپیوتر-به-مرور-زمان-کند-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلایند-تست-دوربین-بهترین-پرچم-داران-۲۰۲۶-برنده-را-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
