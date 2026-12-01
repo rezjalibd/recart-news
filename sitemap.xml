@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقاصد-محبوب-گردشگری-زیر-فشار-گردشگری-بی-رویه-گزینه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سازمان-ملل-اسرائیل-را-به-ارتکاب-احتمالی-جنایت-علیه-بشریت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ملانیا-ترامپ-از-تزیینات-کریسمس-کاخ-سفید-با-تم-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نزدیکی-ایتالیا-و-آلمان-بر-سر-دفاع-و-اوکراین-رم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زلنسکی-در-گفت-وگو-با-فرمانده-ارشد-ناتو-خواستار-تضمین/</loc>
+    <loc>https://recart.ir/news/هفت-کشور-اروپایی-برای-انتقال-۷۰۰-کودک-بیمار-از-غزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آدام-درایور-می-گوید-که-دائما-بیش-از-حد-فکر/</loc>
+    <loc>https://recart.ir/news/تب-گاسلینگ-چرا-اینترنت-بر-سر-تریلر-جدید-جنگ-ستارگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -627,6 +632,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-در-دادگاه-ادعا-می-کند-که-openai-481-اسرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پژوهشگاه-ارتباطات-شتاب-دهنده-امنیت-راه-اندازی-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چین-صادرات-ربات-های-انسان-نمای-بزرگ-و-فناوری-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپ-تست-سرعت-اینترنت-پس-از-شش-ماه-حضور-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-غافلگیرکننده-هوش-مصنوعی-رمزنگاری-های-پساکوانتومی-آسیب-پذیرند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واتساپ-دیگر-روی-آیفون-های-قدیمی-اجرا-نمی-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
