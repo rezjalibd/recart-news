@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-تشدید-وخامت-بهداشت-فشافویه-دسترسی-زندانیان-به-توالت-مختل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-سه-پهپاد-تازه-را-به-نمایش-گذاشت-کارشناس-آمریکایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-دلال-نعیمی-شهروند-بهایی-در-کرج/</loc>
+    <loc>https://recart.ir/news/ترامپ-گفت-وگوی-بسیار-خوبی-با-گادی-آیزنکوت-داشتم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طعم-های-متفاوت-در-قطب-شمال-از-غذاهای-سنتی-گرینلند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیزنکوت-از-توافق-با-بنت-و-لاپید-برای-تشکیل-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رزوود-دوحه-همکاری-های-آشپزی-خود-را-با-سرآشپزهای-نامدار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخستین-سفر-رسمی-دولتی-کیم-جونگ-اون-به-چین-پکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرمایش-فرانسوی-ها-گاز-را-کنار-می-گذارند-و-پمپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خودرو-جذابی-که-در-۴۸-ساعت-۲۰-هزار-سفارش-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -446,12 +446,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/sunrise-on-the-reaping-در-اینجا-نحوه-خرید-آنلاین-کتاب/</loc>
+    <loc>https://recart.ir/news/رئیس-یورو-نتفلیکس-قرارداد-دیگری-با-استودیو-را-رد-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-یورو-نتفلیکس-قرارداد-دیگری-با-استودیو-را-رد-نمی/</loc>
+    <loc>https://recart.ir/news/sunrise-on-the-reaping-در-اینجا-نحوه-خرید-آنلاین-کتاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -597,6 +597,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-اقتصادی-مجلس-ایران-تا-یک-ماه-دیگر-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سخنان-افتتاحیه-جنسن-هوانگ-به-کنگره-را-بخوانید-من-اشتباهات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,17 +791,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانلود-تاثیرات-هوش-مصنوعی-بر-رمزنگاری-و-پزشکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انتقاد-از-گلیزرها-در-روزهای-بحرانی-حمله-دوباره-مقام-عربستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیو-گرول-دیوید-برن-کمک-به-سیستم-صوتی-ال-سی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-دام-داش-یک-بار-در-یک-مجموعه-فیلم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-red-light-diaries-مجموعه-جهانی-گلچین-با-انگ-hiv/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاور-big-thief-s-buck-meek-را-بشنوید-red-hot/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-می-توان-این-سگ-را-نجات-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
