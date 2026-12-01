@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شوک-۲-۶-میلیون-دلاری-اندونگ-به-استقلال-شکایت-هافبک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گفت-وگوی-اختصاصی-با-دیوید-بکهام-از-رستوران-های-محبوبش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتخاب-های-ویراستاران-رولینگ-استون-نوامبر-2026-محصولات-جرعه-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-great-british-bake-off-ghosts-the-1-club-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
