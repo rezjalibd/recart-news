@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تورم-منطقه-یورو-به-۳-۷-کاهش-یافت-کدام-کشورها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تورم-منطقه-یورو-به-۳-۷-درصد-کاهش-یافت-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-معاملات-پخش-جریانی-cyber-monday-در-hulu-disney-peacock/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سهام-پس-از-سقوط-اخیر-در-حال-جهش-هستند-برخی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-جنایی-هلندی-برنده-جایزه-هم-اکنون-در-نتفلیکس-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویلم-دافو-رئیس-هیئت-داوران-جشنواره-فیلم-برلین-2027-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ویلم-دافو-به-عنوان-رئیس-هیئت-داوران-جشنواره-فیلم-برلین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمی-کیمل-برنده-شدن-بزرگ-abc-در-دعوای-fcc-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مت-جانسون-از-فیلم-های-کریستوفر-نولان-به-دلیل-سرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-دنیای-دیوانه-هاروی-کورتزمن-استاد-بی-احترامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
