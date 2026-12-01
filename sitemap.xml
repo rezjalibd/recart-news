@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ورود-کاکا-به-مذاکرات-انتقال-اندریک-میلان-برای-جذب-مهاجم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-محبوب-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +852,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشا-کنید-که-کیم-گوردون-از-میز-کوچک-npr-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ال-وودز-به-مناسبت-بیست-و-پنجمین-سالگرد-بلوند-قانونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکل-کین-در-۹۳-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-داستان-از-بزرگترین-آلبوم-های-ضبط-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راه-اندازی-سفر-پاور-2027-تور-آمریکای-شمالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردانان-فقط-به-بالا-نگاه-کن-و-چه-کسی-هنوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
