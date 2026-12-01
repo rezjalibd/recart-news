@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۶۰۵-فعال-مدنی-خواستار-آزادی-زندانیان-سیاسی-و-توقف-اعدام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-نوفدی-خواهان-رفع-محدودیت-شرکت-ساکنان-ایران-در-آزمون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قلعه-نویی-ژاپن-استرالیا-و-کره-برای-بازی-دوستانه-جواب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-مازوت-سوزی-به-اصفهان-هم-زمان-با-خاموشی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-نظر-می-رسید-anthropic-آماده-پایان-دادن-به-حریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساخت-سیمان-در-چند-ثانیه-فقط-به-یک-مایکروویو-واقعا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-طور-ناگهانی-داده-های-رباتیک-منبع-باز-زیادی-وجود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/best-buy-به-دلیل-علاقه-روزافزون-کلکسیونر-دوباره-بلو-ری-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-گوشی-های-گلکسی-سامسونگ-تا-سال-2033-پشتیبانی-نرم/</loc>
+    <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +871,46 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کریستوفر-نولان-به-مایکل-کین-ادای-احترام-کرد-او-طلسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طوفان-اتمسفری-که-از-طریق-رودخانه-تغذیه-می-شود-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنیفر-لوپز-در-شوی-جی-لو-و-گستاخ-بودن-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-drop-a-snowfall-saga-برای-فصل-دوم-در-fx/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستوفر-نولان-پس-از-کارگردانی-مایکل-کین-در-8-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/south-park-با-پخش-تمام-29-فصل-به-hbo-max/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسلایتر-به-سال-پیشرفت-خود-نگاه-می-کند-از-دختری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داو-کامرون-را-در-فصل-سوم-شکار-همسران-انتخاب-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تبدیل-شدن-grand-theft-auto-vi-the-album-به-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -932,51 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/paramount-از-لیلا-گرشتاین-یک-ساعت-روشن-احتمالا-مقصر-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مراقبت-محبت-آمیز-فیلمنامه-مراقبه-مایک-لی-درباره-عشق-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرونده-های-حقوقی-fuerza-regida-حکم-وثیقه-لیل-دورک-پرونده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیچ-وقت-دیگری-وجود-نخواهد-داشت-ساندرا-بولاک-هیو-جکمن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مگ-رایان-توسط-دستیار-شخصی-سابق-که-در-تصادف-دوچرخه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/النور-ویلسون-و-الکس-هیستون-فیشر-کارگردانان-حصیره-خرس-سیاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-دوم-سریال-the-hunting-wives-در-آخر-هفته-شکرگزاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرس-سیاه-دوباره-با-النور-ویلسون-و-الکس-هیوستون-فیشر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-جایی-است-که-می-توان-تا-75-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردانان-حصیره-با-خرس-سیاه-در-کمدی-جدید-ترسناک-بازپس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
