@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادستان-کرج-قتل-باران-به-دست-پدرش-را-تایید-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معاون-دانشگاه-علوم-پزشکی-یزد-هفت-نفر-بر-اثر-آنفلوانزا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سی-ان-ان-نتانیاهو-برای-جلب-موافقت-آیزنکوت-به-منظور/</loc>
+    <loc>https://recart.ir/news/نخستین-سفر-رسمی-دولتی-کیم-جونگ-اون-به-چین-پکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گرمایش-فرانسوی-ها-گاز-را-کنار-می-گذارند-و-پمپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بوداپست-پراگ-مونیخ-بهترین-بازارهای-کریسمس-مقرون-به-صرفه-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانواده-های-افغان-در-چنگال-گرسنگی-روایت-مادرانی-که-با/</loc>
+    <loc>https://recart.ir/news/مذاکرات-امارات-برای-خرید-دست-کم-۵-سامانه-موشکی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -482,6 +487,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سلطان-رمزارز-تایلند-به-دنبال-کسب-درآمد-از-رؤیای-جاودانگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-291-معامله-cyber-monday-در-نیمه-شب-ناپدید-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-لحظه-آخری-قبل-از-پایان-cyber-monday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-هوش-مصنوعی-کلود-آنتروپیک-راهی-نظری-برای-شکستن-رمزگذاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-علائم-هشدار-دهنده-را-نادیده-گرفت-زیرا-ترس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راه-بعدی-برای-صحبت-با-a-i-شاید-اصلا-حرف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیکر-بلوتوث-جدید-ikea-شبیه-یک-مجسمه-منحنی-است-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ردپای-هوش-مصنوعی-در-هک-یکی-از-بزرگ-ترین-مؤسسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/cursor-به-grok-build-تبدیل-شد-ادغام-ابزارهای-کدنویسی-اسپیس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عرضه-مدل-جدید-claude-عقب-افتاد-آنتروپیک-و-openai-خواستار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گفت-وگوی-اختصاصی-با-دیوید-بکام-درباره-فوتبال-مد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جک-لودن-پاسخ-خنده-داری-به-سؤالات-مصاحبه-گر-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-نای-برای-دریافت-جایزه-ریچارد-هریس-در-bifas/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-توسط-دادگاه-ایتالیا-به-دلیل-شوخی-آلت-تناسلی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تعطیلی-ان-بی-سی-یونیورسال-استودیوی-یونیورسال-هالیوود-سه-شنبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-چهار-پیوند-شامل-بهترین-اجرا-و-کارگردانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-طراح-صحنه-و-لباس-la-bola-negra-برای-سه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-بهترین-کارگردان-یکی-از-سه-پیوند-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
