@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شیوع-آنفلوانزا-آموزش-حضوری-مدارس-را-در-۱۷-استان-مختل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قلعه-نویی-ژاپن-استرالیا-و-کره-برای-بازی-دوستانه-جواب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازگشت-مازوت-سوزی-به-اصفهان-هم-زمان-با-خاموشی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محاکمه-رئیس-جمهور-سابق-فیلیپین-در-لاهه-او-در-راس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازنشستگان-فولاد-و-مخابرات-در-تهران-و-شماری-دیگر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-مسیر-پیش-روی-جنگ-ایران-و-آمریکا-بن-بست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تورم-منطقه-یورو-به-۳-۷-درصد-کاهش-یافت-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۰-آذر-۱۴۰۵-۱-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استارت-آپ-مجموعه-ای-از-هوش-مصنوعی-آریس-گلوبال-500/</loc>
+    <loc>https://recart.ir/news/برنامه-های-مبتنی-بر-هوش-مصنوعی-اغلب-در-شناسایی-سرطان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -637,6 +642,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمریکا-به-دنبال-مسدودکردن-راه-گریز-مالیاتی-مدیران-انویدیا-مایکروسافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ردپای-یک-مشتری-مالزیایی-در-پرونده-انتقال-تراشه-های-پیشرفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هماهنگی-میان-وزارت-ارشاد-و-وزارت-ورزش-چارچوب-ساماندهی-ورزش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-فائودا-تا-واقعیت-لیور-راز-دورون-از-تجربه-شخصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویلم-دافو-به-عنوان-رئیس-هیئت-داوران-جشنواره-فیلم-برلین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشاگران-نتفلیکس-از-تریلر-تند-لذت-می-برند-شاهکار-مطلق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویلم-دافو-ریاست-هیئت-داوران-جشنواره-فیلم-برلین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-دنیای-دیوانه-هاروی-کورتزمن-استاد-بی-احترامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتنی-اسنو-و-مالین-اکرمن-در-فینال-فصل-دوم-شکار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افشاگری-های-کتاب-باب-ایگر-نقدهای-فیلم-مارول-او-رنجش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریچارد-درومی-یکی-از-بنیانگذاران-گروه-پاپ-بریتانیایی-go-west/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
