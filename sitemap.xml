@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-فشار-بر-دانشجویان-بهشتی-از-محرومیت-خوابگاهی-تا-تهدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هفته-۱۴۹-کارزار-سه-شنبه-های-نه-به-اعدام-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شیوع-آنفلوانزا-آموزش-حضوری-مدارس-را-در-۱۷-استان-مختل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شمار-مسمومان-الکلی-در-ایران-به-۱۰۴۵-نفر-و-تعداد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مهدی-کریمی-معترض-اهل-ملکشاهی-به-سه-سال-زندان-محکوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محاکمه-رئیس-جمهور-سابق-فیلیپین-در-لاهه-او-در-راس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اگر-فقط-یک-کتاب-درباره-مردان-شیطون-می-خوانید-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-به-دنبال-مسدودکردن-راه-گریز-مالیاتی-مدیران-انویدیا-مایکروسافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ikea-با-یک-بلندگوی-جدید-71-دلاری-kulturell-عرضه-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-فائودا-تا-واقعیت-لیور-راز-دورون-از-تجربه-شخصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمی-مولویل-در-حال-تبدیل-شدن-به-رئیس-اجرایی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمی-میلر-برای-اجرای-شیک-babydoll-در-صدا-بر-لحظه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمی-کیمل-برنده-شدن-بزرگ-abc-در-دعوای-fcc-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
