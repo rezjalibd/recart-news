@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-بزرگ-از-شرط-بندی-maga-بزرگ-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اینها-معاملات-سوییچ-2-هستند-که-ما-قبل-از-بسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مکان-نما-به-طور-رسمی-grok-ified-شده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تغییر-سرمربی-در-دستور-کار-نیست-حمایت-مدیران-باشگاه-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعطیلی-ان-بی-سی-یونیورسال-استودیوی-یونیورسال-هالیوود-سه-شنبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طوفان-خطرناک-مناطق-آسیب-پذیر-l-a-احتمال-وقوع-سیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-فهرست-برندگان-به-روز-رسانی-زنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
