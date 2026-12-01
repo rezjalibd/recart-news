@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ریچارد-درومی-یکی-از-بنیانگذاران-گروه-پاپ-بریتانیایی-go-west/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جان-لاندو-از-پل-مک-گینس-مدیر-u2-یاد-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-داخل-جنگ-حقوقی-fuerza-regida-با-رانچو-هومیلد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پدرو-پاسکال-از-صحبت-کردن-درباره-دوران-کودکی-آسیب-زا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
