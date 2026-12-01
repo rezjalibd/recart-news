@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قالیباف-جمهوری-اسلامی-در-برابر-ادامه-محاصره-دریایی-منفعل-نمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-تشدید-وخامت-بهداشت-فشافویه-دسترسی-زندانیان-به-توالت-مختل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-مخاطبان-به-سخنان-پزشکیان-به-جای-خاموش-کردن-چراغ/</loc>
+    <loc>https://recart.ir/news/قطر-می-گوید-تلاش-ها-برای-ازسرگیری-مذاکرات-متوقف-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مقاصد-محبوب-گردشگری-زیر-فشار-گردشگری-بی-رویه-گزینه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-ملل-اسرائیل-را-به-ارتکاب-احتمالی-جنایت-علیه-بشریت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,12 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیروزی-۴-بر-۱-در-نخستین-مسابقه-تاریخ-سازی-زینب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتقاد-از-گلیزرها-در-روزهای-بحرانی-حمله-دوباره-مقام-عربستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-محتوای-بی-بی-سی-می-گوید-که-آنها-هیچ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حلقه-منتقدان-فیلم-نیویورک-برندگان-2026-را-فاش-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سباستین-للیو-کارگردان-فقید-یک-زن-شگفت-انگیز-در-نمایشگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هری-پاتر-شبکه-hbo-با-دو-اپیزود-به-نمایش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هری-پاتر-hbo-تاریخ-انتشار-همه-اپیزودها-از-جمله-نمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خائنان-از-بانیجای-و-اندمول-شاین-اقتباس-برزیلی-می-گیرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-تغییرات-در-اولدترافورد-کناره-گیری-جیسون-ویلکاکس-مدیر-ورزشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چارلی-پوث-هیلاری-داف-مگان-مورونی-raye-رایلی-گرین-استلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
