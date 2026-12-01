@@ -96,6 +96,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گالوا-نابغه-ی-بیست-ساله-ای-که-میان-انقلاب-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هر-آنچه-در-مورد-یک-دادگاه-ملودی-فراموش-شده-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معاون-دانشگاه-علوم-پزشکی-یزد-هفت-نفر-بر-اثر-آنفلوانزا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/توافق-تجاری-اتحادیه-اروپا-و-آمریکا-زیر-فشار-تعرفه-فولاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -331,6 +331,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/rfk-جونیور-اعلام-کرد-maha-mom-به-عنوان-کمیسر-موقت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مادر-maha-و-متحد-rfk-جونیور-پس-از-افشای-انتخاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,17 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ماریو-آدریون-تور-کمدی-برتر-را-با-تاریخ-های-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۰-آذر-۱۴۰۵-۱-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-نفت-و-بیت-کوین-به-احتمال-حمله-مجدد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -492,6 +497,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/khosla-ventures-برای-جمع-آوری-بیش-از-6-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پلتفرم-پادکست-acast-برای-خرید-رقیب-libsyn-به-قیمت-106/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-گفته-گزارش-ها-کریستین-لاگارد-رئیس-بانک-مرکزی-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-استارت-آپ-35-میلیون-دلار-برای-ایمن-سازی-عوامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-اولین-مدل-وزن-باز-خود-به-نام-ergo-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-پاسخگویی-برای-جنگ-دولت-ترامپ-علیه-علم-در-راه/</loc>
+    <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-و-برندۀ-دو-جایزۀ-اسکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -822,6 +827,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلی-کلارکسون-آلانیس-موریست-aespa-و-more-dazzle-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شکایت-جولیون-آلوارز-می-گوید-که-umg-با-استناد-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستین-دولان-در-جایگاه-amc-در-یک-چشم-انداز-سرگرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-درام-بی-بی-سی-سورپرایز-hbo-از-سریال-tudor/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متهمان-تایلر-پری-پس-از-ادعای-سوء-رفتار-جنسی-مرتبط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وسلی-وانگ-تیم-فیلم-جمهوری-برای-گسترش-فرانچایز-ویولت-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hbo-max-از-تریلر-فصل-دوم-سریال-جاسوسی-لهستانی-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میز-کوچک-کیم-گوردون-با-یک-صدا-پنج-دقیقه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-پخش-تلویزیونی-2026-راهنمای-کامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایند-ناوارت-اندرو-گارفیلد-و-گیتاریکادالفوئنته-در-مراسم-جوایز-گاتهام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الکس-گویت-فیلمساز-پرورش-دهنده-را-امضا-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جریمه-بیش-از-400-هزار-دلاری-نتفلیکس-برای-شوخی-6/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
