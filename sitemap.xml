@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-گفتگوی-بسیار-خوبی-با-گادی-آیزنکوت-داشتم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افتتاح-بزرگ-ترین-فروشگاه-پوکمون-خارج-از-ژاپن-در-بانکوک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-آماده-جوان-شدن-با-آکوا-اسپلش-رنگ-سال-۲۰۲۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تلاش-نتانیاهو-برای-حفظ-قدرت-در-اسرائیل-آیزنکوت-از-گفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیمان-مکه-چگونه-بازدارندگی-در-برابر-حوثی-ها-را-تقویت/</loc>
+    <loc>https://recart.ir/news/خودرو-جذابی-که-در-۴۸-ساعت-۲۰-هزار-سفارش-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -437,6 +442,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/khosla-ventures-برای-جمع-آوری-بیش-از-6-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sunrise-on-the-reaping-در-اینجا-نحوه-خرید-آنلاین-کتاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-یورو-نتفلیکس-قرارداد-دیگری-با-استودیو-را-رد-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ساخت-خودروهای-مفهومی-بسیار-گران-تر-از-آن-چیزی-است/</loc>
+    <loc>https://recart.ir/news/هوانگ-از-استراتژی-تراشه-چین-دفاع-می-کند-و-نقض/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بلک-فرایدی-چگونه-در-اقتصاد-تورمی-ایران-تغییر-ماهیت-داد/</loc>
+    <loc>https://recart.ir/news/cyber-monday-به-پایان-رسید-اما-برخی-از-معاملات-عالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-10-آذر/</loc>
+    <loc>https://recart.ir/news/به-دنبال-هک-های-مبتنی-بر-هوش-مصنوعی-در-ادارات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-پاسخگویی-برای-جنگ-دولت-ترامپ-علیه-علم-در-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنامه-meta-s-threads-در-حال-ورود-به-جوامع-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,32 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-ویژگی-دسترسی-ios-که-همه-باید-درباره-آن-بدانند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/insta360-s-toast-یک-قاب-عکس-جوهر-الکترونیکی-رنگی-کوچک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slopaganda-در-سال-2026-به-فیدهای-ما-سرازیر-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاسخ-ربات-نوازنده-به-یک-پرسش-آیا-ربات-ها-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-فروشگاه-کتاب-الکترونیکی-kindle-خود-را-در-هند-تعطیل/</loc>
+    <loc>https://recart.ir/news/انتقاد-از-گلیزرها-در-روزهای-بحرانی-حمله-دوباره-مقام-عربستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روز-افشا-ناظر-و-طراح-تولید-vfx-شکستن-فرار-نامرئی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیو-جکمن-و-سونیا-فریدمن-شرکت-تئاتر-با-هم-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/snail-mail-تور-انفرادی-آمریکای-شمالی-را-برنامه-ریزی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سباستین-للیو-کارگردان-زن-شگفت-انگیز-مورد-تجلیل-بین-المللی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-می-توان-این-سگ-را-نجات-داد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-بعدی-نانسی-دوبوک-ایجاد-جوامع-پیرامون-ورزش-زنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستند-huw-edwards-مشکلات-بزرگی-را-برای-کانال-4-ایجاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوئینتا-برانسون-و-تیم-ابوت-ابتدایی-در-حال-انجام-طولانی-adeeb0/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سامارا-سین-در-لحظه-دانشجوی-سال-اول-xxl-پشتیبانی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سلود-موریست-کوتاه-ویتنامی-برنده-جایزه-رویا-حلزون-است-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
