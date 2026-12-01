@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استقبال-از-شهباز-شریف-در-مسکو-چرا-سفر-نخست-وزیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-به-تشکیل-دولت-نزدیک-تر-شد-توافق-با-بنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-موشکی-حوثی-ها-به-جنوب-عربستان-سعودی-۶۰-نظامی/</loc>
+    <loc>https://recart.ir/news/زمین-وقتی-توانش-را-از-دست-می-دهد-آسیای-مرکزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/توکیو-از-نگاه-سرآشپزان-چن-و-میکونی-در-کوچه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-از-متا-اخراج-شدم-سپس-خانواده-ام-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نورس-آتلانتیک-یک-بار-پروازهای-99-دلاری-به-اروپا-ارائه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پاسخ-ربات-نوازنده-به-یک-پرسش-آیا-ربات-ها-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/foodmarble-برای-استفاده-از-تست-های-تنفسی-و-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/aws-برای-اولین-بار-anthropic-claude-را-در-محل-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یوکا-با-ویژگی-بررسی-جدید-خود-تبدیل-به-یک-yelp/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یوتیوب-از-هوش-مصنوعی-استفاده-کرد-تا-خلاصه-پایان-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-از-خود-در-برابر-ممنوعیت-تصادفی-حساب-google-محافظت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اگر-فقط-یک-کتاب-درباره-مردان-شیطون-می-خوانید-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-به-دنبال-مسدودکردن-راه-گریز-مالیاتی-مدیران-انویدیا-مایکروسافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روهیت-چوپرا-تزار-مصرف-کننده-کالیفرنیا-برای-چت-ربات-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-این-کار-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانتر-شفر-و-میشل-یوه-دو-مورد-علاقه-جدید-علمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اقامت-در-کلبه-غرور-و-تعصب-تجربه-زندگی-به-سبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/youtube-خلاصه-های-پایان-سال-را-برای-ویدیوها-و-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیزر-the-star-wars-starfighter-بالاخره-آمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -892,6 +897,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیو-تاریخ-انتشار-فصل-2-را-در-اپل-دریافت-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-red-light-diaries-مجموعه-جهانی-گلچین-با-انگ-hiv/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاور-big-thief-s-buck-meek-را-بشنوید-red-hot/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-می-توان-این-سگ-را-نجات-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فصل-بعدی-نانسی-دوبوک-ایجاد-جوامع-پیرامون-ورزش-زنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-huw-edwards-مشکلات-بزرگی-را-برای-کانال-4-ایجاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوئینتا-برانسون-و-تیم-ابوت-ابتدایی-در-حال-انجام-طولانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برندگان-حلقه-منتقدان-فیلم-نیویورک-2026-در-حال-به-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-انتشار-فصل-2-استودیو-به-عنوان-تیزر-نشان-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیموتی-شالامه-تایید-کرد-که-نمی-توانست-دود-دست-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استعفای-عضو-هیئت-مدیره-کانال-4-به-دلیل-سند-huw/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عضو-هیئت-مدیره-کانال-4-به-دلیل-مستند-هاو-ادواردز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فکر-می-کردم-این-اتفاق-برای-من-نمی-افتد-الکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نکات-کلیدی-از-کتاب-باب-ایگر-ناامنی-های-مدیر-عامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنا-کولمن-تیم-مایکل-شین-برای-درام-تودور-majesty-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشارات-جدید-نتفلیکس-در-دسامبر-2026-منتشر-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
