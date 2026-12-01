@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وال-استریت-ژورنال-ایران-اکنون-به-یدک-کش-های-موثر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تالاب-زخمی-هورالعظیم-میان-آتش-و-جنگ-از-نبرد-مجنون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-شورای-عالی-امنیت-ملی-تا-وزارت-اطلاعات-حلقه-قدرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-روحانی-دیگر-از-مرجعیت-مجتبی-خامنه-ای-حمایت-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اینها-معاملات-سوییچ-2-هستند-که-ما-قبل-از-بسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خودروهای-خودران-ویمو-حتی-پس-از-آپدیت-نرم-افزاری-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قوانین-صادرات-جدید-چین-ممکن-است-دسترسی-ایالات-متحده-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تغییر-سرمربی-در-دستور-کار-نیست-حمایت-مدیران-باشگاه-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-عاشق-gta-vi-هستید-یک-فیلم-وجود-دارد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-طراح-صحنه-و-لباس-la-bola-negra-برای-سه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-قهوه-سیاه-رضا-رهادیان-و-شا-اینه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-ما-در-تریلر-جنگ-ستارگان-جنگنده-ستارگان-دیزنی-نادیده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
