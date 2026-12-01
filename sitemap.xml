@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عباس-آخوندی-زیستن-مردم-در-جهان-پلتفرمی-را-به-رسمیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-بقائی-به-مواضع-اخیر-بسنت-لذت-بردن-از-رنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جان-مردم-و-تعلل-حکومت-از-ممنوعیت-واردات-واکسن-کرونا/</loc>
+    <loc>https://recart.ir/news/حملات-شهرک-نشینان-به-سه-کلیسا-در-کرانه-باختری-سفیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-انویدیا-در-کنگره-آمریکا-پاسخگو-می-شود-نگرانی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طالبان-در-افغانستان-کنترل-پوشش-و-ریش-و-موی-دانشجویان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رسوایی-جاسوسی-و-روابط-شخصی-مدیرعامل-انویدیا-جنسن-هوانگ-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-حملات-شیمیایی-تا-ناپدید-شدن-آستین-تایس-بسام-حسن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-نویس-قانون-اساسی-جدید-ارمنستان-سندی-که-کنار-گذاشتن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حسن-یزدانی-چگونه-خودش-را-در-هند-به-مزایده-گذاشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -477,6 +477,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرایط-فروش-سانگ-یانگ-تورس-اعلام-شد-تغییر-ساعت-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-تلفن-سایبر-دوشنبه-در-samsung-galaxy-google-pixel/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-هوش-مصنوعی-کلود-آنتروپیک-راهی-نظری-برای-شکستن-رمزگذاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیامک-های-تبلیغاتی-سوهان-روح-کاربران-چرا-رگولاتوری-چاره-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-حکمرانی-داده-به-معنی-حبس-داده-در-دستگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بینا-چگونه-فروش-بازاریابی-و-هوش-مصنوعی-را-در-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شکایت-مک-لارن-از-خالق-افسانه-ای-f1-گوردون-موری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واژه-سال-۲۰۲۶-آکسفورد-معرفی-شد-slopaganda/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-لپ-تاپ-و-کامپیوتر-به-مرور-زمان-کند-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آنتروپیک-هوش-مصنوعی-رمزنگاری-های-فعلی-را-نشکسته-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-لحظه-آخری-برای-سایبر-دوشنبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-کلمبیا-15-تخفیف-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارشناسان-هوش-مصنوعی-در-سراسر-انگلستان-تعبیه-می-شوند-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برخی-از-بهترین-تلویزیون-های-سونی-ال-جی-و-tcl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-کوپن-نورتون-تا-58-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-کوپن-hungryroot-30-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
