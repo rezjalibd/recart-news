@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-خاموشی-خانه-ها-و-توقف-تولید-تا-چراغانی-مراسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/توقف-فعالیت-بانک-سپه-شعبه-لندن-آمریکا-می-گوید-فشار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -47,6 +52,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازی-بزرگ-عربستان-با-کارت-افغانستان-جنگ-ایران-چگونه-نقشه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بعدی-برای-abc-در-مقابل-fcc-پس-از-حمایت-قاضی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,16 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متهم-برند-راسل-برای-بازگویی-تجربه-وحشتناک-دادگاه-از-ناشناس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روز-مادر-به-یاد-مادرانی-که-جان-دادند-مادرانی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مرگ-دونده-۲۵-ساله-پس-از-ماراتن-فیلادلفیا-تکرار-حادثه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -242,6 +242,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زمین-برای-اولین-بار-یک-هفته-کامل-را-بالای-2/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خلاقان-اسب-وحشی-نه-بزدل-و-حیوان-برای-شرکت-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-انویدیا-در-کنگره-آمریکا-پاسخگو-می-شود-نگرانی-از/</loc>
+    <loc>https://recart.ir/news/فروش-فوق-العاده-۴-هزار-دستگاه-کوییک-s-با-قیمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزایش-۳۵-درصدی-قیمت-محصولات-ایران-خودرو-تأیید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,57 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تورم-منطقه-یورو-به-۳-۷-درصد-کاهش-یافت-در/</loc>
+    <loc>https://recart.ir/news/جنسن-هوانگ-با-بررسی-دقیق-کنگره-روبرو-می-شود-زیرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجله-خبری-۱۰-آذر-۱۴۰۵-۱-دسامبر-۲۰۲۶---نیم/</loc>
+    <loc>https://recart.ir/news/انویدیا-سرورهای-هوش-مصنوعی-طراحی-شده-برای-ماهواره-های-اسپیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-threads-به-کاربران-اجازه-می-دهد-انجمن-های-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صفحه-lcd-قدیمی-لپ-تاپ-شما-می-تواند-به-عنوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گام-جدید-پروژه-انقراض-زدایی-colossal-دو-توله-جدید-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-یوتوب-recap-برای-سال-۲۰۲۶-در-دو-بخش-ویدیوها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-خودرو-ایتالیایی-چگونه-متولد-می-شود-رازهای-طراحی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-حالا-کنترل-های-صادراتی-آمریکا-را-سخت-گیرانه-تر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-از-هوش-مصنوعی-جدیدی-برای-کشف-عمیق-ترین-باگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رنگ-بندی-گوشی-های-گلکسی-s27-و-s27-پلاس-سامسونگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-خواستار-قانون-گذاری-و-کنترل-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -736,62 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واتس-اپ-پشتیبانی-از-نسخه-های-قدیمی-ios-و-ipados/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تفاوت-مولتی-فانکشن-مولتی-متر-و-پاور-آنالایزر-تابلویی-چیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماموران-هوش-مصنوعی-پول-نقد-هالیوود-را-هدف-می-گیرند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-فینچر-در-فیلم-the-further-mis-adventures-of-cliff-booth/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیفون-۱۸-احتمالا-با-۹-گیگابایت-رم-عرضه-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-ماشین-واقعا-افتضاحه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-ریسک-برای-شبکه-های-سازمانی-با-نوسازی-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاسیو-ساعت-جدید-سری-جی-شاک-را-با-بند-شفاف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-در-پی-بحران-جنسن-هوانگ-اعمال-تغییرات-گسترده-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرور-اختصاصی-چه-زمانی-برای-کسب-و-کارها-ضروری-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-پاک-کردن-عکس-های-گوشی-می-ترسید-شاید-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمی-جانسون-با-گیتار-میپل-محبوبش-تور-انفرادی-را-طراحی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-تور-با-coldplay-الهام-بخش-elyanna-شد-تا-خطرات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/snail-mail-تور-آمریکای-شمالی-2027-را-اعلام-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/20-فیلم-برتر-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لینی-ویلسون-با-تیتر-شب-سال-نوی-دیک-کلارک-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/regency-جدید-برای-توزیع-عناوین-فیلم-و-تلویزیون-shamrock-capital/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تاریخ-انتشار-فصل-2-استودیو-به-عنوان-تیزر-نشان-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیموتی-شالامه-تایید-کرد-که-نمی-توانست-دود-دست-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استعفای-عضو-هیئت-مدیره-کانال-4-به-دلیل-سند-huw/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عضو-هیئت-مدیره-کانال-4-به-دلیل-مستند-هاو-ادواردز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فکر-می-کردم-این-اتفاق-برای-من-نمی-افتد-الکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نکات-کلیدی-از-کتاب-باب-ایگر-ناامنی-های-مدیر-عامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنا-کولمن-تیم-مایکل-شین-برای-درام-تودور-majesty-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
