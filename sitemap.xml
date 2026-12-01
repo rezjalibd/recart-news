@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-سرباز-ارتش-لبنان-توسط-طرفداران-حزب-الله-زیر-گرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-به-قانون-گذاران-آمریکا-گفت-باور-ندارد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زمین-برای-اولین-بار-یک-هفته-کامل-را-بالای-2/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-netflix-emea-فقدان-مقررات-یوتیوب-در-اروپا-را-هدف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عینک-های-هوش-مصنوعی-متا-به-زودی-مستقیما-با-برخی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-اینجا-چیزی-است-که-تلفن-قدیمی-شما-هنوز-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمازون-و-بست-بای-فروش-بازی-های-ویدیویی-دو-بخرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برنامه-اجتماعی-بعدی-متا-irl-برای-آفلاین-کردن-افراد-طراحی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/family-link-آخرین-برنامه-ای-است-که-گوگل-یک-ربات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مایکل-کین-بازیگر-سرشناس-بریتانیایی-در-۹۳-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/30-بهترین-آهنگ-کریسمس-قرن-21-تا-کنون-انتخاب-کارکنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هرآنچه-تاکنون-درباره-فیلم-راز-خدمتکار-می-دانیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کانال-4-مستند-جنجالی-huw-edwards-را-ساعاتی-قبل-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ساندرا-بولاک-مایک-مایرز-ماپت-ها-و-بیشتر-به-مایکل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمی-پیتارو-رئیس-espn-درباره-فیل-سوپربول-در-اتاق-صحبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شماره-1-برای-همیشه-لطفا-برای-the-beach-boys-kokomo/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آزادی-لیل-دورک-برای-باند-مشروط-اعطا-شد-اما-قاضی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
