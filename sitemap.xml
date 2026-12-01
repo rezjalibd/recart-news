@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-با-آیزنکوت-درباره-ایران-گفت-وگو-کرد-نتانیاهو-هوادارانش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آلبرتو-نونز-فیخو-پیروز-انتخابات-اسپانیا-کیست-و-چه-برنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/افزایش-تدریجی-قند-خون-حتی-در-محدوده-طبیعی-زنگ-خطری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شعبه-بانک-سپه-در-بریتانیا-در-آستانه-ورشکستگی-بسنت-طی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ikea-با-یک-بلندگوی-جدید-71-دلاری-kulturell-عرضه-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ردپای-یک-مشتری-مالزیایی-در-پرونده-انتقال-تراشه-های-پیشرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هماهنگی-میان-وزارت-ارشاد-و-وزارت-ورزش-چارچوب-ساماندهی-ورزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-تخفیف-های-کلمن-تا-75-تخفیف-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیشنهادات-petlibro-30-تخفیف-در-دسامبر-2026/</loc>
+    <loc>https://recart.ir/news/گفت-وگوی-اختصاصی-با-دیوید-بکهام-از-رستوران-های-محبوبش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-great-british-bake-off-ghosts-the-1-club-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردانان-انتقام-جویان-روز-قیامت-صحنه-اول-را-آزار-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
