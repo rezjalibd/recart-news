@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-به-وزیر-ورزش-و-جوانان-کارت-زرد-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-کامران-دیبا-درباره-خطر-سیلاب-در-موزه-هنرهای-معاصر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/همسرش-می-گوید-راسل-برند-در-زندان-در-حال-خواندن/</loc>
+    <loc>https://recart.ir/news/عضو-کمیسیون-بهداشت-مجلس-اگر-تجمعات-ادامه-یابد-آنفلوانزا-منجر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تثبیت-صدرنشینی-سپاهان-در-هفته-چهاردهم-فرصت-سوزی-پرسپولیس-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-راست-افراطی-اسپانیا-فعلا-دردسر-بزرگی-برای-بروکسل-نخواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-raindance-از-آزمایشگاه-ترسناک-platoon-one-هند-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جیمی-میلر-برای-اجرای-شیک-babydoll-در-صدا-بر-لحظه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/i-e-سرگرمی-ها-برای-درام-های-تایلندی-جهانی-bec/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-فیلم-گاتهام-عشق-احتمالی-و-کلاریسا-در-میان-برندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
