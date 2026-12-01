@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-اندی-برنهم-چراغ-های-کریسمس-داونینگ-استریت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درباره-قطار-زرهی-رهبر-کره-شمالی-که-او-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استونی-مرزهای-خود-را-با-روسیه-برای-شش-ماه-بست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-خانه-تا-فضای-مجازی-روایت-زنانی-که-خشونت-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زلنسکی-می-گوید-روسیه-در-حال-برنامه-ریزی-برای-حملات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جدل-بسنت-و-همتی-بر-سر-سقوط-ریال-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-حضور-در-مزایده-لیگ-هند-حسن-یزدانی-با-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارت-آپ-مجموعه-ای-از-هوش-مصنوعی-آریس-گلوبال-500/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-و-تخفیف-هایی-که-می-توانید-قبل-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-کانادا-هدف-حمله-سایبری-با-کمک-هوش-مصنوعی-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-دربارۀ-جا-ماندن-انسان-در-کنترل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سازنده-بازی-معروف-spec-ops-the-line-ورشکسته-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-داده-ها-متعلق-به-مردم-اند-نه-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-بازیابی-حساب-های-مسدودشده-را-با-پیامک-آسان-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ابزار-برنامه-نویسی-کرسر-به-گراک-بیلد-تغییر-نام-داد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اجرای-هوش-مصنوعی-با-سیستم-عامل-۲۴-کیلوبایتی-افزایش-سرعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
