@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رضا-پورسردار-فعال-مدنی-و-مدیر-موسسه-اشراق-در-آبدانان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-تهران-به-کشورهای-خلیج-فارس-درباره-همکاری-با-محاصره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -131,6 +136,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-برنده-حکم-دادگاه-مبنی-بر-مسدود-کردن-kalshi-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادگاه-کالشی-را-مجبور-می-کند-که-قمار-ورزشی-زیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تهران-پنج-شنبه-میزبان-هجدهمین-اجلاس-سران-اکو-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-دانش-آموز-اصفهانی-برق-مدرسه-قطع-کلاس-ها-سرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دفتر-رهبر-غایب-دریافت-خمس-و-صدور-رسید-را-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,6 +581,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رامایانا-ظهور-افسانه-در-باکس-آفیس-جهانی-از-200-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-مهمانی-های-تعطیلات-تا-شب-سال-نو-لباس-مردانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/باکس-آفیس-شب-خشونت-آمیز-2-با-هدف-فروش-10/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ممنوعیت-ابزارهای-برهنه-سازی-هوش-مصنوعی-در-اروپا-چرا-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنی-سندرز-هوش-مصنوعی-را-یک-وضعیت-اضطراری-ملی-اعلام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ابزار-هوش-مصنوعی-پیش-بینی-حمله-قلبی-در-سیستم-سلامت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سوسیداد-۰-۴-رئال-مادرید-برد-کوبنده-کهکشانی-ها-با-درخشش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-phony-در-lo-fi-sci-fi-twist-dream-come-true-بازیگری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تینکس-به-تلویزیون-جهش-می-کند---و-مخاطبان-آنلاین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شری-لنسینگ-لحظه-ای-را-به-یاد-می-آورد-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-الا-لنگلی-می-تواند-به-تور-2027-اشاره-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماسیو-پارکر-غول-ساکسیفون-که-با-جیمز-براون-پرنس-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dga-کنگره-را-تحت-فشار-قرار-می-دهد-تا-مشوق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوون-ویلسون-قرار-است-نقش-موبیوس-را-از-لوکی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
