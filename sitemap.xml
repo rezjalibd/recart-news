@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حال-وش-از-احراز-هویت-سه-سوختبر-بلوچ-جان-باخته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-پس-از-تماس-تلفنی-با-آیزنکوت-درباره-ایران-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/افتتاح-بزرگ-ترین-فروشگاه-پوکمون-خارج-از-ژاپن-در-بانکوک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-آماده-جوان-شدن-با-آکوا-اسپلش-رنگ-سال-۲۰۲۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
