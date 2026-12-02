@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشتی-حامل-ذرت-روسیه-در-انزلی-واژگون-شد-دو-خدمه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-ها-از-آتش-گرفتن-نفتکش-ها-در-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حمایت-علنی-امباپه-از-اکسپوزیتو-شریک-عاطفی-اش-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشنگتن-پست-پهپاد-شاهد-ایران-چگونه-از-سامانه-های-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-دیدار-ترامپ-و-علی-اف-محدودیت-های-همکاری-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-و-علی-اف-بر-گسترش-روابط-واشینگتن-و-باکو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جام-حذفی-ایتالیا-پیروزی-نفسگیر-اینتر-مقابل-جنوا-با-پنالتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-روحانیون-حاکم-و-سپاه-را-مسئول-سقوط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خودرو-تویوتا-میرای-۲۰۲۷-با-پیشرانه-هیدروژنی-رونمایی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لگو-سرانجام-به-مردم-اجازه-می-دهد-تا-آجرهای-هوشمند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-استیک-خانه-مورد-علاقه-وارن-بافت-در-اوماها-مهمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ولخرجی-بزرگ-وارن-بافت-چرا-مدیر-عامل-مشهور-مقتصد-هواپیمای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
