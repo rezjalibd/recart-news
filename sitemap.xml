@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گل-زرین-نعمتی-زن-۵۰ساله-اهل-خرم-آباد-با-شلیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استفاده-هکرهای-جمهوری-اسلامی-از-هوش-مصنوعی-برای-افزایش-توان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/السالوادور-بیش-از-۵۰۰-عضو-مشکوک-باند-باریو-۱۸-را/</loc>
+    <loc>https://recart.ir/news/بازیافت-فاضلاب-و-پایش-دیجیتال-آیا-فنلاند-به-ازبکستان-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -247,6 +252,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-اورکاهای-فرانسه-هنوز-در-انتظار-نجات-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارمند-ارشد-دولتی-برای-بررسی-پوشش-مناقشه-اسرائیل-و-فلسطین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشتی-حامل-ذرت-روسیه-در-انزلی-واژگون-شد-دو-خدمه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-ها-از-آتش-گرفتن-نفتکش-ها-در-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمایت-علنی-امباپه-از-اکسپوزیتو-شریک-عاطفی-اش-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیم-تتر-وکیل-برتر-انویدیا-پشت-درهای-بسته-به-کنگره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینستاگرام-محتوای-واقعی-هوش-مصنوعی-بدون-برچسب-را-از-توصیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اینستاگرام-محتوای-واقعی-و-فاش-نشده-تولید-شده-توسط-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,22 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسنپ-کاربرانش-را-به-یک-تجربه-تعاملی-درباره-معلولیت-دعوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-بزرگسالان-به-واکسن-تقویت-کننده-سرخک-نیاز-دارند-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/orion-pictures-آمازون-mgm-در-حال-توسعه-بازسازی-فیلم-blaxploitation/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/pitchfork-میزبان-tinashe-برای-رویداد-راه-اندازی-zine/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماسیو-پارکر-ساکسیفونیست-فانک-سول-در-۸۳-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرندگان-خشمگین-بازی-های-جدیدی-را-راه-اندازی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بخش-استریم-اسکای-دنس-تیم-ارتباطات-را-تنظیم-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نامزدهای-جوایز-spirit-2027-به-روز-رسانی-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هلو-ریمیکس-گلی-هاها-کلودها-مرا-به-خواب-خواهند-برد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جایی-که-همه-چیز-در-کنگره-با-انگیزه-فیلم-فدرال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صدمین-نمایشگاه-رزیدنس-نیویورک-از-lcd-soundsystem-500-هزار-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تبلیغ-تجاری-سوپر-بال-بوفالو-تریس-به-دنبال-جذابیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/uta-به-ستاره-های-در-حال-ظهور-دوره-ای-تصادفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
