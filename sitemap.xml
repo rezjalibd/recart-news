@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/waze-در-مقابل-google-maps-قابلیت-اطمینان-آنها-به-مکانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دره-مرگ-امروز-به-همان-اندازه-ای-که-در-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قاچاق-اجاره-و-ذخیره-سازی-چگونه-چین-به-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-طور-ناگهانی-داده-های-رباتیک-منبع-باز-زیادی-وجود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ظاهرا-گوگل-قصد-دارد-جستجو-را-با-هوش-مصنوعی-تغییر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-نواک-رئیس-versant-به-دلایل-بهداشتی-استعفا-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tomorrow-x-together-با-perfect-storm-به-دوازدهمین-10-آلبوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دالی-پارتون-در-تعطیلات-آخر-هفته-شکرگزاری-به-لطف-دوئت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
