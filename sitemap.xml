@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/توقیف-نمایش-دارای-مجوز-در-مشهد-با-حکم-قضایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روابط-بغداد-تهران-جمهوری-اسلامی-نگران-چیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعزام-نیرو-به-عربستان-و-حفظ-ارتباط-با-ایران-نگاهی/</loc>
+    <loc>https://recart.ir/news/آلن-کارپنتیه-جراح-فرانسوی-و-پدر-قلب-مصنوعی-خودکار-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-می-گوید-با-آیزنکوت-درباره-ایران-هم-نظر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وارن-بافت-در-۹۶سالگی-درگذشت-از-روزنامه-فروشی-تا-ساختن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -501,6 +501,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرگ-وارن-بافت-سرمایه-گذاران-چینی-را-وادار-کرد-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایران-خودرو-قیمت-های-جدید-را-نپذیرفت-اختلاف-بر-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیوگرافی-وارن-بافت-زندگی-و-کارنامه-سرمایه-گذار-افسانه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/درس-هایی-که-وارن-بافت-برای-جهان-به-یادگار-گذاشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وارن-بافت-سرمایه-گذار-افسانه-ای-و-رهبر-سابق-برکشایر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعرفه-ها-و-مالیات-ها-باعث-افزایش-قیمت-باتری-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-خانه-های-گربه-در-فضای-باز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-در-دیدار-با-رتبه-های-برتر-کنکور-بعد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-قابلیت-favorites-را-برای-دنبال-کردن-سایت-ها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اکنون-می-توانید-با-صحبت-کردن-با-apple-watch-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معنی-نور-سفید-چشمک-زن-در-apple-tv-4k-شما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گامی-به-سوی-المپیک-۲۰۲۸-حضور-حنا-افشار-شناگر-پناهنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سری-اول-آنتونی-چن-با-نام-fish-head-curry-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/2-chainz-team-up-with-mary-j-blige-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پادشاه-شاهرخ-خان-رزروهای-قبلی-خود-را-در-خارج-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آن-ویلسون-پس-از-شکستن-پایش-به-روزرسانی-جراحی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عصر-طلایی-از-داویتا-اسکارلت-به-عنوان-یکی-از-مجریان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-سنگاپور-روی-لمس-انسانی-در-اقتصاد-توجه-شرط-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
