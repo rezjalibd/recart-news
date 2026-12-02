@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-وزارت-خزانه-داری-آمریکا-از-نتایج-۱۰۰روز-عملیات-طرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-اعدام-مهنام-نواب-صفوی-خواننده-رپ-و-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-می-توان-خسارت-نم-زدگی-را-پیش-از-تعمیر/</loc>
+    <loc>https://recart.ir/news/بریتانیا-سامانه-راسوت-رقیب-روسی-استارلینک-را-تحریم-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -242,6 +247,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-اورکاهای-فرانسه-هنوز-در-انتظار-نجات-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تور-foo-fighters-plot-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمایت-علنی-امباپه-از-اکسپوزیتو-شریک-عاطفی-اش-بیش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واشنگتن-پست-پهپاد-شاهد-ایران-چگونه-از-سامانه-های-دفاعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طوفان-ناشی-از-ال-نینو-خیابان-های-شمال-مکزیک-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/tracksense-algoriddim-djay-pro-حدس-و-گمان-را-از-دیجی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/epic-games-fortnite-را-به-لینوکس-می-آورد-اما-steamos/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-گفته-وزیر-بریتانیا-در-صورت-حمله-سایبری-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,22 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هر-دقیقه-موجودی-حساب-یک-نفر-دو-برابر-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sequoia-index-و-bessemer-از-شرط-75-میلیون-دلاری-ora/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازسازی-انیمیشن-the-one-piece-نتفلیکس-تاریخ-انتشار-نتفلیکس-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-در-مورد-بازی-whack-a-mole-در-برابر-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/gossip-goblin-در-آستانه-انتشار-اولین-فیلم-کاملا-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فشن-تراست-عربیا-به-طراحان-جوان-عرب-برای-ورود-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیگ-برتر-رای-فدراسیون-انگلیس-را-رد-کرد-جنجال-تازه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانس-زیمر-نحوه-ساخت-صداهای-جدید-را-برای-dune-3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/siriusxm-بزرگترین-بازدیدهای-سال-را-با-کانال-1s-بیلبورد-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
