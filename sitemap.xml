@@ -601,12 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ممنوعیت-ابزارهای-برهنه-سازی-هوش-مصنوعی-در-اروپا-چرا-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ای-آی-سخت-ترین-آزمون-هک-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/business-insider-یک-چهارم-کارکنان-خود-را-کاهش-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-از-سیاست-جنجالی-خود-برای-آموزش-هوش-مصنوعی-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/mastodon-به-روزرسانی-بزرگی-را-با-آهنگساز-پاپ-آوت-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میانگین-گرمایش-زمین-در-نوامبر-۲۰۲۶-برای-نخستین-بار-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلاد-رمزنگاری-وب-را-نشکست-اما-کشف-تازه-ی-آنتروپیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بختیاری-زاده-سرمربی-استقلال-برای-ماندن-در-کورس-قهرمانی-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-اینجا-نامزدهای-دسته-های-موسیقی-و-صدا-در-جوایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مائورا-هیگینز-درباره-اینکه-چرا-میزبانی-love-island-uk-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شری-آلبرونی-موش-بان-اصلی-باشگاه-میکی-موس-در-80/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-با-جولیا-رابرتز-درباره-عروسی-اش-صحبت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mandy-indiana-line-up-تور-مختصر-ایالات-متحده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مگی-کیو-برای-mugshot-در-اولین-تصاویر-برای-فصل-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/doja-cat-خیره-کننده-ترین-نمایش-پاپ-امسال-را-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
