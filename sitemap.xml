@@ -616,7 +616,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهتر-ایمن-تر-از-متاسفم-برنی-سندرز-هوش-مصنوعی-را/</loc>
+    <loc>https://recart.ir/news/بگذارید-واضح-بگویم-هوش-مصنوعی-یک-وضعیت-اضطراری-ملی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهتر-ایمن-تر-از-متاسف-شدن-برنی-سندرز-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قاضی-کالیفرنیا-به-احتمال-زیاد-علیه-تسلا-در-پرونده-نژادپرستی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سوسیداد-۰-۴-رئال-مادرید-برد-کوبنده-کهکشانی-ها-با-درخشش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-خدا-تک-آهنگ-جدید-هاردی-خاصیت-ارتجاعی-خواننده-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برترین-روش-های-جراحی-پلاستیک-هالیوود-دکتر-تری-دوبرو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/project-hail-mary-بهترین-فیلم-سال-2026-توسط-هیئت-ملی-4df53d/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لی-سونگ-جین-شین-مین-آ-و-لی-چانگ-دونگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندگان-هیئت-ملی-نقد-و-بررسی-2026-project-hail-mary/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
