@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/احضار-بوسنی-پس-از-اخراج-سه-دیپلمات-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-با-قمه-و-چاقو-به-خوابگاه-دخترانه-دانشگاه-صنعتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-خاموشی-خانه-ها-و-توقف-تولید-تا-چراغانی-مراسم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توقف-فعالیت-بانک-سپه-شعبه-لندن-آمریکا-می-گوید-فشار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موج-خرابی-کنسول-های-ps5-و-ایکس-باکس-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پاول-دورف-تلگرام-طی-هفت-هفته-گذشته-تا-۸-برابر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنر-x90-پرو-مکس-با-باتری-۱۳-۵۰۰-میلی-آمپرساعتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/او-در-خانه-ام-خدایی-بود-خاندان-سلطنتی-و-چهره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقاد-از-گلیزرها-در-روزهای-بحرانی-حمله-دوباره-مقام-عربستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/x-t6-جدید-فوجی-فیلم-دارای-سنسور-ارتقا-یافته-با-پیکسل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آن-ویلسون-به-روزرسانی-جراحی-را-پس-از-شکستن-پایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شاهرخ-خان-به-عنوان-ستاره-برتر-هند-در-رتبه-بندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
