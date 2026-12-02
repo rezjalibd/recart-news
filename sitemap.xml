@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-رهبر-غایب-جمهوری-اسلامی-مرجع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گاز-مونوکسیدکربن-در-ایران-از-ابتدای-مهر-۹۰۹-نفر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قتل-فاطمه-زهرا-شهرکی-قربانی-کودک-همسری-به-دست-همسرش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محرومیت-فاطمه-سپهری-زندانی-سیاسی-از-عمل-جراحی-با-واکنش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-دومین-برادر-شکوفه-عبدی-ادامه-فشار-امنیتی-بر-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-بزرگ-عربستان-با-کارت-افغانستان-جنگ-ایران-چگونه-نقشه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لگو-سرانجام-به-مردم-اجازه-می-دهد-تا-آجرهای-هوشمند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازگشت-خودرو-دوست-داشتنی-مزدا-با-گیربکس-دستی-و-رنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیل-گیتس-از-وارن-بافت-به-عنوان-یک-دوست-گرامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بی-ام-و-با-پرچمدار-۱۲-سیلندر-آلپینا-به-رقابت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قاچاق-اجاره-و-ذخیره-سازی-چگونه-چین-به-تراشه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حکم-اعدام-مهنام-نواب-صفوی-خواننده-رپ-در-دیوان-عالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -896,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کیت-لو-گوی-رئیس-تلویزیون-سونی-می-خواهد-نمایش-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آن-ویلسون-به-روزرسانی-پس-از-جراحی-پا-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-الهام-واقعی-ریک-استلی-برادران-نیک-کرشاو-و-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/south-park-به-hbo-max-بازگشت-و-با-انصراف-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
