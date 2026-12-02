@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بیش-از-۸ماه-بلاتکلیفی-بهزاد-یزدانی-شهروند-بهایی-در-زندان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-شماری-از-کارگران-کارخانه-کربنات-سدیم-کاوه-فیروزآباد-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بدون-شوخی-کوچک-درباره-دیوید-میکل-آنژ-دادگاه-ایتالیایی-نتفلیکس/</loc>
+    <loc>https://recart.ir/news/آلن-کارپنتیه-جراح-فرانسوی-و-پدر-قلب-مصنوعی-خودکار-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-چین-برای-کیم-جونگ-اون-فرش-قرمز-پهن-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -242,11 +252,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غرق-شدن-کشتی-حامل-ذرت-وارداتی-از-روسیه-در-بندر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلن-کارپنتیه-جراح-فرانسوی-و-پدر-قلب-مصنوعی-خودکار-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دمای-هوا-در-صوفیه-به-منفی-۱۴-درجه-رسید-برف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیش-از-۶۰۰-فعال-سیاسی-و-مدنی-ادامه-اعدام-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اوپن-ای-آی-هوش-مصنوعی-امنیتی-gpt-6-2-cyber-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-ارتباطات-در-دیدار-با-رتبه-های-برتر-کنکور-بعد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هدف-از-سه-نقطه-پشت-آی-پد-شما-چیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گامی-به-سوی-المپیک-۲۰۲۸-حضور-حنا-افشار-شناگر-پناهنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیک-راینر-قصد-دارد-از-روانپزشک-به-دلیل-قصور-پزشکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-سریال-تلویزیونی-آنتونی-چن-با-نام-fish-head-curry/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آنتونی-چن-فیلمساز-سنگاپوری-از-اولین-مجموعه-تلویزیونی-fish-head/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتنی-اسنو-یک-بار-صحنه-سکس-را-با-بازیگری-فیلمبرداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پی-جی-هاروی-به-مدیر-فقید-پل-مک-گینس-سلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنی-مک-کارتی-به-یاد-می-آورد-که-بعد-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
