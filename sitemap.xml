@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواداران-حزب-الله-برای-دومین-شب-در-بیروت-تظاهرات-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیروزی-دراماتیک-چلسی-و-لیورپول-در-وقت-های-اضافه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تور-foo-fighters-plot-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پژوهشی-تازه-از-رشد-سریع-جمعیت-مسلمانان-جهان-خبر-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فراخوان-مونوکسید-کربن-فورد-700000-خودروی-شاسی-بلند-را-تحت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-بری-دیوید-روبنشتاین-و-دیگر-سرمایه-گذاران-نخبه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وارن-بافت-آخرین-معلم-بزرگ-وال-استریت-بود-این-چیزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-martech-zeta-global-در-حال-انجام-یک-معامله-725/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-یک-لندنی-هستم-که-برای-اولین-بار-جرسی-مایک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-35-سالگی-به-کلاسی-در-مرکز-ارشد-محلی-ام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-۳-۲-میلیارد-تومانی-قیمت-نیسان-تیانا-سدان-ژاپنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وارن-بافت-طرح-جانشینی-خود-را-ثابت-کرد---و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ممنوعیت-ابزارهای-برهنه-سازی-هوش-مصنوعی-در-اروپا-چرا-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نشان-ضبط-جدید-google-meet-نشان-می-دهد-که-تماسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آزمایش-مستقل-نشان-می-دهد-که-انفجار-ارتش-در-آیووا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنگره-به-زودی-با-جنسن-هوانگ-و-انویدیا-انجام-نخواهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-متا-تا-یوتیوب-در-اینجا-پلتفرم-های-اجتماعی-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فراخوان-فورد-700000-خودرو-به-دلیل-نقص-ایمنی-مونوکسید-کربن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دن-کلنسی-مدیرعامل-توییچ-پس-از-نزدیک-به-چهار-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-از-gemini-4-live-و-live-translate-رونمایی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرز-بین-صورتی-و-بنفش-از-نگاه-شما-کجاست-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سوسیداد-۰-۴-رئال-مادرید-برد-کوبنده-کهکشانی-ها-با-درخشش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -811,12 +811,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/24-اجرای-مورد-علاقه-مایکل-کین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-گفته-کارشناسان-ما-اینها-بهترین-اسباب-بازی-های-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انجی-مارتینز-این-هفته-مصاحبه-کامل-2-ساعته-با-2pac/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تونی-گیلروی-نویسنده-و-کارگردان-بیهموت-در-میان-برگزیدگان-گالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سینا-اسپیرو-درباره-زنده-کردن-یک-حرفه-از-قبل-درخشان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-اعتبار-مالیاتی-هالیوود-برای-کلاهبرداری-آماده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/project-hail-mary-بهترین-فیلم-سال-2026-توسط-هیئت-ملی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اما-دارسی-به-زندایا-در-فیلم-علمی-تخیلی-بدون-عنوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برترین-جراحی-پلاستیک-هالیوود-دکتر-تری-دوبرو-در-مورد-آنچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-نامزدهای-دسته-های-موسیقی-و-صدا-در-جوایز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
