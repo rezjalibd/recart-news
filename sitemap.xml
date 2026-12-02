@@ -31,6 +31,26 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دفتر-رهبر-غایب-دریافت-خمس-و-صدور-رسید-را-آغاز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-خزانه-داری-آمریکا-از-رایزنی-های-غیرعلنی-با-چین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خزانه-داری-آمریکا-در-صدمین-روز-عملیات-طرد-اقتصادی-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روبیو-با-توجه-به-وخامت-اوضاع-اقتصادی-ایران-فعلا-نیازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرمانده-پدافند-آن-چه-در-تنگه-هرمز-می-بینید-بخشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -56,7 +76,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزارت-خزانه-داری-آمریکا-از-رایزنی-های-غیرعلنی-با-چین/</loc>
+    <loc>https://recart.ir/news/وزارت-خزانه-داری-آمریکا-از-رایزنی-های-غیرعلنی-با-چین-6f750b/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -201,22 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-جست-وجوی-شر-روان-پزشکی-که-ذهن-رهبران-نازی/</loc>
+    <loc>https://recart.ir/news/عملیات-۶-ساعته-در-برن-جابه-جایی-ساختمان-تاریخی-۵۱۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فاکس-پهپادهای-جدید-ایران-می-توانند-در-صورت-حمله-زمینی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-موتور-جت-تا-حمله-عمودی-پهپاد-ایرانی-چگونه-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-خانه-های-تاریخی-تا-بازار-و-کاروانسرای-گنجعلی-خان/</loc>
+    <loc>https://recart.ir/news/تنها-دو-کشور-اروپایی-در-میان-۱۰-مقصد-امن-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چوب-سوئیسی-در-مدار-چرا-دانشمندان-برای-حفاظت-از-لایه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزهای-یول-و-خرس-های-رقصان-شش-آیین-زمستانی-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-بسته-مشکوک-در-پایگاه-نظامی-آمریکا-و-ناتو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوگل-یافتن-وب-سایت-های-مورد-علاقه-خود-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-gpt-6-2-cyber-با-قابلیت-های-پیشرفته-امنیتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راهنمای-سریع-برای-محافظت-از-خود-در-برابر-سرخک-اکنون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واکنش-گوردون-موری-به-شکایت-مک-لارن-با-تمام-توان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-مدل-هوش-مصنوعی-وزن-باز-آمازون-با-نام-ergo/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ورزش-باستانی-چینی-ممکن-است-از-وزنه-زدن-برای-استخوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
