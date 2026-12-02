@@ -421,6 +421,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمازون-موافقت-کرد-که-تخلیه-زباله-های-خطرناک-در-کالیفرنیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمازون-20-میلیون-دلار-برای-حل-و-فصل-مبارزه-کالیفرنیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۱-آذر-۱۴۰۵-۲-دسامبر-۲۰۲۶---نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-آمریکا-از-یکصدمین-روز-طرد-اقتصادی-ایران-تجارت-نفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/او-خم-می-شود-و-می-زند-باربی-یک-عروسک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bad-bunny-برای-پنجمین-بار-هنرمند-برتر-جهانی-spotify-wrapped/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/slayyyter-تاریخ-های-تور-arena-عظیم-wor-t-man-in/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-body-برای-فصل-دوم-در-نتفلیکس-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هالی-بیلی-و-ddg-پس-از-موافقت-با-پرداخت-ماهانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,11 +842,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-chosen-تریلر-وحشیانه-crucifixion-را-برای-فینال-فصل-ششم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-body-برای-فصل-دوم-در-نتفلیکس-تمدید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-در-مورد-بازی-whack-a-mole-در-برابر-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/gossip-goblin-در-آستانه-انتشار-اولین-فیلم-کاملا-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tis-the-season-25-بهترین-آهنگ-مسیحی-از-هنرمندان-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشست-مستند-جایگزین-sunny-side-of-the-doc-strasbourg-based-replacement/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
