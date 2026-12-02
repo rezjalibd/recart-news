@@ -881,6 +881,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنی-مک-کارتی-به-یاد-می-آورد-که-بعد-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/mlb-lockout-قرارداد-چانه-زنی-جمعی-در-میان-اختلاف-سقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همه-آلبوم-ها-در-دسامبر-منتشر-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/cj-enm-با-گسترش-کانال-های-سریع-و-شبکه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
