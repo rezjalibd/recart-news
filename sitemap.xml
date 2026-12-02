@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برهان-ادوائیان-در-پی-تیراندازی-نیروهای-امنیتی-زخمی-شد-همسرش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-در-پی-ده-ماه-غیبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قتل-فاطمه-زهرا-شهرکی-قربانی-کودک-همسری-به-دست-همسرش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محسن-میلانی-دعوای-اصلی-ایران-و-آمریکا-بر-سر-قدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقتصاد-برزیل-پس-از-پنج-سال-برای-نخستین-بار-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تویوتای-ژاپنی-به-جای-هاموی-آمریکایی-طالبان-ناوگان-پلیس-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۷-درس-سرمایه-گذاری-از-وارن-بافت-مردی-که-امپراتوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بی-اعتمادی-اروپایی-ها-به-غول-های-فناوری-همزمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-anthropic-فقط-رمزگذاری-را-شکست---پادکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیس-بوک-پشتیبانی-از-مسنجر-را-به-carplay-اضافه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-زودی-از-سامانه-هوش-مصنوعی-مراکز-حل-اختلاف-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عادت-دیر-غذا-خوردن-می-تواند-سلامتی-را-به-خطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هکرها-با-هوش-مصنوعی-۱۲۵-هزار-فایل-نظامی-و-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -956,6 +956,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/uta-به-ستاره-های-در-حال-ظهور-دوره-ای-تصادفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترانه-سرایان-با-پنج-یا-بیشتر-نامزدی-گرمی-برای-آهنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریس-فرگوسن-تهیه-کننده-backrooms-و-جیسون-پریستلی-در-کنفرانس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/100-زن-قدرتمند-هالیوود-ریپورتر-در-زمینه-سرگرمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
