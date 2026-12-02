@@ -301,6 +301,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دونالد-ترامپ-پس-از-رای-گیری-برای-حذف-نام-جان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/slayyyter-تور-جهانی-wor-t-man-را-معرفی-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/علی-اف-تابلوفرشی-با-تصویر-چهره-ترامپ-به-او-هدیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فشار-خون-بالا-در-بارداری-خطر-بیشتر-سکته-یا-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-مواد-جدید-می-توانند-مس-را-برای-سیم-کشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/gpt-6-2-astra-از-openai-سخت-ترین-تست-امنیت-سایبری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-15-ویژگی-جدید-به-ios-27-3-می-آیند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,22 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-اجازه-می-دهد-با-حفظ-سابقه-جستجوهای-خود-مانع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-wrapped-2026-به-شما-می-گوید-که-چقدر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-با-جولیا-رابرتز-درباره-ال-پی-مورد-علاقه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/foo-fighters-تور-آمریکای-شمالی-2027-را-با-زباله-دشمن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فلیسیتی-هافمن-فصل-سوم-سریال-the-hunting-wives-را-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نویسنده-dune-اریک-راث-در-حال-اقتباس-از-داستان-علمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-جانوران-بیش-از-حد-فیلم-crime-cape-فرانسوی-برنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکل-کین-فقط-یک-ستاره-سینما-نبود-او-یک-قهرمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-اسپیریت-2027-مادرت-مادرت-مادرت-با-هفت-نفر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-spirit-2027-mother-your-mother-your-mother-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-روح-بچه-باشگاه-دعوت-ژوزفین-ملکه-در-دریا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-north-road-company-فیلم-های-chum-هیرو-مورای-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-انتشار-مجموعه-بازسازی-انیمه-one-piece-نتفلیکس-تریلر-رونمایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
