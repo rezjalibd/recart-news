@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-می-توان-خسارت-نم-زدگی-را-پیش-از-تعمیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شورای-صنفی-دانشجویان-افراد-مسلح-با-چاقو-و-قمه-وارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-کمک-روسیه-می-تواند-آمریکا-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قالیباف-جمهوری-اسلامی-در-برابر-ادامه-محاصره-دریایی-منفعل-نمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-تشدید-وخامت-بهداشت-فشافویه-دسترسی-زندانیان-به-توالت-مختل/</loc>
+    <loc>https://recart.ir/news/مرگ-مبارز-ژاپنی-ام-ام-ای-بر-اثر-ضربه-سنگین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-به-هیچ-وجه-به-دنبال-توافق-با-تهران-نیستیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وارن-بافت-بزرگ-ترین-سرمایه-گذار-جهان-که-ثروتش-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-مجازات-استخراج-غیرمجاز-رمزارز-را-افزایش-داد-از-جریمه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-اینجا-پیش-بینی-های-بازار-سهام-در-سال-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سرویس-روباتاکسی-waymo-بارها-توسط-طوفان-های-کالیفرنیا-آسیب-دیده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هر-دقیقه-موجودی-حساب-یک-نفر-دو-برابر-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ائتلاف-تازه-وارد-رقابت-انتخابات-شد-وعده-نصر-فردا-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-می-خواهد-سالانه-۱۹-میلیارد-دلار-تراشه-دیتاسنتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/20-تخفیف-کد-تبلیغاتی-بروکس-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-کوپن-hostgator-76-تخفیف-میزبانی-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-بیماران-nhs-در-انگلستان-تست-هوش-مصنوعی-ارائه-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/او-در-خانه-ام-خدایی-بود-خاندان-سلطنتی-و-چهره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -906,6 +906,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راسل-برند-در-حال-مبارزه-با-اتهامی-دیگر-در-حالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جشنواره-برلیناله-فیلم-هیجان-انگیز-دادگاه-با-مضمون-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-سریال-تلویزیونی-آنتونی-چن-با-نام-fish-head-curry/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتونی-چن-فیلمساز-سنگاپوری-از-اولین-مجموعه-تلویزیونی-fish-head/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
