@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روابط-بغداد-تهران-جمهوری-اسلامی-نگران-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رسانه-وابسته-به-سپاه-کشتی-حامل-ذرت-وارداتی-در-بندرانزلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-یک-زن-کشی-دیگر-در-ایران-زنی-۵۵-ساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعزام-نیرو-به-عربستان-و-حفظ-ارتباط-با-ایران-نگاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رقابت-بر-سر-نخست-وزیری-با-چاشنی-جنگ-آیا-سرنوشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خداحافظی-ایران-خودرو-با-رنگ-آبی-هویت-بصری-جدید-بزرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وارن-بافت-در-۹۶سالگی-درگذشت-از-روزنامه-فروشی-تا-ساختن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وارن-بافت-اسطوره-سرمایه-گذاری-و-نیکوکار-میلیاردر-در-۹۶سالگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/54-جوراب-ساق-بلند-برای-بزرگسالان-از-وسایل-جیبی-گرفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعیین-تکلیف-رجیستری-۲۴-مدل-گوشی-در-دست-بررسی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-ترنسلیت-با-رابط-کاربری-تازه-و-چهار-تب-اختصاصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تجزیه-و-تحلیل-علت-اصلی-faa-توقف-زمینی-در-سراسر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-گوشی-های-سامسونگ-در-سال-2026-ultra-fold-budget/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنگره-یک-لایحه-عظیم-زیرساختی-را-تصویب-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
