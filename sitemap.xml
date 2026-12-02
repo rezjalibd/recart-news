@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استفاده-هکرهای-جمهوری-اسلامی-از-هوش-مصنوعی-برای-افزایش-توان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمریکا-به-دلیل-تراکنش-های-مرتبط-با-ایران-علیه-شعب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-وزارت-خزانه-داری-آمریکا-از-نتایج-۱۰۰روز-عملیات-طرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/السالوادور-بیش-از-۵۰۰-عضو-مشکوک-باند-باریو-۱۸-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-شیرین-عبادی-از-شکنجه-شکستن-استخوان-و-حکم-اعدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-تیرگان-تا-لالایی-یونسکو-سه-میراث-فرهنگی-ناملموس-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرانچسکو-دی-کارلو-کمدین-ایتالیایی-با-گوریل-800-پوندی-ویژه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازسازی-انیمیشن-the-one-piece-نتفلیکس-تاریخ-انتشار-نتفلیکس-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-فصل-ششم-امیلی-در-پاریس-امیلی-دوباره-با-گابریل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فشن-تراست-عربیا-به-طراحان-جوان-عرب-برای-ورود-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
