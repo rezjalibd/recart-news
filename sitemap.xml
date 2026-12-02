@@ -31,6 +31,26 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روبیو-ادامه-تحریم-ها-و-محاصره-دریایی-را-موثرتر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشتی-حامل-ذرت-وارداتی-از-روسیه-در-بندر-انزلی-دچار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خزانه-داری-آمریکا-در-صدمین-روز-طرد-اقتصادی-ایران-اقدامات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-خزانه-داری-آمریکا-از-رایزنی-های-غیرعلنی-با-چین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خزانه-داری-آمریکا-از-رایزنی-های-غیرعلنی-با-چین-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -201,22 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازآرایی-ساختار-فرهنگی-سیستان-وبلوچستان-برای-تربیت-نیروهای-وفادار-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۶۰۵-فعال-مدنی-خواستار-آزادی-زندانیان-سیاسی-و-توقف-اعدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-نوفدی-خواهان-رفع-محدودیت-شرکت-ساکنان-ایران-در-آزمون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امیر-مسکنی-سردبیر-مجله-سبزوار-امروز-بازداشت-شد/</loc>
+    <loc>https://recart.ir/news/فشار-خون-بالا-در-بارداری-خطر-بیشتر-سکته-یا-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آرشیو-ما-طلا-می-ارزد-چرا-پلنت-لبز-ماهواره-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۱-آذر-۱۴۰۵-۲-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -546,6 +546,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نتفلیکس-با-راه-اندازی-بخش-اختصاصی-انیمه-به-دنبال-سهم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-11-آذر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نقد-ember-mug-3-2026-بزرگتر-از-همیشه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-اینجا-پیش-بینی-های-بازار-سهام-در-سال-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهنمای-خرید-روغن-موتور-در-شرایط-گرانی-چگونه-انتخابی-اقتصادی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-زودی-از-سامانه-هوش-مصنوعی-مراکز-حل-اختلاف-کشور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عادت-دیر-غذا-خوردن-می-تواند-سلامتی-را-به-خطر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هکرها-با-هوش-مصنوعی-۱۲۵-هزار-فایل-نظامی-و-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/موجودی-که-مغز-ندارد-چگونه-می-تواند-کوتاه-ترین-مسیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوپن-ای-آی-هوش-مصنوعی-امنیتی-gpt-6-2-cyber-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-ارتباطات-در-دیدار-با-رتبه-های-برتر-کنکور-بعد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجوز-اجرای-کنسرت-علی-قمصری-در-استهبان-لغو-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -921,6 +921,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راه-اندازی-مجدد-baywatch-به-155-منطقه-در-سراسر-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-هاو-ادواردز-مورد-بحث-توسط-مدیران-بدون-فیلمنامه-رفتن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جف-گلدبلوم-و-استفن-فرای-در-سریال-یوتیوب-extraordinary-ordinary/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/go-n-productions-جدیدترین-سازنده-ای-است-که-از-استودیو-فدراسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جف-گلدبلوم-و-استفن-فرای-به-عنوان-مجری-مشترک-سریال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راسل-برند-در-حال-مبارزه-با-اتهامی-دیگر-در-حالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
