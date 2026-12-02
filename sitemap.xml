@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شی-جین-پینگ-در-پکن-با-مراسم-فرش-قرمز-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اروپا-شبکه-مراکز-جامع-سرطان-را-برای-کاهش-نابرابری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تنش-در-بیروت-پس-از-ارجاع-پرونده-قاچاق-مواد-منفجره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بودجه-جدید-روسیه-رکورد-هزینه-های-نظامی-برای-جنگ-اوکراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جت-لگ-ایتالیا-و-سیسی-فرانسه-قهرمان-جهان-برک-دنس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انسداد-گذرگاه-استونی-با-روسیه-صدها-کامیون-در-مرز-روسیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
