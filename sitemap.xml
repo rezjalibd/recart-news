@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وال-استریت-ژورنال-کمک-روسیه-می-تواند-آمریکا-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیرگان-لالایی-خوانی-و-نمدمالی-در-فهرست-میراث-فرهنگی-ناملموس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احضار-بوسنی-پس-از-اخراج-سه-دیپلمات-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-تشدید-وخامت-بهداشت-فشافویه-دسترسی-زندانیان-به-توالت-مختل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سپاه-سه-پهپاد-تازه-را-به-نمایش-گذاشت-کارشناس-آمریکایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-خاموشی-خانه-ها-و-توقف-تولید-تا-چراغانی-مراسم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وکیل-برتر-انویدیا-برای-شهادت-در-مقابل-کنگره-پشت-درهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موج-خرابی-کنسول-های-ps5-و-ایکس-باکس-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-لپ-تاپ-امروز-۱۱-آذر-ارزان-ترین-لپ-تاپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/او-در-خانه-ام-خدایی-بود-خاندان-سلطنتی-و-چهره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -906,6 +906,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بنیاد-مارک-میلسوم-سرویس-ناشناس-را-برای-جمع-آوری-داده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-باربارا-برای-همیشه-ساخته-برایدی-اوکانر-برای-پخش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/les-arcs-از-گزیده-کاری-در-حال-انجام-2026-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سرزمین-پدری-پاول-پاولیکوفسکی-در-صدر-فهرست-بهترین-فیلم-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/2-chainz-team-up-with-mary-j-blige-را-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پادشاه-شاهرخ-خان-رزروهای-قبلی-خود-را-در-خارج-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bon-jovi-تور-استرالیا-در-استادیوم-2027-را-گسترش-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آن-ویلسون-به-روزرسانی-جراحی-را-پس-از-شکستن-پایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
