@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-نام-جان-وین-از-فرودگاهی-در-کالیفرنیا-حذف-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/علی-اف-تابلوفرشی-با-تصویر-چهره-ترامپ-به-او-هدیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فشار-خون-بالا-در-بارداری-خطر-بیشتر-سکته-یا-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نخستین-گفتگوی-ترامپ-و-آیزنکوت-رویکرد-ژنرال-در-قبال-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتخابات-اسپانیا-آیا-سد-سیاسی-در-برابر-راست-افراطی-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونق-مراکز-داده-در-اروپا-می-تواند-معادل-کل-مصرف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-کنگره-جنسن-هوانگ-را-برای-ورزش-شکار-خواهد-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-زودی-از-سامانه-هوش-مصنوعی-مراکز-حل-اختلاف-کشور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزیر-ارتباطات-اگر-رجیستری-تعرفه-مناسب-نداشته-باشد-افراد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجوز-اجرای-کنسرت-علی-قمصری-در-استهبان-لغو-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -921,6 +921,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپسین-برزیل-با-پلتفرم-جدید-پشتیبانی-بازی-را-افزایش-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راه-اندازی-مجدد-baywatch-به-155-منطقه-در-سراسر-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کورنل-موندروکزو-حماسه-استالین-انقلاب-طبق-کامو-نوشته-پاول-پاولیکوفسکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/go-n-productions-جدیدترین-سازنده-ای-است-که-از-استودیو-فدراسیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
