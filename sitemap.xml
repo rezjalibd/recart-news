@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امارات-از-گروه-میانجی-گری-صلح-سودان-خارج-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیش-از-۳۵-کشور-خواستار-پایان-محاصرۀ-تعز-توسط-حوثی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرانسه-میدان-آزمایشی-برای-معاملات-نتفلیکس-و-آمازون-با-پخش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-و-علی-اف-وضعیت-اقتصادی-ایران-را-نامناسب-خواندند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نترسید-هوش-مصنوعی-هنوز-برای-بهبود-خود-تنبل-است-فعلا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-با-بررسی-یک-سلفی-از-چهره-خطر-مرگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برنی-سندرز-در-سخنرانی-سنای-آمریکا-هوش-مصنوعی-را-اضطراری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-مواد-جدید-می-توانند-مس-را-برای-سیم-کشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/gpt-6-2-astra-از-openai-سخت-ترین-تست-امنیت-سایبری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بختیاری-زاده-سرمربی-استقلال-برای-ماندن-در-کورس-قهرمانی-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آبراموراما-آخرین-فیلم-کاترین-هاردویک-sreet-smart-را-می-گیرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوون-ویلسون-بازگشت-به-نقش-موبیوس-در-فیلم-avengers-doomsday/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ربکا-آرزویان-و-اریکا-وینوگراد-به-ventureland-می-پیوندند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-ایمان-و-معنویت-variety-در-افتخارآفرینان-سرگرمی-آشنا-شوید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دن-کلنسی-مدیرعامل-توییچ-با-بیان-اینکه-می-خواهد-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
