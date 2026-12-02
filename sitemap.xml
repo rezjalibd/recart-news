@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ناوچه-یونانی-ناوارینون-با-گشت-زنی-در-مدیترانه-با-ناوگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روسیه-متهم-به-حملات-ترکیبی-اتحادیه-اروپا-قصد-دارد-صدور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-بهداشت-مجلس-مسمومیت-های-الکلی-نوعی-امتحان-حملات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۱-آذر-۱۴۰۵-۲-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-معاملات-روی-آیپدها-افزایش-قیمت-آنها-را-پاک-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سقف-برداشت-روزانه-ملی-گلد-به-۲۰-میلیارد-تومان-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ای-آی-سخت-ترین-آزمون-هک-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوره-11-ساعته-تصادف-جنسن-هوانگ-در-مورد-چگونگی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سونی-فناوری-جدید-walkman-را-در-جدیدترین-dac-خارجی-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوپن-ای-آی-هوش-مصنوعی-همیشه-فعال-داتس-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اکسپلور-به-تلگرام-آمد-رونمایی-نیوزفید-برای-نمایش-پست-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/chatgpt-به-100-میلیون-کاربر-پولی-رسید-و-عامل-dots/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tracksense-algoriddim-djay-pro-حدس-و-گمان-را-از-دیجی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ربیعی-سرمربی-ذوب-آهن-پنج-بازی-است-گل-نخورده-ایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسکیت-اولریش-از-شلیک-جیغ-7-ملیسا-باررا-بیشتر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/براندون-انگل-و-الیور-آرو-برای-رهبری-درام-مستقل-دنیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عشق-مایکل-کین-به-موسیقی-5-چیز-که-ممکن-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاردی-بی-تایید-کرد-که-مجرد-است-می-گوید-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/xg-درباره-موسیقی-جدید-بحث-می-کند-و-نشان-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
