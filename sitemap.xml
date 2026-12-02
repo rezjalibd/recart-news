@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قتل-فاطمه-زهرا-شهرکی-قربانی-کودک-همسری-به-دست-همسرش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محسن-میلانی-دعوای-اصلی-ایران-و-آمریکا-بر-سر-قدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۷۹-درصد-دانشجویان-ایرانی-آمریکا-در-رشته-های-علوم-و/</loc>
+    <loc>https://recart.ir/news/واشنگتن-پست-پهپاد-شاهد-ایران-چگونه-از-سامانه-های-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جام-حذفی-ایتالیا-پیروزی-نفسگیر-اینتر-مقابل-جنوا-با-پنالتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-سرباز-ارتش-لبنان-توسط-طرفداران-حزب-الله-زیر-گرفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
