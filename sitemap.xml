@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گل-زرین-نعمتی-زن-۵۰-ساله-با-شلیک-مستقیم-ماموران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -41,7 +46,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس/</loc>
+    <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس-bd06d2/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبیو-با-توجه-به-وخامت-اوضاع-اقتصادی-ایران-فعلا-نیازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرمانده-پدافند-آن-چه-در-تنگه-هرمز-می-بینید-بخشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قاضی-کالیفرنیا-به-احتمال-زیاد-علیه-تسلا-در-پرونده-نژادپرستی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فورد-700000-خودرو-را-به-دلیل-نقص-ایمنی-جدی-فراخوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پردازنده-های-دو-نانومتری-کوالکام-ظاهرا-با-مشکل-داغی-مواجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-با-عبور-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ابزار-هوش-مصنوعی-پیش-بینی-حمله-قلبی-در-سیستم-سلامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/epic-games-fortnite-را-به-لینوکس-می-آورد-اما-steamos/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-گفته-وزیر-بریتانیا-در-صورت-حمله-سایبری-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-گفته-verge-staff-فناوری-که-سال-2026-را-تعریف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-کیبورد-مکانیکی-با-هوش-مصنوعی-کدکس-تعامل-مستقیم-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ربیعی-سرمربی-ذوب-آهن-پنج-بازی-است-گل-نخورده-ایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-با-جولیا-رابرتز-درباره-عروسی-اش-صحبت-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mandy-indiana-line-up-تور-مختصر-ایالات-متحده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مگی-کیو-برای-mugshot-در-اولین-تصاویر-برای-فصل-دوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -891,7 +906,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-با-جولیا-رابرتز-درباره-عروسی-اش-صحبت-می/</loc>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-با-جولیا-رابرتز-درباره-عروسی-اش-صحبت-می-65e465/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/xg-درباره-موسیقی-جدید-بحث-می-کند-و-نشان-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقطه-روشن-استیو-مارتین-به-مایکل-کین-همبازی-اش-ادای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/foo-fighters-از-تاریخ-تور-جهانی-2027-take-cover-رونمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-بزرگترین-داستان-موسیقی-زنده-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
