@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کانون-نویسندگان-ایران-در-سالگرد-قتل-های-زنجیره-ای-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رضا-پورسردار-فعال-مدنی-و-مدیر-موسسه-اشراق-در-آبدانان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتصاب-کارکنان-دولت-در-پرتغال-تعطیلی-مدارس-و-تعویق-ویزیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهران-پنج-شنبه-میزبان-هجدهمین-اجلاس-سران-اکو-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راز-اعداد-مرموز-فیزیک-چرا-جهان-دقیقا-با-این-مقادیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شخصی-یک-وب-سایت-ایجاد-کرد-تا-به-شما-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پردازنده-های-دو-نانومتری-کوالکام-ظاهرا-با-مشکل-داغی-مواجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سوسیداد-۰-۴-رئال-مادرید-برد-کوبنده-کهکشانی-ها-با-درخشش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-3-r-از-رهبری-خود-را-در-برانچ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شمارش-معکوس-10-آهنگ-برتر-لاتین-بیلبورد-برای-5-دسامبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/inde-navarrette-و-cara-delevingne-بورسیه-های-تحصیلی-کالج-کامل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/p-nk-تاریخ-های-2028-بیشتری-را-به-اقامتگاه-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افتتاحیه-جوایز-جهانی-تأثیر-اجتماعی-در-کارنگی-هال-مجموعه-برندگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکایت-نیک-راینر-از-روانپزشک-به-دلیل-قتل-والدین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستوفر-نولان-نامه-ای-به-کنگره-را-امضا-کرد-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
