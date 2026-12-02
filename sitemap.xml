@@ -611,6 +611,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دن-کلنسی-مدیرعامل-توییچ-پس-از-نزدیک-به-چهار-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-از-gemini-4-live-و-live-translate-رونمایی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرز-بین-صورتی-و-بنفش-از-نگاه-شما-کجاست-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دوره-11-ساعته-تصادف-جنسن-هوانگ-در-مورد-چگونگی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تیم-تتر-وکیل-برتر-انویدیا-پشت-درهای-بسته-به-کنگره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینستاگرام-محتوای-واقعی-هوش-مصنوعی-بدون-برچسب-را-از-توصیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینستاگرام-محتوای-واقعی-و-فاش-نشده-تولید-شده-توسط-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ربیعی-سرمربی-ذوب-آهن-پنج-بازی-است-گل-نخورده-ایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وینس-گیل-مارتی-استوارت-کیت-اوربان-و-دیگران-به-چارلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-موسیقی-متنی-که-در-بیلبورد-200-قرار-گرفت-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عشق-مایکل-کین-به-موسیقی-5-چیز-که-ممکن-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
