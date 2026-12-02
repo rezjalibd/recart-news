@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-می-شود-رویش-راه-رفت-فرش-چهره-اش-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شی-جین-پینگ-در-پکن-با-مراسم-فرش-قرمز-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-می-گوید-با-آیزنکوت-درباره-ایران-هم-نظر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بودجه-جدید-روسیه-رکورد-هزینه-های-نظامی-برای-جنگ-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خطی-در-شن-چگونه-اندی-برنهام-با-خطرات-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موتور-جست-و-جو-گوگل-به-طور-اساسی-متحول-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تعیین-تکلیف-رجیستری-۲۴-مدل-گوشی-در-دست-بررسی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رنگ-موی-الکترونیکی-وقتی-استایل-شما-افکارتان-را-لو-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تجزیه-و-تحلیل-علت-اصلی-faa-توقف-زمینی-در-سراسر/</loc>
+    <loc>https://recart.ir/news/گامی-به-سوی-المپیک-۲۰۲۸-حضور-حنا-افشار-شناگر-پناهنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-سنگاپور-روی-لمس-انسانی-در-اقتصاد-توجه-شرط-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جف-کاسون-رئیس-ارتباطات-dtc-skydance-از-تیم-رهبری-شش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
