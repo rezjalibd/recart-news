@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رونق-مراکز-داده-در-اروپا-می-تواند-معادل-کل-مصرف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آرشیو-ما-طلا-می-ارزد-چرا-پلنت-لبز-ماهواره-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حال-وش-از-احراز-هویت-سه-سوختبر-بلوچ-جان-باخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-از-توافق-با-بنت-و-لاپید-برای-تشکیل-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-گفتگوی-بسیار-خوبی-با-گادی-آیزنکوت-داشتم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افتتاح-بزرگ-ترین-فروشگاه-پوکمون-خارج-از-ژاپن-در-بانکوک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنی-مک-کارتی-می-گوید-او-یک-مدیر-اجرایی-هالیوود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-الهام-واقعی-ریک-استلی-برادران-نیک-کرشاو-و-بیشتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فقط-یک-مایکل-کین-وجود-داشت-باز-بامیگبویه-یک-عمر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مت-جانسون-فکر-می-کند-فیلم-های-کریستوفر-نولان-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
