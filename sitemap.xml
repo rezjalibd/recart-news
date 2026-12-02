@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دموکرات-های-سنا-خواستار-قطع-بودجه-عملیات-تهاجمی-آمریکا-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-جست-وجوی-شر-روان-پزشکی-که-ذهن-رهبران-نازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فاکس-پهپادهای-جدید-ایران-می-توانند-در-صورت-حمله-زمینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خشم-مخاطبان-از-سخنان-پزشکیان-درباره-زنان-جمهوری-اسلامی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجسمه-داوود-میکل-آنژ-دادگاه-ایتالیا-نتفلیکس-را-به-خاطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرانسه-در-آستانه-اعتراض-های-گسترده-اتحادیه-ها-افزایش-حداقل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهام-هوش-مصنوعی-اروپا-۱۰-برنده-بزرگ-از-زمان-عرضه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۱-آذر-۱۴۰۵-۲-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,6 +487,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درس-هایی-که-وارن-بافت-برای-جهان-به-یادگار-گذاشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-لپ-تاپ-های-مک-بوک-ایر-m5-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/doordash-در-حال-آزمایش-نوع-جدیدی-از-تحویل-است-نمونه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-راه-برای-تماس-با-خدمات-مشتریان-آمازون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
