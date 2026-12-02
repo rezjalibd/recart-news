@@ -876,6 +876,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بسیج-ایستگاه-های-تلویزیونی-لس-آنجلس-برای-پوشش-طوفان-مخرب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پادکست-doc-talk-رئیس-frontline-raney-aronson-rath-در-مورد-نامزد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tbs-cj-enm-survival-show-infinite-loop-در-televisaunivision-بازسازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریچارد-درومی-یکی-از-بنیانگذاران-گروه-eighties-duo-go-west/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
