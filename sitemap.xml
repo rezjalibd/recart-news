@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زوج-بریتانیایی-زندانی-در-اوین-بار-دیگر-اعتصاب-غذا-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-روسیه-برای-توسعه-موشک-های-قاره-پیما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-ها-از-مرگ-۱۳-نفر-هم-زمان-با-عبور/</loc>
+    <loc>https://recart.ir/news/تنش-در-بیروت-پس-از-ارجاع-پرونده-قاچاق-مواد-منفجره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انسداد-گذرگاه-استونی-با-روسیه-صدها-کامیون-در-مرز-روسیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شی-جین-پینگ-در-دیدار-با-کیم-جونگ-اون-خواستار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-نظر-می-رسد-هک-مبتنی-بر-هوش-مصنوعی-اندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیاره-a-اروپا-با-صندوق-جدید-215-میلیون-دلاری-فراتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوشی-گلکسی-a35-سامسونگ-حالا-امنیت-بیشتری-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-رایگان-cellgemma-گوگل-برای-کمک-به-کشف-درمان-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گجت-هوش-مصنوعی-muse-charm-متا-با-قیمت-۲۹۹-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-چهره-های-بزرگ-دنیای-فناوری-به-درگذشت-وارن-بافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اپلیکیشن-هوشمند-ناتینگ-از-مکالمات-شما-فهرست-وظایف-می-سازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرح-ایالات-متحده-برای-رفع-علت-اصلی-توقف-زمینی-ترافیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محققی-که-آنتروپیک-را-ترک-کرده-است-از-داریو-آمودی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-کسی-از-a-i-استفاده-کرد-نمایندگان-برای-خرید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/itch-io-جشنواره-بازی-های-مستقل-را-پس-از-لغو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-گوشی-های-پیکسل-گوگل-در-سال-2026-مقایسه-ویژگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هفت-موردی-که-مرا-در-مورد-اپلیکیشن-سلامت-جدید-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-به-شما-این-امکان-را-می-دهد-که-بدون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
