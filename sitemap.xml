@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-بازارچه-۶۰۰-ساله-درسدن-تا-جشن-های-برلین-آلمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میسیو-پارکر-اسطوره-فانک-و-نوازنده-ساکسفون-جیمز-براون-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باران-شدید-چادرهای-خانواده-های-آواره-فلسطینی-در-نوار-غزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,22 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پنتاگون-چین-یک-سلاح-فضایی-جدید-را-آزمایش-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گاردین-تاریخ-انتشار-رایگان-مستند-غزه-naza-را-7-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انتشار-نقشه-جدید-کهکشان-راه-شیری-با-۲-میلیارد-ستاره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-20-میلیون-دلار-برای-حل-و-فصل-مبارزه-کالیفرنیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-استعدادهای-جهانی-bofa-می-گوید-که-کارگران-جوان-باید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ای-آی-سخت-ترین-آزمون-هک-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-anthropic-فقط-رمزگذاری-را-شکست---ویدئو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-این-گجت-۴-گرمی-بدون-تولید-صدا-با-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/kindle-scribe-در-حال-دریافت-ژست-ناوبری-و-یک-تعویض/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدل-gpt-6-2-cyber-با-قابلیت-های-بی-سابقه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -801,12 +801,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اولین-موسیقی-متن-فیلمی-که-در-رتبه-200-بیلبورد-قرار/</loc>
+    <loc>https://recart.ir/news/هالی-بیلی-و-ddg-پس-از-موافقت-با-پرداخت-ماهانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-نیجریه-77-توطئه-فستاک-در-حالی-که-canex-creations/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-جدید-هدف-اتاق-جنگ-اندرو-تیت-نفوذ-در-نخبگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/slayyyter-تور-wor-t-man-in-the-world-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-chosen-تریلر-وحشیانه-crucifixion-را-برای-فینال-فصل-ششم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/the-body-برای-فصل-دوم-در-نتفلیکس-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-مردی-با-کیف-شوارتزنگر-بابانوئل-در-کمدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-موسیقی-متن-فیلمی-که-در-رتبه-200-بیلبورد-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-body-برای-فصل-دوم-در-نتفلیکس-تمدید-شد-5184a9/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشست-مستند-جایگزین-sunny-side-of-the-doc-strasbourg-based-replacement/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-خانم-پت-تاریخ-پخش-فصل-ششم-عکس-های-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-همسر-و-سگ-بندیکت-کامبربچ-روزاموند-پایک-و-آنتونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-فصل-ششم-امیلی-در-پاریس-امیلی-را-با-گابریل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-تماشای-اعلامیه-نامزدهای-جوایز-spirit-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تور-چارلی-ورشم-با-تیلور-سویفت-بود-او-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شوالیه-تاریکی-برای-همه-فصول-چرا-انیمیشن-بتمن-شکوفا-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تولدت-مبارک-بریتنی-اسپیرز-45-سالگی-خود-را-با-forever/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
