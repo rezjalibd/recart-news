@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-شماری-از-کارگران-کارخانه-کربنات-سدیم-کاوه-فیروزآباد-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/توقیف-نمایش-دارای-مجوز-در-مشهد-با-حکم-قضایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بعدی-برای-abc-در-مقابل-fcc-پس-از-حمایت-قاضی/</loc>
+    <loc>https://recart.ir/news/آینده-حکومت-ایران-و-برنامه-هسته-ای-محور-گفت-وگوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حزب-الله-لبنان-چگونه-دولت-موازی-خود-را-سر-پا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طوفان-سهمگین-کالیفرنیا-موج-سواران-در-خیابان-های-آب-گرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرودگاه-هلسینکی-از-مسافران-می-خواهد-بار-عاطفی-شان-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غرق-شدن-کشتی-حامل-ذرت-وارداتی-از-روسیه-در-بندر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -386,27 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/توافق-تجاری-اتحادیه-اروپا-و-آمریکا-زیر-فشار-تعرفه-فولاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایگاه-فضایی-نروژ-در-پی-گسترش-فعالیت-ها-با-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-می-گوید-او-نتانیاهو-و-آیزنکوت-در-قبال-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هواداران-حزب-الله-در-اعتراض-به-پرونده-قاچاق-مواد-منفجره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پشت-پرده-علاقه-اسطوره-آرژانتین-به-انگلیس-مارادونا-در-آستانه/</loc>
+    <loc>https://recart.ir/news/وارن-بافت-سرمایه-گذار-افسانه-ای-و-نیکوکار-میلیاردر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وارن-بافت-96-ساله-بود-و-مثل-6-سالگی-غذا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رهبران-صنعت-و-فناوری-به-مرگ-سرمایه-گذار-افسانه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آنتونی-چن-فیلمساز-سنگاپوری-از-اولین-مجموعه-تلویزیونی-fish-head/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برایان-هنسون-کارگردان-سرود-کریسمس-ماپت-به-مایکل-کین-بنیزر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سری-اول-آنتونی-چن-با-نام-fish-head-curry-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنی-مک-کارتی-به-یاد-می-آورد-که-بعد-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mlb-lockout-قرارداد-چانه-زنی-جمعی-در-میان-اختلاف-سقف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آن-ویلسون-پس-از-شکستن-پایش-به-روزرسانی-جراحی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
