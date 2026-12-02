@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-تهران-به-کشورهای-خلیج-فارس-درباره-همکاری-با-محاصره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حکم-زندان-و-ممنوع-الخروجی-خواهرزاده-جاویدنام-جواد-حیدری-تایید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خزانه-داری-آمریکا-در-صدمین-روز-عملیات-طرد-اقتصادی-جمهوری/</loc>
+    <loc>https://recart.ir/news/یک-زن-و-مرد-در-بریتانیا-به-ظن-همکاری-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روبیو-با-توجه-به-وخامت-اوضاع-اقتصادی-ایران-فعلا-نیازی/</loc>
+    <loc>https://recart.ir/news/لبنان-مشاور-نظامی-بشار-اسد-را-در-پرونده-حملات-شیمیایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سلامت-باید-ساده-ترین-موضوع-برای-توافق-باشد-هانان-بلخی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارکو-روبیو-ترامپ-فعلا-دلیلی-برای-حمله-به-ایران-نمی/</loc>
+    <loc>https://recart.ir/news/بیانیه-وزارت-خزانه-داری-آمریکا-در-صدمین-روز-عملیات-طرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتحادیه-بازیگران-بریتانیایی-رای-مثبت-به-قرارداد-جدید-با-پیمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ای-آی-سخت-ترین-آزمون-هک-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mastodon-برنامه-خود-را-دوباره-طراحی-می-کند-و-فیدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شنیدن-جنسن-هوانگ-مدیرعامل-انویدیا-در-یک-کلام-بله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بختیاری-زاده-سرمربی-استقلال-برای-ماندن-در-کورس-قهرمانی-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-گفته-کارشناسان-ما-اینها-بهترین-اسباب-بازی-های-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-نمایش-های-تلویزیونی-جعلی-در-grand-theft-auto-vi/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-یک-دختر-باند-ترنس-عصبانی-هستید-شما-45-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
