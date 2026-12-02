@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فاکس-پهپادهای-جدید-ایران-می-توانند-در-صورت-حمله-زمینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-موتور-جت-تا-حمله-عمودی-پهپاد-ایرانی-چگونه-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرانسه-در-آستانه-اعتراض-های-گسترده-اتحادیه-ها-افزایش-حداقل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دلال-نعیمی-شهروند-بهائی-در-پی-یورش-هشت-مامور-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آنر-x90-پرو-مکس-با-باتری-۱۳-۵۰۰-میلی-آمپرساعتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/والدین-آمریکایی-از-گوگل-برای-حذف-فناوری-هوش-مصنوعی-gemini/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تلاش-گوگل-برای-هوش-مصنوعی-در-مدارس-جرقه-ای-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -881,6 +881,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نقد-inter-alia-برادوی-روزاموند-پایک-به-داستان-بیعت-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاهرخ-خان-به-عنوان-ستاره-برتر-هند-در-رتبه-بندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-قتل-مورد-علاقه-من-پادکست-کارن-کیلگاریف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عصر-تذهیب-به-عنوان-یکی-از-شرکت-کنندگان-در-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ورنر-هرتزوگ-تور-گذشته-نگر-شش-شهر-هند-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nadech-kugimiya-ستاره-death-whisperer-در-نقش-یک-مرد-تقلبی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
