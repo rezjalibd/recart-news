@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-پس-از-تماس-تلفنی-با-آیزنکوت-درباره-ایران-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چند-پیاده-روی-کوتاه-روزانه-می-تواند-نسبت-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرگ-دونده-۲۵-ساله-پس-از-ماراتن-فیلادلفیا-تکرار-حادثه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مرگ-پیشگوی-اوماها-وارن-بافت-سرمایه-گذار-مشهور-و-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-استیک-خانه-مورد-علاقه-وارن-بافت-در-اوماها-مهمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-ابزارهای-dewalt-هنوز-در-فروش-تا-60-تخفیف-بعد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-آستانه-قفل-شدن-mlb-در-حال-اجرای-تبلیغات-سقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عصر-طلایی-از-داویتا-اسکارلت-به-عنوان-یکی-از-مجریان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-سنگاپور-روی-لمس-انسانی-در-اقتصاد-توجه-شرط-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جف-کاسون-رئیس-ارتباطات-dtc-skydance-از-تیم-رهبری-شش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-شروع-فصل-اهدای-جوایز-شگفتی-های-فراوان-به-علاوه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-clashing-through-the-snow-در-مورد-مدرن-کردن-holiday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عصر-طلایی-رتبه-های-شورانر-را-متزلزل-می-کند-داویتا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
