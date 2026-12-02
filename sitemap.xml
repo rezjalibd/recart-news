@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حزب-الله-در-برابر-دستگاه-قضایی-لبنان-هشدار-درباره-انفجار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسرائیل-پس-از-آزمایش-موفق-پیکان-۴-در-پی-تسریع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ممنوعیت-اپ-های-دیپ-فیک-جنسی-با-هوش-مصنوعی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کیک-بوکسور-زن-ژاپنی-به-اتهام-ضرب-وشتم-شریک-عاطفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلن-کارپنتیه-جراح-فرانسوی-و-پدر-قلب-خودکار-در-۹۳سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وارن-بافت-طرح-جانشینی-خود-را-ثابت-کرد---و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بعد-از-سال-ها-آغوش-کشیدن-موهای-خاکستری-ام-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-فدراسیون-استودیو-می-گوید-که-پیمان-های-پخش-کننده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وال-استریت-ژورنال-روحانیون-حاکم-و-سپاه-را-مسئول-سقوط/</loc>
+    <loc>https://recart.ir/news/openai-عامل-dots-را-در-chatgpt-plus-عرضه-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -607,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خودروهای-مرسدس-بنز-به-زودی-با-عینک-های-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-مدیرعامل-انویدیا-من-به-یاد-نمی-آورم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,22 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عادت-دیر-غذا-خوردن-می-تواند-سلامتی-را-به-خطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هکرها-با-هوش-مصنوعی-۱۲۵-هزار-فایل-نظامی-و-تجاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جایی-که-همه-چیز-در-کنگره-با-انگیزه-فیلم-فدرال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ای-پی-ویولنیست-یوکی-تاکافومی-با-sophie-erbs-و-myriam/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسای-فدراسیون-و-استودیو-tf1-از-پخش-کنندگان-می-خواهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
