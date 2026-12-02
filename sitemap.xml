@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتراض-رئال-مادرید-رد-شد-بلینگام-دیدار-حساس-برابر-سوسیداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قطع-۱۲-ساعته-برق-در-مهرشهر-و-نقاط-دیگر-کرج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,17 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-با-قمه-و-چاقو-به-خوابگاه-دخترانه-دانشگاه-صنعتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حزب-الله-در-برابر-دستگاه-قضایی-لبنان-هشدار-درباره-انفجار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اسرائیل-پس-از-آزمایش-موفق-پیکان-۴-در-پی-تسریع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-اورکاهای-فرانسه-هنوز-در-انتظار-نجات-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشتی-حامل-ذرت-وارداتی-از-روسیه-در-بندر-انزلی-غرق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واژگونی-کشتی-حامل-۲۸۰۰-تن-ذرت-از-روسیه-در-بندر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/spotify-wrapped-2026-به-شما-می-گوید-که-چقدر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرامپت-تصویرسازی-برای-عاشقان-شب-باران-و-صندلی-کنار-پنجره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیوزفید-تلگرام-با-عملکرد-مشابه-اکسپلور-اینستاگرام-رونمایی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-عامل-dots-را-در-chatgpt-plus-عرضه-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,32 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راهنمای-سریع-برای-محافظت-از-خود-در-برابر-سرخک-اکنون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریپ-ها-از-ابزارهای-اطلاعاتی-منبع-باز-برای-تعقیب-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-کنگره-جنسن-هوانگ-را-برای-ورزش-شکار-خواهد-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-زودی-از-سامانه-هوش-مصنوعی-مراکز-حل-اختلاف-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هلو-ریمیکس-گلی-هاها-کلودها-مرا-به-خواب-خواهند-برد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ne-yo-akon-و-ashanti-سرفصل-جشنواره-r-b-جدید-allout/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ای-پی-ویولنیست-یوکی-تاکافومی-با-sophie-erbs-و-myriam/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
