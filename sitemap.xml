@@ -156,6 +156,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۷۹-درصد-دانشجویان-ایرانی-آمریکا-در-رشته-های-علوم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گالوا-نابغه-ی-بیست-ساله-ای-که-میان-انقلاب-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دادگاه-ایتالیا-به-دلیل-شوخی-با-آلت-تناسلی-مجسمه-داوود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خشم-مخاطبان-از-سخنان-پزشکیان-درباره-زنان-جمهوری-اسلامی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اپلیکیشن-هوشمند-ناتینگ-از-مکالمات-شما-فهرست-وظایف-می-سازد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/20-تخفیف-کد-تبلیغاتی-بروکس-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-به-شما-این-امکان-را-می-دهد-که-بدون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کودکان-هوش-مصنوعی-و-چت-ربات-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
