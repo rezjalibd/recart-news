@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اتفاق-نظر-فراتر-از-رقابت-نتانیاهو-و-آیزنکوت-اغلب-فرماندهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-طرح-انتشار-اسناد-بیشتر-از-پرونده-جفری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وعده-حمایت-قاطع-شی-از-کیم-در-سفر-تاریخی-رهبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-از-تکمیل-توافق-با-متحدانش-برای-تشکیل-دولت-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
