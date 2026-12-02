@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مادر-فرانسوی-به-دلیل-تبلیغ-برای-داعش-به-۱۶-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازآرایی-ساختار-فرهنگی-سیستان-وبلوچستان-برای-تربیت-نیروهای-وفادار-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شیوع-آنفلوانزا-آموزش-حضوری-مدارس-را-در-۱۷-استان-مختل/</loc>
+    <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-طرح-انتشار-اسناد-بیشتر-از-پرونده-جفری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-از-تکمیل-توافق-با-متحدانش-برای-تشکیل-دولت-خبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-هوافضای-ایسار-آلمان-از-طرح-اولین-موشک-فوق-سنگین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -876,6 +876,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آلیشیا-کیز-برای-شروع-سوپر-باول-2027-با-اجرای-قبل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آهنگ-ها-و-آلبوم-های-کریسمس-لاتین-برای-لیست-پخش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همه-آلبوم-ها-در-دسامبر-منتشر-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دالی-پارتون-در-تعطیلات-آخر-هفته-شکرگزاری-به-لطف-دوئت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طراح-صدا-johnnie-burn-on-cracking-the-right-noise-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریچارد-درومی-از-هشتاد-دوو-گو-وست-هیت-میکرها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
