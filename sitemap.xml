@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وارن-بافت-بزرگ-ترین-سرمایه-گذار-جهان-که-ثروتش-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تعمیق-روابط-اقتصادی-چین-و-آسه-آن-با-اجرایی-شدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راهنمای-خرید-روغن-موتور-در-شرایط-گرانی-چگونه-انتخابی-اقتصادی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خودرو-تویوتا-میرای-۲۰۲۷-با-پیشرانه-هیدروژنی-رونمایی-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/7-درس-برتر-که-وارن-بافت-یک-عمر-صرف-آموزش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-شکارچی-وال-استریت-وارن-بافت-در-۹۶-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاول-دورف-تلگرام-طی-هفت-هفته-گذشته-تا-۸-برابر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقشه-راه-گوگل-برای-۲۰۲۷-فاش-شد-تبدیل-موتور-جستجو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-گوردون-موری-به-شکایت-مک-لارن-با-تمام-توان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-مدل-هوش-مصنوعی-وزن-باز-آمازون-با-نام-ergo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/والدین-آمریکایی-از-گوگل-برای-حذف-فناوری-هوش-مصنوعی-gemini/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-غیرانتفاعی-openai-با-167-میلیارد-دلار-به-بزرگترین-موسسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باران-دره-مرگ-امروز-بیشتر-از-میزان-معمول-در-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/waze-در-مقابل-google-maps-قابلیت-اطمینان-آنها-به-مکانی/</loc>
+    <loc>https://recart.ir/news/او-در-خانه-ام-خدایی-بود-خاندان-سلطنتی-و-چهره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شاهرخ-خان-به-عنوان-ستاره-برتر-هند-در-رتبه-بندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنی-مک-کارتی-می-گوید-او-یک-مدیر-اجرایی-هالیوود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
