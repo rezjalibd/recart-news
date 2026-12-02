@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-در-پی-ده-ماه-غیبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سوال-از-وزیر-خارجه-نروژ-درباره-هفت-ورزشکار-ایرانی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-بهداشت-مجلس-برخی-بیماران-پول-درمان-دندان-ندارند/</loc>
+    <loc>https://recart.ir/news/ممنوعیت-اپ-های-دیپ-فیک-جنسی-با-هوش-مصنوعی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حزب-الله-لبنان-چگونه-دولت-موازی-خود-را-سر-پا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طوفان-سهمگین-کالیفرنیا-موج-سواران-در-خیابان-های-آب-گرفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/kindle-scribe-با-به-روزرسانی-جدید-دستخط-شما-را-پاک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پروفسور-می-گوید-وست-پوینت-او-را-به-دلیل-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-از-طراحی-انقلابی-آیفون-۲۰-پرو-مکس-عقب-نشینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بخش-تنظیمات-پیام-رسان-پیش-فرض-اندروید-بازطراحی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/aws-برای-اولین-بار-anthropic-claude-را-در-محل-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/9-بازی-ویدیویی-عالی-که-ممکن-است-امسال-از-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/15-بهترین-کتاب-در-kindle-در-حال-حاضر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-مشکلات-زیادی-دارد-هوش-مصنوعی-محلی-ممکن-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رنگ-سال-۲۰۲۷-معرفی-شد/</loc>
+    <loc>https://recart.ir/news/هنرمندان-این-کشور-در-حال-احیای-صنایع-دستی-سنتی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -951,32 +956,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هانس-زیمر-نحوه-ساخت-صداهای-جدید-را-برای-dune-3/</loc>
+    <loc>https://recart.ir/news/ترانه-سرایان-با-پنج-یا-بیشتر-نامزدی-گرمی-برای-آهنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/siriusxm-بزرگترین-بازدیدهای-سال-را-با-کانال-1s-بیلبورد-2026/</loc>
+    <loc>https://recart.ir/news/کرایم-ترقه-با-دنزل-و-جیمز-باند-در-نتفلیکس-داغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وودی-گاتری-در-سال-1967-درگذشت-پس-چرا-او-به/</loc>
+    <loc>https://recart.ir/news/ماسیو-پارکر-ساکسیفونیست-که-جیمز-براون-پارلمان-و-پرنس-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپاتیفای-2026-به-پایان-رسید-katseye-به-عنوان-اولین-هنرمند/</loc>
+    <loc>https://recart.ir/news/کریس-فرگوسن-تهیه-کننده-backrooms-و-جیسون-پریستلی-در-کنفرانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تهیه-کنندگان-ریچل-ساسمن-هدر-شیلدز-و-راب-نانوس-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-های-هیجان-انگیز-سیاسی-پس-از-یک-روز-در/</loc>
+    <loc>https://recart.ir/news/100-زن-قدرتمند-هالیوود-ریپورتر-در-زمینه-سرگرمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
