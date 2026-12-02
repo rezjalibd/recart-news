@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روایت-شیرین-عبادی-از-شکنجه-شکستن-استخوان-و-حکم-اعدام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-تیرگان-تا-لالایی-یونسکو-سه-میراث-فرهنگی-ناملموس-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-می-توان-خسارت-نم-زدگی-را-پیش-از-تعمیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زوج-بریتانیایی-زندانی-در-ایران-بار-دیگر-اعتصاب-غذا-کردند/</loc>
+    <loc>https://recart.ir/news/اینتسا-سانپائولو-چراغ-سبز-مشروط-نهاد-ضدانحصار-ایتالیا-به-اوپاس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-نتانیاهو-خواهان-حمله-فوری-به-جمهوری-اسلامی-است/</loc>
+    <loc>https://recart.ir/news/بهترین-شرکت-های-هواپیمایی-جهان-اعلام-شد-اروپا-تنها-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتفاق-نظر-فراتر-از-رقابت-نتانیاهو-و-آیزنکوت-اغلب-فرماندهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-طرح-انتشار-اسناد-بیشتر-از-پرونده-جفری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیروهای-حزب-الله-پس-از-ارجاع-پرونده-مواد-منفجره-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ثبت-نام-در-سایت-فریلنسر-دات-کام-و-دریافت-پروژه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هر-دقیقه-موجودی-حساب-یک-نفر-دو-برابر-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واکنش-چهره-های-بزرگ-دنیای-فناوری-به-درگذشت-وارن-بافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپلیکیشن-هوشمند-ناتینگ-از-مکالمات-شما-فهرست-وظایف-می-سازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
