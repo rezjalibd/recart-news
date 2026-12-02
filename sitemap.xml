@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بیش-از-۳۵-کشور-خواستار-پایان-محاصرۀ-تعز-توسط-حوثی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-زن-و-مرد-در-بریتانیا-به-ظن-همکاری-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-و-علی-اف-وضعیت-اقتصادی-ایران-را-نامناسب-خواندند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-فن-دایک-به-ستاره-های-لیورپول-اگر-آماده-نباشیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/perplexity-یک-هکر-مستقل-هوش-مصنوعی-را-در-تلاش-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-gemini-4-live-و-gemini-4-live-translate-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/mastodon-برنامه-خود-را-دوباره-طراحی-می-کند-و-فیدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/3-نکته-در-مورد-رابطه-جنسن-هوانگ-و-دسترسی-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وارن-بافت-با-پیوستن-به-افرادی-مانند-ملکه-الیزابت-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بختیاری-زاده-سرمربی-استقلال-برای-ماندن-در-کورس-قهرمانی-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/project-hail-mary-بهترین-فیلم-سال-2026-توسط-هیئت-ملی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لی-سونگ-جین-شین-مین-آ-و-لی-چانگ-دونگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برندگان-هیئت-ملی-نقد-و-بررسی-2026-project-hail-mary/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راه-اندازی-مجدد-coffy-در-استودیوی-آمازون-ام-جی-ام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-اکران-فصل-دوم-سریال-i-love-la-ساخته-ریچل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نائومی-اسکات-f-i-g---live-از-the-bowery/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-نمایش-های-تلویزیونی-جعلی-در-grand-theft-auto-vi/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
