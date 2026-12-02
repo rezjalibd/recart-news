@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فولاد-۰-۰-تراکتور-تساوی-بدون-گل-در-اهواز-به-سود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تداوم-بازداشت-نسترن-اسمی-خانی-خواهر-جاویدنام-نازنین-اسمی-خانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-کمک-روسیه-می-تواند-آمریکا-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیرگان-لالایی-خوانی-و-نمدمالی-در-فهرست-میراث-فرهنگی-ناملموس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/anthropic-اعلام-کرد-که-هوش-مصنوعی-خود-رمزگذاری-را-شکسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/eva-bench-چند-زبانه-می-شود-آنچه-که-نمرات-انگلیسی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اوبر-رقیب-بولت-برای-به-دست-آوردن-دارایی-های-bird/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,22 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تغییری-نادر-در-dna-می-تواند-قد-انسان-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونق-هوش-مصنوعی-در-حال-تغییر-شکل-بازار-تبلیغات-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تولدت-مبارک-بریتنی-اسپیرز-45-سالگی-خود-را-با-forever/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sienna-spiro-در-grammy-glory-ignoring-haters-her-rapid-rise/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقش-جدید-andreas-bakka-hjertø-land-را-اجرا-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوی-متال-کامرون-وینتر-ریمیکس-دوبله-ای-از-دیو-هرینگتون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شرکت-قهوه-رابرت-داونی-جونیور-انتقام-جویان-روز-قیامت-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-bling-empire-کیم-لی-فانتزی-چینی-viii-awakening-رهبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-خانواده-گوچی-تصاویری-را-با-نگاه-اول-به-نمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستندی-جدید-برای-کشف-راز-زنده-سوزاندن-شوهر-و-متهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جو-روگان-برای-هفتمین-سال-متوالی-در-صدر-فهرست-پادکست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
