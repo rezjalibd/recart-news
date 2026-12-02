@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دقت-fitbit-apple-watch-و-سایر-ردیاب-های-خواب-ممکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رسوایی-جنسن-هوانگ-آشکار-یک-جدول-زمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپیس-ایکس-می-خواهد-مرکز-داده-starmind-را-با-زیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-clashing-through-the-snow-در-مورد-مدرن-کردن-holiday/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/sffilm-دریافت-کنندگان-کمک-هزینه-فیلمساز-را-به-مبلغ-593000/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fuerza-regida-آلبوم-جدید-خود-را-پس-از-پیروزی-عمده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
