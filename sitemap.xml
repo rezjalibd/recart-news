@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-موتور-جت-تا-حمله-عمودی-پهپاد-ایرانی-چگونه-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-خانه-های-تاریخی-تا-بازار-و-کاروانسرای-گنجعلی-خان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دلال-نعیمی-شهروند-بهائی-در-پی-یورش-هشت-مامور-امنیتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هفته-۱۴۹-کارزار-سه-شنبه-های-نه-به-اعدام-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-قتل-مورد-علاقه-من-پادکست-کارن-کیلگاریف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محل-تماشای-آنلاین-ویژه-کریسمس-dwts-dancing-with-the-holidays/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/nadech-kugimiya-ستاره-death-whisperer-در-نقش-یک-مرد-تقلبی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-نواک-رئیس-versant-به-دلایل-بهداشتی-استعفا-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
