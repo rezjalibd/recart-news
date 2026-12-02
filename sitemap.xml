@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واژگونی-کشتی-تجاری-در-بندر-انزلی-شماری-از-خدمه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرونده-روزنامه-فرهیختگان-پس-از-اعتراض-سفیر-عراق-به-دستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رسانه-وابسته-به-سپاه-کشتی-حامل-ذرت-وارداتی-در-بندرانزلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-یک-زن-کشی-دیگر-در-ایران-زنی-۵۵-ساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معامله-دموکرات-ها-و-جمهوری-خواهان-تأمین-مالی-جنگ-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-اقتصادی-در-ایران-بیماران-را-به-صرف-نظر-کردن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نقد-ember-mug-3-2026-بزرگتر-از-همیشه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بی-اعتمادی-اروپایی-ها-به-غول-های-فناوری-همزمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-پذیرش-قاچاق-چیپ-انویدیا-و-صدایی-که-به-حیوانات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنر-می-خواهد-ظرفیت-باتری-گوشی-هایش-را-تا-۳۹/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هر-دقیقه-موجودی-حساب-یک-نفر-دو-برابر-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -736,11 +751,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هر-دقیقه-موجودی-حساب-یک-نفر-دو-برابر-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-مشکلات-زیادی-دارد-هوش-مصنوعی-محلی-ممکن-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انویدیا-به-واشنگتن-می-رود-یک-هفته-پرمخاطره-سهام-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقتصاددان-برتر-vanguard-هشدار-می-دهد-که-بازارها-برای-بزرگترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-اعتراف-کرد-که-تراشه-های-هوش-مصنوعی-nvidia/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -941,6 +941,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیسون-فلمینگ-فیلم-کوتاه-g-s-w-با-بازی-ژنیو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/skydance-از-تیم-رهبری-آسیا-و-اقیانوسیه-و-mena-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جو-روگان-همچنان-در-لیست-پادکست-های-اسپاتیفای-برتر-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لایکا-استودیو-انیمیشن-stop-motion-را-در-مدرسه-ملی-فیلم-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
