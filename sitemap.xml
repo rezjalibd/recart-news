@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارشگر-سازمان-ملل-از-بازداشت-بهائیان-به-دلیل-آموزش-کودکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-آمریکا-در-حمله-مرگبار-اسفند-گذشته-در-کویت-پهپاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واژگونی-کشتی-تجاری-در-بندر-انزلی-شماری-از-خدمه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرونده-روزنامه-فرهیختگان-پس-از-اعتراض-سفیر-عراق-به-دستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -446,6 +446,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/mrbeast-در-حالی-که-در-دادگاه-در-مورد-انفجار-تجارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-نیز-هیچ-ایده-ای-در-مورد-چگونگی-پیگیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/درون-ازدواج-غیر-متعارف-وارن-بافت-چگونه-سرمایه-گذار-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارت-امتیازی-صندوق-سرمایه-گذاری-هزاره-و-سیتادل-در-نوامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جی-پی-مورگان-هشدار-داد-که-شوک-های-تورمی-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-موافقت-کرد-که-تخلیه-زباله-های-خطرناک-در-کالیفرنیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-تماشای-نورپردازی-درخت-کریسمس-مرکز-راکفلر-با-اجرای-سینتیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ebidan-بله-توکیو-برای-چهارمین-هفته-در-مجموع-با-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نحوه-تماشای-نورپردازی-درخت-کریسمس-راکفلر-2026-به-صورت-آنلاین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مکان-پخش-زنده-نورپردازی-درخت-کریسمس-مرکز-راکفلر-2026-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
