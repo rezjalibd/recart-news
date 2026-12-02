@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خبر-آنلاین-ارزش-دلاری-دستمزد-در-ایران-از-۱۶۴-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وارن-بافت-غول-سرمایه-گذاری-محبوب-مردم-عادی-در-۹۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-نفت-و-بیت-کوین-به-احتمال-حمله-مجدد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گوگل-در-پی-تبدیل-موتور-جست-وجوی-خود-به-دستیار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قاچاق-اجاره-و-ذخیره-سازی-چگونه-چین-به-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/neuralink-ایلان-ماسک-پیشتاز-خود-را-در-مسابقه-ایمپلنت-مغزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همه-آلبوم-ها-در-دسامبر-منتشر-می-شوند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cj-enm-با-گسترش-کانال-های-سریع-و-شبکه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-phony-در-مورد-فینال-این-جسد-مرده-و-چگونه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ریچارد-درومی-از-هشتاد-دوو-گو-وست-هیت-میکرها-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نام-جان-وین-از-فرودگاه-اورنج-کانتی-در-رأی-حزبی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امضا-جیل-اسکات-جوهر-با-iag-در-heels-of-grammy/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/damou-تهیه-کننده-wave-makers-با-next-z-chef-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
