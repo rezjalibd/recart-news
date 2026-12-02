@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چند-پیاده-روی-کوتاه-روزانه-می-تواند-نسبت-به-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اتفاق-نظر-فراتر-از-رقابت-نتانیاهو-و-آیزنکوت-اغلب-فرماندهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرگ-دونده-۲۵-ساله-پس-از-ماراتن-فیلادلفیا-تکرار-حادثه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وعده-حمایت-قاطع-شی-از-کیم-در-سفر-تاریخی-رهبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-غیرانتفاعی-openai-با-167-میلیارد-دلار-به-بزرگترین-موسسه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باران-دره-مرگ-امروز-بیشتر-از-میزان-معمول-در-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-نظر-می-رسید-anthropic-آماده-پایان-دادن-به-حریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمار-ژسوس-درباره-جدایی-من-از-الهلال-دروغ-گفت-رفتارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایی-که-بازیگران-صدای-موسیقی-الان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پادکست-doc-talk-رئیس-frontline-raney-aronson-rath-در-مورد-نامزد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ریچارد-درومی-یکی-از-بنیانگذاران-گروه-eighties-duo-go-west/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-جنگ-ستارگان-جنگنده-ستارگان-به-پربیننده-ترین-تریلر-لوکاس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
