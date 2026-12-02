@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/السالوادور-بیش-از-۵۰۰-عضو-مشکوک-باند-باریو-۱۸-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روایت-شیرین-عبادی-از-شکنجه-شکستن-استخوان-و-حکم-اعدام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسیدپاشی-دو-مغازه-دار-در-تهران-به-مجروح-شدن-شش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوترش-حمله-آمریکا-به-ایران-یک-اشتباه-محاسباتی-آشکار-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۱۱-آذر-۱۴۰۵-۲-دسامبر-۲۰۲۶---نیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-آمریکا-از-یکصدمین-روز-طرد-اقتصادی-ایران-تجارت-نفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-میلیارد-دلار-صادرات-نفتی-ایران-در-دوران-محاصره-کپلر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-بزرگ-ترین-خودروساز-چین-به-درگذشت-وارن-بافت-سرمایه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-وارن-بافت-سرمایه-گذاران-چینی-را-وادار-کرد-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-مشکلات-زیادی-دارد-هوش-مصنوعی-محلی-ممکن-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رنگ-سال-۲۰۲۷-معرفی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوران-انتظار-چندین-ساله-برای-بازی-های-راک-استار-احتمالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیزر-جدید-اینتل-عرضه-پردازنده-های-core-ultra-series-4/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مسدودسازی-حساب-های-اینستاگرامی-شدت-گرفت-پای-هوش-مصنوعی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انواع-سینک-ظرفشویی-کدام-مدل-برای-آشپزخانه-شما-مناسب-تر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-جمهور-استانداران-و-فرمانداران-با-هوش-مصنوعی-آشنا-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -756,41 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/موتور-جست-و-جو-گوگل-به-طور-اساسی-متحول-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعیین-تکلیف-رجیستری-۲۴-مدل-گوشی-در-دست-بررسی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-ترنسلیت-با-رابط-کاربری-تازه-و-چهار-تب-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-پس-از-سال-ها-انکار-ورود-غیرمجاز-تراشه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پزشکیان-بهره-گیری-از-هوش-مصنوعی-باید-از-مرحله-نظری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-نظر-می-رسد-هک-مبتنی-بر-هوش-مصنوعی-اندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیاره-a-اروپا-با-صندوق-جدید-215-میلیون-دلاری-فراتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجوز-اجرای-کنسرت-علی-قمصری-در-استهبان-لغو-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -916,6 +916,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سریال-hospital-در-نتفلیکس-بهترین-امتیاز-را-در-سراسر-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جف-گلدبلوم-استفن-فرای-به-عنوان-مجری-مشترک-سریال-nutopia/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گونگ-لی-برای-اولین-حضور-تلویزیونی-به-عنوان-ستاره-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/les-arcs-از-گزیده-کاری-در-حال-انجام-2026-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرزمین-پدری-پاول-پاولیکوفسکی-در-صدر-فهرست-بهترین-فیلم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیت-لو-گوی-رئیس-تلویزیون-سونی-می-خواهد-نمایش-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
