@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-و-علی-اف-وضعیت-اقتصادی-ایران-را-نامناسب-خواندند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-فن-دایک-به-ستاره-های-لیورپول-اگر-آماده-نباشیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-می-شود-رویش-راه-رفت-فرش-چهره-اش-را/</loc>
+    <loc>https://recart.ir/news/کنیا-با-آغاز-تولید-تجاری-نفت-به-جمع-کشورهای-نفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-11-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بی-اعتمادی-اروپایی-ها-به-غول-های-فناوری-همزمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-بزرگسالان-به-واکسن-تقویت-کننده-سرخک-نیاز-دارند-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-2026-سوبارو-trailseeker-همه-چیز-به-عنوان-یک-واگن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-جمهور-استانداران-و-فرمانداران-با-هوش-مصنوعی-آشنا-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-به-واشنگتن-می-رود-یک-هفته-پرمخاطره-سهام-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آمفی-تئاتر-باستانی-پولا-در-کرواسی-به-پیست-یخ-کریسمس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -941,6 +941,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/spotify-wrapped-2026-bad-bunny-برترین-هنرمند-جهانی-برای-رکورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-درامدی-ژاپنی-برنده-چند-جایزه-فوجیکو-با-قرارداد-آمریکای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جیسون-فلمینگ-فیلم-کوتاه-g-s-w-با-بازی-ژنیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-از-کتاب-های-صوتی-با-عملکرد-عالی-که-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-wrapped-2026-bad-bunny-یک-بار-دیگر-در-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جو-روگان-همچنان-در-لیست-پادکست-های-اسپاتیفای-برتر-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
