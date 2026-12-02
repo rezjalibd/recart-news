@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ارمنستان-مسیر-ترامپ-فرصتی-برای-ایران-است-و-نگرانی-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مادر-فرانسوی-به-دلیل-تبلیغ-برای-داعش-به-۱۶-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دستورالعمل-غیرحضوری-شدن-مدارس-تهران-با-شیوع-آنفلوآنزا-ابلاغ-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشدید-فشار-بر-دانشجویان-بهشتی-از-محرومیت-خوابگاهی-تا-تهدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -876,6 +876,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برنده-dwts-ezra-frech-به-cameo-می-پیوندد-تا-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الیویا-کولمن-التماس-برای-m-بودن-در-فیلم-جیمز-باند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وارن-بافت-مدیر-عامل-سابق-برکشایر-هاتاوی-در-۹۶-سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bryce-alakai-از-love-island-سفر-edm-خود-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
