@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قطع-۱۲-ساعته-برق-در-مهرشهر-و-نقاط-دیگر-کرج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امارات-پس-از-ماه-ها-جنگ-۵۵-سالگی-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-پس-از-ده-ماه-غیبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برهان-ادوائیان-در-پی-تیراندازی-نیروهای-امنیتی-زخمی-شد-همسرش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-با-قمه-و-چاقو-به-خوابگاه-دخترانه-دانشگاه-صنعتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکی-دیگر-از-متهمان-برند-راسل-در-حالی-صحبت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-رهبر-غایب-جمهوری-اسلامی-مرجع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گاز-مونوکسیدکربن-در-ایران-از-ابتدای-مهر-۹۰۹-نفر-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وارن-بافت-طرح-جانشینی-خود-را-ثابت-کرد---و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اما-چمبرلین-ستاره-یوتیوب-در-تبلیغ-جدید-chase-ink-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بعد-از-سال-ها-آغوش-کشیدن-موهای-خاکستری-ام-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اقتصاد-برزیل-پس-از-پنج-سال-برای-نخستین-بار-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-بزرگ-ترین-خودروساز-چین-به-درگذشت-وارن-بافت-سرمایه/</loc>
+    <loc>https://recart.ir/news/openai-هزینه-dots-را-80-دلار-در-ماه-کاهش-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دغدغه-روزانه-مردم-از-نان-تا-پیاز-و-سیب-زمینی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وارن-بافت-چگونه-دهه-ها-بازار-سهام-آمریکا-را-پشت/</loc>
+    <loc>https://recart.ir/news/خودروهای-مرسدس-بنز-به-زودی-با-عینک-های-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/9-بازی-ویدیویی-عالی-که-ممکن-است-امسال-از-دست/</loc>
+    <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/15-بهترین-کتاب-در-kindle-در-حال-حاضر/</loc>
+    <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صدمین-نمایشگاه-رزیدنس-نیویورک-از-lcd-soundsystem-500-هزار-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-تبلیغ-تجاری-سوپر-بال-بوفالو-تریس-به-دنبال-جذابیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسای-فدراسیون-و-استودیو-tf1-از-پخش-کنندگان-می-خواهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-از-کتاب-های-صوتی-با-عملکرد-عالی-که-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-wrapped-2026-bad-bunny-یک-بار-دیگر-در-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جو-روگان-همچنان-در-لیست-پادکست-های-اسپاتیفای-برتر-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لایکا-استودیو-انیمیشن-stop-motion-را-در-مدرسه-ملی-فیلم-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
