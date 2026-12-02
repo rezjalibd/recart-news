@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-بسته-مشکوک-در-پایگاه-نظامی-آمریکا-و-ناتو-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نخستین-گفتگوی-ترامپ-و-آیزنکوت-رویکرد-ژنرال-در-قبال-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتخابات-اسپانیا-آیا-سد-سیاسی-در-برابر-راست-افراطی-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-کیم-جونگ-اون-در-مقطع-زمانی-کنونی-به-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-گفت-وگوی-بسیار-خوبی-با-گادی-آیزنکوت-داشتم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طعم-های-متفاوت-در-قطب-شمال-از-غذاهای-سنتی-گرینلند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-بیماران-nhs-در-انگلستان-تست-هوش-مصنوعی-ارائه-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وداع-مدیران-اپل-با-وارن-بافت-مردی-که-به-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-تخفیف-های-فناوری-لحظه-آخری-از-فروش-سایبری-دوشنبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرد-نابینا-با-هوش-مصنوعی-اپلیکیشن-ساخت-و-هزاران-نفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
