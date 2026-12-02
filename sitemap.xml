@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محاصره-دریایی-آمریکا-و-راه-های-فرار-نفت-ایران-محموله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دموکرات-های-سنا-خواستار-قطع-بودجه-عملیات-تهاجمی-آمریکا-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگاه-ایتالیا-به-دلیل-شوخی-با-آلت-تناسلی-مجسمه-داوود/</loc>
+    <loc>https://recart.ir/news/نامه-ای-عاشقانه-به-گذشته-رنکین-در-cont-act-فرایند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شی-جین-پینگ-در-دیدار-با-کیم-جونگ-اون-خواستار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمیسیون-اروپا-با-پیوستن-قبرس-به-منطقه-شنگن-موافقت-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پادشاه-شاهرخ-خان-رزروهای-قبلی-خود-را-در-خارج-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/bon-jovi-تور-استرالیا-در-استادیوم-2027-را-گسترش-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جف-کاسون-رئیس-ارتباطات-dtc-skydance-از-تیم-رهبری-شش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استوارت-بیتی-نویسنده-دزدان-دریایی-کارائیب-و-فیلمسازان-پشت-پروژه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
