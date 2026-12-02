@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-از-طریق-عراق-امارات-و-دریای-خزر-یک-میلیارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-دست-رفتن-کروموزوم-جنسی-مردانه-با-افزایش-سن-خطر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -462,6 +467,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-سرمایه-گذاری-اروپا-به-کمک-صنعت-دفاعی-یونان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوانا-لوپس-لارا-یکی-از-بنیانگذاران-kalshi-می-گوید-درک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرویس-روباتاکسی-waymo-بارها-توسط-طوفان-های-کالیفرنیا-آسیب-دیده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-من-هرگز-وارن-بافت-را-فراموش-نمی-کنم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/7-درس-برتر-که-وارن-بافت-یک-عمر-صرف-آموزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -572,31 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/باربارا-کورکوران-می-گوید-این-کار-را-قبل-از-درخواست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارتاپ-داده-های-هوش-مصنوعی-eon-با-ارزش-۷-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعضای-پرایم-آمازون-می-توانند-در-ماه-دسامبر-دو-کتاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیزنی-در-حال-تکان-دادن-تیم-های-کلیدی-مهندسی-استریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/12-تا-از-بهترین-و-7-تا-از-بدترین-ظاهری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تخفیف-50-درصدی-masterclass-cyber-monday-برای-مدتی-بیشتر-تمدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
