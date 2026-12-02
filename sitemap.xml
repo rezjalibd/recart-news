@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-دیپلمات-عراقی-در-تگزاس-به-اتهام-تلاش-برای-فریب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ثبت-نخستین-مرگ-ناشی-از-آنفلوآنزا-در-هرمزگان-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/توقیف-نمایش-دارای-مجوز-در-مشهد-با-حکم-قضایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روابط-بغداد-تهران-جمهوری-اسلامی-نگران-چیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -571,6 +571,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقف-برداشت-روزانه-مل-ی-گلد-به-۲۰-میلیارد-تومان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ambani-s-jio-با-شرکت-accenture-بازار-هوش-مصنوعی-سازمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لگو-به-زودی-به-شما-اجازه-می-دهد-تا-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-با-راه-اندازی-بخش-اختصاصی-انیمه-به-دنبال-سهم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -627,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسنپ-کاربرانش-را-به-یک-تجربه-تعاملی-درباره-معلولیت-دعوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انواع-سینک-ظرفشویی-کدام-مدل-برای-آشپزخانه-شما-مناسب-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آمفی-تئاتر-باستانی-پولا-در-کرواسی-به-پیست-یخ-کریسمس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -941,6 +941,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مستندی-جدید-برای-کشف-راز-زنده-سوزاندن-شوهر-و-متهم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جو-روگان-برای-هفتمین-سال-متوالی-در-صدر-فهرست-پادکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/spotify-wrapped-2026-bad-bunny-برترین-هنرمند-جهانی-برای-رکورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ای-پی-ویولنیست-یوکی-تاکافومی-با-sophie-erbs-و-myriam/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسای-فدراسیون-و-استودیو-tf1-از-پخش-کنندگان-می-خواهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-از-کتاب-های-صوتی-با-عملکرد-عالی-که-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
