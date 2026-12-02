@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-اعدام-مهنام-نواب-صفوی-شعارنویسی-از-جمله-اتهامات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانون-نویسندگان-ایران-در-سالگرد-قتل-های-زنجیره-ای-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-بربط-باربد-تا-عود-عربی-میراث-ساسانی-در-ثبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتصاب-کارکنان-دولت-در-پرتغال-تعطیلی-مدارس-و-تعویق-ویزیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سریال-how-to-kill-a-crime-writer-سریال-معمایی-قتل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنچه-تیلور-سویفت-فکر-می-کند-برای-یک-رهبر-بودن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-دیستوپیا-آزول-یک-پسر-و-سگ-رباتش-در-مکزیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیلور-سویفت-به-هوش-مصنوعی-می-گوید-هر-کاری-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/boynextdoor-پخش-می-کند-چه-چیزی-را-در-صف-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-کانینگهام-حامی-بارها-در-سریال-به-سلامتی-در-80/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-خدا-تک-آهنگ-جدید-هاردی-خاصیت-ارتجاعی-خواننده-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برترین-روش-های-جراحی-پلاستیک-هالیوود-دکتر-تری-دوبرو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
