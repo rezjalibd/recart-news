@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-با-قمه-و-چاقو-به-خوابگاه-دخترانه-دانشگاه-صنعتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-رهبر-غایب-جمهوری-اسلامی-مرجع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محرومیت-فاطمه-سپهری-زندانی-سیاسی-از-عمل-جراحی-با-واکنش/</loc>
+    <loc>https://recart.ir/news/تجمع-طرفداران-نتانیاهو-آیزنکوت-از-توافق-برای-تشکیل-دولت-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ژنرال-های-بازنشسته-اسرائیلی-که-فلسطینیان-کرانه-باختری-را-از/</loc>
+    <loc>https://recart.ir/news/تعمیق-روابط-اقتصادی-چین-و-آسه-آن-با-اجرایی-شدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-استیک-خانه-مورد-علاقه-وارن-بافت-در-اوماها-مهمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تشدید-تحقیقات-کنگره-آمریکا-درباره-انویدیا-و-صادرات-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-و-آنتروپیک-خواستار-محدودیت-برای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ورزش-باستانی-چینی-ممکن-است-از-وزنه-زدن-برای-استخوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,17 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دره-مرگ-امروز-به-همان-اندازه-ای-که-در-یک/</loc>
+    <loc>https://recart.ir/news/گامی-به-سوی-المپیک-۲۰۲۸-حضور-حنا-افشار-شناگر-پناهنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/حکم-اعدام-مهنام-نواب-صفوی-خواننده-رپ-در-دیوان-عالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گامی-به-سوی-المپیک-۲۰۲۸-حضور-حنا-افشار-شناگر-پناهنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -896,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرزمین-پدری-پاول-پاولیکوفسکی-در-صدر-فهرست-بهترین-فیلم-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کیت-لو-گوی-رئیس-تلویزیون-سونی-می-خواهد-نمایش-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنی-مک-کارتی-می-گوید-او-یک-مدیر-اجرایی-هالیوود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-الهام-واقعی-ریک-استلی-برادران-نیک-کرشاو-و-بیشتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
