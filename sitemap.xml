@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ثبت-نخستین-مرگ-ناشی-از-آنفلوآنزا-در-هرمزگان-هم-زمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واژگونی-کشتی-تجاری-در-بندر-انزلی-شماری-از-خدمه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رسانه-وابسته-به-سپاه-کشتی-حامل-ذرت-وارداتی-در-بندرانزلی/</loc>
+    <loc>https://recart.ir/news/جنگ-ستارگان-واقعی-تر-از-همیشه-چین-سلاح-محرمانه-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرودگاه-هلسینکی-از-مسافران-می-خواهد-بار-عاطفی-شان-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غرق-شدن-کشتی-حامل-ذرت-وارداتی-از-روسیه-در-بندر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
