@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-نقش-روسیه-در-حفاظت-از-مرزهای-ارمنستان-پاشینیان-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سوریه-بدهی-به-ایران-را-پس-نمی-دهیم-عراقچی-استدلال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-اگر-در-۲۰۲۷-رئیس-جمهور-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتراف-اتحادیه-داوران-انگلیس-به-اشتباه-var-در-بازی-آرسنال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جدیدترین-اپلیکیشن-گوگل-یک-سازنده-بازی-مشترک-pillowfort-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-میت-با-نشانگر-جدید-کاربران-را-از-ضبط-جلسات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-برنامه-ها-و-بازی-های-سال-۲۰۲۶-آیفون-معرفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نویدکیا-تارتار-پرسپولیس-را-به-تیمی-منظم-تبدیل-کرده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوش-ون-گوگ-کنسرت-را-پس-از-تشخیص-پنومونی-آمایا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زندایا-درباره-جدایی-سالم-از-فصل-پایانی-euphoria-و-اعتبار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شانون-تورنتون-و-کوفی-سیریبو-رهبری-فیلم-بیوگرافی-تابیتا-براون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گریسی-آبرامز-از-تیلور-سوئیفت-با-ایده-آهنگ-غافلگیرکننده-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هالیوود-از-هوش-مصنوعی-متنفر-است-آیا-رای-دهندگان-اسکار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سلین-دیون-کنسرت-های-بریتانیا-را-به-عنوان-متن-ترانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-hunting-wives-duo-را-تبلیغ-می-کند-کریستین-کلمنسون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/survival-doc-four-down-از-تهیه-کنندگان-اجرایی-اسنوپ-داگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-جیسون-ستاره-only-fools-horses-در-مورد-اتهامات-سوء/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-سینمایی-exandria-ست-های-نقش-حیاتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-راپا-نویی-تا-جنگل-کالبین-چگونه-اودیسه-و-نه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-wildwood-تا-forgotten-island-فیلم-های-انیمیشن-فصل-جوایز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-آکادمی-ضبط-با-شبکه-dream-خود-تنوع-را-دوباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
