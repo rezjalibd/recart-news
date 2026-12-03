@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ال-نینو-بیش-از-پیش-بینی-های-اولیه-ادامه-خواهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یورش-پلیس-کره-جنوبی-به-خانه-مردی-که-در-گفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گرمای-بی-سابقه-در-هنگ-کنگ-گرم-ترین-روز-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-ارتش-آمریکا-روزانه-حدود-۱۲-پهپاد-ایرانی-را/</loc>
+    <loc>https://recart.ir/news/چین-کیم-جونگ-اون-سفر-رسمی-اش-را-با-بازدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسکن-تمام-بدن-برای-پیدا-کردن-سرطان-در-افراد-سالم/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۲-آذر-۱۴۰۵-۳-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-کوپن-و-کدهای-تبلیغاتی-paramount-plus-که-در-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هدفون-مسافرتی-مورد-علاقه-من-در-حال-حاضر-67-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمایت-غول-های-فناوری-از-درخواست-آمریکا-برای-گذار-فوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زن-در-مرکز-حماسه-جاسوسی-nvidia/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/art-basel-miami-2026-هنرمندان-با-شروع-هوش-مصنوعی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-به-روزرسانی-های-زنده-از-جلسه-استماع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/8-بهترین-برنامه-تلویزیونی-برای-پخش-در-حال-حاضر-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/باستان-شناسان-ادعا-می-کنند-مقبره-اسکندر-مقدونی-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشکلات-آیفون-دوئو-اپل-ادامه-دارد-کاربران-از-برآمدگی-نمایشگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-کم-سابقه-۸-غول-فناوری-درباره-امنیت-رمزنگاری-بازار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غول-های-فناوری-توصیه-می-کنند-که-به-روش-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/می-خواستند-کار-ما-را-تمام-کنند-حمله-مورینیو-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-جدید-کریسمس-بلافاصله-در-نتفلیکس-در-دسترس-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ادای-احترام-چی-مک-براید-برایان-فولر-هارلان-کوبن-باو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/scrubs-zach-braff-showrunner-aseem-batra-در-ادای-احترام-سام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
