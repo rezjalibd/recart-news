@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تاریخ-سازی-اشرف-حکیمی-توپ-طلای-آفریقا-به-ستاره-مراکشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آژیر-خطر-در-منچستر-یونایتد-پوچتینو-بدترین-شروع-۱۰۵-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-سامانه-راسوت-رقیب-روسی-استارلینک-را-تحریم-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویش-دوباره-دندان-ژاپن-مرحله-نخست-آزمایش-انسانی-دارو-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
