@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اوکراین-دوربین-مداربسته-لحظه-اصابت-حمله-روسیه-به-مرکز-خریدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارشناسان-هشدار-می-دهند-اروپا-برای-همه-گیری-بعدی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-پلیس-جنایی-آلمان-باندهای-مافیایی-در-حال-قبضه-قدرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرخش-غیرمنتظره-در-تصمیم-نیمار-بازنشستگی-منتفی-شد-تمدید-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئیس-zocdoc-خود-را-برای-جهانی-بدون-وب-سایت-آماده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فورد-704000-کامیون-سبک-را-پس-از-دو-مرگ-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوربین-های-flock-همه-جا-هستند-مشتریان-آن-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غول-نمایشگرسازی-چین-برای-تأمین-پنل-اولد-آیپد-ایر-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چین-سوئیچ-کشتن-احساسات-را-برای-همراهان-روبات-پیشنهاد-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +652,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ساخت-دو-حالت-مکمل-کار-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-شروع-جلسه-استماع-سنا-جنسن-هوانگ-از-nvidia-هشدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,32 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بالاتر-از-آمریکا-۴۵-درصد-مقالات-کنفرانس-جهانی-تراشه-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-غول-های-فناوری-هشدار-جدیدی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سقوط-13-درصدی-بیت-کوین-به-دلیل-هشدارها-درباره-رمزگذاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-رهبران-فناوری-و-nsa-هشدار-جدیدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/character-ai-برای-فروش-آنچه-از-نام-تجاری-و-کسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تونجی-بالوگون-به-عنوان-رئیس-موسیقی-شهری-در-warner-records/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/او-دوست-داشت-ادامه-اش-را-ببیند-بری-مانیلو-برندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خانه-نتفلیکس-در-لاس-وگاس-برای-اجرای-تور-کارخانه-شکلات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاورهاوس-جدید-پارامونت-بالاخره-سکوتش-را-می-شکند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الا-لنگلی-و-اولیویا-دین-بر-25-آهنگ-برتر-هیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -812,11 +837,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tiktok-جوایز-tiktok-را-برای-دومین-سال-بازمی-گرداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاورهاوس-جدید-پارامونت-بالاخره-سکوتش-را-می-شکند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-من-گوش-کن-کمدی-مستقل-با-بازی-جرمی-هولم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چارلی-xcx-فیبی-بریجرز-دیوید-برن-در-مورد-هنر-ذاتا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیوی-ترایبکا-کمک-هزینه-تحصیلی-خانواده-لین-مانوئل-میراندا-مجموعه-فدراسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-در-حال-بازسازی-کارخانه-شکلات-سازی-willy-wonka-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-فیلم-روتردام-برای-قدردانی-از-جانور-dp-josée-deshaies/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
