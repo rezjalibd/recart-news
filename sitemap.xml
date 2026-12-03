@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیمکت-تیم-ملی-در-سایت-کاریابی-رزومه-بدهید-شماره-ندهید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مأموران-امنیتی-شش-زن-بهائی-را-در-اصفهان-به-اتهام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شش-زن-بهائی-در-اصفهان-بازداشت-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعتراض-رئال-مادرید-رد-شد-بلینگام-دیدار-حساس-برابر-سوسیداد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطع-۱۲-ساعته-برق-در-مهرشهر-و-نقاط-دیگر-کرج/</loc>
+    <loc>https://recart.ir/news/رومانی-بلغارستان-و-اسلوونی-ارزان-ترین-مقاصد-آپره-اسکی-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپا-امشب-اوج-گیری-تنش-های-ناتو-بر-سر-اوکراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرمای-سیبریایی-بالکان-را-درنوردیده-است-دما-تا-منفی-۲۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-کم-سابقه-۸-غول-فناوری-درباره-امنیت-رمزنگاری-بازار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غول-های-فناوری-توصیه-می-کنند-که-به-روش-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-می-خواهد-با-هوش-مصنوعی-سلول-کامل-انسان-را/</loc>
+    <loc>https://recart.ir/news/می-خواستند-کار-ما-را-تمام-کنند-حمله-مورینیو-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتنی-اسپیرز-می-گوید-اولین-زیورآلاتش-که-مدت-ها-انتظارش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تونی-گیلروی-فیلمساز-بیهموث-توسط-ارکستر-مجلسی-لس-آنجلس-تجلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
