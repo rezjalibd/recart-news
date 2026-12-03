@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشینگتن-پست-ترامپ-درباره-گزینه-های-جایگزینی-هگست-رایزنی-کرده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشدید-تبادل-آتش-ایران-و-آمریکا-در-تنگه-هرمز-نیویورک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تصویب-قانون-عظیم-انرژی-در-کنگره-آمریکا-مسیر-ساخت-دیتاسنترهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-اورکاهای-فرانسه-هنوز-در-انتظار-نجات-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
