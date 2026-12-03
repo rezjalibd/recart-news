@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سوریه-اعلام-کرد-بدهی-های-دوران-بشار-اسد-به-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خواهرزاده-جواد-حیدری-از-کشته-شدگان-اعتراضات-۱۴۰۱-به-زندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-وزارت-خزانه-داری-آمریکا-از-نتایج-۱۰۰روز-عملیات-طرد/</loc>
+    <loc>https://recart.ir/news/چرخش-غیرمنتظره-در-تصمیم-نیمار-بازنشستگی-منتفی-شد-تمدید-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/امارات-از-گروه-میانجی-گری-صلح-سودان-خارج-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تورم-آبان-به-۹۱درصد-رسید-قیمت-خوراکی-ها-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,6 +482,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قبرستان-ev-2026-در-اینجا-خودروهای-الکتریکی-متوقف-شده-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیچ-کس-دیگر-نمی-داند-عناوین-شغلی-آنها-چه-معنایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پروژه-مخفی-آمازون-اونیکس-خطرات-مبارزه-خود-با-شهردار-شهر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استارت-آپ-جدید-دیسکاوری-لوپ-جف-دین-1-2-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بایننس-به-تأخیر-در-اخراج-مدیر-خود-پس-از-کشف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدام-ساعت-ماجراجویی-بهتر-است-garmin-fenix-9-pro-در/</loc>
+    <loc>https://recart.ir/news/حمایت-غول-های-فناوری-از-درخواست-آمریکا-برای-گذار-فوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -657,6 +662,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوربین-پرچمدار-جدید-نیکون-z70-dx-ویدیوهای-خام-41-مگاپیکسلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترنس-تائو-برنامه-ای-برای-درک-شیب-ریاضی-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-گفته-جی-پی-مورگان-تجارت-هوش-مصنوعی-در-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-21-سال-با-جنسن-هوانگ-کار-کردم-او-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-گردش-مالی-فیلترشکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبدیل-تصاویر-بی-کیفیت-به-عکس-های-حرفه-ای-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماشین-حساب-اندروید-حالا-نرخ-ارز-را-هم-نشان-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/20-تخفیف-کد-تبلیغاتی-سامسونگ-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-openai-anthropic-و-microsoft-فراخوانی-فوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/می-خواستند-کار-ما-را-تمام-کنند-حمله-مورینیو-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیور-رالینز-پس-از-هفت-سال-به-عنوان-مدیر-ارتباطات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چاک-لور-تصاحب-فناوری-هالیوود-را-کمی-نگران-کننده-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنچه-در-دسامبر-2026-به-توبی-می-آید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
