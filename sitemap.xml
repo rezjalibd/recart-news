@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-اطلاعات-سپاه-اصفهان-درباره-بازداشت-شبکه-ای-منتسب-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بانک-پاکستانی-در-پی-اقدام-آمریکا-علیه-شعب-آن-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سوریه-حاضر-به-پرداخت-بدهی-های-دوران-اسد-به-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خیز-سناتورهای-دموکرات-برای-توقف-بودجه-جنگ-با-ایران-آیا-9a7d85/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کانادا-نشست-یک-گروه-همسو-با-جمهوری-اسلامی-را-متوقف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارشگر-سازمان-ملل-از-بازداشت-بهائیان-به-دلیل-آموزش-کودکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -681,6 +681,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-فورد-می-تواند-رانندگی-بدون-هندز-را-دموکراتیزه-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فورد-در-مورد-رانندگی-بدون-هندز-از-تراشه-به-بالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-از-تاریخچه-جستجوی-شما-برای-آموزش-هوش-مصنوعی-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پس-از-هشدار-رمزگذاری-غول-های-فناوری-شماره-10-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیویورک-مراکز-داده-را-تعلیق-کرد-به-هر-حال-ممکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-غول-های-فناوری-هشدار-فوری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-۶۱۵-متقاضی-تا-۵-استارتاپ-روایت-کارخانه-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/شوک-به-فلیک-و-بارسلونا-سال-۲۰۲۶-برای-لامین-یامال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,6 +872,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/yule-برای-آن-جلسه-دیر-باشید-فصل-تعطیلات-30-کارمند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-روتردام-به-افتخار-ژوزه-دشایس-فیلمبردار-جانور-هیئت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طبق-گزارش-ها-خدمه-هری-پاتر-پرچم-غرور-ترنسجندر-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-آلبوم-مشترک-آلیشیا-کیز-و-سوئیز-بیتز-با-نام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-نوامبر-1963-جان-تراولتا-در-یک-تریلر-ترور-jfk/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-نوامبر-1963-جان-تراولتا-دومین-مرد-مسلح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
