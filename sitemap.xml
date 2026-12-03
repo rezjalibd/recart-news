@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سوریه-حاضر-به-پرداخت-بدهی-های-دوران-اسد-به-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانون-نویسندگان-ایران-بر-ادامه-دادخواهی-قتل-های-سیاسی-زنجیره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارتش-آمریکا-در-حمله-مرگبار-اسفند-گذشته-در-کویت-پهپاد/</loc>
+    <loc>https://recart.ir/news/آیا-فضا-مقصد-بعدی-مراکز-داده-اروپا-است-دو-شرکت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احیای-کاخ-فهد-بن-علی-در-قطر-نماد-آرت-دکو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-گزارش-واشینگتن-پست-درباره-تلاش-برای-جایگزینی-هگست-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غرق-شدن-کشتی-در-بندرانزلی-دو-کشته-بر-جا-گذاشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رشد-سفرهای-شهری-زمستانی-گردشگران-می-خواهند-بیشتر-سفر-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخستین-بازرسی-اتحادیه-اروپا-از-یک-نفتکش-ناوگان-سایه-روسیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیست-یخ-نمادین-بوداپست-صدمین-سالگرد-یخ-مصنوعی-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -681,6 +681,76 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-هشدار-رمزگذاری-غول-های-فناوری-شماره-10-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ببخشید-چی-آلانیس-موریست-که-کتاب-قرص-ناهموار-کوچک-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تغییر-برنامه-ریزی-شده-حق-نسخه-برداری-هوش-مصنوعی-استرالیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/xgimi-در-حال-معرفی-یک-حکاکی-لیزری-با-پروژکتوری-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوربین-q3-43-لایکا-اکنون-در-نسخه-سیاه-و-سفید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فلو-با-شرکت-فلو-کلینیک-خرید-الکترا-هلث-به-حوزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارزان-تر-بهتر-کارآمدتر-دستیار-هندزفری-بعدی-فورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-مشخصات-اسنپ-عینک-های-ar-مستقل-تمیز-هستند-همه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-موتورولا-signature-27-برتری-فنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-plaud-one-هدفون-های-هوش-مصنوعی-تقریبا-درست-انجام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-موتورولا-signature-27-daring-and-decadent/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-سرویس-جداسازی-هوش-مصنوعی-dystopian-در-واقع-یک-شیرین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرت-ها-از-طریق-اینترنت-در-حال-استفاده-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تکنو-با-یک-سنسور-و-سه-لنز-متحرک-جایگزینی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-روی-قابلیت-دسترسی-آفلاین-به-چت-های-جمینای-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -717,76 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-۶۱۵-متقاضی-تا-۵-استارتاپ-روایت-کارخانه-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بالاتر-از-آمریکا-۴۵-درصد-مقالات-کنفرانس-جهانی-تراشه-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-غول-های-فناوری-هشدار-جدیدی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سقوط-13-درصدی-بیت-کوین-به-دلیل-هشدارها-درباره-رمزگذاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-رهبران-فناوری-و-nsa-هشدار-جدیدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/character-ai-برای-فروش-آنچه-از-نام-تجاری-و-کسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویروس-عامل-تبخال-ممکن-است-خطر-ابتلا-به-آلزایمر-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-آنتروپیک-گوگل-و-دیگران-به-دلیل-نگرانی-های-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/amd-سری-ryzen-8000-را-برای-دومین-بار-با-7/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/big-tech-می-گوید-ارتقای-رمزگذاری-اینترنت-نمی-تواند-صبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایجنت-های-هوش-مصنوعی-dots-به-اشتراک-۲۰-دلاری-chatgpt/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تصاویر-رسمی-شیائومی-۱۸-با-دوربین-دوگانه-۲۰۰-مگاپیکسلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سقوط-بیت-کوین-آیا-هوش-مصنوعی-امنیت-رمزنگاری-ارزهای-دیجیتال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-peloton-tread-vision-آیا-ارزشش-را-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-asus-rog-xbox-ally-x20-anniversary-bundle/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,6 +867,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/waxahatchee-و-kevin-morby-south-on-95-را-در-new/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/100-بهترین-آهنگ-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-نوامبر-1963-جان-تراولتا-دومین-مرد-مسلح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیراندازی-های-فیلم-در-خیابان-های-شهر-نیویورک-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقش-stanley-tucci-eyeing-در-فصل-3-mobland/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
