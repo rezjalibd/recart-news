@@ -836,6 +836,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بریتنی-اسپیرز-می-گوید-اولین-زیورآلاتش-که-مدت-ها-انتظارش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تونی-گیلروی-فیلمساز-بیهموث-توسط-ارکستر-مجلسی-لس-آنجلس-تجلیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/scrubs-با-ادای-احترام-به-یک-همکار-سابق-200-قسمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چی-مک-براید-بازیگر-هاوایی-پنج-0-و-عمومی-بوستون-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تونی-گیلروی-نویسنده-و-کارگردان-بیمهوت-در-میان-برگزیدگان-ارکستر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سویفت-و-میندی-کالینگ-درس-های-رهبری-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
