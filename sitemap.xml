@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-جنگنده-های-آمریکا-در-۱۰-روز-اخیر-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-روسیه-به-شهرهای-اوکراین-۲۵-نفر-کشته-و-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قاضی-بررسی-می-کند-که-آیا-ترامپ-می-تواند-cnn/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-از-تصمیم-برای-تغییر-نام-فرودگاه-جان-وین-انتقاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ال-فانینگ-و-گاس-ونر-نامزد-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پل-والتر-هاوزر-و-امی-بولند-هاوزر-به-عنوان-تهیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جانی-گیل-از-نسخه-جدید-از-umg-به-دلیل-مالکیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-ترسناک-باروری-ژاپنی-in-the-box-برنده-بازی-ترسناک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چی-مک-براید-درگذشت-بازیگر-فیلم-hawaii-five-o-boston-public/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زنان-در-سرگرمی-تیلور-سویفت-میندی-کالینگ-ایند-ناوارت-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
