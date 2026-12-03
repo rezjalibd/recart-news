@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجمع-جهانی-اقتصاد-با-وجود-اختلالات-ناشی-از-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سی-ان-ان-حمله-احتمالی-ایران-به-مراکز-داده-اقتصاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معافیت-دیتاسنترها-از-قطع-برق-مصوبه-ای-که-اجرا-نمی/</loc>
+    <loc>https://recart.ir/news/به-گفته-یک-پژوهش-سرعت-یادگیری-واژه-ها-در-نوپایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -622,6 +627,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-می-خواهد-با-هوش-مصنوعی-سلول-کامل-انسان-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزی-که-نخستین-پیامک-تاریخ-ارسال-شد-و-پلی-استیشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/business-insider-یک-چهارم-کارمندان-خود-را-کاهش-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیست-مطالعه-آنتونی-آلبانیز-نخست-وزیر-تابستان-امسال-کدام-شش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موشک-استارشیپ-چه-زمانی-انسان-را-به-فضا-خواهد-برد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-ظاهر-تور-مطبوعاتی-زندایا-از-تلماسه-تا-چالنجرها-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلماسه-قسمت-سوم-اولین-واکنش-ها-از-اولین-نمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریسمس-با-اسنوپ-اینجا-جایی-است-که-ویژه-تعطیلات-آنلاین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماسیو-پارکر-درگذشت-معمار-تأثیرگذار-فانک-که-برای-جیمز-براون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بن-پرادفوت-به-بازی-اسکار-بازگشته-است-این-بار-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
