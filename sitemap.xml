@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زمان-انتظار-برای-خانه-دار-شدن-در-ایران-به-بیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جسارت-زری-وقتی-کلیشه-های-جنسیتی-وارونه-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-پس-از-ده-ماه-غیبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-برنده-حکم-دادگاه-مبنی-بر-مسدود-کردن-kalshi-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-انویدیا-جنسن-هوانگ-در-پی-گسترش-تحقیق-آمریکا-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-مدیرعامل-انویدیا-همزمان-با-گسترش-تحقیق-آمریکا-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -637,6 +642,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-رجیستری-باید-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متا-اپلیکیشنی-برای-کشف-رویدادهای-محلی-و-برنامه-ریزی-دورهمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چین-سیل-ریزدرام-های-مبتذل-و-همگن-هوش-مصنوعی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وین-دیزل-به-مایکل-کین-ادای-احترام-کرد-شما-انسانیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ال-فانینگ-و-گاس-ونر-نامزد-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پل-والتر-هاوزر-و-امی-بولند-هاوزر-به-عنوان-تهیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
