@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیم-تتر-وکیل-برتر-انویدیا-پشت-درهای-بسته-به-کنگره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/waymo-خدمات-روباتاکسی-خود-را-در-6-شهر-دیگر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/perplexity-یک-هکر-مستقل-هوش-مصنوعی-را-در-تلاش-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستوفر-نولان-می-گوید-امیلی-بلانت-به-دلیل-کارگردانی-غیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانک-مارشال-مایک-لاو-را-به-یاد-می-آورد-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سویفت-در-مورد-زنان-در-رهبری-هالیوود-زنی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رایان-جانسون-می-گوید-سینماها-پس-از-قرارداد-نت-فلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینا-اسپیرو-درباره-زنده-کردن-یک-حرفه-درخشان-با-بمیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
