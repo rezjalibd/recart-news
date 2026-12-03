@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-تبادل-آتش-ایران-و-آمریکا-در-تنگه-هرمز-نیویورک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اختلاف-بر-سر-حمایت-احزاب-عرب-تشکیل-دولت-آیزنکوت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-اورکاهای-فرانسه-هنوز-در-انتظار-نجات-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سناتور-جمهوری-خواه-نامزد-ترامپ-را-برای-fcc-نگه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/openai-پس-از-قرارداد-جدید-با-spacex-قطع-مکان-نما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استارت-آپ-حقوقی-هوش-مصنوعی-manifest-یک-شرکت-حقوقی-بوتیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گله-صدها-شغل-خود-را-کاهش-می-دهد-زیرا-شهرها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکروسافت-به-تازگی-یکی-از-مدیران-شرکت-پپسی-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
