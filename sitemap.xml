@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-ادامه-شیوع-آنفلوآنزا-مدارس-۵-استان-در-آغاز-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-در-جام-جهانی-والیبال-با-بلغارستان-فنلاند-و-شیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -126,6 +131,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایکل-اویتز-رسوب-مربوط-به-رابطه-جفری-اپشتین-ویرایش-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-اطلاعات-سپاه-اصفهان-درباره-بازداشت-شبکه-ای-منتسب-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وعده-جدید-مدیران-جمهوری-اسلامی-بازگشت-استادیوم-آزادی-به-چرخه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جزیره-رنگین-کمانی-ایران-در-کانون-نبرد-تهران-و-واشنگتن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوریه-اعلام-کرد-بدهی-های-دوران-بشار-اسد-به-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کتاب-پادشاهی-یاسوهیسا-هارا-جلد-کتاب-81-atop-billboard-japan/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جولی-رابرتز-خواننده-کانتری-می-گوید-سگش-به-نجات-خانواده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پدرو-پاسکال-می-گوید-مارگو-رابی-به-طور-تصادفی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بوتسی-کالینز-ماسیو-پارکر-را-به-یاد-می-آورد-او/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هانس-زیمر-درباره-تلماسه-قسمت-سوم-هری-پاتر-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیزنی-مدیرعامل-سابق-والمارت-داگ-مک-میلون-را-به-هیئت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-ابوت-ابتدایی-کریستین-دیویس-و-دیلن-مک-درموت-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگهبانان-شب-اتحادیه-در-مزرعه-نات-بری-تشکیل-می-دهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داستان-اسباب-بازی-5-فیلمنامه-ای-را-بخوانید-که-اسباب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-distillers-با-prey-برمی-گردند-اولین-آلبوم-جدید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
