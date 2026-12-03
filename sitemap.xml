@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جزیره-رنگین-کمانی-ایران-در-کانون-نبرد-تهران-و-واشنگتن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سوریه-اعلام-کرد-بدهی-های-دوران-بشار-اسد-به-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استفاده-هکرهای-جمهوری-اسلامی-از-هوش-مصنوعی-برای-افزایش-توان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-به-دلیل-تراکنش-های-مرتبط-با-ایران-علیه-شعب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -491,6 +491,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-مصاحبه-با-ده-ها-فروشنده-آمازون-خودم-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-شما-هنوز-5-روز-در-هفته-به-شما-دستور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-زودی-طلا-را-بی-ارزش-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فراخوان-مونوکسید-کربن-فورد-700000-خودروی-شاسی-بلند-را-تحت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-بری-دیوید-روبنشتاین-و-دیگر-سرمایه-گذاران-نخبه-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمایت-غول-های-فناوری-از-درخواست-آمریکا-برای-گذار-فوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-ارائه-زیرساخت-پردازشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-توییچ-پس-از-چهار-سال-از-سمت-خود-کناره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-gpt-6-2-astra-سخت-ترین-آزمون-امنیت-سایبری-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وکیل-ارشد-انویدیا-حرف-های-جنسن-هوانگ-را-در-کنگره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دیگر-تمرین-نیست-openai-anthropic-و-microsoft-خواستار-تغییر-فوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جزئیاتی-از-شخصیت-سوم-بازی-gta-6-لو-رفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تیزر-خودرو-سانتافه-۲۰۲۸-با-تغییرات-رادیکالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-openai-تا-گوگل-و-اپل-غول-های-فناوری-خواستار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/می-خواستند-کار-ما-را-تمام-کنند-حمله-مورینیو-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادای-صمیمانه-قلم-وین-دیزل-به-مایکل-کین-تو-مرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/scrubs-zach-braff-showrunner-aseem-batra-در-ادای-احترام-سام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چاک-لور-تصاحب-فناوری-هالیوود-را-کمی-نگران-کننده-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
