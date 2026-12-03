@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صلح-عمری-آپارتمان-در-قبال-مهریه-امکان-فسخ-و-بازگشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نهادهای-امنیتی-به-خانواده-جاویدنامان-ورودی-آرامستان-های-کرج-۱۸/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنها-به-طور-مرگبار-به-مردم-شلیک-کردند-یک-سگ/</loc>
+    <loc>https://recart.ir/news/نخستین-بازرسی-اتحادیه-اروپا-از-یک-نفتکش-ناوگان-سایه-روسیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیست-یخ-نمادین-بوداپست-صدمین-سالگرد-یخ-مصنوعی-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوکراین-حملات-پهپادی-روزانه-روسیه-در-کی-یف-۱۰-کشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نجات-کورینتیانس-و-سقوط-بوتافوگو-پایان-متفاوت-فصل-برای-سیدورف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-مجوز-ارائه-کمک-های-نظامی-آمریکا-به-سوریه-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-بازارچه-۶۰۰-ساله-درسدن-تا-جشن-های-برلین-آلمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میسیو-پارکر-اسطوره-فانک-و-نوازنده-ساکسفون-جیمز-براون-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باران-شدید-چادرهای-خانواده-های-آواره-فلسطینی-در-نوار-غزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیافت-فاضلاب-و-پایش-دیجیتال-آیا-فنلاند-به-ازبکستان-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -641,6 +641,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیر-ارشد-مایکروسافت-دوران-کدنویسی-خط-به-خط-به-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-گردش-مالی-فیلترشکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شکایت-جدید-حقوق-بشر-انتشارات-openai-را-هدف-قرار-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-غرور-و-تعصب-اما-کورین-و-جک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-غرور-و-تعصب-اقتباس-جین-آستن-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جانی-گیل-از-نسخه-جدید-از-umg-به-دلیل-مالکیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستوفر-نولان-می-گوید-امیلی-بلانت-به-دلیل-کارگردانی-غیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرانک-مارشال-مایک-لاو-را-به-یاد-می-آورد-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
