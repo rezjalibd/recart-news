@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پدر-جاویدنام-علی-آقاجانی-از-کشته-های-اعتراضات-انقلاب-ملی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ربودن-و-ضرب-وشتم-نماینده-کارگران-کالسیمین-بهمن-مردانی-بستری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دموکرات-ها-تا-کجا-برای-پایان-دادن-به-جنگ-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیمکت-تیم-ملی-در-سایت-کاریابی-رزومه-بدهید-شماره-ندهید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/mika-abdalla-و-jonah-hauer-king-به-قصاب-و-بلک-برد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزان-بار-در-مستند-نتفلیکس-درباره-میراث-عملا-پیچیده-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیو-مارول-استفن-بروسارد-و-جاناتان-شوارتز-را-به-عنوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازیگران-ابوت-ابتدایی-کریستین-دیویس-و-دیلن-مک-درموت-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-pinkpantheress-زیبایی-شناسی-برتز-را-برای-ساخت-stateside-zara/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-دریک-می-تواند-شکایت-خود-را-به-خاطر-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-جیسون-بازیگر-فقط-احمق-ها-و-اسب-ها-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عصر-طلایی-با-5-2-میلیون-بیننده-در-سه-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باله-جدید-لوتر-وندروس-آلوین-آیلی-قدرت-عشق-و-هنر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستین-باها-تهیه-کننده-راکی-بازی-می-کنم-شرط-بندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-انتشار-سریال-درام-کندی-از-نتفلیکس-عکس-های-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ahmir-questlove-thompson-tariq-trotter-board-contender-oscar-fletcher-street/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
