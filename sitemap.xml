@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خیز-سناتورهای-دموکرات-برای-توقف-بودجه-جنگ-با-ایران-آیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانادا-نشست-یک-گروه-همسو-با-جمهوری-اسلامی-را-متوقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کانون-نویسندگان-ایران-دست-کم-۲۰-نویسنده-در-زندان-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-دیپلمات-عراقی-در-تگزاس-به-اتهام-تلاش-برای-فریب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/متا-اپلیکیشنی-برای-کشف-رویدادهای-محلی-و-برنامه-ریزی-دورهمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چین-سیل-ریزدرام-های-مبتذل-و-همگن-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-از-سیاست-جنجالی-خود-برای-آموزش-هوش-مصنوعی-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متاسفم-جنسن-هوانگ-در-کنفرانس-انویدیا-پس-از-رسوایی-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
