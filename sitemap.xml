@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشنگتن-پست-ترامپ-درباره-جانشینی-هگست-از-متحدانش-پرس-وجو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشینگتن-پست-ترامپ-درباره-گزینه-های-جایگزینی-هگست-رایزنی-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-وجود-ممنوعیت-بسیاری-از-برنامه-های-برهنه-محبوب-deepfake/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تصویب-قانون-عظیم-انرژی-در-کنگره-آمریکا-مسیر-ساخت-دیتاسنترهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کلی-کلارکسون-حلقه-ejae-در-برنامه-ویژه-مرکز-راکفلر-ستاره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/esper-mami-سازنده-doraemon-انیمه-جدیدی-از-nhk-و-madhouse/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دنیس-ویلنوو-پیش-از-دون-و-جیمز-باند-همکاری-رابرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلیشیا-کیز-و-سوئیز-بیتز-تاریخ-انتشار-آلبوم-مشترک-lovers/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-تماشای-نورپردازی-درخت-کریسمس-مرکز-راکفلر-با-اجرای-سینتیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ebidan-بله-توکیو-برای-چهارمین-هفته-در-مجموع-با-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
