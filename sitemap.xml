@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ربودن-و-ضرب-وشتم-نماینده-کارگران-کالسیمین-بهمن-مردانی-بستری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آناتومی---دیمیتری-شوستاکوویچ-چگونه-ابهام-به-سلاح-بقا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نیمکت-تیم-ملی-در-سایت-کاریابی-رزومه-بدهید-شماره-ندهید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مأموران-امنیتی-شش-زن-بهائی-را-در-اصفهان-به-اتهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-جلسه-شهادت-مدیرعامل-انویدیا-در-سنای-آمریکا-چه-گذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوانگ-در-برابر-پرسش-های-سنا-ترامپ-با-دفاع-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/backbone-به-بازی-های-رایانه-شخصی-گسترش-می-یابد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برلیناله-۲۰۲۷-با-نمایش-فیلمی-از-یک-کارگردان-ایرانی-تبار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-دریک-می-تواند-شکایت-خود-را-به-خاطر-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-partnership-نویسنده-کارگردان-جسی-آیزنبرگ-موسیقی-زیبایی-را-با-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سینا-آگودونگ-درباره-آینده-کری-صحبت-می-کند-با-حاشیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ahmir-questlove-thompson-tariq-trotter-board-contender-oscar-fletcher-street/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جی-جی-آبرامز-ربات-بد-و-سونی-پیکچرز-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-هتل-های-هیلتون-برای-تعطیلات-در-شیکاگو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قرارداد-اسکار-415-میلیون-دلاری-یوتیوب-با-افشای-آکادمی-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
