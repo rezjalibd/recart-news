@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-دو-ایرانی-در-استانبول-عمل-زیبایی-برای-تسهیل-ورود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موج-مسمومیت-های-الکلی-از-نیشابور-تا-کیش-نماینده-مجلس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شرایط-جنگی-و-اولویت-باربری-مانع-بازگشت-قطار-تهران-به/</loc>
+    <loc>https://recart.ir/news/اروپا-تونایت-پیامدهای-دیپلماتیک-حملات-به-کی-یف-و-مالیات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نگاهی-به-پشت-صحنه-ویترین-های-پرتحرک-کریسمس-در-پاریس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مکرون-اروپا-را-به-تسریع-سرمایه-گذاری-در-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-متا-موظف-شد-گزارش-محتوای-غیرقانونی-در-فیس/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۲-آذر-۱۴۰۵-۳-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تام-راثمن-72-ساله-از-سونی-می-گوید-زمانی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نسل-زد-در-محاصره-جنگ-ها-گرانی-و-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-halo-بعدی-ایکس-باکس-توسط-کهنه-سربازان-fortnite-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلسکوپ-گایا-از-هزاران-سیاره-فراخورشیدی-احتمالی-و-23-سیاهچاله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-افزایش-واکنش-های-نظارتی-flock-28-درصد-از-نیروی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنترلر-موبایل-پسند-پلی-استیشن-backbone-اکنون-بیشتر-شبیه-dualshock/</loc>
+    <loc>https://recart.ir/news/نویدکیا-تارتار-پرسپولیس-را-به-تیمی-منظم-تبدیل-کرده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,6 +802,66 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الا-لنگلی-تور-قاصدک-را-با-نمایش-های-جدید-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-بزرگترین-داستان-موسیقی-هوش-مصنوعی-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنجل-سری-جدید-اجرای-colorsxstudios-را-آغاز-کرد-می-خواستم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنیفر-لوپز-بزرگترین-موفقیت-هایش-را-شکست-تاریخچه-نمودار-بیلبورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیوی-سازنده-نقش-انتقادی-و-فاکس-در-حال-توسعه-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-نوار-کناری-مرزی-جدید-جشنواره-فیلم-ساندنس-در-بولدر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکتیویژن-بازی-های-متدیکال-را-برای-توسعه-halo-بعدی-خریداری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tubi-cco-در-مورد-درس-هایی-از-موفقیت-حاشیه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خلبان-اچ-بی-او-ایسا-رائه-پنج-بازیگر-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-در-مقابل-اولیویا-و-5-مورد-دیگر-که-باید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایکس-باکس-بازی-های-متدیکال-را-برای-توسعه-بازی-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bratz-dolls-speak-mga-entertainment-iheart-podcasts-و-virtue-team/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -912,71 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لوسی-هیل-و-وینسنت-ریگان-پیشروترین-تریلر-بقا-the-watchtower/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-دوم-غرور-و-تعصب-چه-زمانی-در-نتفلیکس-پخش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/justice-share-دو-ابزار-gta-vi-قبل-از-انتشار-score/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وین-دیزل-دوست-نزدیک-مایکل-کین-را-در-ادای-احترام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنده-برلین-دانیل-هندلر-و-لوکس-پاسکال-ستاره-در-فون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موبی-برنده-نخل-طلای-کن-فیلم-کوتاه-برای-مخالفان-در-278a65/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هالمارک-امتیاز-کریسمس-را-با-موزیکال-جدیدی-از-جاناتان-بنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-های-جنجالی-و-حتی-منفور-فصل-2-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/justice-drop-two-gta-vi-آهنگ-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-آنی-دی-فرانکو-ماسیو-پارکر-را-به-پرنس-معرفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-ویدیویی-موردانتظار-مرد-آهنی-ea-سرانجام-سال-آینده-منتشر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-های-dune-3-و-فرار-از-baywatch-آنچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاملات-کنسرت-پخش-زنده-در-اینجا-نحوه-دریافت-35-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قبل-از-تعطیلات-کوتاه-bob-s-burgers-شیرجه-بزنید-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
