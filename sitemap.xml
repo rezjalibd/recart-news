@@ -331,6 +331,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مأموریت-های-روبات-های-اوکراین-و-تلفات-جنگ-روسیه-هر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-هدایای-لوازم-آشپزخانه-برای-هر-بزرگسال-در-لیست-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غرق-شدن-کشتی-در-بندرانزلی-جست-وجو-برای-نجات-مفقودشدگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بانک-مرکزی-برداشت-غیرحضوری-از-حساب-۸-صرافی-رمزارزی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراتر-از-نفت-و-گاز-ساختن-آینده-ای-مبتنی-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بحران-رم-بازار-کامپیوترهای-اقتصادی-را-به-مرز-نابودی-کشانده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چین-کیم-جونگ-اون-سفر-رسمی-اش-را-با-بازدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هوانگ-در-برابر-پرسش-های-سنا-ترامپ-با-دفاع-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مهمترین-شاخص-در-هوش-مصنوعی-هنوز-قرمز-نشده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-مدیرعامل-انویدیا-نشت-زنجیره-تامین-را-عامل-قاچاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/minimax-m4-اینجاست-یک-مدل-مرزی-جدید-بهینه-شده-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دوربین-های-flock-همه-جا-هستند-مشتریان-آن-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-کولوسال-دو-توله-گرگ-وحشت-دیگر-به-دنیا-آورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-رسوایی-جاسوسی-nvidia-a-i-را-فاش-کرد-مسابقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برلیناله-۲۰۲۷-با-نمایش-فیلمی-از-یک-کارگردان-ایرانی-تبار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-گفته-این-مهمان-تیلور-سویفت-و-تراویس-کلس-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-برتر-تلویزیون-جوایز-afi-the-pitt-widow-s-bay/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-afi-فیلم-اودیسه-تلماسه-3-من-راکی-بازی-می-کنم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوک-ایوانز-به-خلبان-سفینه-فضایی-زمین-برای-دیزنی-پلاس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فینال-خیره-کننده-و-پر-اشک-آزی-آزبورن-مامان-من/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-برتر-afi-روز-افشا-من-راکی-بازی-می-کنم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپایک-لی-در-مورد-چگونگی-ایجاد-تبلیغات-نمادین-مایکل-جردن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایش-گارفیلد-با-تیزر-تعطیلات-11-days-of-catmas-خلاصه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سیل-امیدبخش-اسکار-اسلواکی-را-نادیده-نگیرید-داستانی-متحرک-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستند-روزان-بار-در-نتفلیکس-در-دست-ساخت-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیتر-بهترین-است-پسر-burna-در-رتبه-اول-جدول-آهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/roseanne-barr-doc-در-نتفلیکس-فرود-می-آید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/framestore-در-40-سالگی-چگونه-vfx-powerhouse-از-take-on/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوش-ون-گوگ-کنسرت-را-پس-از-تشخیص-پنومونی-آمایا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زندایا-درباره-جدایی-سالم-از-فصل-پایانی-euphoria-و-اعتبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شانون-تورنتون-و-کوفی-سیریبو-رهبری-فیلم-بیوگرافی-تابیتا-براون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گریسی-آبرامز-از-تیلور-سوئیفت-با-ایده-آهنگ-غافلگیرکننده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
