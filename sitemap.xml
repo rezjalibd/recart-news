@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/علی-و-فرامرز-سهرابی-بازداشت-شدگان-دی-ماه-مجموعا-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دموکرات-ها-تا-کجا-برای-پایان-دادن-به-جنگ-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فولاد-۰-۰-تراکتور-تساوی-بدون-گل-در-اهواز-به-سود/</loc>
+    <loc>https://recart.ir/news/شورش-علیه-بنت-در-حزب-خودش-آیا-احزاب-عربی-سرنوشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-زن-و-مرد-در-بریتانیا-به-ظن-همکاری-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لبنان-مشاور-نظامی-بشار-اسد-را-در-پرونده-حملات-شیمیایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -656,6 +656,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-بریتانیا-می-گوید-هیچ-کس-تهدید-سایبری-را-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باستان-شناسان-ادعا-می-کنند-مقبره-اسکندر-مقدونی-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشکلات-آیفون-دوئو-اپل-ادامه-دارد-کاربران-از-برآمدگی-نمایشگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدها-و-کوپن-های-تبلیغاتی-متا-کوئست-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-کوپن-steelseries-15-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-برتر-tuft-needle-برای-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
