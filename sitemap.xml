@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حملات-روسیه-به-شهرهای-اوکراین-۲۵-نفر-کشته-و-ده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وای-نت-درباره-ادعای-رسانه-ای-عملیات-نظامی-یکجانبه-اسرائیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -341,6 +346,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-اینجا-چیزی-است-که-ما-در-مورد-آزمایش-اخیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مقام-پنتاگون-گزارش-دموی-تسلیحات-فضایی-چین-را-تایید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-از-تصمیم-برای-تغییر-نام-فرودگاه-جان-وین-انتقاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slayyyter-تاریخ-مسابقات-آرنای-آمریکای-شمالی-و-اروپا-را-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-پس-از-رای-گیری-برای-حذف-نام-جان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
