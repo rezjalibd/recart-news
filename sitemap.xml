@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشته-شدن-یک-نیروی-هنگ-مرزی-ایران-در-درگیری-مسلحانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خاموشی-های-طولانی-مدارس-تاریک-و-قبض-های-سنگین-گاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گل-زرین-نعمتی-زن-۵۰-ساله-با-شلیک-مستقیم-ماموران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -501,6 +501,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فروش-تشک-هلیکس-سایبری-دوشنبه-2026-در-midnight-luxe-صرفه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-شرکتی-ساختم-که-به-مبلغ-میلیون-ها-دلار-خریداری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-نیز-هیچ-ایده-ای-در-مورد-چگونگی-پیگیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درون-ازدواج-غیر-متعارف-وارن-بافت-چگونه-سرمایه-گذار-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیراندازی-های-فیلم-در-خیابان-های-شهر-نیویورک-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نقش-stanley-tucci-eyeing-در-فصل-3-mobland/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-واکنش-ها-به-تل-ماسۀ-۳-دنیس-ویلنوو-نمایشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-ظاهر-تور-مطبوعاتی-زندایا-از-تلماسه-تا-چالنجرها-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
