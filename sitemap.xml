@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دلار-۳۰۳-هزار-تومانی-و-سفره-های-خالی-یک-کیسه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آلمان-بسته-دفاع-فضایی-۶-۷-میلیارد-یورویی-تدارک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بچه-نداشت-زمانی-که-زوال-عقل-تنها-زندگی-کردن-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هشدار-امنیت-ملی-آمریکا-درباره-تهدید-رمزنویسی-با-کشف-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -672,6 +672,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوشی-اقتصادی-جدیدی-که-بی-شباهت-به-آیفون-۱۸-پرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دستور-متا-برای-محافظت-از-کاربران-در-برابر-a-i/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جنجال-در-فوتبال-برزیل-۴۰۰-پاس-بدون-حمله-برای-فرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/picturehouse-2027-را-برای-پخش-زنده-در-سینماهای-سراسر-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وین-دیزل-به-مایکل-کین-ادای-احترام-کرد-شما-انسانیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اجرای-جیمی-فاکس-پسر-کوچک-درامر-را-در-ویژه-کریسمس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
