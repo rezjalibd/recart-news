@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتصاب-سراسری-کامیون-داران-و-رانندگان-خودروهای-سنگین-در-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زمان-انتظار-برای-خانه-دار-شدن-در-ایران-به-بیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -51,7 +56,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعتصاب-سراسری-کامیون-داران-و-رانندگان-خودروهای-سنگین-در-ایران/</loc>
+    <loc>https://recart.ir/news/اعتصاب-سراسری-کامیون-داران-و-رانندگان-خودروهای-سنگین-در-ایران-faa4ee/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-پس-از-ده-ماه-غیبت/</loc>
+    <loc>https://recart.ir/news/غرق-شدن-کشتی-در-بندرانزلی-دو-کشته-بر-جا-گذاشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/باغ-نور-ملکه-الیزابت-در-کاخ-گودولو-یادآور-گذشته-سلطنتی/</loc>
+    <loc>https://recart.ir/news/مرکز-آمار-ایران-از-تورم-نقطه-به-نقطه-۹۱-درصدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازی-cricut-s-joy-2-60-دلار-تخفیف-دارد-و/</loc>
+    <loc>https://recart.ir/news/غول-های-فناوری-از-درخواست-آمریکا-برای-گذار-فوری-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -642,6 +647,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غول-های-فناوری-توصیه-می-کنند-که-به-روش-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رهبران-فناوری-و-nsa-هشدار-می-دهند-که-اکنون-دریچه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روزی-که-نخستین-پیامک-تاریخ-ارسال-شد-و-پلی-استیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جلسه-۹-ساعته-مدیر-حقوقی-انویدیا-ابعاد-تازه-ای-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونق-هوش-مصنوعی-در-اروپا-می-تواند-به-اندازه-بلژیک/</loc>
+    <loc>https://recart.ir/news/چی-مک-براید-ستاره-باستون-پابلیک-و-هاوایی-فایو-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -837,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلوفیس-در-پی-یک-حادثه-خشونت-خانگی-در-لس-آنجلس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تونی-گیلروی-فیلمساز-بیهموث-توسط-ارکستر-مجلسی-لس-آنجلس-تجلیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/scrubs-با-ادای-احترام-به-یک-همکار-سابق-200-قسمت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ال-فانینگ-و-گاس-ونر-نامزد-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
