@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تلاش-عجیب-راننده-چینی-برای-فریب-پلیس-به-کمک-سیستم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قانونگذاران-می-گویند-جنسن-هوانگ-و-تیم-تتر-وکیل-انویدیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-با-بررسی-یک-سلفی-از-چهره-خطر-مرگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنی-سندرز-در-سخنرانی-سنای-آمریکا-هوش-مصنوعی-را-اضطراری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
