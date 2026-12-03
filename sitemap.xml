@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/احتمال-اعدام-حسین-علیزاده-آذر-به-اتهام-سب-النبی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاخ-آفریقا-زیر-سایه-جنگ-پای-ایران-ترکیه-اسرائیل-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-در-ایران-غیرحضوری-شدن-مدارس-و-تعطیلی-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-اطلاعات-سپاه-اصفهان-درباره-بازداشت-شبکه-ای-منتسب-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسوشیتدپرس-رادار-ارتش-آمریکا-در-کویت-حمله-پهپادی-ایران-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خیز-سناتورهای-دموکرات-برای-توقف-بودجه-جنگ-با-ایران-آیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خیز-سناتورهای-دموکرات-برای-توقف-بودجه-جنگ-با-ایران-آیا-9a7d85/</loc>
+    <loc>https://recart.ir/news/کارشناسان-هشدار-می-دهند-اروپا-برای-همه-گیری-بعدی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرخش-غیرمنتظره-در-تصمیم-نیمار-بازنشستگی-منتفی-شد-تمدید-قرارداد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درهای-بیشتر-نه-ارزش-بیشتر-چه-چیزی-گذرنامه-را-قدرتمند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چین-سوئیچ-کشتن-احساسات-را-برای-همراهان-روبات-پیشنهاد-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-افزایش-واکنش-های-نظارتی-flock-28-درصد-از-نیروی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کنترلر-موبایل-پسند-پلی-استیشن-backbone-اکنون-بیشتر-شبیه-dualshock/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,52 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ویروس-عامل-تبخال-ممکن-است-خطر-ابتلا-به-آلزایمر-را/</loc>
+    <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمازون-آنتروپیک-گوگل-و-دیگران-به-دلیل-نگرانی-های-هوش/</loc>
+    <loc>https://recart.ir/news/فیلم-indie-doc-platform-jolt-film-ابزاری-برای-مخاطب-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mobland-استنلی-توچی-را-به-عنوان-سریال-معمولی-اضافه-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پینک-فلوید-نسخه-اولیه-سگ-ها-را-به-مناسبت-پنجاهمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tiktok-جوایز-tiktok-را-برای-دومین-سال-بازمی-گرداند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاورهاوس-جدید-پارامونت-بالاخره-سکوتش-را-می-شکند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-رودریگو-در-مورد-مرزهای-اینترنت-استراحت-کردن-خواستن-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-morning-show-فصل-5-اپل-اولین-نگاهی-به-جنیفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هانس-زیمر-در-مورد-آهنگسازی-دون-قسمت-سوم-هری-پاتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-tiktok-قرار-است-در-ژانویه-2027-بازگردند-نامزدها-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,11 +847,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازنده-tinder-swindler-به-مناسبت-سالگرد-دالی-گوسفند-با-پادکست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پینک-فلوید-نسخه-اولیه-سگ-ها-را-به-مناسبت-پنجاهمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -932,51 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جشنواره-فیلم-روتردام-برای-قدردانی-از-جانور-dp-josée-deshaies/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترایبکا-در-جشنواره-فیلم-پرتغال-برنامه-گفتگوی-زنده-در-اواخر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-در-تابستان-2027-مکان-سرگرمی-لاس-وگاس-را-افتتاح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/newport-the-great-folk-dream-به-magnolia-فروخته-شد-تاریخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-tiktok-در-سال-2027-بازخواهد-گشت-نامزدهای-جایزه-خالق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاکستان-دو-توله-شیر-سفید-کمیاب-در-باغ-وحش-پیشاور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-یک-کنسرت-جانبی-به-عنوان-دربان-تعطیلات-دارم-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چالش-تازه-اینفانتینو-در-آستانه-انتخابات-فیفا-ستاره-های-فوتبال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/picturehouse-2027-را-برای-پخش-زنده-در-سینماهای-سراسر-بریتانیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرگور-شارپ-مدیر-اجرایی-starstruck-پس-از-15-سال-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
