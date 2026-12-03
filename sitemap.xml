@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محکومیت-بهروز-غلامی-از-بازداشت-شدگان-اعتراضات-دی-ماه-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پدر-جاویدنام-علی-آقاجانی-از-کشته-های-اعتراضات-انقلاب-ملی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دموکرات-ها-تا-کجا-برای-پایان-دادن-به-جنگ-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دشمنانی-که-به-هم-نیاز-دارند-چگونه-چپ-و-راست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -351,6 +351,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جرد-کوشنر-از-سایمون-و-شوستر-به-خاطر-دلارهای-کلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیلبورد-ژاپن-نمودارهای-پایان-سال-2026-kenshi-yonezu-bts-mrs/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-اوج-گیری-داوید-لیزنار-حامی-کسب-وکار-اوراق-قرضه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بانک-مرکزی-برداشت-غیرحضوری-از-حساب-۸-صرافی-رمزارزی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراتر-از-نفت-و-گاز-ساختن-آینده-ای-مبتنی-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سونی-در-حال-ارائه-پیش-سفارش-برای-ps5-های-بازسازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -507,6 +512,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جابه-جایی-مرموز-بیت-کوین-های-۱۷-ساله-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-کرامر-مدیر-عامل-شرکت-به-اعضا-می-گوید-درآمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غول-های-انرژی-خلیج-فارس-برای-کاهش-ریسک-های-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینرسیا-اینترپرایز-به-100-میلیون-دیود-لیزر-برای-یک-نیروگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-تشک-هلیکس-سایبری-دوشنبه-2026-در-midnight-luxe-صرفه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/niva-می-گوید-لایحه-گمانه-زنی-بلیت-قبل-از-کنگره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاترین-لاناسا-از-پیت-با-mgmt-entertainment-امضا-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الکس-نیول-گلی-در-نقش-ریف-راف-به-نمایش-ترسناک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mgm-تصویر-مجموعه-هفت-باشکوه-را-در-حالی-که-تیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-راکی-بازی-می-کنم-چرا-پیتر-فارلی-قمار-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-باعث-شد-تا-سناتورها-در-هر-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
