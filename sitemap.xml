@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شرایط-جنگی-و-اولویت-باربری-مانع-بازگشت-قطار-تهران-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بریتانیا-دو-نفر-را-به-ظن-همکاری-با-سرویس-اطلاعاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-در-پی-ده-ماه-غیبت/</loc>
+    <loc>https://recart.ir/news/در-اوکراین-حملات-پهپادی-روز-روسیه-در-کی-یف-۱۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسرائیل-پس-از-آزمایش-موفق-پیکان-۴-در-پی-تسریع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/visionpsy2-فشار-دادن-sub-1b-frontier-برای-vlm-های-روی-دستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ماشین-حساب-اندروید-حالا-نرخ-ارز-را-هم-نشان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/20-تخفیف-کد-تبلیغاتی-سامسونگ-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ممکن-است-iphone-duo-مشکلات-لولای-بیشتری-داشته-باشد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عرضه-سخت-آیفون-duo-اپل-با-کمبود-صفحه-نمایش-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
