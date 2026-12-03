@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۱۰۰-روز-محاصره-دریایی-آمریکا-جهش-۴۸-درصدی-دلار-توقف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-فرودگاه-های-دبی-چرا-صنعت-هوانوردی-اروپا-به-اصلاح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دلار-۳۰۳-هزار-تومانی-و-سفره-های-خالی-یک-کیسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-کدهای-کوپن-madewell-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کدهای-تخفیف-زیتون-و-ژوئن-که-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هشدار-امنیت-ملی-آمریکا-درباره-تهدید-رمزنویسی-با-کشف-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -672,6 +672,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-یک-جفت-انرژی-تجدیدپذیر-و-زنگ-های-زنگ-رمزگذاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/17-بهترین-هدیه-فیل-سفید-به-علاوه-جعبه-شوخی-برای/</loc>
+    <loc>https://recart.ir/news/چالش-تازه-اینفانتینو-در-آستانه-انتخابات-فیفا-ستاره-های-فوتبال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بلوفیس-در-پی-یک-حادثه-خشونت-خانگی-در-لس-آنجلس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وین-دیزل-به-مایکل-کین-ادای-احترام-کرد-شما-انسانیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
