@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لالایی-های-مادران-و-گهواره-های-کودکان-میراثی-که-جهانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-جمهوری-اسلامی-خاک-اروپا-را-تهدید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس-bd06d2/</loc>
+    <loc>https://recart.ir/news/پاریس-پیکر-شش-قربانی-باغ-وحش-های-انسانی-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشورهای-اتحادیه-اروپا-توافق-کردند-صدور-ویزا-برای-گردشگران-روس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مانع-تازه-در-مسیر-تشکیل-دولت-آیزنکوت-در-اسرائیل-نتانیاهو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حیات-وحش-آفریقا-از-نزدیک-بهترین-مقاصد-سافاری-برای-فهرست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/منطقه-پرواز-ممنوع-به-خاطر-بزرگ-ترین-جغد-اروپا-ساخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بررسی-peloton-tread-vision-آیا-ارزشش-را-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-asus-rog-xbox-ally-x20-anniversary-bundle/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-و-anthropic-در-میان-کسانی-که-زنگ-خطر-بزرگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/2026-نشان-داد-که-ویندوز-نمی-تواند-ایکس-باکس-باشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دوربین-پرچمدار-جدید-نیکون-z70-dx-ویدیوهای-خام-41-مگاپیکسلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترنس-تائو-برنامه-ای-برای-درک-شیب-ریاضی-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-گفته-جی-پی-مورگان-تجارت-هوش-مصنوعی-در-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/می-خواستند-کار-ما-را-تمام-کنند-حمله-مورینیو-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -851,12 +851,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استودیو-بی-بی-سی-داستان-های-سمینال-eastenders-و-silent/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-وال-کیلمر-فیلمسازان-کلیپی-از-بازیگر-شبیه-سازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/12-12-12-تهیه-کننده-خالق-the-night-manager-نمایشگاه/</loc>
+    <loc>https://recart.ir/news/تهیه-کننده-12-12-12-سازنده-مدیر-شب-نمایشگاه-الکتریک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیو-بی-بی-سی-داستان-های-سمینال-eastenders-و-silent/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلی-کلارکسون-حلقه-ejae-در-برنامه-ویژه-مرکز-راکفلر-ستاره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/esper-mami-سازنده-doraemon-انیمه-جدیدی-از-nhk-و-madhouse/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
