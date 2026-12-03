@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشته-شدن-یک-زن-در-عملیات-پلیس-برای-بازداشت-متهمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشته-شدن-یک-نیروی-هنگ-مرزی-ایران-در-درگیری-مسلحانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-دو-نفر-در-بریتانیا-به-ظن-همکاری-با-سرویس/</loc>
+    <loc>https://recart.ir/news/حزب-و-کس-اسپانیا-و-اروپا-را-چقدر-به-راست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-در-صورت-پیروزی-در-۲۰۲۷-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -251,7 +261,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-در-صورت-پیروزی-در-۲۰۲۷-به/</loc>
+    <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-در-صورت-پیروزی-در-۲۰۲۷-به-dab565/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکزیک-سیل-های-مرگبار-در-باخا-کالیفرنیا-صدها-نفر-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اوکراین-حملات-پهپادی-روز-روسیه-در-کی-یف-۱۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دست-کم-۲۴-کشته-و-۹۰-زخمی-در-حملات-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/character-ai-برای-فروش-آنچه-از-نام-تجاری-و-کسب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویروس-عامل-تبخال-ممکن-است-خطر-ابتلا-به-آلزایمر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمازون-آنتروپیک-گوگل-و-دیگران-به-دلیل-نگرانی-های-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-استارتاپ-زمین-گرمایی-شرط-می-بندد-که-لیزرها-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-ارائه-زیرساخت-پردازشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-توییچ-پس-از-چهار-سال-از-سمت-خود-کناره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
