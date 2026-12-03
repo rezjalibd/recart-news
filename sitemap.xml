@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موج-مسمومیت-های-الکلی-از-نیشابور-تا-کیش-نماینده-مجلس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احتمال-اعدام-حسین-علیزاده-آذر-به-اتهام-سب-النبی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شرایط-جنگی-و-اولویت-باربری-مانع-بازگشت-قطار-تهران-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-دو-نفر-را-به-ظن-همکاری-با-سرویس-اطلاعاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وارن-به-خاطر-فروش-تراشه-های-چین-و-روابط-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپلیکیشن-سال-آیفون-اپل-یک-برنامه-دوربین-بازیگوش-است-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-برنامه-ها-و-بازی-های-سال-۲۰۲۶-آیفون-معرفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عصر-هوش-مصنوعی-چگونه-ظاهر-محصولات-گوگل-را-تغییر-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هفت-راه-برای-افزایش-عمر-باتری-کنترلر-ps5-هنگام-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلودفلر-و-سولانا-برنامه-مهاجرت-به-رمزنگاری-پساکوانتومی-را-جلو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-دولت-بریتانیا-برای-حمله-هوش-مصنوعی-آماده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -761,37 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارزان-تر-بهتر-کارآمدتر-دستیار-هندزفری-بعدی-فورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-مشخصات-اسنپ-عینک-های-ar-مستقل-تمیز-هستند-همه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-موتورولا-signature-27-برتری-فنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-plaud-one-هدفون-های-هوش-مصنوعی-تقریبا-درست-انجام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-موتورولا-signature-27-daring-and-decadent/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-سرویس-جداسازی-هوش-مصنوعی-dystopian-در-واقع-یک-شیرین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/waxahatchee-و-kevin-morby-در-south-on-35-با-آرامش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستارگان-تلماسه-در-انتقام-جویان-روز-رستاخیز-برای-آخر-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-دفاع-از-سویفتی-طرفداران-تیلور-رپ-بدی-دریافت-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کانی-بریتون-رئیس-هیئت-داوران-کنسرو-انحصاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ویدیوی-پرایم-یک-یلواستون-بریتانیایی-را-شکار-می-کند-حماسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/waxahatchee-و-kevin-morby-south-on-35-را-در-new/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ببینید-چه-کاری-آنها-را-وادار-کردید-روانشناسی-سوئیفتی-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شوک-به-فلیک-و-بارسلونا-سال-۲۰۲۶-برای-لامین-یامال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/yule-برای-آن-جلسه-دیر-باشید-فصل-تعطیلات-30-کارمند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
