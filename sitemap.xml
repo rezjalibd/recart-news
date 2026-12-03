@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-شکست-انتخاباتی-سوسیالیست-ها-پلیس-اسپانیا-خواستار-تحقیق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اوکراین-دوربین-مداربسته-لحظه-اصابت-حمله-روسیه-به-مرکز-خریدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-پلیس-جنایی-آلمان-باندهای-مافیایی-در-حال-قبضه-قدرت/</loc>
+    <loc>https://recart.ir/news/داراکسونراسیب-برای-سرطان-متاستاتیک-لوزالمعده-در-سراسر-ایتالیا-رایگان-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سی-ان-ان-حمله-احتمالی-ایران-به-مراکز-داده-اقتصاد/</loc>
+    <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرورگر-وب-جدید-dew-یک-جایگزین-arc-با-عوامل-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-metroid-prime-4-beyond-برای-سوییچ-2-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-بیت-کوین-پس-از-هشدار-درباره-خطرات-رمزنگاری-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فورد-پس-از-نشت-اگزوز-دو-نفر-را-فراخوان-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشمندان-ژاپنی-رنگی-بدون-رنگدانه-ساخته-اند-که-تقریبا-هیچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -761,37 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیت-کوین-به-دلیل-هشدارهای-مربوط-به-رمزگذاری-تهدید-کننده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانلود-یک-جفت-انرژی-تجدیدپذیر-و-زنگ-های-زنگ-رمزگذاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوشی-اقتصادی-جدیدی-که-بی-شباهت-به-آیفون-۱۸-پرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-مراکز-داده-را-تعلیق-کرد-به-هر-حال-ممکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-غول-های-فناوری-هشدار-فوری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-۶۱۵-متقاضی-تا-۵-استارتاپ-روایت-کارخانه-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تولد-ماستودون-مارک-آزی-آزبورن-با-جلد-supernaut/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنده-انسی-ویولونیست-دو-جایزه-خلاقانه-آکادمی-آسیا-از-جمله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاش-سافدی-درباره-تولید-اسلیت-از-جمله-سرزمین-نود-اثر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وارنر-رکوردز-تونجی-بالوگون-را-رئیس-موسیقی-شهری-معرفی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-مصاحبه-نادر-بریتنی-اسپیرز-تولد-45-سالگی-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/radial-bags-عکس-ترسناک-چکشی-کیسی-واکر-ithaqua/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستندهای-کلی-ریپا-و-مارک-کنسوئلوس-squatters-get-the-f/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-تبلیغاتی-برادوی-dkc-o-m-آرون-مایر-و-ماری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-من-گوش-کن-کمدی-مستقل-با-بازی-جرمی-هولم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
