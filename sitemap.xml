@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وعده-جدید-مدیران-جمهوری-اسلامی-بازگشت-استادیوم-آزادی-به-چرخه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جزیره-رنگین-کمانی-ایران-در-کانون-نبرد-تهران-و-واشنگتن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گل-زرین-نعمتی-زن-۵۰ساله-اهل-خرم-آباد-با-شلیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استفاده-هکرهای-جمهوری-اسلامی-از-هوش-مصنوعی-برای-افزایش-توان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-arm-پس-از-رد-رویکرد-انویدیا-در-مورد-پرداخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-استارتاپ-زمین-گرمایی-شرط-می-بندد-که-لیزرها-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-ارائه-زیرساخت-پردازشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غول-های-فناوری-توصیه-می-کنند-که-به-روش-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رهبران-فناوری-و-nsa-هشدار-می-دهند-که-اکنون-دریچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-ارتباطات-در-گفت-وگو-با-زومیت-رجیستری-باید-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
