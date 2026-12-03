@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تحقیق-داخلی-بانک-پاکستانی-پس-از-اتهام-آمریکا-درباره-کمک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرایط-جنگی-و-اولویت-باربری-مانع-بازگشت-قطار-تهران-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یکی-دیگر-از-متهمان-تجاوز-جنسی-با-نام-تجاری-راسل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برهان-ادوائیان-در-پی-تیراندازی-نیروهای-امنیتی-زخمی-شد-همسرش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسنوپ-داگ-برای-کریسمس-با-all-star-ویژه-حضور-پیدا-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/shark-tank-india-ساحل-خطار-را-مجری-فصل-ششم-معرفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیش-نمایش-نام-های-چهار-انجمن-بزرگ-چه-چیزی-واجد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آدرین-کندی-درگذشت-نمایشنامه-نویس-مشهور-سیاه-پوست-که-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
