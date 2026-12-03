@@ -176,6 +176,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آنچه-که-هر-یک-از-طرفین-در-پرونده-پرخطر-ar-15/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یکی-دیگر-از-متهمان-تجاوز-جنسی-با-نام-تجاری-راسل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ثبت-نخستین-مرگ-ناشی-از-آنفلوآنزا-در-هرمزگان-هم-زمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واژگونی-کشتی-تجاری-در-بندر-انزلی-شماری-از-خدمه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کریسمس-با-اسنوپ-اینجا-جایی-است-که-ویژه-تعطیلات-آنلاین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ماسیو-پارکر-درگذشت-معمار-تأثیرگذار-فانک-که-برای-جیمز-براون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استریم-های-the-beach-boys-پس-از-مرگ-مایک-لاو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نایک-لباس-های-جدید-nba-تی-های-الهام-گرفته-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
