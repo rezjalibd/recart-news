@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-پلیس-جنایی-آلمان-باندهای-مافیایی-در-حال-قبضه-قدرت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرخش-غیرمنتظره-در-تصمیم-نیمار-بازنشستگی-منتفی-شد-تمدید-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هواداران-حزب-الله-برای-دومین-شب-در-بیروت-تظاهرات-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیروزی-دراماتیک-چلسی-و-لیورپول-در-وقت-های-اضافه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/anthropic-openai-و-دیگران-برای-ارتقاء-فوری-به-رمزگذاری-پیشرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چین-با-درخواست-شرکت-های-بزرگ-آمریکا-برای-کاهش-سرعت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دوربین-پرچمدار-جدید-نیکون-z70-dx-ویدیوهای-خام-41-مگاپیکسلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینستاگرام-جلوی-پیشنهاد-محتوای-واقع-گرایانه-هوش-مصنوعی-بدون-برچسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-از-مدل-های-جمینای-4-لایو-رونمایی-کرد-مکالمه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-ارشد-مایکروسافت-دوران-کدنویسی-خط-به-خط-به-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
