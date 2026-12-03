@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پادکست-پرونده-یک-قتل-۱۷---از-کشف-اجساد-تکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نبرد-اراده-و-تاب-آوری-در-خلیج-فارس-ترامپ-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشته-شدن-یک-زن-در-عملیات-پلیس-برای-بازداشت-متهمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-تهران-به-کشورهای-خلیج-فارس-درباره-همکاری-با-محاصره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حکم-زندان-و-ممنوع-الخروجی-خواهرزاده-جاویدنام-جواد-حیدری-تایید/</loc>
+    <loc>https://recart.ir/news/وزیر-دارایی-سوریه-حتی-یک-دلار-از-بدهی-هایمان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تاریخ-سازی-اشرف-حکیمی-توپ-طلای-آفریقا-به-ستاره-مراکشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آژیر-خطر-در-منچستر-یونایتد-پوچتینو-بدترین-شروع-۱۰۵-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-مراکز-داده-را-تعلیق-کرد-به-هر-حال-ممکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-را-نادیده-نگیرید-غول-های-فناوری-هشدار-فوری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-۶۱۵-متقاضی-تا-۵-استارتاپ-روایت-کارخانه-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بالاتر-از-آمریکا-۴۵-درصد-مقالات-کنفرانس-جهانی-تراشه-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-را-نادیده-نگیرید-غول-های-فناوری-هشدار-جدیدی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپیس-ایکس-برای-ساخت-دیتاسنترهایش-به-دنبال-دورزدن-مقررات-آلودگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زن-در-مرکز-حماسه-جاسوسی-nvidia/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/art-basel-miami-2026-هنرمندان-با-شروع-هوش-مصنوعی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-به-روزرسانی-های-زنده-از-جلسه-استماع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جنجال-در-فوتبال-برزیل-۴۰۰-پاس-بدون-حمله-برای-فرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گرگور-شارپ-مدیر-اجرایی-starstruck-پس-از-15-سال-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طبق-گزارش-ها-خدمه-هری-پاتر-پرچم-غرور-ترنسجندر-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اجرای-جیمی-فاکس-پسر-کوچک-درامر-را-در-ویژه-کریسمس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-غرور-و-تعصب-اما-کورین-و-جک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-غرور-و-تعصب-اقتباس-جین-آستن-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
