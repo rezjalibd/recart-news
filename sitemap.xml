@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وای-نت-درباره-ادعای-رسانه-ای-عملیات-نظامی-یکجانبه-اسرائیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نیویورک-تایمز-ارتش-آمریکا-روزانه-حدود-۱۲-پهپاد-ایرانی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -336,6 +341,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-پنتاگون-گزارش-دموی-تسلیحات-فضایی-چین-را-تایید-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دانشمندان-آیووا-از-یافته-های-سازمان-حفاظت-محیط-زیست-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دونالد-ترامپ-پس-از-رای-گیری-برای-حذف-نام-جان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slayyyter-تور-جهانی-wor-t-man-را-معرفی-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/منتخب-قضایی-ترامپ-به-دلیل-درگیری-فیزیکی-مزاحم-و-نوشیدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جانی-گیل-از-نسخه-جدید-از-umg-به-دلیل-مالکیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریستوفر-نولان-می-گوید-امیلی-بلانت-به-دلیل-کارگردانی-غیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زنان-در-سرگرمی-تیلور-سویفت-میندی-کالینگ-ایند-ناوارت-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سویفت-در-مورد-زنان-در-رهبری-هالیوود-زنی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
