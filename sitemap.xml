@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عمل-های-زیبایی-برای-تسهیل-ورود-غیرقانونی-به-بریتانیا-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آنفلوآنزا-در-ایران-غیرحضوری-شدن-مدارس-و-تعطیلی-ها-منطقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتصاب-سراسری-کامیون-داران-و-رانندگان-خودروهای-سنگین-در-ایران-faa4ee/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۲۸-سال-دادخواهی-کانون-نویسندگان-خواستار-روشن-شدن-حقیقت-قتل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چشم-بسته-با-اره-برقی-سیب-های-میان-دهان-انسان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-جدید-گوگل-بدون-اینترنت-به-پزشکان-کمک-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیگر-مته-نیست-آیا-هوش-مصنوعی-رمزگذاری-را-شکسته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کلودفلر-و-سولانا-برنامه-مهاجرت-به-رمزنگاری-پساکوانتومی-را-جلو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-دولت-بریتانیا-برای-حمله-هوش-مصنوعی-آماده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نویدکیا-تارتار-پرسپولیس-را-به-تیمی-منظم-تبدیل-کرده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برای-پاتریک-استوارت-اوا-ماری-سنت-دانکن-شیک-و-غیره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ncis-new-york-و-cupertino-برای-فصل-دوم-در-cbs/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-bob-s-burgers-لورن-بوچارد-مجموعه-های-انیمیشن-جدیدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-گلچین-ترسناک-گوشت-تازه-به-دست-شادر-اختصاصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-bob-s-burgers-مجموعه-انیمیشن-جدیدی-را-در-hulu/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چارلی-xcx-درباره-موسیقی-متن-فیلم-بلندی-های-بادگیر-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هانا-چین-بازیگر-هری-پاتر-در-نقش-تینا-براون-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/inside-king-charles-netflix-doc-the-trust-درباره-خیریه-جوانان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-نوار-کناری-مرزی-جدید-جشنواره-فیلم-ساندنس-در-بولدر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکتیویژن-بازی-های-متدیکال-را-برای-توسعه-halo-بعدی-خریداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tubi-cco-در-مورد-درس-هایی-از-موفقیت-حاشیه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خلبان-اچ-بی-او-ایسا-رائه-پنج-بازیگر-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-در-مقابل-اولیویا-و-5-مورد-دیگر-که-باید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایکس-باکس-بازی-های-متدیکال-را-برای-توسعه-بازی-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bratz-dolls-speak-mga-entertainment-iheart-podcasts-و-virtue-team/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشا-کنید-کلی-پیکلر-و-دیوید-آرچولتا-در-رویارویی-فارغ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کازو-تور-adiós-latinaje-2027-را-اعلام-کرد-تاریخ-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
