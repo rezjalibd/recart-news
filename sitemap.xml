@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-این-همه-ستاره-دنباله-دار-در-آسمان-دیده-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ممنوعیت-ابزارهای-برهنه-سازی-هوش-مصنوعی-در-اروپا-چرا-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چین-سیل-ریزدرام-های-مبتذل-و-همگن-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نترسید-هوش-مصنوعی-هنوز-برای-بهبود-خود-تنبل-است-فعلا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-با-بررسی-یک-سلفی-از-چهره-خطر-مرگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلماسه-قسمت-سوم-عکس-های-اولین-نمایش-جهانی-zendaya-timothée/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آنچه-تیلور-سویفت-فکر-می-کند-برای-یک-رهبر-بودن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-دیستوپیا-آزول-یک-پسر-و-سگ-رباتش-در-مکزیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
