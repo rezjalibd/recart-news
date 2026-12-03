@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-ارتش-آمریکا-روزانه-حدود-۱۲-پهپاد-ایرانی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسکن-تمام-بدن-برای-پیدا-کردن-سرطان-در-افراد-سالم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/منتخب-قضایی-ترامپ-به-دلیل-درگیری-فیزیکی-مزاحم-و-نوشیدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارمند-سابق-دولتی-برای-بررسی-پوشش-مناقشه-اسرائیل-و-فلسطین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شکایت-جدید-حقوق-بشر-انتشارات-openai-را-هدف-قرار-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/gamestop-game-informer-vault-را-به-حراج-می-گذارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-gemini-4-live-و-gemini-4-live-translate-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mastodon-برنامه-خود-را-دوباره-طراحی-می-کند-و-فیدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
