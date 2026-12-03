@@ -331,6 +331,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-هدایای-لوازم-آشپزخانه-برای-هر-بزرگسال-در-لیست-شما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معرفی-دستورالعمل-های-میان-مکالمه-در-gemini-api/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غرق-شدن-کشتی-در-بندرانزلی-جست-وجو-برای-نجات-مفقودشدگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متا-موظف-شد-گزارش-محتوای-غیرقانونی-در-فیس-بوک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوگل-ابزار-جدیدی-برای-بازی-سازی-برای-همسازی-با-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/nsa-انتقال-فوری-به-رمزارزهای-کوانتومی-ایمن-را-توصیه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-رسوایی-جاسوسی-nvidia-a-i-را-فاش-کرد-مسابقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوانگ-توضیح-می-دهد-که-چرا-انویدیا-megaspeed-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
