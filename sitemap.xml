@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/غزه-هزاران-خانواده-با-سیلاب-دست-وپنجه-نرم-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دشمنانی-که-به-هم-نیاز-دارند-چگونه-چپ-و-راست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/احیای-کاخ-فهد-بن-علی-در-قطر-نماد-آرت-دکو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کشف-دو-آرامگاه-سلطنتی-و-چاهی-با-بقایای-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -447,6 +447,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراتر-از-نفت-و-گاز-ساختن-آینده-ای-مبتنی-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/lifehacker-deals-live-blog-بهترین-فروش-های-فنی-همه-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-فروش-در-هدفون-و-هدفون-در-حال-حاضر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جف-مکناتون-در-tiff-جشنواره-فیلم-تورنتو-بازار-کنترل-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جف-مکناتون-به-tiff-رئیس-بازار-ارتقا-یافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/در-جلسه-شهادت-مدیرعامل-انویدیا-در-سنای-آمریکا-چه-گذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیلیکون-ولی-این-پادشاه-شماست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یادگاری-آپولو-11-که-50-سال-در-راکی-پنهان-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یوونتوس-۲---۱-ساسولو-صعود-بیانکونری-به-یک-چهارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اریکا-اندر-در-مورد-35-سال-ساخت-موسیقی-با-هدف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تروی-آیکمن-espn-را-پس-از-پایان-فصل-فعلی-nfl/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/12-اجرای-برتر-مایکل-کین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موسسه-ساندنس-پروژه-های-مرزی-جدید-2027-را-اعلام-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-مردی-با-کیف-آرنولد-شوارتزنگر-و-آلن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنامه-نویسی-گسترده-تر-برک-مگنوس-وظایف-حقوقی-در-espn/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیزنی-از-داگ-مک-میلون-مدیرعامل-سابق-والمارت-نام-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
