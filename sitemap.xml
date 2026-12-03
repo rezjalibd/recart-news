@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مسئولیتی-چشمگیر-وکلا-خواستار-پاسخ-گویی-اوپن-ای-آی-بابت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشنگتن-پست-ترامپ-درباره-جانشینی-هگست-از-متحدانش-پرس-وجو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -371,6 +376,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/visionpsy2-فشار-دادن-sub-1b-frontier-برای-vlm-های-روی-دستگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-اینجا-چیزی-است-که-ما-در-مورد-آزمایش-اخیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-در-یک-میکروآپارتمان-96-فوت-مربعی-در-پاریس-زندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنامه-های-محبوب-deepfake-nudify-با-وجود-ممنوعیت-هنوز-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-وجود-ممنوعیت-بسیاری-از-برنامه-های-برهنه-محبوب-deepfake/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تایگر-گلوبال-در-حال-مذاکره-برای-حمایت-از-bharatpe-هند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-سعی-کردم-پوره-سیب-زمینی-اینا-گارتن-درست-کنم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تهدید-از-نگاه-غرب-فرصت-از-نظر-چین-چینی-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رونق-هوش-مصنوعی-در-اروپا-می-تواند-به-اندازه-بلژیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/business-insider-یک-چهارم-کارکنان-خود-را-کاهش-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلوفیس-به-اتهام-خشونت-خانگی-در-بورلی-هیلز-دستگیر-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لانگمن-لئونگ-کارگردان-جنگ-سرد-مجموعه-های-خانوادگی-علمی-تخیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بن-پرادفوت-به-بازی-اسکار-بازگشته-است-این-بار-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چی-مک-براید-بازیگر-کهنه-کار-و-ستاره-هاوایی-five-o/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلیشیا-کیز-و-سوئیز-بیتز-تاریخ-انتشار-آلبوم-مشترک-lovers/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
