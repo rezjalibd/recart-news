@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-می-توان-از-هوش-مصنوعی-برای-پیش-بینی-عوارض/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داستان-جنسن-هوانگ-مدام-در-حال-تغییر-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سناتورها-جنسن-هوانگ-مدیرعامل-انویدیا-را-در-جلسه-استماع-3/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سناتور-جمهوری-خواه-تلاش-تد-کروز-برای-جمع-کردن-fcc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علم-واقعا-چیست-حتی-دانشمندان-هم-پاسخ-یکسانی-ندارند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یوونتوس-۲---۱-ساسولو-صعود-بیانکونری-به-یک-چهارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-بینی-های-جوایز-انتخاب-منتقدان-اودیسه-در-آستانه-شکستن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-partnership-نویسنده-کارگردان-جسی-آیزنبرگ-موسیقی-زیبایی-را-با-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینا-آگودونگ-درباره-آینده-کری-صحبت-می-کند-با-حاشیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
