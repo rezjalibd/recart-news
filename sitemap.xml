@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهدیدات-ایران-و-حوثی-ها-آمریکا-به-شهروندانش-در-سراسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اطلاعات-خود-درباره-مقام-ها-و-شیوه-سرکوب-اعتراضات-دی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پادکست-پرونده-یک-قتل-۱۷---از-کشف-اجساد-تکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کانون-نویسندگان-ایران-در-سالگرد-قتل-های-زنجیره-ای-بر/</loc>
+    <loc>https://recart.ir/news/با-اوج-گیری-داوید-لیزنار-حامی-کسب-وکار-اوراق-قرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رضا-پورسردار-فعال-مدنی-و-مدیر-موسسه-اشراق-در-آبدانان/</loc>
+    <loc>https://recart.ir/news/غرق-شدن-کشتی-در-بندرانزلی-جست-وجو-برای-نجات-مفقودشدگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متا-موظف-شد-گزارش-محتوای-غیرقانونی-در-فیس-بوک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نجات-کورینتیانس-و-سقوط-بوتافوگو-پایان-متفاوت-فصل-برای-سیدورف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجار-در-منطقه-هتل-های-مجلل-ریاض-حمله-موشکی-حوثی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-سازی-اشرف-حکیمی-توپ-طلای-آفریقا-به-ستاره-مراکشی/</loc>
+    <loc>https://recart.ir/news/جهش-۱۶۶-درصدی-قیمت-مسکن-در-تهران-هر-متر-۲۷۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-تخفیف-های-vitamix-25-دلار-تخفیف-ارسال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایگر-گلوبال-در-حال-مذاکره-برای-حمایت-از-bharatpe-هند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
