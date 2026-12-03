@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسناد-طراحی-جی-تی-ای-۶-وارد-مجموعه-های-کتابخانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اروپا-تونایت-پیامدهای-دیپلماتیک-حملات-به-کی-یف-و-مالیات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -282,6 +287,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-خبر-تلاش-برای-جایگزینی-هگست-را-تکذیب-کرد-محاصره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادای-احترام-وین-دیزل-به-مایکل-کین-مردی-که-مرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرش-انگشتر-و-مقدار-زیادی-طلا-رتبه-بندی-هدایای-زشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-روسیه-به-یک-مرکز-خرید-در-کی-یف-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-پتینسون-می-گوید-که-صدای-شرور-dune-3-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بالی-را-فراموش-کنید-اقامتگاه-لوکس-تازه-ای-در-جزیره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۲-آذر-۱۴۰۵-۳-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جابه-جایی-مرموز-بیت-کوین-های-۱۷-ساله-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/jumanji-open-world-با-افتتاحیه-45-میلیون-دلاری-در-تعطیلات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلویزیون-youtube-با-استناد-به-افزایش-هزینه-های-برنامه-نویسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هزینه-مجوز-بی-بی-سی-ممکن-است-17-درصد-کاهش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-آمار-ایران-از-تورم-نقطه-به-نقطه-۹۱-درصدی/</loc>
+    <loc>https://recart.ir/news/هوانگ-در-برابر-پرسش-های-سنا-ترامپ-با-دفاع-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -612,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مالک-اینستاگرام-به-تولید-دستگاهی-مشابه-آیفون-برای-رقابت-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غول-نمایشگرسازی-چین-برای-تأمین-پنل-اولد-آیپد-ایر-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چین-سوئیچ-کشتن-احساسات-را-برای-همراهان-روبات-پیشنهاد-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نویدکیا-تارتار-پرسپولیس-را-به-تیمی-منظم-تبدیل-کرده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-آکادمی-ضبط-با-شبکه-dream-خود-تنوع-را-دوباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-جیسون-ستاره-only-fools-and-horses-ادعا-کرد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شما-می-توانید-همه-چیز-را-ببینید-برای-دریافت-جایزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/rupaul-s-drag-race-14-ملکه-جدید-را-برای-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-عاشقانه-عجیب-و-غریب-enigma-variations-در-نتفلیکس-بازیگران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آرایشگر-زندایا-نحوه-دستیابی-به-pixie-mullet-خود-را-در-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موبی-برنده-نخل-طلای-کن-فیلم-کوتاه-برای-مخالفان-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سویفت-برای-انکور-در-بزرگترین-تور-تمام-دوران-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/american-idol-پیش-نمایش-ویژه-abc-to-air-بعد-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشا-کنید-اجرای-پنج-آهنگ-در-یک-معدن-قدیمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتظارهای-طولانی-بین-فصل-ها-برخی-از-بهترین-نمایش-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاملا-اندرسون-با-کار-بر-روی-اولین-کارگردانی-مایکل-سرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوسی-هیل-و-وینسنت-ریگان-پیشروترین-تریلر-بقا-the-watchtower/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
