@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مخالفت-سرپرست-دادسرای-جنایی-تهران-با-افزایش-مجازات-پدران-فرزندک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نشست-اکو-در-تهران-ملاقات-پزشکیان-با-وزیر-خارجه-طالبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صلح-عمری-آپارتمان-در-قبال-مهریه-امکان-فسخ-و-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-نقش-روسیه-در-حفاظت-از-مرزهای-ارمنستان-پاشینیان-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -321,6 +321,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تور-مکلمور-پلاتز-2027-آرنا-استرالیا-و-نیوزلند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-از-کمک-25-میلیون-دلاری-انویدیا-به-سالن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-در-صورت-پیروزی-در-۲۰۲۷-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-اگر-در-۲۰۲۷-رئیس-جمهور-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,6 +816,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گریسی-آبرامز-با-برنامه-ریزی-والدین-در-تور-نگاه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/backstreet-boys-دو-کنسرت-در-مکزیک-برای-سال-2027-اعلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ریچارد-جنکینز-تیتر-سریال-so-far-gone-نتفلیکس-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cineverse-فیلم-ترسناک-haunted-house-the-possession-at-gladstone-manor/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بوستون-استلا-لفتی-قبل-از-اینکه-تمام-شود-آنلاین-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همکاری-نشنال-جئوگرافیک-با-کارگردانان-برنده-اسکار-برای-مستند-نجات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلم-جنایی-هلندی-فقط-در-این-ماه-در-نتفلیکس-قابل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خالق-bob-s-burgers-لورن-بوچارد-مجموعه-های-انیمیشن-جدیدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-گلچین-ترسناک-گوشت-تازه-به-دست-شادر-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-bob-s-burgers-مجموعه-انیمیشن-جدیدی-را-در-hulu/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چارلی-xcx-درباره-موسیقی-متن-فیلم-بلندی-های-بادگیر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانا-چین-بازیگر-هری-پاتر-در-نقش-تینا-براون-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/inside-king-charles-netflix-doc-the-trust-درباره-خیریه-جوانان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریحانا-یک-شات-360-درجه-و-یک-عکس-بسیار-شخصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
