@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-سپاه-درباره-انفجار-یک-نفتکش-نیویورک-تایمز-از-تشدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وعده-جدید-مدیران-جمهوری-اسلامی-بازگشت-استادیوم-آزادی-به-چرخه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گل-زرین-نعمتی-زن-۵۰ساله-اهل-خرم-آباد-با-شلیک/</loc>
+    <loc>https://recart.ir/news/کریم-باقری-مشکلی-با-اظهارات-نصرتی-و-کاویانپور-ندارم-هر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حملات-روسیه-به-شهرهای-اوکراین-۲۵-نفر-کشته-و-ده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وای-نت-درباره-ادعای-رسانه-ای-عملیات-نظامی-یکجانبه-اسرائیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دستور-متا-برای-محافظت-از-کاربران-در-برابر-a-i/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-برای-ساخت-دیتاسنترهایش-به-دنبال-دورزدن-مقررات-آلودگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-در-مرکز-حماسه-جاسوسی-nvidia/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-به-تحمیل-هوش-مصنوعی-جمنای-به-دانش-آموزان-متهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-بریتانیا-می-گوید-هیچ-کس-تهدید-سایبری-را-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/می-خواستند-کار-ما-را-تمام-کنند-حمله-مورینیو-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۱-تا-از-بهترین-فیلم-های-مایکل-کین-و-۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جک-چمپیون-پرسی-هاینس-وایت-آیزاک-کرگتن-رومی-ولتمن-دنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تلماسه-قسمت-سوم-عکس-های-اولین-نمایش-جهانی-zendaya-timothée/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادای-احترام-چی-مک-براید-برایان-فولر-هارلان-کوبن-باو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
