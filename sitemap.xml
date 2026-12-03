@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-دو-آرامگاه-سلطنتی-و-چاهی-با-بقایای-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بانک-مرکزی-برداشت-غیرحضوری-از-حساب-۸-صرافی-رمزارزی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراتر-از-نفت-و-گاز-ساختن-آینده-ای-مبتنی-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روتر-مش-گوگل-با-استفاده-آسان-با-تقریبا-یک-سوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آلمان-بسته-دفاع-فضایی-۶-۷-میلیارد-یورویی-تدارک-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غول-های-انرژی-خلیج-فارس-برای-کاهش-ریسک-های-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/در-جلسه-شهادت-مدیرعامل-انویدیا-در-سنای-آمریکا-چه-گذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گنجینه-۴۰۰-ترابایتی-گایا-دانشمندان-بزرگ-ترین-نقشه-کهکشان-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لینکدین-هنوز-تعداد-زیادی-پست-هوش-مصنوعی-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برلیناله-۲۰۲۷-با-نمایش-فیلمی-از-یک-کارگردان-ایرانی-تبار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-ای-کلی-ستاره-بوستون-عمومی-خود-چی-مک-براید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ردیابی-جومانجی-جهان-باز-با-قیمت-بیش-از-45-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیزنی-از-داگ-مک-میلون-مدیرعامل-سابق-والمارت-نام-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسپایک-لی-در-مورد-چگونگی-ایجاد-تبلیغات-نمادین-مایکل-جردن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-گارفیلد-با-تیزر-تعطیلات-11-days-of-catmas-خلاصه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میشل-زائونر-تور-کتاب-2027-را-برای-new-memoir-اعلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mgm-تصویر-مجموعه-هفت-باشکوه-را-در-حالی-که-تیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
