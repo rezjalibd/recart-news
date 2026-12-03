@@ -256,6 +256,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الا-لنگلی-تور-آرنا-2027-را-اعلام-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-می-گوید-در-زندگی-شخصی-اشتباهات-جدی-مرتکب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ال-نینو-بیش-از-پیش-بینی-های-اولیه-ادامه-خواهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یورش-پلیس-کره-جنوبی-به-خانه-مردی-که-در-گفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمازون-آنتروپیک-گوگل-و-دیگران-به-دلیل-نگرانی-های-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نگرانی-در-مورد-رمزگذاری-چیست-و-چه-رازهایی-در-خطر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موشک-فالکون-۹-در-ماه-نوامبر-هیچ-ماهواره-استارلینکی-پرتاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/molmo-3-آوردن-درک-سه-بعدی-و-زمینه-سازی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -746,6 +761,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-آتش-بازی-در-جنسن-هوانگ-در-حالی-که-الیزابت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سناتورها-از-رئیس-انویدیا-می-خواهند-که-روابط-چینی-غول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,27 +791,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پس-از-هشدار-رمزگذاری-غول-های-فناوری-شماره-10-می-b97672/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ببخشید-چی-آلانیس-موریست-که-کتاب-قرص-ناهموار-کوچک-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییر-برنامه-ریزی-شده-حق-نسخه-برداری-هوش-مصنوعی-استرالیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/xgimi-در-حال-معرفی-یک-حکاکی-لیزری-با-پروژکتوری-است/</loc>
+    <loc>https://recart.ir/news/بختیاری-زاده-پس-از-برد-استقلال-گل-نزدن-ناراحتم-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هالمارک-امتیاز-کریسمس-را-با-موزیکال-جدیدی-از-جاناتان-بنت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-های-جنجالی-و-حتی-منفور-فصل-2-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/justice-drop-two-gta-vi-آهنگ-دیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-آنی-دی-فرانکو-ماسیو-پارکر-را-به-پرنس-معرفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-ویدیویی-موردانتظار-مرد-آهنی-ea-سرانجام-سال-آینده-منتشر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-بینی-های-dune-3-و-فرار-از-baywatch-آنچه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پینک-فلوید-نسخه-اولیه-سگ-ها-را-به-مناسبت-پنجاهمین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tiktok-جوایز-tiktok-را-برای-دومین-سال-بازمی-گرداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-رودریگو-در-مورد-مرزهای-اینترنت-استراحت-کردن-خواستن-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-morning-show-فصل-5-اپل-اولین-نگاهی-به-جنیفر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانس-زیمر-در-مورد-آهنگسازی-دون-قسمت-سوم-هری-پاتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-tiktok-قرار-است-در-ژانویه-2027-بازگردند-نامزدها-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-جانسون-و-پل-دانو-در-فیلم-ترسناک-روانشناختی-من/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازنده-tinder-swindler-به-مناسبت-سالگرد-دالی-گوسفند-با-پادکست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
