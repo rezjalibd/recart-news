@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دشمنانی-که-به-هم-نیاز-دارند-چگونه-چپ-و-راست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرگ-پسربچه-پنج-ساله-در-سیلاب-غزه-هزاران-خانواده-آواره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حوثی-ها-تعدادی-افسر-سعودی-و-سوری-را-کشتند-فرمانده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/متا-موظف-شد-گزارش-محتوای-غیرقانونی-در-فیس-بوک-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-روزرسانی-بزرگ-درباره-دنباله-fauda-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-دارایی-سوریه-حتی-یک-دلار-از-بدهی-هایمان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برلیناله-۲۰۲۷-با-نمایش-فیلمی-از-یک-کارگردان-ایرانی-تبار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمایل-های-بیزانسی-و-پسابیزانسی-در-نمایشگاه-استانبول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +817,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-راکی-بازی-می-کنم-چرا-پیتر-فارلی-قمار-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-باعث-شد-تا-سناتورها-در-هر-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-کنسرت-دستگیری-میز-کوچک-اینترپل-را-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-جیسون-بازیگر-فقط-احمق-ها-و-اسب-ها-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عصر-طلایی-با-5-2-میلیون-بیننده-در-سه-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سلین-دیون-کنسرت-های-بریتانیا-را-به-عنوان-متن-ترانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-رودریگو-از-قبل-در-حال-برنامه-ریزی-آلبوم-بعدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آدریان-گرنیر-به-همراه-متیو-کارناهان-سازنده-سریال-house-of/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کندی-سریال-های-نتفلیکس-درباره-مجموعه-خانواده-آمریکایی-نمادین-تاریخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-برنامه-های-تلویزیونی-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ncis-new-york-و-cupertino-در-cbs-برای-فصل-2/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متیو-ریس-ستاره-خلیج-بیوه-روزنامه-نگار-بریتانیایی-نمادین-سر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
