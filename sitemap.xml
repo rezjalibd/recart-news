@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۲۸-سال-دادخواهی-کانون-نویسندگان-خواستار-روشن-شدن-حقیقت-قتل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تحقیق-داخلی-بانک-پاکستانی-پس-از-اتهام-آمریکا-درباره-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یکی-دیگر-از-متهمان-تجاوز-جنسی-با-نام-تجاری-راسل/</loc>
+    <loc>https://recart.ir/news/آژیر-خطر-در-منچستر-یونایتد-پوچتینو-بدترین-شروع-۱۰۵-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حزب-الله-در-برابر-دستگاه-قضایی-لبنان-هشدار-درباره-انفجار/</loc>
+    <loc>https://recart.ir/news/آیا-در-امپراتوری-عثمانی-برده-داری-وجود-داشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/dyna-robotics-استارت-آپ-پشت-ربات-های-تاشو-دستمال-کاغذی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/همایش-تک-کریترز-در-پاریس-اتحاد-هشت-غول-اروپایی-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تبدیل-تصاویر-بی-کیفیت-به-عکس-های-حرفه-ای-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کالیفرنیا-از-کالشی-به-دلیل-اجرای-یک-پلت-فرم-غیرقانونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممکن-است-iphone-duo-مشکلات-لولای-بیشتری-داشته-باشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
