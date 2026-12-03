@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واشینگتن-پست-جمهوری-اسلامی-با-وجود-تشدید-حملات-در-شکستن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مخالفت-سرپرست-دادسرای-جنایی-تهران-با-افزایش-مجازات-پدران-فرزندک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جسارت-زری-وقتی-کلیشه-های-جنسیتی-وارونه-می-شود/</loc>
+    <loc>https://recart.ir/news/حوثی-ها-تعدادی-افسر-سعودی-و-سوری-را-کشتند-فرمانده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوئیس-انریکه-درباره-جی-تی-ای-۶-یک-هفته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حزب-و-کس-اسپانیا-و-اروپا-را-چقدر-به-راست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارین-لوپن-وعده-داد-در-صورت-پیروزی-در-۲۰۲۷-به/</loc>
+    <loc>https://recart.ir/news/بانک-مرکزی-برداشت-غیرحضوری-از-حساب-۸-صرافی-رمزارزی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شرکت-شما-هنوز-5-روز-در-هفته-به-شما-دستور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هوانگ-در-برابر-پرسش-های-سنا-ترامپ-با-دفاع-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسلا-در-حال-بازسازی-مراکز-خدمات-cybercab-است-و-مشتریان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-درک-هشدارهای-رمزگذاری-هوش-مصنوعی-nsa-و-big-tech/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لباسشویی-همه-کاره-شیائومی-با-خشک-کن-پیشرفته-و-قابلیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمازون-آنتروپیک-گوگل-و-دیگران-به-دلیل-نگرانی-های-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگرانی-در-مورد-رمزگذاری-چیست-و-چه-رازهایی-در-خطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موشک-فالکون-۹-در-ماه-نوامبر-هیچ-ماهواره-استارلینکی-پرتاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شمایل-های-بیزانسی-و-پسابیزانسی-در-نمایشگاه-استانبول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هتل-های-هیلتون-برای-تعطیلات-در-شیکاگو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قرارداد-اسکار-415-میلیون-دلاری-یوتیوب-با-افشای-آکادمی-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ریچارد-جنکینز-اقتباس-سریال-so-far-gone-را-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تئاتر-تاریخی-الکس-گلندیل-پس-از-شکستن-رکوردها-با-اودیسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برای-پاتریک-استوارت-اوا-ماری-سنت-دانکن-شیک-و-غیره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ncis-new-york-و-cupertino-برای-فصل-دوم-در-cbs/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-bob-s-burgers-لورن-بوچارد-مجموعه-های-انیمیشن-جدیدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
