@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بریتانیا-دو-نفر-را-به-ظن-همکاری-با-سرویس-اطلاعاتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسوشیتدپرس-رادار-ارتش-آمریکا-در-کویت-حمله-پهپادی-ایران-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعلام-مرجعیت-مجتبی-خامنه-ای-در-پی-ده-ماه-غیبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوال-از-وزیر-خارجه-نروژ-درباره-هفت-ورزشکار-ایرانی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همایش-تک-کریترز-در-پاریس-اتحاد-هشت-غول-اروپایی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-گفته-یک-پژوهش-سرعت-یادگیری-واژه-ها-در-نوپایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/20-تخفیف-کد-تبلیغاتی-سامسونگ-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عرضه-سخت-آیفون-duo-اپل-با-کمبود-صفحه-نمایش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیران-از-آزمایش-دوربین-مدار-بسته-در-مهدکودک-ها-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آزمایش-های-مستقل-نشان-می-دهد-که-انفجار-ارتش-سرب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
