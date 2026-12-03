@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مکزیک-سیل-های-مرگبار-در-باخا-کالیفرنیا-صدها-نفر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-اوکراین-حملات-پهپادی-روز-روسیه-در-کی-یف-۱۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حزب-الله-در-برابر-دستگاه-قضایی-لبنان-هشدار-درباره-انفجار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسرائیل-پس-از-آزمایش-موفق-پیکان-۴-در-پی-تسریع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
