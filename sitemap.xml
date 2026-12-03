@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-متا-موظف-شد-گزارش-محتوای-غیرقانونی-در-فیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نروژ-در-اقدامی-کم-سابقه-رئیس-کمیته-جایزه-نوبل-صلح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریم-باقری-مشکلی-با-اظهارات-نصرتی-و-کاویانپور-ندارم-هر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اختلاف-بر-سر-حمایت-احزاب-عرب-تشکیل-دولت-آیزنکوت-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-جنگنده-های-آمریکا-در-۱۰-روز-اخیر-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حملات-روسیه-به-شهرهای-اوکراین-۲۵-نفر-کشته-و-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-روزی-رمزنگاری-حافظ-بانکداری-ایمیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمایت-غول-های-فناوری-از-درخواست-آمریکا-برای-گذار-فوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفارش-های-غیرمعمول-به-کتاب-فروشان-استفاده-شده-کمک-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسوایی-جنسن-هوانگ-فقط-بدتر-شده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
