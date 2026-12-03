@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گرمای-بی-سابقه-در-هنگ-کنگ-گرم-ترین-روز-دسامبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-پلیس-جنایی-آلمان-باندهای-مافیایی-در-حال-قبضه-قدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هواداران-حزب-الله-برای-دومین-شب-در-بیروت-تظاهرات-کردند/</loc>
+    <loc>https://recart.ir/news/محدودیت-بازسازی-پالایشگاه-های-پارس-جنوبی-دوسوم-ظرفیت-ازدست-رفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -482,6 +487,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-زودی-طلا-را-بی-ارزش-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وارن-بافت-آخرین-معلم-بزرگ-وال-استریت-بود-این-چیزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-martech-zeta-global-در-حال-انجام-یک-معامله-725/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمایت-غول-های-فناوری-از-درخواست-آمریکا-برای-گذار-فوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-به-تازگی-رکورد-خود-را-برای-بزرگترین-قرارداد-پرتاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-دولت-ترامپ-usaid-را-به-یک-جناح-راست-افراطی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-openai-تا-گوگل-و-اپل-غول-های-فناوری-خواستار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرس-کیت-رسانه-ای-کوره-زمستان-کارخانه-هوش-مصنوعی-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینستاگرام-جلوی-پیشنهاد-محتوای-واقع-گرایانه-هوش-مصنوعی-بدون-برچسب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
