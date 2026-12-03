@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یونان-از-ماه-آوریل-مهاجرانی-را-که-درخواست-پناهندگی-شان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غرق-شدن-کشتی-در-بندرانزلی-دو-کشته-بر-جا-گذاشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرمای-سیبریایی-بالکان-را-درنوردیده-است-دما-تا-منفی-۲۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دست-کم-۱۷-نفر-در-حملات-روسیه-به-اوکراین-کشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
