@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/احیای-انرژی-هسته-ای-در-فرانسه-ماکرون-از-ساخت-هشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مسئولیتی-چشمگیر-وکلا-خواستار-پاسخ-گویی-اوپن-ای-آی-بابت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حفره-لایه-اوزون-در-سال-۲۰۲۶-به-بیش-از-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-در-یک-میکروآپارتمان-96-فوت-مربعی-در-پاریس-زندگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
