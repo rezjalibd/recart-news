@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گشت-و-گذار-باغ-ماژور-ل-در-مراکش-به-کمک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-برکناری-رییس-کمیته-نوبل-نشان-می-دهد-جایزه-صلح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پس-از-شکست-انتخاباتی-سوسیالیست-ها-پلیس-اسپانیا-خواستار-تحقیق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سرد-شدن-سیاسی-در-دوره-ترامپ-و-شما-می-توانید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ال-نینو-بیش-از-پیش-بینی-های-اولیه-ادامه-خواهد/</loc>
+    <loc>https://recart.ir/news/مسدود-شدن-برداشت-وجه-غیرحضوری-در-۸صرافی-رمزارزی-از-ظهر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجمع-جهانی-اقتصاد-با-وجود-اختلالات-ناشی-از-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <loc>https://recart.ir/news/flock-28-درصد-از-کارگران-خود-را-پس-از-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ea-اولین-تریلر-فیلم-iron-man-را-به-نمایش-گذاشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشجویان-یک-هواپیمای-کاغذی-۲۰-متری-ساختند-و-واقعا-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,27 +791,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-فورد-می-تواند-رانندگی-بدون-هندز-را-دموکراتیزه-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فورد-در-مورد-رانندگی-بدون-هندز-از-تراشه-به-بالا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-از-تاریخچه-جستجوی-شما-برای-آموزش-هوش-مصنوعی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بختیاری-زاده-پس-از-برد-استقلال-گل-نزدن-ناراحتم-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/ذوب-آهن-۱-۲-استقلال-سهراب-طلسم-۷۷۰-روزه-را-شکست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوسی-هیل-و-وینسنت-ریگان-پیشروترین-تریلر-بقا-the-watchtower/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فصل-دوم-غرور-و-تعصب-چه-زمانی-در-نتفلیکس-پخش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/justice-share-دو-ابزار-gta-vi-قبل-از-انتشار-score/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وین-دیزل-دوست-نزدیک-مایکل-کین-را-در-ادای-احترام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنده-برلین-دانیل-هندلر-و-لوکس-پاسکال-ستاره-در-فون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موبی-برنده-نخل-طلای-کن-فیلم-کوتاه-برای-مخالفان-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/او-دوست-داشت-ادامه-اش-را-ببیند-بری-مانیلو-برندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانه-نتفلیکس-در-لاس-وگاس-برای-اجرای-تور-کارخانه-شکلات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاورهاوس-جدید-پارامونت-بالاخره-سکوتش-را-می-شکند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الا-لنگلی-و-اولیویا-دین-بر-25-آهنگ-برتر-هیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-indie-doc-platform-jolt-film-ابزاری-برای-مخاطب-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mobland-استنلی-توچی-را-به-عنوان-سریال-معمولی-اضافه-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پینک-فلوید-نسخه-اولیه-سگ-ها-را-به-مناسبت-پنجاهمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
