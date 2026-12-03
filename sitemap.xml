@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رشد-سفرهای-شهری-زمستانی-گردشگران-می-خواهند-بیشتر-سفر-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخستین-بازرسی-اتحادیه-اروپا-از-یک-نفتکش-ناوگان-سایه-روسیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/باغ-نور-ملکه-الیزابت-در-کاخ-گودولو-یادآور-گذشته-سلطنتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-مجوز-ارائه-کمک-های-نظامی-آمریکا-به-سوریه-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
