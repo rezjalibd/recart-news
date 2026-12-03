@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسوشیتدپرس-رادار-ارتش-آمریکا-در-کویت-حمله-پهپادی-ایران-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خیز-سناتورهای-دموکرات-برای-توقف-بودجه-جنگ-با-ایران-آیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وارن-بافت-ثروت-افسانه-ای-و-ماجراهای-تجاری-و-هسته/</loc>
+    <loc>https://recart.ir/news/نخستین-اعدام-در-ارتش-آمریکا-از-سال-۱۹۶۱-عامل-کشتار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مانع-تازه-در-مسیر-تشکیل-دولت-آیزنکوت-در-اسرائیل-نتانیاهو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مقام-پنتاگون-گزارش-دموی-تسلیحات-فضایی-چین-را-تایید-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-آیووا-از-یافته-های-سازمان-حفاظت-محیط-زیست-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۲-آذر-۱۴۰۵-۳-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -467,6 +467,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزانه-۱-میلیون-یورو-جریمه-برای-سختگیری-های-مهاجرتی-مجارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایکس-باکس-به-هر-کاربر-ایکس-باکس-این-فرصت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/point72-citadel-و-millennium-علیرغم-دردهای-بازار-سهام-در-ماه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/به-گفته-یک-پژوهش-سرعت-یادگیری-واژه-ها-در-نوپایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-های-اوپن-ا-ی-آی-دشوارترین-آزمون-هک-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/20-تخفیف-کد-تبلیغاتی-sephora-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-می-گوید-که-جایگاه-انویدیا-در-ژئوپلیتیک-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-و-spacex-دوباره-با-هم-دوست-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کنگره-به-زودی-با-جنسن-هوانگ-و-انویدیا-انجام-نخواهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-متا-تا-یوتیوب-در-اینجا-پلتفرم-های-اجتماعی-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-ایالات-متحده-یک-کمپین-ترور-را-در-مینه-سوتا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۲-۱-اتلتیکومادرید-رافینیا-و-یامال-سه-امتیاز-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-wrapped-۲۰۲۶-پرشنونده-ترین-هنرمند-جهان-امسال-کیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/boy-throb-چهارمین-عضو-خود-را-با-ویزای-o-1-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/troye-sivan-و-role-model-جاهای-خود-را-در-spotify/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تروی-سیوان-و-مدل-نقش-آفرینی-مکان-ها-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
