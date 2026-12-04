@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بانوی-اول-ایران-در-همه-روزگاران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-حسین-احمدی-با-استناد-به-اعترافات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۳-تن-از-بازداشت-شدگان-اعتراضات-دی-ماه-در-اصفهان/</loc>
+    <loc>https://recart.ir/news/جنجال-بر-سر-گفت-وگوی-ساختگی-ماکرون-و-برنهام-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برای-نخستین-بار-خون-و-اعضای-بدن-میان-دو-بیمارستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۵-کارمند-مرکز-تحقیقات-تسلیحات-هسته-ای-روسیه-در-پی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-چپ-تا-راست-تندروها-پیشتازند-چه-بر-سر-میانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غزه-هزاران-خانواده-با-سیلاب-دست-وپنجه-نرم-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دشمنانی-که-به-هم-نیاز-دارند-چگونه-چپ-و-راست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-پسربچه-پنج-ساله-در-سیلاب-غزه-هزاران-خانواده-آواره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئال-مادرید-قرارداد-کاپیتان-خود-را-برای-پنج-سال-آینده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اریک-هانزو-از-مدیاوان-در-مورد-راه-اندازی-snl-فرانسوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریس-همسورث-در-جریان-رویداد-انتقام-جویان-روز-رستاخیز-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/lisa-تک-آهنگ-تعطیلات-شگفت-انگیز-کریسمس-زود-آمد-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لانا-دل-ری-calico-christmas-را-ارائه-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لانا-دل-ری-با-calico-christmas-شادی-تعطیلات-را-پخش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slayyyter-wor-t-man-in-america-همه-9-آهنگ-رتبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
