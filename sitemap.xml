@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محمدعلی-سلیمی-به-پدرش-گفتند-توبه-کن-تا-بگوییم-مزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازسازی-وقایع-و-کشتار-۱۸-و-۱۹-دی-ماه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سهمیه-جهانی-به-دست-آمد-هندبال-زنان-ایران-چهارم-آسیا/</loc>
+    <loc>https://recart.ir/news/انویدیا-زیر-ذره-بین-سنا-از-رابطه-با-زن-مظنون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مأموریت-های-روبات-های-اوکراین-و-تلفات-جنگ-روسیه-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-هدایای-لوازم-آشپزخانه-برای-هر-بزرگسال-در-لیست-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-کامیون-برقی-عجیب-حتی-جایی-برای-نشستن-راننده-ندارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کوپن-و-کدهای-تبلیغاتی-30-vistaprint-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داستان-جنسن-هوانگ-مدام-در-حال-تغییر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سناتورها-جنسن-هوانگ-مدیرعامل-انویدیا-را-در-جلسه-استماع-3/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
