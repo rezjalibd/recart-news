@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یوتیوب-در-حال-قطع-کردن-موسیقی-هوش-مصنوعی-از-درآمد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چمبرلین-به-خود-مجوز-دائمی-برای-داده-های-شما-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چین-از-ربات-انسان-نمای-سرباز-و-گرگ-های-رباتیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیر-رسانه-ای-استقلال-بخش-عمده-مطالبات-ساپینتو-پرداخت-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرلی-چن-با-بدن-آسیب-پذیری-و-قلب-می-یابد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/yfn-lucci-اولین-آلبوم-رپ-شماره-1-را-با-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تومی-آدیمی-از-اقتباس-بچه-های-خون-و-استخوان-تمجید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
