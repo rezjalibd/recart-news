@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرگ-نوزاد-۹ماهه-بر-اثر-سرمازدگی-گوترش-اسرائیل-موانع-ارسال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تداوم-اعتراضات-حزب-الله-در-بیروت-مقام-های-ارشد-لبنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ادموندو-گونزالس-پس-از-دو-سال-به-ونزوئلا-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-پی-بازشماری-آرای-مینه-سوتا-کرسی-های-حزب-دموکرات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بزرگترین-مانع-برای-هوش-مصنوعی-فراری-پرداخت-هزینه-محاسبات-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تویوتا-لندکروزر-fj-احتمالا-به-پیشرانه-دیزلی-قدرتمندتری-مجهز-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایکل-دل-می-گوید-ایلان-ماسک-خواستارترین-مشتری-است-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازجویی-عمومی-جنسن-هوانگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-googlebooks-به-شما-امکان-می-دهد-caps-lock-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-مادرید-قرارداد-کاپیتان-خود-را-برای-پنج-سال-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -861,7 +861,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نمایشگاه-مستقل-لغو-شده-valve-برخی-از-توسعه-دهندگان-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینسایدر-بین-المللی-خداحافظ-آقای-کین-channel-4-fumbles-huw/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/don-toliver-با-آلبوم-جدید-nitrous-سال-بنر-را-ادامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-هیجان-انگیز-فضایی-کوبا-گودینگ-جونیور-با-عنوان-برتری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/blackpink-s-lisa-یک-مجموعه-جدید-blind-box-با-برتز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
