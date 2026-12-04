@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واکنش-شیرین-عبادی-به-ربایش-و-ضرب-وشتم-نماینده-کارگران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/درخواست-پزشکیان-از-کشورهای-اسلامی-برای-همراهی-نکردن-با-فشارهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-دو-ایرانی-در-استانبول-عمل-زیبایی-برای-تسهیل-ورود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-مسمومیت-های-الکلی-از-نیشابور-تا-کیش-نماینده-مجلس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
