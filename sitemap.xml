@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-سپاه-به-کشورهای-مشارکت-کننده-در-محاصره-اقتصادی-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/درخواست-یاسمین-انصاری-برای-لغو-محدودیت-های-آموزشی-آمریکا-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لالایی-های-مادران-و-گهواره-های-کودکان-میراثی-که-جهانی/</loc>
+    <loc>https://recart.ir/news/عایزه-دختر-شش-ساله-ای-که-شبیه-زنی-۸۰-ساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-چیزی-است-که-ملانیا-ترامپ-در-هر-حضور-عمومی/</loc>
+    <loc>https://recart.ir/news/کریسمس-در-پرتغال-گران-تر-شد-سبد-۱۶-کالای-خوراکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بحران-رم-بازار-کامپیوترهای-اقتصادی-را-به-مرز-نابودی-کشانده/</loc>
+    <loc>https://recart.ir/news/بازخواست-مدیرعامل-انویدیا-درباره-استفاده-سپاه-از-فناوری-آمریکایی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کت-های-جدید-جنسن-هوانگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-می-توان-از-هوش-مصنوعی-برای-پیش-بینی-عوارض/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
