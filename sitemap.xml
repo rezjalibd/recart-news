@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-استرالیا-درباره-تداوم-تهدید-جمهوری-اسلامی-علیه-جامعه-یهودیان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کاهش-ذخایر-سوخت-نیروگاه-های-ایران-خاموشی-ها-برای-حفظ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نبرد-اراده-و-تاب-آوری-در-خلیج-فارس-ترامپ-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشته-شدن-یک-زن-در-عملیات-پلیس-برای-بازداشت-متهمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -496,6 +496,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بیل-مک-درموت-مدیرعامل-servicenow-در-16-سالگی-یک-قانون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/30-تخفیف-برای-کدهای-تبلیغاتی-canon-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سونی-در-حال-ارائه-پیش-سفارش-برای-ps5-های-بازسازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آینده-انویدیا-پس-از-بازخواست-جنسن-هوانگ-در-سنای-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -642,6 +642,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعداد-میلیاردرهای-جهان-به-بالاترین-حد-در-تاریخ-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشته-شدن-توسط-استیک-پنیر-مردی-بر-اثر-آلرژی-مرموز/</loc>
+    <loc>https://recart.ir/news/شوک-به-سهراب-و-آبی-پوشان-سه-پنجره-نقل-وانتقالاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-فیلم-بالای-پایین-ادریس-البا-کارگردانی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سس-والکا-خواننده-رپ-هوستون-به-اتهام-قاچاق-انسان-فدرال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
