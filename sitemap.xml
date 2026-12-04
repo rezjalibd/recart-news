@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/منابع-حقوق-بشری-به-ایندیپندنت-فارسی-دست-کم-۱۰۵-بازداشتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیدار-پزشکیان-و-رحمان-در-حاشیه-اجلاس-اکو-تأکید-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محمد-خاکپور-سرای-پادشاهان-را-چه-کاری-با-خلافت-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-ادامه-شیوع-آنفلوآنزا-مدارس-۵-استان-در-آغاز-هفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-در-جام-جهانی-والیبال-با-بلغارستان-فنلاند-و-شیلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دموکرات-های-سنا-خواستار-رای-گیری-برای-پایان-عملیات-تهاجمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -556,6 +556,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تلاش-واژه-ی-جدید-در-اینفلوئنسر-مارکتینگ-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-پلتفرم-سرمایه-گذار-از-آژانس-های-استعدادیابی-استفاده-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-32-سال-دارم-و-بدون-اینکه-کار-تمام-وقتم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-مدیر-صندوق-پیشرو-بازار-هشدار-می-دهد-که-درد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/oecd-هشدار-داد-که-اقتصاد-جهان-با-خطر-سقوط-بازار/</loc>
+    <loc>https://recart.ir/news/عربستان-سعودی-پیشتاز-جهان-در-استفاده-از-هوش-مصنوعی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -667,6 +672,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-دل-می-گوید-ایلان-ماسک-خواستارترین-مشتری-است-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-جلسه-استماع-جنسن-هوانگ-در-سنا-را-جعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-ربات-انسان-نمای-اپتیموس-احتمالا-یک-سال-دیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تصاویر-اولین-گوشی-تاشوی-عریض-موتورولا-فاش-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اکنون-googlebooks-به-شما-امکان-می-دهد-caps-lock-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسباب-بازی-های-هوش-مصنوعی-در-کریسمس-نزدیک-به-انقراض/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-بلندگوهای-cmf-s-و-speaker-m-سرگرمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-مدیر-عامل-انویدیا-گزارش-شده-است-که-دارای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-شخصیت-شما-بر-تعداد-فرزندانتان-تأثیر-می-گذارد-پژوهشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-معاون-سابق-منابع-انسانی-در-مایکروسافت-هستم-در-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
