@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اجلاس-اکو-اقتصاد-در-حال-سقوط-ایران-را-نجات-نمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گروه-نجباء-عراق-برای-انتقام-خون-خامنه-ای-سلاح-مان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عمل-های-زیبایی-برای-تسهیل-ورود-غیرقانونی-به-بریتانیا-دو/</loc>
+    <loc>https://recart.ir/news/رسانه-اسراییلی-فعالیت-گروه-مسلح-جدید-مرتبط-با-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-نقش-روسیه-در-حفاظت-از-مرزهای-ارمنستان-پاشینیان-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-معافیت-مالیاتی-احتمال-افزایش-چشمگیر-قیمت-خودروهای-برقی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -541,6 +541,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-سال-ها-را-صرف-ویرایش-توصیه-های-والدین-کردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/6-استراتژی-سرمایه-گذاری-برای-سال-2027-با-خروج-بازارها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-مدیر-صندوق-پیشرو-بازار-هشدار-می-دهد-که-درد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/oecd-هشدار-داد-که-اقتصاد-جهان-با-خطر-سقوط-بازار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/t-rowe-price-880-میلیون-دلار-برای-استارت-آپ-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارت-آپ-استنتاج-baseten-3-میلیارد-دلار-از-ارزش-30/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کوپن-skillshare-و-کدهای-تبلیغاتی-که-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارتاپ-رباتیک-تحت-حمایت-اریک-ترامپ-وارد-دعوای-حقوقی-زشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -667,6 +667,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-مدیر-عامل-انویدیا-گزارش-شده-است-که-دارای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-شخصیت-شما-بر-تعداد-فرزندانتان-تأثیر-می-گذارد-پژوهشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-معاون-سابق-منابع-انسانی-در-مایکروسافت-هستم-در-اینجا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-می-گوید-که-mkbhd-باید-سر-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-یکی-از-مدیران-عامل-raising-cane-s-هستم-روزهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترس-از-اهداف-درآمدی-از-دست-رفته-openai-باعث-فروش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-amd-درباره-تأثیر-گرانی-رم-بر-فروش-تمامی-محصولات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-کارخانه-نساجی-سابق-در-لیتوانی-قصد-دارد-به-بزرگترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاکسی-های-خودران-ویمو-برای-جذب-مسافران-بیشتر-سراغ-نوجوانان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعداد-میلیاردرهای-جهان-به-بالاترین-حد-در-تاریخ-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-گیتس-در-سال-های-آینده-هر-هفته-شاهد-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
