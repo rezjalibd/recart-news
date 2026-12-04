@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نماینده-خامنه-ای-در-خراسان-جنوبی-دشمن-به-دنبال-ترویج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشته-شدن-سه-شهروند-بلوچ-در-خاش-با-تیراندازی-نیروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -57,6 +62,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-حکومت-ایران-چند-بازداشتگاه-در-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-موشکی-ایران-برای-موشک-های-icbm-به-دوست-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-30-سالگی-به-شهری-ساحلی-در-فلوریدا-نقل-مکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روایت-وال-استریت-جورنال-از-۴۸-ساعتی-که-جمهوری-اسلامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یاسمین-انصاری-و-کاوه-مدنی-به-تحریم-آزمون-تافل-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-سه-معترض-در-ایران-گزارش-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادعای-سپاه-درباره-انفجار-سه-نفتکش-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -416,6 +416,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-آخر-هفته-پس-از-تسویه-حساب-ftc-دلار-خانوادگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-سال-ها-در-شهرهای-مختلف-زندگی-کرده-ایم-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طرفداران-بازار-و-اقتصاددانان-در-مورد-گزارش-تاسف-بار-مشاغل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سربازان-اوکراینی-به-دنبال-یک-سنسور-هشدار-اولیه-جدید-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-ژنرال-z-هستم-و-ده-ها-سال-از-خودم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نوهیدیا-و-علی-عبا-جلسه-استماع-جنسن-هوانگ-در-سنا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-از-تمام-50-ایالت-بازدید-کرده-ام-و-بارها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمایت-ایلان-ماسک-از-پادشاه-رمزارزها-بیت-کوین-آینده-بلندمدت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -566,42 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چهار-روایت-از-بحران-معیشت-در-ایران-از-حسرت-خرید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-قیمت-انرژی-اروپایی-ها-برای-پرداخت-قبض-ها-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-قیمت-انرژی-در-اروپا-خانواده-ها-چگونه-از-غذا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شمار-میلیاردرهای-جهان-به-رکوردی-بی-سابقه-رسیده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتصاب-کامیون-داران-در-میانه-محاصره-دریایی-شریان-های-زمینی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-مک-درموت-مدیرعامل-servicenow-در-16-سالگی-یک-قانون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-ترامپ-نگران-برنامه-بریتانیا-برای-وادار-کردن-مشترکان-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرد-لجباز-حاضر-به-ترک-خانه-اش-نشد-هشت-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عربستان-سعودی-پیشتاز-جهان-در-استفاده-از-هوش-مصنوعی-در/</loc>
+    <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
+    <loc>https://recart.ir/news/فیلم-های-تعطیلات-امسال-نتفلیکس-از-تقریبا-قابل-تماشا-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -807,6 +812,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رتبه-برتر-برای-درام-لباس-کاملا-جدید-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-بوتسی-کالینز-با-دیون-وارویک-ساویتی-ترجیح-می-دهم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طرح-خواهر-snl-استماع-کنگره-را-به-مهمانی-تماشای-youtube/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریس-اپلتون-آرایشگر-موی-مشهور-با-caa-امضا-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-باب-ایگر-بزرگ-ترین-معامله-ی-حرفه-ای-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-فیلم-های-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کرودر-و-دورفمایستر-با-اولین-آلبوم-موسیقی-جدید-بازگشتند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slayyyyter-the-bravado-را-در-wor-t-man-in-america/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یورگن-پرسون-فیلمبردار-پله-فاتح-داستان-عشق-سوئدی-و-خانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلی-آزبورن-نامه-احساسی-به-پدر-آزی-آزبورن-به-مناسبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/20-بهترین-برنامه-تلویزیونی-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-کانینگهام-حامی-بار-به-سلامتی-در-80-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/inside-mat-ishbia-s-plan-to-eventize-all-star-weekend/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-من-اعتماد-کن-مستند-یکی-از-بهترین-فضاهای-صنعتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
