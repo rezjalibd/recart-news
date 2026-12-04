@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خوش-آمدید-qwen-4-هوش-پیشرفته-روی-دستگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ما-9-مدل-هوش-مصنوعی-مرزی-را-در-اشکال-زدایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عکس-یادداشت-های-دست-نویس-جنسن-هوانگ-نکات-صحبت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-گفت-که-او-همه-چیز-را-در-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
