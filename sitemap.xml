@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ماموران-امنیتی-مانع-برگزاری-مراسم-بزرگداشت-محمد-مختاری-و-محمدجعفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انجمن-قلم-آمریکا-و-شبکه-دانشگاهیان-در-خطر-خواستار-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بانوی-اول-ایران-در-همه-روزگاران/</loc>
+    <loc>https://recart.ir/news/پیدا-شدن-سومین-پیکر-در-حادثه-غرق-شدن-کشتی-مروارید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/متا-چت-های-گروهی-whatsapp-را-برای-برنامه-های-پیام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رینگ-بوکس-پناهگاهی-برای-بازگشت-زنان-آسیب-دیده-از-خشونت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تولد-25-سالگی-مبارک-پخش-جریانی-موسیقی-ادای-احترام-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زندگی-پس-از-مرگ-با-آرچی-روبرتو-آگویر-ساکاسا-12-نفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیزابت-ماس-برای-سریال-درام-تهاجم-به-خانه-طاووس-the/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرد-عنکبوتی-روز-کاملا-جدید-صحنه-های-جدیدی-را-پیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لانا-دل-ری-اسلایتر-و-همه-آهنگ-هایی-که-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کرت-راسل-خود-را-خوش-شانس-ترین-مرد-روی-زمین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هریسون-فورد-در-مورد-حضور-در-فیلم-avengers-doomsday-better/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جفری-دین-مورگان-در-فیلم-هیجان-انگیز-جدیدی-از-کریستوفر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوهنورد-جیم-موریسون-در-اورست-طرف-دیگر-نامزد-اسکار-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیزر-panic-carefully-جولیا-رابرتز-در-حال-تحقیق-درباره-قهرمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
