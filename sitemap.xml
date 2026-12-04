@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-و-شرکت-های-فناوری-برای-اجرای-تعهدات-ایمنی-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گروهی-کوچک-در-چت-روم-های-ناشناس-به-گسترش-دیپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-برای-اولین-بار-علنا-به-رابطه-با-کارمند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-عامل-coinbase-برای-آماده-شدن-برای-تهدید-جدید-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
