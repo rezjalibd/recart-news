@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-سپاه-درباره-انفجار-سه-نفتکش-در-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمار-جان-باختگان-مسمومیت-الکلی-در-هرمزگان-به-۱۶-نفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مایکل-اویتز-رسوب-مربوط-به-رابطه-جفری-اپشتین-ویرایش-می/</loc>
+    <loc>https://recart.ir/news/وان-های-تماشایی-در-هتل-های-لوکس-حمام-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرکز-تحقیقات-هسته-ای-روسیه-از-وقوع-حادثه-ای-مرگبار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-برکناری-رییس-کمیته-نوبل-نشان-می-دهد-جایزه-صلح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-شکست-انتخاباتی-سوسیالیست-ها-پلیس-اسپانیا-خواستار-تحقیق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وعده-دوباره-زاکانی-برای-تثبیت-قیمت-ها-در-سایه-تورم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +526,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازی-gta-6-در-آستانه-درآمد-۵-میلیارد-دلاری-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیل-مک-درموت-مدیرعامل-servicenow-در-16-سالگی-یک-قانون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/cognition-تنها-3-ماه-پس-از-رسیدن-به-48-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اکسیوس-هکرهای-ایرانی-با-توسعه-زرادخانه-هوش-مصنوعی-آماده-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -657,6 +657,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-هیئت-مدیره-انویدیا-از-من-نخواست-شرکت-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-تغییر-موضع-داد-تحقیقات-درباره-انویدیا-باید-جدی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-مدل-متن-باز-medgemma-2-را-برای-کمک-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-بهترین-اپلیکیشن-ها-و-بازی-های-اپ-استور-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سناتور-دموکرات-جنسن-هوانگ-به-کنگره-دروغ-گفته-است-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ما-9-مدل-هوش-مصنوعی-مرزی-را-در-اشکال-زدایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتبار-جنسن-هوانگ-مدیر-عامل-انویدیا-در-مجلس-سنا-شکست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وارن-می-گوید-که-جنسن-هوانگ-به-کنگره-دروغ-گفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سهامداران-تسلا-از-ایلان-ماسک-و-روبات-هایش-تمجید-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سونی-اکنون-به-شما-اجازه-می-دهد-یک-پلی-استیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لا-بولا-نگرا-فیلم-هفته-فرهنگ-یورونیوز-با-شعار-هیچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راسل-نام-تجاری-محکومیت-های-تجاوز-و-تجاوز-جنسی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-در-بازی-چیفز-در-لس-آنجلس-به-طرز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلیط-تور-نگاهی-به-زندگی-من-گریسی-آبرامز-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
