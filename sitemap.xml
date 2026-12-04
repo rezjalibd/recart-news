@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ویدئو-نجات-موتورسوار-بی-هوش-از-ریل-قطار-چند-ثانیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جدی-ترین-رویارویی-دو-دهه-اخیر-دولت-لبنان-و-حزب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تلاش-های-حفاظتی-نتیجه-داد-بازگشت-نهنگ-سی-و-اوریکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهرهای-ارزان-اروپا-برای-رستوران-های-ستاره-دار-میشلن-معرفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همه-آنها-سعی-می-کنند-از-یکدیگر-پیشی-بگیرند-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کیندل-بالاخره-یک-ابزار-عالی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-درایو-خیریه-ars-technica-2026-برنده-سخت-افزار-کلکسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محققان-در-tiktok-به-عنوان-پسران-نوجوان-ناامن-ظاهر-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
