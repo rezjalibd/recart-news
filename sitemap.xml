@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انجمن-قلم-آمریکا-و-شبکه-دانشگاهیان-در-خطر-خواستار-لغو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-های-جدید-از-کمک-روسیه-به-برنامۀ-توسعۀ-موشک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -112,6 +117,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-حکومت-ایران-چند-بازداشتگاه-در-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پسر-نمایش-روزانه-از-کباب-جنسن-هوانگ-لذت-برد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,16 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-حسین-احمدی-با-استناد-به-اعترافات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قتل-حمیده-درخشان-قربانی-کودک-همسری-به-دست-همسرش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انفجار-در-یک-مرکز-تحقیقات-هسته-ای-روسیه-پنج-کشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -297,6 +297,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-و-فرانسه-متن-تماس-مکرون-و-برنهام-را-جعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-می-خواهد-جلسات-استماع-جنسن-هوانگ-پایان-یابد-سناتورها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رینگ-بوکس-پناهگاهی-برای-بازگشت-زنان-آسیب-دیده-از-خشونت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-با-امضای-قانون-جدید-دیتاسنترها-را-به-پرداخت-هزینه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-آشفتگی-انویدیا-را-بسیار-بزرگتر-کرده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-مدیر-عامل-شرکت-انویدیا-می-گوید-آلیس-هوانگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/commodore-بله-آن-یکی-به-تازگی-یک-تلفن-تاشو-قدیمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-مقررات-جهانی-تا-سوئیچ-کشتن-پنج-روشی-که-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پادشاه-چارلز-هشدار-می-دهد-که-زمان-کمی-برای-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تارتار-پیراهن-پرسپولیس-مثل-تیم-ملی-است-هواداران-فرصت-بدهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لانا-دل-ری-اسلایتر-و-همه-آهنگ-هایی-که-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیمون-آلبارن-پیش-نمایش-موسیقی-متن-مصنوعی-را-با-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوشواره-مالکوم-تاد-دومین-باد-کرد---و-موفقیت-طولانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چارت-مورگان-والن-در-سال-2026-با-آهنگی-شوخ-آمیز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیزابت-ماس-برای-نقش-اصلی-در-سریال-محدود-طاووس-the/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیزر-panic-carefully-جولیا-رابرتز-در-حال-تحقیق-درباره-قهرمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاب-آوری-بر-مشکل-سوء-استفاده-و-آزار-رسانه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-تورتورو-در-جوایز-بین-المللی-فیلم-پالم-اسپرینگز-تجلیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شروع-تولید-زک-اسنایدر-برای-سریال-پیش-درآمد-300-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسیکا-راث-بازی-ترسناک-the-woman-in-the-barn-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شاون-لوی-در-مورد-شکستن-قوانین-جنگ-ستارگان-با-ستارگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
