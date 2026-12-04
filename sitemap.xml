@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عضو-کمیسیون-فرهنگی-مجلس-زنان-نباید-شجاع-باشند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احضار-مجتبی-امیری-معلم-اخراج-شده-اردبیلی-با-اتهامات-سیاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اجلاس-اکو-اقتصاد-در-حال-سقوط-ایران-را-نجات-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مخالفت-سرپرست-دادسرای-جنایی-تهران-با-افزایش-مجازات-پدران-فرزندک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشست-اکو-در-تهران-ملاقات-پزشکیان-با-وزیر-خارجه-طالبان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بین-سطور-اعلام-مرجعیت-مجتبی-خامنه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۱۳-آذر-۱۴۰۵-۴-دسامبر-۲۰۲۶---نیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تعلیق-۲۳-رییس-شعبه-بانکی-در-بحبوحه-سقوط-ارزش-پول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیش-فروش-مدل-های-ارزان-تر-ps5-شروع-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تراشه-های-هوش-مصنوعی-انویدیا-هنوز-به-چین-می-رسند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -667,6 +667,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازجویی-عمومی-جنسن-هوانگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-googlebooks-به-شما-امکان-می-دهد-caps-lock-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسباب-بازی-های-هوش-مصنوعی-در-کریسمس-نزدیک-به-انقراض/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-بلندگوهای-cmf-s-و-speaker-m-سرگرمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-مدل-متن-باز-medgemma-2-را-برای-کمک-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-بهترین-اپلیکیشن-ها-و-بازی-های-اپ-استور-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سناتور-دموکرات-جنسن-هوانگ-به-کنگره-دروغ-گفته-است-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترس-از-اهداف-درآمدی-از-دست-رفته-openai-باعث-فروش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داکوتا-جانسون-مسلسل-کلی-به-تیلور-سویفت-برای-بازی-چیفز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/drake-به-رویداد-زنده-out-of-time-headline-fortnite/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-بازگشت-ابدی-شیمی-نائومی-اسکات-و-کیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتبار-مالیات-فیلم-فدرال-در-حالی-شروع-می-شود-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slayyyter-suits-up-for-wor-t-man-in-america-اکنون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ms-now-می-گوید-که-به-توافق-اصولی-با-wgae/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتبار-مالیات-فیلم-فدرال-به-عنوان-جلسه-استماع-ساعت-11/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
