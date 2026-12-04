@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-روبیو-به-متحدان-ناتو-گفت-روسیه-برای-توافق-صلح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشنگتن-پست-تهران-برای-شکستن-محاصره-با-مشکل-روبه-رو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرش-انگشتر-و-مقدار-زیادی-طلا-رتبه-بندی-هدایای-زشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الا-لنگلی-تور-آرنا-2027-را-اعلام-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوئینت-پالترو-می-گوید-هنوز-هیچ-کس-از-من-نخواسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازیگران-فصل-19-rupaul-s-drag-race-معرفی-شدند-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-رابرت-داونی-جونیور-و-بازیگران-آمپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/chernin-entertainment-برای-تولید-اقتباسی-از-سری-کتاب-های-mistborn/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نانسی-گلس-پیشنهادهای-متعددی-برای-سریال-تلویزیونی-عشق-به-دام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اریکا-اندر-در-مورد-35-سال-ساخت-موسیقی-با-هدف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تروی-آیکمن-espn-را-پس-از-پایان-فصل-فعلی-nfl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/12-اجرای-برتر-مایکل-کین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
