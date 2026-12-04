@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادامه-کاهش-قیمت-جهانی-نفت-با-وجود-تشدید-ناامنی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افزایش-قیمت-انرژی-در-اروپا-خانواده-ها-چگونه-از-خوراک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بحران-رم-بازار-کامپیوترهای-اقتصادی-را-به-مرز-نابودی-کشانده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-طرح-پایه-youtube-tv-7-دلار-افزایش-می-یابد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
