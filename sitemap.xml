@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هرمز-در-میان-۱۰-واژه-پردردسر-سال-برای-گویندگان-انگلیسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-بحث-تغییر-اما-کدام-تغییر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سوریه-حاضر-به-پرداخت-بدهی-های-دوران-اسد-به-ایران/</loc>
+    <loc>https://recart.ir/news/انرژی-های-تجدیدپذیر-با-وجود-مقاومت-کشورهای-متکی-به-سوخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پس-از-شکست-انتخاباتی-سوسیالیست-ها-پلیس-اسپانیا-خواستار-تحقیق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوکراین-دوربین-مداربسته-لحظه-اصابت-حمله-روسیه-به-مرکز-خریدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اکسیوس-هکرهای-ایرانی-با-توسعه-زرادخانه-هوش-مصنوعی-آماده-حمله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-تهدیدی-واقعی-برای-رمزنگاری-حافظ-امنیت-بانکداری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -652,6 +657,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترس-از-اهداف-درآمدی-از-دست-رفته-openai-باعث-فروش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-amd-درباره-تأثیر-گرانی-رم-بر-فروش-تمامی-محصولات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سونی-اکنون-به-شما-اجازه-می-دهد-یک-پلی-استیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-به-سانفرانسیسکو-نقل-مکان-کردم-تا-بخشی-از-انقلاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساعت-کلاسیک-جی-شاک-با-طراحی-متفاوت-و-رنگ-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیلیکون-ولی-این-پادشاه-شماست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
