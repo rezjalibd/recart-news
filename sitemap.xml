@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/او-یک-آشکارساز-مزخرف-بسیار-خوب-دارد-چگونه-کانیشکا-نارایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوشی-شیائومی-۱۸-برای-اولین-بار-قدرت-نمایی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مراکز-داده-و-استارت-آپ-ها-با-لایحه-جدید-مجوز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تارتار-پیراهن-پرسپولیس-مثل-تیم-ملی-است-هواداران-فرصت-بدهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزالیا-نقش-خود-را-در-فیلم-آینده-کنایه-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الک-بالدوین-به-مارتا-و-محمد-رامی-یوسف-پیوست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/distrokid-به-دنبال-رد-دعوی-حق-نسخه-برداری-یونیورسال-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ophelia-تیلور-سوئیفت-با-کمک-ویدیویی-که-بوفو-در-سینماها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نیکو-عنان-ستاره-p-valley-هنوز-عمو-کلیفورد-را-رها-نکرده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریس-همسورث-توسط-فن-دیوانه-در-فرش-قرمز-انتقام-جویان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-انتخاب-منتقدان-2027-اودیسه-با-19-تکان-دادن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-های-دارک-اسکای-حقوق-توزیع-ایالات-متحده-برای-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/what-a-long-timeing-لنون-استلا-تاریخ-های-تور-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
