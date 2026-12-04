@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-ایران-اطلاعات-زندانیان-آمریکا-را-سرقت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شبکه-اسناد-حقوق-بشر-بلوچستان-سه-شهروند-بر-اثر-تیراندازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نماز-جمعه-هواداران-مقتدی-صدر-در-حمایت-از-نخست-وزیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-استرالیا-درباره-تداوم-تهدید-جمهوری-اسلامی-علیه-جامعه-یهودیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاهش-ذخایر-سوخت-نیروگاه-های-ایران-خاموشی-ها-برای-حفظ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-سپاه-به-کشورهای-مشارکت-کننده-در-محاصره-اقتصادی-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادستانی-تهران-دستور-بازداشت-دلالان-بازار-غیر-قانونی-ارز-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-همکاری-و-توسعه-اقتصادی-پیش-بینی-رشد-جهانی-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/6-استراتژی-سرمایه-گذاری-برای-سال-2027-با-خروج-بازارها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عربستان-سعودی-پیشتاز-جهان-در-استفاده-از-هوش-مصنوعی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -672,6 +672,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مراکز-داده-و-استارت-آپ-ها-با-لایحه-جدید-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-درایو-خیریه-ars-technica-2026-برنده-سخت-افزار-کلکسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساپینتو-دوست-نداشتم-پنجره-استقلال-را-ببندم-اما-طلب-هایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nitrous-از-don-toliver-همه-16-آهنگ-رتبه-بندی-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-درام-جذاب-در-نتفلیکس-بازگشته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تاریخ-خشونت-اولین-نگاه-به-اقتباس-آلمانی-از-رمان-فرانسوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریس-همسورث-در-مراسم-فرش-قرمز-روز-قیامت-در-طول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داکوتا-جانسون-مسلسل-کلی-به-تیلور-سویفت-برای-بازی-چیفز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
