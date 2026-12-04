@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بولونیا-۱---۰-رم-اولین-شکست-تیم-گاسپرینی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اکسیوس-ونس-با-مقام-های-قطر-و-امارات-برای-هماهنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرگ-کودکان-در-پی-طوفان-های-زمستانی-در-غزه-گوترش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کریستین-لاگارد-به-ریاست-مجمع-جهانی-اقتصاد-انتخاب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tsmc-100-میلیارد-دلار-به-کارخانه-آریزونا-اضافه-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بالاتر-از-تایتانیک-و-آواتار-gta-6-رکورد-دنیای-سرگرمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-یک-آمریکایی-هستم-که-برای-اولین-بار-یورو-استار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولیویا-کولمن-مونولوگ-را-باز-می-کند-که-نقش-خانم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مت-دیمون-درباره-ادغام-هالیوود-و-پرسش-ها-درباره-تعهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گلدن-گلوب-به-افتخار-سیلوستر-استالونه-با-جایزه-سیسیل-بی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کورتنی-کاکس-بازیگر-و-مدیر-اجرایی-سریال-محدود-dorothea-در-be37ea/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-don-toliver-گرفته-تا-lisa-تا-lana-del-rey/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-بالاتر-از-زیر-ادریس-البا-تیتر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
