@@ -301,6 +301,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شان-دافی-وزیر-حمل-و-نقل-می-گوید-که-نام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ران-پرلمن-از-تغییر-نام-فرودگاه-جان-وین-به-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رسانه-اسراییلی-فعالیت-گروه-مسلح-جدید-مرتبط-با-جمهوری-اسلامی/</loc>
+    <loc>https://recart.ir/news/کریستین-لاگارد-به-ریاست-مجمع-جهانی-اقتصاد-انتخاب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -432,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آژانس-فضایی-اروپا-به-دنبال-برنامه-پرواز-فضایی-انسانی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارزش-مدرک-دانشگاهی-کاهش-می-یابد-تحولات-بازار-کار-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۱۳-آذر-۱۴۰۵-۴-دسامبر-۲۰۲۶---نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سلول-های-عصبی-ماهی-های-مرکب-درون-مغز-آن-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نه-آمازون-کل-تیم-مهندسی-گودریدز-را-اخراج-نکرد-فقط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تارتار-پیراهن-پرسپولیس-مثل-تیم-ملی-است-هواداران-فرصت-بدهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-تلویزیونی-premonition-بر-اساس-فیلم-ساندرا-بولاک-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اودیسه-رکوردشکنی-19-نامزدی-را-برای-رهبری-جوایز-انتخاب-منتقد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-ورود-لیتوانی-به-اسکار-تا-حدی-توسط-بیل-سیمونز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درون-سرزمین-عجایب-تعطیلات-رالف-لورن-با-کیسی-ماسگریوز-کیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-فلاویا-کارآگاه-دختر-راز-بچه-ای-دنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-بچه-باشگاه-تا-السینور-داستان-های-عجیب-و-غریب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اندرو-وات-سوپر-تهیه-کننده-درباره-چگونگی-تولید-رولینگ-استونز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -931,11 +966,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اودیسه-رکوردشکنی-19-نامزدی-را-برای-رهبری-جوایز-انتخاب-منتقد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/قاضی-اجازه-می-دهد-مرکز-کندی-به-عنوان-بخشی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هفته-هنر-میامی-نمایشگاه-لاغر-شده-هنوز-هم-جمعیتی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-انتخاب-منتقدان-در-سال-2027-فاش-شد-اودیسه-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-الا-لنگلی-انتخاب-آمریکا-شد-با-انتخاب-تگزاس-تاریخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-دنیس-ویلنوو-و-زندایا-بالاخره-توانستند-در-اسکار-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-دیوانه-خواهد-بود-قاضی-شکایت-دریک-را-درباره-مثل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بری-مانیلو-به-استیج-لاس-وگاس-بازگشت-تا-فصل-تعطیلات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیشنهاد-دریک-برای-احیای-دعوی-افترای-نه-مثل-ما-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
