@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وریشه-مرادی-برنده-مشترک-جایزه-بین-المللی-مدافع-حقوق-بشر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-در-برابر-تهدیدها-پوست-کلفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گروه-نجباء-عراق-برای-انتقام-خون-خامنه-ای-سلاح-مان/</loc>
+    <loc>https://recart.ir/news/ویلز-از-سوی-فرانسه-به-نشان-شوالیه-هنر-و-ادب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-ورزشکاران-روس-دوباره-به-رقابت-های-بین-المللی-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ونزوئلا-استقبال-گسترده-از-ادموندو-گونسالس-پس-از-دو-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-ساروف-روسیه-دست-کم-018671/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/موج-تازه-افزایش-قیمت-دارو-ظفرقندی-می-گوید-اطلاعی-ندارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بزرگ-ترین-نقشه-کهکشان-راه-شیری-با-۲-۸-میلیارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-معافیت-مالیاتی-احتمال-افزایش-چشمگیر-قیمت-خودروهای-برقی-از/</loc>
+    <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-و-قدرت-تغییر-جامعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ربات-ها-و-پهپادها-در-چالش-تریاژ-فاجعه-دارپا-پیروز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-ویاس-تا-ریتالین-قرص-های-تمرکز-افراد-سالم-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چین-از-ربات-انسان-نمای-سرباز-و-گرگ-های-رباتیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کیندل-بالاخره-یک-ابزار-عالی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیستم-های-doordash-با-استفاده-از-ابزارهای-خودکار-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویژگی-های-جدید-حفاظت-پیشرفته-کارشناس-گوگل-کار-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیفون-۱۸-و-آیفون-۱۸e-احتمالا-با-تراشه-a20-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تارتار-پیراهن-پرسپولیس-مثل-تیم-ملی-است-هواداران-فرصت-بدهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جسیکا-راث-بازی-ترسناک-the-woman-in-the-barn-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاون-لوی-در-مورد-شکستن-قوانین-جنگ-ستارگان-با-ستارگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مارتین-مک-دونا-درباره-سیاست-های-پرطنین-دنیای-واقعی-پشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-ventana-sur-portrait-huaco-the-damned-all-this-days/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-ventana-sur-huaco-retrato-the-damned-all-this-days/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
