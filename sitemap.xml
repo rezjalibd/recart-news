@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-در-بازی-چیفز-در-لس-آنجلس-به-طرز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بلیط-تور-نگاهی-به-زندگی-من-گریسی-آبرامز-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکی-لی-جانت-یانگ-و-دومینیک-انگ-هیئت-مدیره-مسابقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کتاب-پادشاهی-یاسوهیسا-هارا-جلد-کتاب-81-atop-billboard-japan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
