@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-چپ-تا-راست-تندروها-پیشتازند-چه-بر-سر-میانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غزه-هزاران-خانواده-با-سیلاب-دست-وپنجه-نرم-می-کنند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-می-گوید-در-زندگی-شخصی-اشتباهات-جدی-مرتکب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-فضا-مقصد-بعدی-مراکز-داده-اروپا-است-دو-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سونی-اکنون-به-شما-اجازه-می-دهد-یک-پلی-استیشن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-به-سانفرانسیسکو-نقل-مکان-کردم-تا-بخشی-از-انقلاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ساعت-کلاسیک-جی-شاک-با-طراحی-متفاوت-و-رنگ-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گنجینه-۴۰۰-ترابایتی-گایا-دانشمندان-بزرگ-ترین-نقشه-کهکشان-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/6-نکته-کلیدی-از-شهادت-کمیته-بانکداری-سنا-جنسن-هوانگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یوونتوس-۲---۱-ساسولو-صعود-بیانکونری-به-یک-چهارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوئیس-میگل-mi-gran-amor-اولین-آهنگ-جدیدش-از-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/don-toliver-برای-lemon-squares-amanda-seyfried-در-تبلیغات-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-روز-رستاخیز-رابرت-داونی-جونیور-و-بازیگران-آمپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رتبه-بندی-جریان-بدن-در-هفته-دوم-دو-برابر-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-8-میلیارد-دقیقه-از-زمان-راه-اندازی-نتفلیکس-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیسی-ماسگریوز-روی-صحنه-و-عکس-های-مشهور-دیگر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تروی-آیکمن-برای-خروج-از-espn-در-پایان-فصل-جدایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
