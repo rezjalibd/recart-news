@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/درخواست-یاسمین-انصاری-برای-لغو-محدودیت-های-آموزشی-آمریکا-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محمدعلی-سلیمی-به-پدرش-گفتند-توبه-کن-تا-بگوییم-مزار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارتش-جمهوری-اسلامی-خاک-اروپا-را-تهدید-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انویدیا-زیر-ذره-بین-سنا-از-رابطه-با-زن-مظنون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +401,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-چیزی-است-که-ملانیا-ترامپ-در-هر-حضور-عمومی/</loc>
+    <loc>https://recart.ir/news/عطش-قدرت-عجله-برای-ساخت-140-مرکز-داده-در-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مأموریت-های-روبات-های-اوکراین-و-تلفات-جنگ-روسیه-هر/</loc>
+    <loc>https://recart.ir/news/این-چیزی-است-که-ملانیا-ترامپ-در-هر-حضور-عمومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-نظر-می-رسد-ترامپ-بیش-از-حد-مایل-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-کامیون-برقی-عجیب-حتی-جایی-برای-نشستن-راننده-ندارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-می-توان-از-هوش-مصنوعی-برای-پیش-بینی-عوارض/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داستان-جنسن-هوانگ-مدام-در-حال-تغییر-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
