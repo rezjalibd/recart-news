@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-از-انفجار-سه-نفتکش-در-تنگه-هرمز-بر-اثر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بانوی-اول-ایران-در-همه-روزگاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آناتومی---دیمیتری-شوستاکوویچ-چگونه-ابهام-به-سلاح-بقا-در/</loc>
+    <loc>https://recart.ir/news/تلاش-آیزنکوت-برای-کنار-زدن-نتانیاهو-به-تصمیم-دو-خاخام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-تعلیق-معافیت-ویزای-دیپلمات-های-گرجستان-را-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واشنگتن-پست-تهران-برای-شکستن-محاصره-با-مشکل-روبه-رو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-چپ-تا-راست-تندروها-پیشتازند-چه-بر-سر-میانه/</loc>
+    <loc>https://recart.ir/news/سازمان-همکاری-و-توسعه-اقتصادی-پیش-بینی-رشد-جهانی-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تیم-تتر-انویدیا-قانون-طلایی-وکیل-بودن-را-شکست-اخبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تراشه-های-هوش-مصنوعی-انویدیا-هنوز-به-چین-می-رسند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -667,6 +667,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قالب-بندی-مجدد-واقعیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-سلاح-هکرها-تبدیل-شده-است-آیا-سازندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پرونده-آلودگی-زیست-محیطی-openai-به-شورای-حقوق-بشر-سازمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آینده-انویدیا-یکی-از-بررسی-های-بی-امان-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-مادرید-قرارداد-کاپیتان-خود-را-برای-پنج-سال-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارک-رابر-در-تریلر-جدید-نتفلیکس-سریال-crunchlabs-schooled-نقش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ms-now-با-writers-guild-east-به-توافق-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/lisa-تک-آهنگ-تعطیلات-شگفت-انگیز-کریسمس-زود-آمد-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
