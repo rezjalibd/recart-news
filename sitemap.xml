@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادگستری-پس-از-آوازخوانی-یک-زن-و-پوشش-اختیاری-زنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-اعدام-چهار-بازداشت-شده-اعتراضات-دی-در-نجف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/درخواست-یاسمین-انصاری-برای-لغو-محدودیت-های-آموزشی-آمریکا-علیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محمدعلی-سلیمی-به-پدرش-گفتند-توبه-کن-تا-بگوییم-مزار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بررسی-samsung-odyssey-g8-6k-زمانی-که-پیکسل-های-بیشتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-ماهواره-های-تنفس-هوا-و-تصرف-صنعت-دارو-توسط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-چای-بعد-از-غذا-واقعا-آهن-را-می-سوزاند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-گیتس-هشدار-می-دهد-که-هوش-مصنوعی-برخلاف-فناوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/doordash-می-گوید-هکرها-از-هوش-مصنوعی-برای-دسترسی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آینده-انویدیا-و-جنسن-هوانگ-مدیر-عامل-محاصره-شده-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایلان-ماسک-جلسه-استماع-جنسن-هوانگ-در-کنگره-را-جعلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-می-گوید-با-تلاش-سهامداران-تسلا-برای-نجات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-همه-رمزهای-عبور-ما-پخته-شده-اند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خبر-خوب-برای-مهندسان-نرم-افزار-ایلان-ماسک-می-گوید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترس-از-رمزگذاری-هوش-مصنوعی-به-سرمایه-گذاران-راهی-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-می-گوید-mkbhd-باید-سر-خود-را-بتراشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
