@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شمار-میلیاردهای-جهان-به-رکوردی-بی-سابقه-رسیده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پژوهشی-گسترده-پاسخ-می-دهد-برای-افزایش-طول-عمر-ورزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-قاب-عکس-دیجیتال-aura-در-آستانه-تعطیلات-ارزان-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-افزایش-قیمت-طرح-پایه-youtube-tv-اکنون-89/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/blackpink-s-lisa-یک-مجموعه-جدید-blind-box-با-برتز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/slayyyter-don-toliver-lisa-و-بیشتر-راهنمای-جمعه-جدید-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/druski-surprise-موسیقی-متن-سریال-کمدی-collect-and-praise-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/chernin-entertainment-برای-تولید-اقتباسی-از-سری-کتاب-های-mistborn/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بنت-پوزیل-سرمایه-دار-کهنه-کار-می-گوید-ببر-خیزان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مذاکرات-ms-now-و-wgae-contract-down-to-wire-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
