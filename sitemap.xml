@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-حسین-احمدی-با-استناد-به-اعترافات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قتل-حمیده-درخشان-قربانی-کودک-همسری-به-دست-همسرش-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۳-تن-از-بازداشت-شدگان-اعتراضات-دی-ماه-در-اصفهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماموران-حکومت-با-بازداشت-برخی-بستگان-جاویدنام-سعید-توکلیان-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -551,6 +551,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-32-سال-دارم-و-بدون-اینکه-کار-تمام-وقتم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-بازاریابی-خلاق-هر-روز-بدتر-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-بخش-منابع-انسانی-در-پارامونت-کار-می-کردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-یک-صاحب-سالن-ناخن-یک-تورو-ساید-hustle-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارزش-مدرک-دانشگاهی-کاهش-می-یابد-تحولات-بازار-کار-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -577,26 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیم-تتر-انویدیا-قانون-طلایی-وکیل-بودن-را-شکست-اخبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-از-برخی-از-اقامتگاه-های-قدیمی-وارن-بافت-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-gta-6-در-آستانه-درآمد-۵-میلیارد-دلاری-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-مک-درموت-مدیرعامل-servicenow-در-16-سالگی-یک-قانون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/30-تخفیف-برای-کدهای-تبلیغاتی-canon-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -667,6 +667,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/4-بهترین-بلندگوی-الکسا-2026-echo-dot-max-echo-show/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رسیدن-به-مرکز-سیاه-چاله-حتی-روی-کاغذ-هم-امکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-جلسه-استماع-جنسن-هوانگ-در-کنگره-را-جعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-می-گوید-با-تلاش-سهامداران-تسلا-برای-نجات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-همه-رمزهای-عبور-ما-پخته-شده-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خبر-خوب-برای-مهندسان-نرم-افزار-ایلان-ماسک-می-گوید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترس-از-رمزگذاری-هوش-مصنوعی-به-سرمایه-گذاران-راهی-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-می-گوید-mkbhd-باید-سر-خود-را-بتراشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -751,46 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چه-کسی-از-هوش-فوق-العاده-استفاده-می-کند-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-و-آمازون-می-خواهند-به-ما-کمک-کنند-همه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-بهترین-بازی-ویدئویی-2026-g-t-a-6-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بارش-شهابی-geminid-به-زودی-به-اوج-خود-می-رسد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-آمده-است-که-چگونه-هوش-مصنوعی-صنعت-دارو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موتورهای-تنفس-هوا-در-حال-رقابت-برای-پایین-ترین-مدارهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-در-کنگره-باعث-ایجاد-برخی-الگوهای-رفتاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وام-۳-۱-میلیارد-دلاری-خرید-تراشه-های-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشاگران-نتفلیکس-تریلر-جدید-یک-10-بزرگ-و-چاق-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/slayyyter-wor-t-man-in-america-همه-9-آهنگ-رتبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دروسکی-اولین-آلبوم-موسیقی-متن-سریال-نتفلیکس-collect-praise-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
