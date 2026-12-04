@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فوزیه-مجد-آهنگساز-و-از-پیشگامان-پژوهش-موسیقی-نواحی-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یوونتوس-۲---۱-ساسولو-صعود-بیانکونری-به-یک-چهارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلیط-تور-نگاهی-به-زندگی-من-گریسی-آبرامز-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-پادشاهی-یاسوهیسا-هارا-جلد-کتاب-81-atop-billboard-japan/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جولی-رابرتز-خواننده-کانتری-می-گوید-سگش-به-نجات-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پدرو-پاسکال-می-گوید-مارگو-رابی-به-طور-تصادفی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
