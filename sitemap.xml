@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ونزوئلا-استقبال-گسترده-از-ادموندو-گونسالس-پس-از-دو-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-ساروف-روسیه-دست-کم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشته-شدن-فرمانده-نیروی-دریایی-سوریه-در-عربستان-گزارش-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-روسیه-دست-کم-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپا-تونایت-پیامدهای-دیپلماتیک-حملات-به-کی-یف-و-مالیات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگاهی-به-پشت-صحنه-ویترین-های-پرتحرک-کریسمس-در-پاریس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-در-پی-تعریف-غذاهای-فوق-فرآوری-شده-موضع-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انشعاب-در-حزب-بنت-و-توافق-با-فوق-ارتدوکس-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -671,6 +671,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پرونده-آلودگی-زیست-محیطی-openai-به-شورای-حقوق-بشر-سازمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آینده-انویدیا-یکی-از-بررسی-های-بی-امان-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-nsa-به-اوپن-ای-آی-و-آنتروپیک-تحقیقات-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-نظر-می-رسد-ترامپ-بیش-از-حد-مایل-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
