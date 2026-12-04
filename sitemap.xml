@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شمار-کشته-شدگان-ناآرامی-ها-در-منطقه-پاپوآی-اندونزی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-در-شمالگان-چه-می-خواهد-فشار-بر-متحدان-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-هدایای-لوازم-آشپزخانه-برای-هر-بزرگسال-در-لیست-شما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معرفی-دستورالعمل-های-میان-مکالمه-در-gemini-api/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
