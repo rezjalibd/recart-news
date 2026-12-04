@@ -676,6 +676,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آینده-انویدیا-و-جنسن-هوانگ-مدیر-عامل-محاصره-شده-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویدیوی-هوش-مصنوعی-اکنون-می-تواند-واقعیت-را-مجددا-قاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بحران-حافظه-برنامه-تسلا-برای-ساخت-تراشه-جدید-خودروهای-خودران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-آنجایی-که-ترامپ-نمی-تواند-هوش-مصنوعی-را-تنظیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-قاچاق-تراشه-تا-اتهام-جاسوسی-جنسن-هوانگ-در-جلسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میسترال-از-هوش-مصنوعی-crashtral-برای-شبیه-سازی-تصادفات-رانندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادعای-cnbc-ایران-در-جنگ-با-آمریکا-از-تراشه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساپینتو-دوست-نداشتم-پنجره-استقلال-را-ببندم-اما-طلب-هایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-با-ام-جی-کی-و-داکوتا-جانسون-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/excape-island-آخرین-فرمت-های-tasks-banijay-پیشینیان-واقعیت-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینا-اسپیرو-جلد-پایان-جهان-را-از-انتقام-جویان-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
