@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/منع-اجاره-تالار-بستن-آرامستان-ها-و-تشدید-فشار-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پدر-علی-آقاجانی-از-جان-باختگان-اعتراضات-دی-ماه-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روایت-مخاطب-به-تالارها-دستور-داده-اند-مراسم-برای-سالگرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-شیرین-عبادی-به-ربایش-و-ضرب-وشتم-نماینده-کارگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جاده-ابریشم-تا-آسمان-ها-گسترش-ناوگان-باری-شرکت-سیلک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وعده-دوباره-زاکانی-برای-تثبیت-قیمت-ها-در-سایه-تورم/</loc>
+    <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <loc>https://recart.ir/news/آینده-ما-در-دست-برادران-فناوری-دیوانه-با-توهمات-خداست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-سریعترین-کلاس-دوچرخه-های-الکترونیکی-را-ممنوع-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آپدیت-جدید-ویندوز-۱۱-باعث-از-کار-افتادن-برخی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بحران-حافظه-برنامه-تسلا-برای-ساخت-تراشه-جدید-خودروهای-خودران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-آنجایی-که-ترامپ-نمی-تواند-هوش-مصنوعی-را-تنظیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگترین-مانع-برای-هوش-مصنوعی-فراری-پرداخت-هزینه-محاسبات-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/boox-picco-ممکن-است-خواننده-کوچک-و-بدون-حاشیه-رویاهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -812,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-distillers-اولین-آلبوم-خود-را-پس-از-24-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارتین-مک-دونا-درباره-سیاست-های-پرطنین-دنیای-واقعی-پشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-ventana-sur-portrait-huaco-the-damned-all-this-days/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/7-آلبوم-جدیدی-که-اکنون-باید-به-آنها-گوش-دهید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندی-کارلیل-و-من-با-کاور-او-دالی-پارتون-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لنون-استلا-در-وقفه-شش-ساله-قبل-از-شیر-خفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آوا-لیو-مابری-در-حال-ایجاد-یک-مخاطب-یک-شنونده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تک-آهنگ-این-شهر-ممکن-است-مرا-جویده-باشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
