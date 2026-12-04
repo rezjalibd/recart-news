@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سومین-جلسه-دادگاه-وحید-عابری-متهم-به-جاسوسی-برای-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشارکت-سعید-دباغ-رییس-حراست-دانشگاه-دزفول-در-سرکوب-دانشجویان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رویترز-جمهوری-اسلامی-از-قایق-های-غیرنظامی-برای-پوشش-حملات/</loc>
+    <loc>https://recart.ir/news/استرالیا-سیدنی-با-ادای-احترام-احساس-برانگیز-قربانیان-حمله-بوندای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انگشت-وسط-فریدریش-مرتس-صدر-اعظم-آلمان-زیر-تیغ-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -232,6 +242,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-و-فرانسه-متن-تماس-مکرون-و-برنهام-را-جعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ران-پرلمن-می-گوید-که-مقامات-اورنج-کانتی-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وان-های-تماشایی-در-هتل-های-لوکس-حمام-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-تحقیقات-هسته-ای-روسیه-از-وقوع-حادثه-ای-مرگبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انرژی-های-تجدیدپذیر-با-وجود-مقاومت-کشورهای-متکی-به-سوخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-مجسمه-مرمرین-۱۸۰۰-ساله-رومی-در-زیر-حمامی-باستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/sonos-ویجت-های-صفحه-اصلی-آیفون-را-به-برنامه-ios/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/uncrustables-انویدیا-اسنک-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-جلسه-استماع-جنسن-هوانگ-در-سنا-را-جعلی/</loc>
+    <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
+    <loc>https://recart.ir/news/کارگردان-فیلم-the-incredibles-یک-فیلم-علمی-تخیلی-زیبا-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -802,6 +807,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیا-کاپولا-برای-کارگردانی-لیلی-کالینز-در-فیلم-golightly-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-roots-jon-batiste-juanes-more-to-headline-festival-jazz/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-ابزار-برای-هدیه-از-مرکز-گیتار-آمپر-گرامافون-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سوهو-هاوس-اما-برای-توئینز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیلی-کالینز-در-نقش-آدری-هپبورن-در-فیلم-golightly-ساخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بایرون-آلن-تلویزیون-buzzfeed-را-در-جریان-پخش-رایگان-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چلسی-هندلر-و-کلویی-کیم-می-دانند-چگونه-فرود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حرکت-صنعت-موسیقی-bmac-jimmy-jam-terry-lewis-و-ascap/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلویزیون-buzzfeed-در-حال-آمدن-است-در-اینجا-برنامه-بایرون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-خیلی-دور-قدم-گذاشته-بودم-آماندا-سیفرید-همه-چیز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقش-جدید-روزالین-دورانت-در-espn-با-هدف-ایجاد-ورزش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-با-ام-جی-کی-و-داکوتا-جانسون-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
