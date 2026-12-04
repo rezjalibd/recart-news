@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جمعی-از-دانشجویان-دانشگاه-تهران-عاملان-سرکوب-و-فرمان-قتل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وریشه-مرادی-برنده-مشترک-جایزه-بین-المللی-مدافع-حقوق-بشر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اجلاس-اکو-اقتصاد-در-حال-سقوط-ایران-را-نجات-نمی/</loc>
+    <loc>https://recart.ir/news/حمله-تاجرنیا-به-ساپینتو-برکناری-تو-بهترین-تصمیم-مدیریتی-ام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محرومیت-از-جذب-بازیکن-استقلال-تحریم-ها-مانع-تایید-پرداخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-جمهور-لبنان-با-انتقاد-از-حزب-الله-درباره-پیامدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوشی-شیائومی-۱۸-برای-اولین-بار-قدرت-نمایی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-و-قدرت-تغییر-جامعه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/همه-آنها-سعی-می-کنند-از-یکدیگر-پیشی-بگیرند-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تارتار-پیراهن-پرسپولیس-مثل-تیم-ملی-است-هواداران-فرصت-بدهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شروع-تولید-زک-اسنایدر-برای-سریال-پیش-درآمد-300-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-distillers-اولین-آلبوم-خود-را-پس-از-24-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارتین-مک-دونا-درباره-سیاست-های-پرطنین-دنیای-واقعی-پشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
