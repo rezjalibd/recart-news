@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-آستانه-۱۸-و-۱۹-دی-روایت-سوگ-ناتمام-مادران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-از-انفجار-سه-نفتکش-در-تنگه-هرمز-بر-اثر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ربودن-و-ضرب-وشتم-نماینده-کارگران-کالسیمین-بهمن-مردانی-بستری/</loc>
+    <loc>https://recart.ir/news/تداوم-اعتراضات-حزب-الله-در-بیروت-مقام-های-ارشد-لبنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-پی-بازشماری-آرای-مینه-سوتا-کرسی-های-حزب-دموکرات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-روبیو-به-متحدان-ناتو-گفت-روسیه-برای-توافق-صلح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -671,6 +671,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-درایو-خیریه-ars-technica-2026-برنده-سخت-افزار-کلکسیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محققان-در-tiktok-به-عنوان-پسران-نوجوان-ناامن-ظاهر-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قالب-بندی-مجدد-واقعیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-یکی-از-مدیران-عامل-raising-cane-s-هستم-روزهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریاضیات-تولید-شده-توسط-هوش-مصنوعی-مملو-از-مسائل-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-مادرید-قرارداد-کاپیتان-خود-را-برای-پنج-سال-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویولونیست-و-راحک-برنده-جوایز-خلاق-آکادمی-آسیا-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/druski-surprise-موسیقی-متن-سریال-کمدی-collect-and-praise-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ms-now-با-writers-guild-east-به-توافق-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
