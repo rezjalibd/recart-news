@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گروه-نجباء-عراق-برای-انتقام-خون-خامنه-ای-سلاح-مان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روایت-مخاطب-به-تالارها-دستور-داده-اند-مراسم-برای-سالگرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-شیرین-عبادی-به-ربایش-و-ضرب-وشتم-نماینده-کارگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنفلوآنزا-در-ایران-غیرحضوری-شدن-مدارس-و-تعطیلی-ها-منطقه/</loc>
+    <loc>https://recart.ir/news/کرانه-باختری-روستای-مسیحی-طیبه-چند-روز-پس-از-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-دو-ایرانی-در-استانبول-عمل-زیبایی-برای-تسهیل-ورود/</loc>
+    <loc>https://recart.ir/news/تاریخچه-عید-حانوکا-هر-آن-چه-باید-درباره-جشن-یهودی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-ساروف-روسیه-دست-کم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محرومیت-از-جذب-بازیکن-استقلال-تحریم-ها-مانع-تایید-پرداخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-جمهور-لبنان-با-انتقاد-از-حزب-الله-درباره-پیامدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -226,7 +251,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-ساروف-روسیه-دست-کم/</loc>
+    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-ساروف-روسیه-دست-کم-018671/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -386,27 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سوریه-بدهی-به-ایران-را-پس-نمی-دهیم-عراقچی-استدلال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایتالیا-برخورد-۵۰-خودرو-در-بزرگراه-نزدیک-ورونا-و-صحنه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرمانده-نیروی-دریایی-سوریه-و-۳-افسر-دیگر-این-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسناد-طراحی-جی-تی-ای-۶-وارد-مجموعه-های-کتابخانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-تونایت-پیامدهای-دیپلماتیک-حملات-به-کی-یف-و-مالیات/</loc>
+    <loc>https://recart.ir/news/پایان-معافیت-مالیاتی-احتمال-افزایش-چشمگیر-قیمت-خودروهای-برقی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/lifehacker-deals-live-blog-بهترین-فروش-های-فنی-همه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تراشه-های-هوش-مصنوعی-انویدیا-هنوز-به-چین-می-رسند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -667,6 +667,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ریاضیات-تولید-شده-توسط-هوش-مصنوعی-مملو-از-مسائل-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بیل-گیتس-در-سال-های-آینده-هر-هفته-شاهد-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-nsa-به-اوپن-ای-آی-و-آنتروپیک-تحقیقات-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
