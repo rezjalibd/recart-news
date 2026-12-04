@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ورود-مقامات-کشورهای-عضو-اکو-به-تهران-در-سایه-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روایت-وال-استریت-جورنال-از-۴۸-ساعتی-که-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یاسمین-انصاری-و-کاوه-مدنی-به-تحریم-آزمون-تافل-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/احتمال-اعدام-حسین-علیزاده-آذر-به-اتهام-سب-النبی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شاخ-آفریقا-زیر-سایه-جنگ-پای-ایران-ترکیه-اسرائیل-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-در-ایران-غیرحضوری-شدن-مدارس-و-تعطیلی-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وال-استریت-ژورنال-جمهوری-اسلامی-در-خیزش-دی-ماه-بیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وعده-دوباره-زاکانی-برای-تثبیت-قیمت-ها-در-سایه-تورم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یکی-از-بنیانگذاران-بنیاد-از-استارتاپ-رباتیک-تحت-حمایت-اریک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کوپن-شرکت-تشک-و-کدهای-تخفیفی-که-در-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
