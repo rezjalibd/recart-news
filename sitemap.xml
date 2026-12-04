@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پدر-علی-آقاجانی-از-جان-باختگان-اعتراضات-دی-ماه-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ابزار-تازه-در-رزمایش-سایبری-اسرائیل-و-آمریکا-برای-مقابله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیشنهاد-پاکستان-برای-تجدید-مذاکرات-ایران-و-آمریکا-در-اسلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نماینده-خامنه-ای-در-خراسان-جنوبی-دشمن-به-دنبال-ترویج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/درخواست-پزشکیان-از-کشورهای-اسلامی-برای-همراهی-نکردن-با-فشارهای/</loc>
+    <loc>https://recart.ir/news/روز-خشم-چهارمین-روز-تظاهرات-ضددولتی-طرفداران-حزب-الله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ورود-مقامات-کشورهای-عضو-اکو-به-تهران-در-سایه-جنگ/</loc>
+    <loc>https://recart.ir/news/ارتش-اسرائیل-یک-گروه-مسلح-را-در-جنوب-سوریه-هدف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روایت-وال-استریت-جورنال-از-۴۸-ساعتی-که-جمهوری-اسلامی/</loc>
+    <loc>https://recart.ir/news/نویدکیا-پس-از-باخت-سپاهان-پنالتی-پرسپولیس-عجیب-بود-نظم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشته-شدن-فرمانده-نیروی-دریایی-سوریه-در-عربستان-گزارش-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برترین-شرکت-های-استخدام-آمریکا-در-سال-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-روسیه-دست-کم-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-ترامپ-نگران-پیشنهادهای-مالیات-نتفلیکس-در-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,6 +816,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جوایز-ventana-sur-huaco-retrato-the-damned-all-this-days/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سینتیا-اریوو-به-کمپین-تم-باند-خود-ادامه-می-دهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تک-آهنگ-این-شهر-ممکن-است-مرا-جویده-باشد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکار-بلند-بین-المللی-چگونه-کاتالونیا-پنج-نامزد-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
