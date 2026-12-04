@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بررسی-گسترده-نشان-داد-لیزرهای-واژینال-عملا-علائم-یائسگی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-گزارش-واشنگتن-پست-درباره-احتمال-جایگزینی-وزیر-جنگ-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادموندو-گونزالس-پس-از-دو-سال-به-ونزوئلا-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بیلبورد-ژاپن-نمودارهای-پایان-سال-2026-kenshi-yonezu-bts-mrs/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-مکلمور-پلاتز-2027-آرنا-استرالیا-و-نیوزلند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-از-کمک-25-میلیون-دلاری-انویدیا-به-سالن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-هیجان-انگیز-فضایی-کوبا-گودینگ-جونیور-با-عنوان-برتری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/blackpink-s-lisa-یک-مجموعه-جدید-blind-box-با-برتز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-رابرت-داونی-جونیور-و-بازیگران-آمپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/chernin-entertainment-برای-تولید-اقتباسی-از-سری-کتاب-های-mistborn/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
