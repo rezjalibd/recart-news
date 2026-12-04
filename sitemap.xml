@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-و-بدترین-تیپ-ها-روی-فرش-قرمز-تل-ماسه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رسانه-اسراییلی-فعالیت-گروه-مسلح-جدید-مرتبط-با-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لوئیس-انریکه-درباره-جی-تی-ای-۶-یک-هفته-است/</loc>
+    <loc>https://recart.ir/news/تعلیق-۲۳-رییس-شعبه-بانکی-در-بحبوحه-سقوط-ارزش-پول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیش-فروش-مدل-های-ارزان-تر-ps5-شروع-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/t-rowe-price-880-میلیون-دلار-برای-استارت-آپ-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
