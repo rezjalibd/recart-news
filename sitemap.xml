@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محاسبات-راهبردی-جمهوری-اسلامی-برای-دفن-خامنه-ای-در-مشهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حکم-اعدام-علی-زارعی-در-دیوان-عالی-کشور-تایید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/منابع-حقوق-بشری-به-ایندیپندنت-فارسی-دست-کم-۱۰۵-بازداشتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیدار-پزشکیان-و-رحمان-در-حاشیه-اجلاس-اکو-تأکید-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئیس-مارشال-ها-ترس-های-کیس-داتون-را-باز-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-داستان-اسباب-بازی-5-اندرو-استانتون-در-مورد-بازگشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارگردانان-مرد-عنکبوتی-فراتر-از-آیه-عنکبوتی-فیل-لرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جاشوا-سفتل-برنده-اسکار-به-عنوان-تهیه-کننده-اجرایی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/behemoth-the-gallerist-به-sundance-top-doc-nuisance-bear-مجموعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کورتنی-کاکس-بازیگر-و-مدیر-اجرایی-سریال-محدود-dorothea-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
