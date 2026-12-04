@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کاهش-ذخایر-سوخت-نیروگاه-های-ایران-خاموشی-ها-برای-حفظ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-سپاه-به-کشورهای-مشارکت-کننده-در-محاصره-اقتصادی-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشته-شدن-یک-نیروی-هنگ-مرزی-ایران-در-درگیری-مسلحانه/</loc>
+    <loc>https://recart.ir/news/آرژانتین-آتش-سوزی-و-انفجار-مهیب-کارخانه-مواد-شیمیایی-پاتاگونیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شب-تاریخی-کلی-تامپسون-ستاره-میامی-سومین-پرتاب-کننده-برتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خورشید-غول-پیکر-۹-متری-دانشگاه-کالج-لندن-را-نورانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-خبر-تلاش-برای-جایگزینی-هگست-را-تکذیب-کرد-محاصره/</loc>
+    <loc>https://recart.ir/news/هزینه-درمانی-یک-سرماخوردگی-ساده-۶۰-درصد-حقوق-یک-کارگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سونی-در-حال-فروش-پیش-سفارش-های-پلی-استیشن-5/</loc>
+    <loc>https://recart.ir/news/آینده-انویدیا-پس-از-بازخواست-جنسن-هوانگ-در-سنای-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشته-شدن-توسط-استیک-پنیر-مردی-بر-اثر-آلرژی-مرموز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کباب-کردن-جنسن-هوانگ-مدیرعامل-انویدیا-برای-برخی-از-کارمندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
