@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-های-جدید-از-کمک-روسیه-به-برنامۀ-توسعۀ-موشک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ممانعت-نیروهای-امنیتی-از-برگزاری-مراسم-یادبود-مختاری-و-پوینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-بخشدار-سیمینه-بوکان-به-اتهام-جاسوسی/</loc>
+    <loc>https://recart.ir/news/انفجار-در-یک-مرکز-تحقیقات-هسته-ای-روسیه-پنج-کشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کرانه-باختری-روستای-مسیحی-طیبه-چند-روز-پس-از-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کشف-دو-گور-سلطنتی-مهر-و-موم-شده-زیر-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-ربات-جاروبرقی-و-جاروبرقی-ecovacs-در-حال-حاضر-750/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۳-آذر-۱۴۰۵-۴-دسامبر-۲۰۲۶---نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعلیق-۲۳-رییس-شعبه-بانکی-در-بحبوحه-سقوط-ارزش-پول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/kidd-voodoo-maluma-s-chimbiar-more-برای-بهترین-نسخه-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میز-گردان-اجرایی-سونی-موزیک-ایتالیا-فدریکا-ترمولادا-رئیس-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-محبوب-اسپانیایی-سگ-به-نتفلیکس-بازگشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روزالیا-نقش-خود-را-در-فیلم-آینده-کنایه-می-دهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیشنهاد-دریک-برای-احیای-دعوی-افترای-نه-مثل-ما-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/emmys-قوانین-بازیگری-مهمان-را-تغییر-دهید-زبان-خاصی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/espn-در-حالی-که-super-bowl-looms-می-کند-c-suite/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیکو-عنان-ستاره-p-valley-هنوز-عمو-کلیفورد-را-رها-نکرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
