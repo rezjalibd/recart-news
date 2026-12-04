@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اروپا-امشب-انفجار-هسته-ای-در-روسیه-۵-کشته-اعتراف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روز-خشم-چهارمین-روز-تظاهرات-ضددولتی-طرفداران-حزب-الله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشته-شدن-فرمانده-نیروی-دریایی-سوریه-در-عربستان-گزارش-ها/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۳-آذر-۱۴۰۵-۴-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-جمهوری-اسلامی-در-خیزش-دی-ماه-بیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-gta-6-در-آستانه-درآمد-۵-میلیارد-دلاری-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-های-دارک-اسکای-حقوق-توزیع-ایالات-متحده-برای-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/what-a-long-timeing-لنون-استلا-تاریخ-های-تور-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستاره-افسانه-زلدا-بو-براگاسون-به-نیک-رابینسون-در-اپل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/10-بزرگترین-داستان-حقوقی-موسیقی-در-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیا-کاپولا-برای-کارگردانی-لیلی-کالینز-در-نقش-آدری-هپبورن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیا-کاپولا-برای-کارگردانی-لیلی-کالینز-در-فیلم-golightly-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-roots-jon-batiste-juanes-more-to-headline-festival-jazz/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-ابزار-برای-هدیه-از-مرکز-گیتار-آمپر-گرامافون-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
