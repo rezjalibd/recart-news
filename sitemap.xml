@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-پی-بازشماری-آرای-مینه-سوتا-کرسی-های-حزب-دموکرات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-روبیو-به-متحدان-ناتو-گفت-روسیه-برای-توافق-صلح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ادای-احترام-وین-دیزل-به-مایکل-کین-مردی-که-مرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرش-انگشتر-و-مقدار-زیادی-طلا-رتبه-بندی-هدایای-زشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مارکو-روبیو-خواستار-بررسی-مسیر-انتقال-تراشه-های-انویدیا-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خوش-آمدید-qwen-4-هوش-پیشرفته-روی-دستگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عکس-یادداشت-های-دست-نویس-جنسن-هوانگ-نکات-صحبت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یوونتوس-۲---۱-ساسولو-صعود-بیانکونری-به-یک-چهارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/15-بزرگترین-افشاگری-از-مصاحبه-کامل-آنجی-مارتینز-با-نوارهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-دو-آهنگ-جدید-دفن-گوش-دهید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدرو-پاسکال-می-گوید-مارگو-رابی-به-طور-تصادفی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بوتسی-کالینز-ماسیو-پارکر-را-به-یاد-می-آورد-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانس-زیمر-درباره-تلماسه-قسمت-سوم-هری-پاتر-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
