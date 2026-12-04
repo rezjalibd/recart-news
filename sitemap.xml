@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ممانعت-نیروهای-امنیتی-از-برگزاری-مراسم-یادبود-مختاری-و-پوینده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانون-نویسندگان-ایران-ماموران-امنیتی-مانع-مراسم-یادبود-محمد-مختاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-فرهنگی-مجلس-زنان-نباید-شجاع-باشند/</loc>
+    <loc>https://recart.ir/news/آیزنکوت-دولت-آتی-اسرائیل-و-معافیت-سربازی-طلاب-نقش-احتمالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غرق-شدن-مروارید-دریا-سومین-جسد-پیدا-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -282,6 +292,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-و-فرانسه-متن-تماس-مکرون-و-برنهام-را-جعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ران-پرلمن-از-تغییر-نام-فرودگاه-جان-وین-به-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کرانه-باختری-روستای-مسیحی-طیبه-چند-روز-پس-از-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخچه-عید-حانوکا-هر-آن-چه-باید-درباره-جشن-یهودی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-ساروف-روسیه-دست-کم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محرومیت-از-جذب-بازیکن-استقلال-تحریم-ها-مانع-تایید-پرداخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کایرا-سدویک-برای-ای-پی-و-احتمالا-بازی-در-سریال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موسیقی-متن-stick-همه-آهنگ-هایی-که-در-سریال-گلف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/toheeb-jimoh-بازیگر-تد-لاسو-و-صنعت-با-uta-امضا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کرت-راسل-خود-را-خوش-شانس-ترین-مرد-روی-زمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هریسون-فورد-در-مورد-حضور-در-فیلم-avengers-doomsday-better/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جفری-دین-مورگان-در-فیلم-هیجان-انگیز-جدیدی-از-کریستوفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/what-a-long-timeing-لنون-استلا-تاریخ-های-تور-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-افسانه-زلدا-بو-براگاسون-به-نیک-رابینسون-در-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-بزرگترین-داستان-حقوقی-موسیقی-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بو-براگاسون-به-نیک-رابینسون-در-apple-rom-com-in-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/magic-practical-2-تاریخ-انتشار-hbo-max-streaming-را-تعیین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درون-بیهموث-تونی-گیلروی-درباره-گذشته-راک-خود-و-حکم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
