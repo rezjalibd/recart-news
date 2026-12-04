@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخستین-دیدار-نزدیک-با-سیاره-مشتری-۱۳-آذر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سریع-ترین-خودرو-جهان-با-سرعت-۵۰۳-کیلومتربرساعت-به-گرن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-به-یاد-نمی-آورم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عکس-ها-لحظات-کلیدی-را-در-اولین-شهادت-عمومی-جنسن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
