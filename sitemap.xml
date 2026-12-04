@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کانون-نویسندگان-ایران-ماموران-امنیتی-مانع-مراسم-یادبود-محمد-مختاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جمعی-از-دانشجویان-دانشگاه-تهران-عاملان-سرکوب-و-فرمان-قتل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-فرهنگی-مجلس-زنان-نباید-شجاع-باشند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احضار-مجتبی-امیری-معلم-اخراج-شده-اردبیلی-با-اتهامات-سیاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-دو-گور-سلطنتی-مهر-و-موم-شده-زیر-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موج-تازه-افزایش-قیمت-دارو-ظفرقندی-می-گوید-اطلاعی-ندارم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +432,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جدیدترین-ایرپادهای-سطح-پایه-اپل-امروز-تنها-با-قیمت-99/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-mint-mobile-در-سال-2026-50-تخفیف-تمدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تعلیق-۲۳-رییس-شعبه-بانکی-در-بحبوحه-سقوط-ارزش-پول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-سال-ها-را-صرف-ویرایش-توصیه-های-والدین-کردم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/6-استراتژی-سرمایه-گذاری-برای-سال-2027-با-خروج-بازارها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-مدیر-صندوق-پیشرو-بازار-هشدار-می-دهد-که-درد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جفری-دین-مورگان-در-فیلم-هیجان-انگیز-جدیدی-از-کریستوفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوهنورد-جیم-موریسون-در-اورست-طرف-دیگر-نامزد-اسکار-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیزر-panic-carefully-جولیا-رابرتز-در-حال-تحقیق-درباره-قهرمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاب-آوری-بر-مشکل-سوء-استفاده-و-آزار-رسانه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-تورتورو-در-جوایز-بین-المللی-فیلم-پالم-اسپرینگز-تجلیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شروع-تولید-زک-اسنایدر-برای-سریال-پیش-درآمد-300-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/درون-بیهموث-تونی-گیلروی-درباره-گذشته-راک-خود-و-حکم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جانی-برن-طراح-صدای-تیونر-در-مورد-اینکه-چگونه-وضعیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرزند-سرخابی-توسط-موبی-پیش-از-نمایش-در-لندن-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/katseye-در-مورد-سواری-وحشی-خود-از-حضور-در-انظار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-انتخاب-منتقدان-2027-به-روز-رسانی-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-distillers-اولین-آلبوم-خود-را-پس-از-24-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
