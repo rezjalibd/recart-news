@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مشارکت-سعید-دباغ-رییس-حراست-دانشگاه-دزفول-در-سرکوب-دانشجویان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-ایران-اطلاعات-زندانیان-آمریکا-را-سرقت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دادگستری-آذربایجان-غربی-دستور-برخورد-با-عوامل-برگزاری-مراسم-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وای-نت-یک-گروه-مسلح-وابسته-به-جمهوری-اسلامی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-مقررات-جهانی-تا-سوئیچ-کشتن-پنج-روشی-که-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پادشاه-چارلز-هشدار-می-دهد-که-زمان-کمی-برای-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,17 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترس-از-رمزگذاری-هوش-مصنوعی-به-سرمایه-گذاران-راهی-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/la-bola-negra-آیا-این-جشنواره-به-اسپانیا-کمک-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کرودر-و-دورفمایستر-با-اولین-آلبوم-موسیقی-جدید-بازگشتند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/slayyyyter-the-bravado-را-در-wor-t-man-in-america/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یورگن-پرسون-فیلمبردار-پله-فاتح-داستان-عشق-سوئدی-و-خانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/drake-به-رویداد-زنده-out-of-time-headline-fortnite/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-بازگشت-ابدی-شیمی-نائومی-اسکات-و-کیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لانا-دل-ری-اولین-آهنگ-تعطیلات-calico-christmas-را-پخش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علی-تاجرنیا-به-محض-نشستن-پول-به-حساب-ساپینتو-پنجره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
