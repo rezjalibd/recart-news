@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-حکومت-ایران-چند-بازداشتگاه-در-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشارکت-سعید-دباغ-رییس-حراست-دانشگاه-دزفول-در-سرکوب-دانشجویان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگستری-آذربایجان-غربی-دستور-برخورد-با-عوامل-برگزاری-مراسم-روز/</loc>
+    <loc>https://recart.ir/news/پرسپولیس-۳-۱-سپاهان-پاسخ-دندان-شکن-تارتار-به-منتقدان-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بریتانیا-و-فرانسه-متن-تماس-مکرون-و-برنهام-را-جعلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرح-های-140-مرکز-داده-در-بریتانیا-می-تواند-منجر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محسن-رضایی-دوباره-تهدید-به-بسته-نگه-داشتن-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیکر-یکی-دیگر-از-خدمه-کشتی-غرق-شده-در-بندر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تراویس-مالوی-با-گاما-شریک-می-شود-به-عنوان-اولین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/gale-به-بیلبورد-شماره-1-اسپانیا-بخشی-از-برنامه-نویسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزالیا-درباره-لوکس-آواز-en-pointe-نامگذاری-آهنگ-u2-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-برای-کمپ-به-این-مکان-می-آییم-مارلا-میندل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/la-bola-negra-آیا-این-جشنواره-به-اسپانیا-کمک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشاگران-نتفلیکس-تریلر-جدید-یک-10-بزرگ-و-چاق-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-خشونت-اولین-نگاه-به-اقتباس-آلمانی-از-رمان-فرانسوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریس-همسورث-در-مراسم-فرش-قرمز-روز-قیامت-در-طول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داکوتا-جانسون-مسلسل-کلی-به-تیلور-سویفت-برای-بازی-چیفز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/drake-به-رویداد-زنده-out-of-time-headline-fortnite/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
