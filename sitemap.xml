@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-سه-ایرانی-در-پرونده-تغییر-چهره-مهاجران-برای-ورود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشف-پیکر-یکی-دیگر-از-خدمه-کشتی-غرق-شده-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-استرالیا-درباره-تداوم-تهدید-جمهوری-اسلامی-علیه-جامعه-یهودیان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اطلاعات-خود-درباره-مقام-ها-و-شیوه-سرکوب-اعتراضات-دی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پادکست-پرونده-یک-قتل-۱۷---از-کشف-اجساد-تکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نبرد-اراده-و-تاب-آوری-در-خلیج-فارس-ترامپ-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتصاب-کامیون-داران-در-میانه-محاصره-دریایی-شریان-های-زمینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشتی-تفریحی-ام-اس-سی-ورلد-آسیا-غول-۱-میلیارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روتر-مش-گوگل-با-استفاده-آسان-با-تقریبا-یک-سوم/</loc>
+    <loc>https://recart.ir/news/ربات-انسان-نمای-آمریکایی-با-نیویورکی-ها-رقصید-و-سلفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -642,6 +647,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سی-ان-بی-سی-تراشه-های-انویدیا-در-آموزش-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاکسی-های-خودران-ویمو-برای-جذب-مسافران-بیشتر-سراغ-نوجوانان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-از-تحقیقات-کنگره-درباره-جنسن-هوانگ-مدیرعامل-انویدیا-حمایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شش-گام-nsa-برای-آماده-شدن-برای-رمزنگاری-پسا-کوانتومی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مردی-پس-از-خوردن-استیک-پنیر-جان-خود-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
