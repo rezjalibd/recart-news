@@ -336,6 +336,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کاردی-بی-فکر-می-کند-که-ایالات-متحده-سیاه-پوستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تلاش-carly-rae-jepsen-to-play-gta-vi-را-تماشا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-تعلیق-معافیت-ویزای-دیپلمات-های-گرجستان-را-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کریستین-لاگارد-به-ریاست-مجمع-جهانی-اقتصاد-انتخاب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارت-آپ-روبو-سرباز-پس-از-اخراج-یکی-از-بنیانگذاران-منفجر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اقتصاد-ایالات-متحده-6000-شغل-را-در-ماه-نوامبر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-غول-های-رسانه-ای-از-رقابت-چند-میلیارد-دلاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-don-toliver-گرفته-تا-lisa-تا-lana-del-rey/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-بالاتر-از-زیر-ادریس-البا-تیتر-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پارامونت-توسط-مدیر-سابق-اخبار-cbs-به-دلیل-نقض-اطلاعات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدونا-آدلا-اولیویا-رودریگو-و-سایر-برندگان-نظرسنجی-grindr-unwrapped/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تولد-25-سالگی-مبارک-پخش-جریانی-موسیقی-ادای-احترام-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زندگی-پس-از-مرگ-با-آرچی-روبرتو-آگویر-ساکاسا-12-نفر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الیزابت-ماس-برای-سریال-درام-تهاجم-به-خانه-طاووس-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرد-عنکبوتی-روز-کاملا-جدید-صحنه-های-جدیدی-را-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
