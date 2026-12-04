@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشته-شدن-سه-شهروند-بلوچ-در-خاش-با-تیراندازی-نیروهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سومین-جلسه-دادگاه-وحید-عابری-متهم-به-جاسوسی-برای-جمهوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ادعای-سپاه-درباره-انفجار-سه-نفتکش-در-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شمار-جان-باختگان-مسمومیت-الکلی-در-هرمزگان-به-۱۶-نفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -436,6 +436,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شب-خشونت-آمیز-2-پیش-نمایش-های-950-هزار-دلاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/practical-magical-2-تاریخ-انتشار-hbo-max-streaming-را-تعیین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادستانی-تهران-دستور-بازداشت-دلالان-بازار-غیر-قانونی-ارز-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشتی-تفریحی-ام-اس-سی-ورلد-آسیا-غول-۱-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هزینه-درمانی-یک-سرماخوردگی-ساده-۶۰-درصد-حقوق-یک-کارگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-مایه-شرمساری-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مایکل-دل-می-گوید-ایلان-ماسک-خواستارترین-مشتری-است-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تهیه-کننده-سال-نامزدهای-غیر-کلاسیک-در-مورد-کلاس-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جین-گاروفالو-با-استندآپ-ویژه-جدید-with-further-ado-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رسوایی-همه-راسموس-را-دوست-دارند-دانمارک-مدعی-دیگر-مدیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/adewale-akinnuoye-agbaje-و-troy-kotsur-به-پاتریک-شوارتزنگر-و-لزلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیا-کاپولا-برای-کارگردانی-لیلی-کالینز-در-نقش-آدری-هپبورن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-من-اعتماد-کن-مستند-یکی-از-بهترین-فضاهای-صنعتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nitrous-از-don-toliver-همه-16-آهنگ-رتبه-بندی-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-درام-جذاب-در-نتفلیکس-بازگشته-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتنی-اسپیرز-از-گذراندن-تعطیلات-با-پسرانش-بسیار-خوشحال-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-چشم-گربه-ای-گرفته-تا-هوانوردان-کلاسیک-اینها-بهترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بایرون-آلن-تلویزیون-buzzfeed-را-در-جریان-پخش-رایگان-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
