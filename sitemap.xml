@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-اعدام-چهار-بازداشت-شده-اعتراضات-دی-در-نجف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خطر-بازگرداندن-اجباری-دو-پناهجوی-سیاسی-کرد-از-ترکیه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازسازی-وقایع-و-کشتار-۱۸-و-۱۹-دی-ماه-در/</loc>
+    <loc>https://recart.ir/news/بهترین-۷۵-هتل-جهان-در-سال-۲۰۲۶-۲۸-هتل-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بررسی-گسترده-نشان-داد-لیزرهای-واژینال-عملا-علائم-یائسگی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-گزارش-واشنگتن-پست-درباره-احتمال-جایگزینی-وزیر-جنگ-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
