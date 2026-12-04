@@ -306,6 +306,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-سازمان-غذا-و-داروی-آمریکا-در-واقع-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-گوشی-تا-خودرو-برقی-چین-چگونه-کنترل-فلزات-حیاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برای-نخستین-بار-خون-و-اعضای-بدن-میان-دو-بیمارستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کریستین-لاگارد-به-ریاست-مجمع-جهانی-اقتصاد-انتخاب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-همه-3-یا-4-بار-جنسن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گلدمن-می-گوید-این-6-سهام-هوش-مصنوعی-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایالات-متحده-در-ماه-نوامبر-یک-کاهش-غیرمنتظره-مشاغل-داشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,22 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-همکاری-و-توسعه-اقتصادی-پیش-بینی-رشد-جهانی-۲۰۲۶/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-32-سال-دارم-و-بدون-اینکه-کار-تمام-وقتم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-بازاریابی-خلاق-هر-روز-بدتر-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شگفت-انگیز-qwen4-35b-a3b-یک-مدل-وزن-باز-کوچک-سریع-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتایج-آزمایش-دانشمندان-بیشتر-افراد-در-شرایط-اضطراری-به-ربات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راز-گرمای-غیرعادی-ماه-محققان-شواهدی-از-مواد-رادیواکتیو-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ابداع-دانشمندان-چینی-کلاه-تحریک-مغزی-که-می-تواند-سرعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایالت-های-ایالات-متحده-برای-ایمنی-هوش-مصنوعی-مبارزه-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-جنسن-هوانگ-محاسبه-نمی-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-پیکسل-واچ-5-پس-از-جمعه-سیاه-همچنان-نزدیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رکوردشکنی-ال-نینو-می-تواند-در-سال-2027-ویران-کند/</loc>
+    <loc>https://recart.ir/news/النصر-۱---۰-القادسیه-با-گل-شماره-۹۸۸-رونالدو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -822,6 +827,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/p-nk-live-at-sphere-در-اینجا-می-توان-بلیط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوشنبه-دنیس-ویلنوو-امیدوار-است-تلماسه-قسمت-سوم-و-انتقام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیزابت-ماس-به-عنوان-رهبری-سریال-محدود-شکستن-در-peacock/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تومی-آدیمی-پس-از-صحبت-علیه-فیلم-بچه-های-خون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اندرو-هیگ-فیلمساز-همه-ما-غریبه-ها-در-زمستان-طولانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-تلویزیونی-premonition-بر-اساس-فیلم-ساندرا-بولاک-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اودیسه-رکوردشکنی-19-نامزدی-را-برای-رهبری-جوایز-انتخاب-منتقد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-ورود-لیتوانی-به-اسکار-تا-حدی-توسط-بیل-سیمونز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درون-سرزمین-عجایب-تعطیلات-رالف-لورن-با-کیسی-ماسگریوز-کیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-فلاویا-کارآگاه-دختر-راز-بچه-ای-دنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
