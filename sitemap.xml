@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادگستری-آذربایجان-غربی-دستور-برخورد-با-عوامل-برگزاری-مراسم-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وای-نت-یک-گروه-مسلح-وابسته-به-جمهوری-اسلامی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-سه-ایرانی-در-پرونده-تغییر-چهره-مهاجران-برای-ورود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تهدیدات-ایران-و-حوثی-ها-آمریکا-به-شهروندانش-در-سراسر/</loc>
+    <loc>https://recart.ir/news/محسن-رضایی-دوباره-تهدید-به-بسته-نگه-داشتن-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اطلاعات-خود-درباره-مقام-ها-و-شیوه-سرکوب-اعتراضات-دی/</loc>
+    <loc>https://recart.ir/news/پیکر-یکی-دیگر-از-خدمه-کشتی-غرق-شده-در-بندر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پل-حیات-وحش-والیس-آننبرگ-بزرگ-ترین-گذرگاه-جهان-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-واتیکان-بسیاری-از-راهبه-ها-و-راهبان-در-جهان/</loc>
+    <loc>https://recart.ir/news/شمار-میلیاردرهای-جهان-به-رکوردی-بی-سابقه-رسیده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یکی-از-سرمایه-گذاران-سابق-freestone-grove-و-citadel-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-vc-maveron-که-توسط-هوارد-شولتز-تأسیس-شد-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لا-بولا-نگرا-فیلم-هفته-فرهنگ-یورونیوز-با-شعار-هیچ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شوک-به-سهراب-و-آبی-پوشان-سه-پنجره-نقل-وانتقالاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/excape-island-آخرین-فرمت-های-tasks-banijay-پیشینیان-واقعیت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-دو-آهنگ-جدید-دفن-گوش-دهید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمیته-مجلس-نمایندگان-پنج-شنبه-آینده-در-مورد-اعتبار-مالیاتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-فیلم-بالای-پایین-ادریس-البا-کارگردانی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
