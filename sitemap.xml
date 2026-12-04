@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چمبرلین-به-خود-مجوز-دائمی-برای-داده-های-شما-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیتاسنترهای-هوش-مصنوعی-در-آمریکا-ملزم-به-پرداخت-هزینه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استارتاپ-روسی-ادعا-می-کند-کبوترهای-زنده-را-به-پهپادهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیر-رسانه-ای-استقلال-بخش-عمده-مطالبات-ساپینتو-پرداخت-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سینتیا-اریوو-می-خواهد-آهنگ-بعدی-جیمز-باند-را-اجرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-پس-از-مرگ-بیلی-هالیدی-را-به-دلیل-محکومیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیل-لرد-و-کریس-میلر-دوتایی-مرد-عنکبوتی-فراتر-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تومی-آدیمی-از-اقتباس-بچه-های-خون-و-استخوان-تمجید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بسته-های-directv-نحوه-انتخاب-بین-بسته-های-ژانر-myentertainment/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-یک-دهه-وقفه-bestie-با-اتحاد-مجدد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جاشوا-سفتل-برنده-اسکار-به-عنوان-تهیه-کننده-اجرایی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
