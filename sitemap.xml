@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازسازی-وقایع-و-کشتار-۱۸-و-۱۹-دی-ماه-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جمهوری-اسلامی-در-نشست-شورای-امنیت-به-تهدید-امنیت-کشتیرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سهمیه-جهانی-به-دست-آمد-هندبال-زنان-ایران-چهارم-آسیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۹-دریانورد-مفقود-و-دو-جان-باخته-ابهام-ها-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ms-now-و-wgae-به-توافق-آزمایشی-در-مورد-قرارداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعتبار-مالیات-فیلم-فدرال-در-حالی-شروع-می-شود-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/slayyyter-suits-up-for-wor-t-man-in-america-اکنون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معاملات-sm-برای-خرید-آژانس-k-pop-high-up-خانه-stayc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوئیس-میگل-mi-gran-amor-اولین-آهنگ-جدیدش-از-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/don-toliver-برای-lemon-squares-amanda-seyfried-در-تبلیغات-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
