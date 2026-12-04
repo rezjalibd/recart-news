@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-قیمت-انرژی-در-اروپا-خانواده-ها-چگونه-از-غذا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمار-میلیاردرهای-جهان-به-رکوردی-بی-سابقه-رسیده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یکی-از-سرمایه-گذاران-سابق-freestone-grove-و-citadel-در/</loc>
+    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-تهدیدی-واقعی-برای-رمزنگاری-حافظ-امنیت-بانکداری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شایعات-مربوط-به-آخرالزمان-هوش-مصنوعی-رمزگذاری-شده-همچنان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-از-تحقیقات-کنگره-درباره-جنسن-هوانگ-مدیرعامل-انویدیا-حمایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
