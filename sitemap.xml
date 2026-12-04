@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وارن-می-گوید-که-جنسن-هوانگ-به-کنگره-دروغ-گفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سهامداران-تسلا-از-ایلان-ماسک-و-روبات-هایش-تمجید-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سونی-اکنون-به-شما-اجازه-می-دهد-یک-پلی-استیشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کنگره-به-جنسن-جدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-عامل-جدید-twitch-می-گوید-که-بازی-او-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تحقیق-جدید-کمبود-ویتامین-d-می-تواند-مدت-خواب-شبانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
