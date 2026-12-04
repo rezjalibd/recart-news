@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خطر-بازگرداندن-اجباری-دو-پناهجوی-سیاسی-کرد-از-ترکیه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روز-جهانی-یوزپلنگ-۳۷-یوز-در-سرزمین-مادری-و-روایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/منابع-حقوق-بشری-به-ایندیپندنت-فارسی-دست-کم-۱۰۵-بازداشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جمهوری-اسلامی-در-نشست-شورای-امنیت-به-تهدید-امنیت-کشتیرانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-ادامه-شیوع-آنفلوآنزا-مدارس-۵-استان-در-آغاز-هفته/</loc>
+    <loc>https://recart.ir/news/مرگ-کودکان-در-پی-طوفان-های-زمستانی-در-غزه-گوترش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-گزارش-واشنگتن-پست-درباره-احتمال-جایگزینی-وزیر-جنگ-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادموندو-گونزالس-پس-از-دو-سال-به-ونزوئلا-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -676,6 +676,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-آنجایی-که-ترامپ-نمی-تواند-هوش-مصنوعی-را-تنظیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگترین-مانع-برای-هوش-مصنوعی-فراری-پرداخت-هزینه-محاسبات-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-a-i-به-شما-کمک-می-کند-تا-قرار/</loc>
+    <loc>https://recart.ir/news/ساپینتو-دوست-نداشتم-پنجره-استقلال-را-ببندم-اما-طلب-هایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موزیک-ویدیوی-last-christmas-بازیگران-rivals-reimagines-wham/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سینا-اسپیرو-جلد-پایان-جهان-را-از-انتقام-جویان-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/drake-به-fortnite-می-آید-رپر-کنسرت-بازی-ویدیویی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/don-toliver-با-آلبوم-جدید-nitrous-سال-بنر-را-ادامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
