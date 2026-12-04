@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یاسمین-انصاری-و-کاوه-مدنی-به-تحریم-آزمون-تافل-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-سه-معترض-در-ایران-گزارش-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-سپاه-درباره-انفجار-سه-نفتکش-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شیوع-آنفلوآنزا-در-ایران-غیرحضوری-شدن-مدارس-و-تعطیلی-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راسل-برند-استیناف-علیه-محکومیت-های-تجاوز-و-تجاوز-جنسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راسل-برند-به-دنبال-تجدیدنظرخواهی-برای-محکومیت-تجاوز-جنسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -661,6 +661,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/doordash-تأیید-می-کند-که-داده-های-کاربر-در-نقض/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-هیئت-مدیره-انویدیا-از-من-نخواست-شرکت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خوش-آمدید-qwen-4-هوش-پیشرفته-روی-دستگاه/</loc>
+    <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/علی-تاجرنیا-به-محض-نشستن-پول-به-حساب-ساپینتو-پنجره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -847,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوین-ترهی-رئیس-سابق-تولید-برادران-وارنر-بریتانیا-به-عنوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ما-امسال-صدها-مورد-ارسالی-راهنمای-هدیه-دریافت-کردیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لباس-انتقام-جویانه-پرنسس-دایانا-با-پیشنهاد-اولیه-150-هزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-فاسبندر-امیدوار-است-که-کندی-نتفلیکس-ماندگاری-تاج-داشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-در-بازی-چیفز-در-لس-آنجلس-به-طرز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
