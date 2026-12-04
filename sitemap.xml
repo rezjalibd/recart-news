@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/درخواست-پزشکیان-از-کشورهای-اسلامی-برای-همراهی-نکردن-با-فشارهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ورود-مقامات-کشورهای-عضو-اکو-به-تهران-در-سایه-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/احتمال-اعدام-حسین-علیزاده-آذر-به-اتهام-سب-النبی-به/</loc>
+    <loc>https://recart.ir/news/حادثه-در-مرکز-تحقیقات-هسته-ای-روسیه-دست-کم-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انشعاب-در-حزب-بنت-و-توافق-با-فوق-ارتدوکس-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گشت-و-گذار-باغ-ماژور-ل-در-مراکش-به-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -661,6 +661,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وام-۳-۱-میلیارد-دلاری-خرید-تراشه-های-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرد-آمریکایی-پس-از-جراحی-زانو-فهمید-مفصل-مصنوعی-اش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/doordash-تأیید-می-کند-که-داده-های-کاربر-در-نقض/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سریع-ترین-خودرو-جهان-با-سرعت-۵۰۳-کیلومتربرساعت-به-گرن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارکو-روبیو-خواستار-بررسی-مسیر-انتقال-تراشه-های-انویدیا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لانا-دل-ری-اولین-آهنگ-تعطیلات-calico-christmas-را-پخش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتبار-مالیات-فیلم-فدرال-به-عنوان-جلسه-استماع-ساعت-11/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-امسال-صدها-مورد-ارسالی-راهنمای-هدیه-دریافت-کردیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
