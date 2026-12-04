@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قتل-حمیده-درخشان-قربانی-کودک-همسری-به-دست-همسرش-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-بخشدار-سیمینه-بوکان-به-اتهام-جاسوسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واشینگتن-پست-جمهوری-اسلامی-با-وجود-تشدید-حملات-در-شکستن/</loc>
+    <loc>https://recart.ir/news/رینگ-بوکس-پناهگاهی-برای-بازگشت-زنان-آسیب-دیده-از-خشونت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرگ-پسربچه-پنج-ساله-در-سیلاب-غزه-هزاران-خانواده-آواره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حوثی-ها-تعدادی-افسر-سعودی-و-سوری-را-کشتند-فرمانده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -671,6 +671,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-قاچاق-تراشه-تا-اتهام-جاسوسی-جنسن-هوانگ-در-جلسه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میسترال-از-هوش-مصنوعی-crashtral-برای-شبیه-سازی-تصادفات-رانندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادعای-cnbc-ایران-در-جنگ-با-آمریکا-از-تراشه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-a-i-به-شما-کمک-می-کند-تا-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرد-آمریکایی-پس-از-جراحی-زانو-فهمید-مفصل-مصنوعی-اش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/doordash-تأیید-می-کند-که-داده-های-کاربر-در-نقض/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-هیئت-مدیره-انویدیا-از-من-نخواست-شرکت-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تب-جدید-شبکه-های-اجتماعی-درباره-فواید-نوشیدن-آب-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-3-یک-سطل-پاپ-کورن-به-شکل-پروژکتور-imax/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاریخ-خشونت-اولین-نگاه-به-اقتباس-آلمانی-از-رمان-فرانسوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دروسکی-اولین-آلبوم-موسیقی-متن-سریال-نتفلیکس-collect-praise-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ms-now-و-wgae-به-توافق-آزمایشی-در-مورد-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
