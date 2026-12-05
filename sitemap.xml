@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-سقوط-اف-۱۶-تا-حمله-به-نفتکش-و-ادعای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حذف-لبران-جیمز-از-جام-ان-بی-ای-آتلانتا-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انگشت-وسط-فریدریش-مرتس-صدر-اعظم-آلمان-زیر-تیغ-جراحی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لهستان-بار-دیگر-از-مشارکت-اجباری-در-پیمان-مهاجرت-اتحادیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-در-محل-کار-آنقدر-به-هوش-مصنوعی-تکیه-کردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-لباسش-را-عوض-کرد-آیا-به-این-معنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنامه-های-دوست-یابی-نمی-خواهند-که-بال-دار-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/امکان-استفاده-کاربران-نابینا-از-اپلیکیشن-ا-کالا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-بایگانی-جدید-sec-انویدیا-با-ادامه-تحقیقات-huang-روسای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-شده-است-که-درآمد-سالانه-openai-50-میلیارد-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-نقص-های-داخلی-در-ارتباطات-و-کنترل-ها-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یوتیوب-در-حال-قطع-کردن-موسیقی-هوش-مصنوعی-از-درآمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
