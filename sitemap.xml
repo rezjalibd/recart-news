@@ -431,6 +431,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-برای-عشق-در-سراسر-کشور-نقل-مکان-کردم-اخراج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-raspberry-pi-5-اکنون-سه-برابر-قیمت-راه-اندازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خرید-کوین-efootball-موبایل-با-نسخه-کنسول-چه-تفاوتی-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مسواک-dyson-s-camerajet-که-نشت-کرده-بود-بازگشته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
