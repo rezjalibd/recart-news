@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-ایران-بدون-جنگی-تمام-عیار-می-تواند-محاصره-دریایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اجلاس-اکو-در-تهران-غیبت-رهبران-و-نمایشی-از-تداوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خطر-بازگرداندن-اجباری-دو-پناهجوی-سیاسی-کرد-از-ترکیه-به/</loc>
+    <loc>https://recart.ir/news/یک-جنگنده-اف--۱۶-آمریکا-در-تنگه-هرمز-سقوط-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-جدید-کاخ-سفید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-و-فرانسه-متن-تماس-مکرون-و-برنهام-را-جعلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nvidia-c-e-o-گفت-که-پس-از-سفر-ترامپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-کامل-11-ساعته-جنسن-هوانگ-را-در-درهای-بسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
