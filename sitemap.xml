@@ -416,6 +416,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پهپاد-dji-mini-4k-چقدر-و-چقدر-می-تواند-پرواز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پشت-پرده-سقوط-بیت-کوین-تهدید-کوانتومی-کیف-پول-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تورم-مسکن-در-آبان-به-بیش-از-۳۴-درصد-رسید/</loc>
+    <loc>https://recart.ir/news/10-تا-از-جالب-ترین-گجت-های-چینی-که-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,17 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/vagueposting-به-وحشت-رمزگذاری-مرتبط-با-هوش-مصنوعی-دامن-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شورش-هواداران-منچستریونایتد-با-وجود-مداخله-پلیس-تیم-دو-ساعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-دنیای-گوگو-آلن-دبرتون-درباره-گفتن-داستانی-درباره-هویت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ویلسون-کروز-می-پرسد-که-آیا-او-پس-از-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-r-b-آشر-و-کریس-براون-همه-مهمانان-شگفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
