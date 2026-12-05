@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرنگونی-اف-۱۶-آمریکا-در-نزدیکی-تنگه-هرمز-ترامپ-ایران-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-جنگنده-اف--۱۶-آمریکا-در-تنگه-هرمز-سقوط-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پرسپولیس-۳-۱-سپاهان-پاسخ-دندان-شکن-تارتار-به-منتقدان-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-و-فرانسه-متن-تماس-مکرون-و-برنهام-را-جعلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
