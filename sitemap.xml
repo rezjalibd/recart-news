@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادامه-موج-بازداشت-ها-در-آبدانان-اشکان-عزیزی-و-حسین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پوچتینو-منچستریونایتد-به-بهترین-شکل-ممکن-با-اعتراضات-هواداران-مواجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دف-نوازی-زنان-برای-مهمانان-خارجی-جمهوری-اسلامی-سانسور-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشار-اسامی-۱۳-خدمه-مروارید-دریا-سرنوشت-هشت-مفقود-همچنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آنتن-خارجی-در-مقابل-آنتن-داخلی-آیا-واقعا-مهم-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اندروید-17-به-شما-امکان-می-دهد-صفحه-قفل-گوشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خرس-های-آبی-احتمالا-می-توانند-تا-هزار-سال-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بررسی-پروژکتور-xgimi-elfin-flip-4k-کیفیت-تصویر-چشمگیر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اگر-مدیریت-رمز-عبور-داخلی-chrome-دیگر-برای-شما-مناسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برونو-فرناندز-به-رکورد-کریستیانو-رونالدو-در-منچستریونایتد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارلین-بارت-به-یاد-آورد-یکی-از-بازیگران-شیکاگو-هالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ucla-در-مقابل-ایندیانا-پخش-زنده-نحوه-تماشای-مسابقات-قهرمانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/road-house-2-تاریخ-انتشار-را-فاش-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -856,7 +871,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مارلین-بارت-به-یاد-آورد-یکی-از-بازیگران-شیکاگو-هالی/</loc>
+    <loc>https://recart.ir/news/مارلین-بارت-به-یاد-آورد-یکی-از-بازیگران-شیکاگو-هالی-e2de6a/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-نزدیک-شدن-به-رای-گیری-در-فهرست-نهایی-اسکار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وقتی-شری-لنسینگ-به-کلانتر-شلیک-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویولا-دیویس-به-دلیل-تفاوت-های-خلاقانه-از-سریال-هیجان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخچه-خانوادگی-خود-داوود-هیلمندی-موضوع-مستند-برنده-idfa-پایکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
