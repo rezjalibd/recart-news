@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-پاسداران-از-انفجار-پنج-نفتکش-در-شرق-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-حمله-به-معدن-طلا-و-مس-در-پاکستان-سه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/العربیه-هیات-جمهوری-اسلامی-پس-از-ناکامی-در-دیدار-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسانه-های-ایران-گوترش-غنی-سازی-۳-۶۷-درصدی-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/3-ابزار-خانه-هوشمند-که-می-توانند-زمستان-را-کمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-کنترلر-nintendo-switch-2-برای-طرفداران-pokémon-pokopia-لذت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-عصر-رمزنگاری-امن-به-پایان-رسیده-است-نبرد-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آمازون-با-تراشه-هوش-مصنوعی-۱۰-برابر-قدرتمندتر-به-مصاف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-زودی-سفر-می-کنید-در-اینجا-نحوه-تنظیم-شناسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-ربات-خود-را-با-الیور-کامرون-مدیر-عامل-odyssey/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
