@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گذار-به-انرژی-پاک-در-اروپا-خطر-خاموشی-های-بیشتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---بامدادی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-جهان-برای-عصر-پس-از-نفت-آماده-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۴-۷۵۰-بیت-کوین-دوران-ساتوشی-ناکاموتو-جابه-جا-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-معاملات-تقریبا-شبانه-روزی-سهام-قرار-است-بازار-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-آخر-هفته-پس-از-تسویه-حساب-ftc-دلار-خانوادگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-سال-ها-در-شهرهای-مختلف-زندگی-کرده-ایم-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرفداران-بازار-و-اقتصاددانان-در-مورد-گزارش-تاسف-بار-مشاغل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
