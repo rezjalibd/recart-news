@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دبیرکل-حزب-الله-دولت-لبنان-را-به-گسترش-اعتراضات-تهدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عراقچی-در-دوحه-هنوز-با-مجتبی-خامنه-ای-دیدار-نکرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-ایران-بدون-جنگی-تمام-عیار-می-تواند-محاصره-دریایی-30f722/</loc>
+    <loc>https://recart.ir/news/چهار-کشته-در-حمله-روسیه-به-اوکراین-اتحادیه-اروپا-حملات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدام-کشورهای-اروپایی-بیشترین-سهم-از-خانه-های-استیجاری-اجتماعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خانواده-4-نفره-ما-یک-خانه-در-حومه-شهر-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ما-هدایای-کریسمس-را-برای-تعطیلات-خانوادگی-کنار-گذاشتیم-نکته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sunrise-on-the-reaping-شماره-1-برداشت-با-22-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گذار-به-انرژی-پاک-در-اروپا-خطر-خاموشی-های-بیشتر/</loc>
+    <loc>https://recart.ir/news/ناسا-امکان-پرورش-توت-فرنگی-و-خیار-را-در-مأموریت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارنامه-هیئت-مدیره-هفتم-نصر-تهران-منتشر-شد-اینترنت-طبقاتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تقویم-شمسی-در-مایکروسافت-پراجکت-و-پریماورا-با-فارسی-ساز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
