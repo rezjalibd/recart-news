@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سفر-پیچیده-تراکتور-به-ازبکستان-تبریز-زاهدان-پاکستان-تاشکند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محرومیت-تازه-متقاضیان-ساکن-ایران-از-تحصیل-در-دانشگاه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-ایده-فریدون-تا-جغرافیای-تحریم-ناپذیر-تهران-با-محاصره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محاسبات-راهبردی-جمهوری-اسلامی-برای-دفن-خامنه-ای-در-مشهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-ابزار-به-شما-امکان-می-دهد-بدانید-که-اداره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پد-حرارتی-در-مقابل-خمیر-حرارتی-تفاوت-چیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کوهنوردان-توصیه-های-بدی-از-هوش-مصنوعی-دریافت-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/او-6-بار-از-کار-برکنار-شده-است-از-جمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
