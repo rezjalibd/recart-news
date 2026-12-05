@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فضای-هنری-بروکلین-پس-از-میزبانی-جشن-تعطیلات-palantir-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اینجاست-که-رابط-کاربری-one-ui-سامسونگ-هنوز-جای-بهبود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کوالکام-می-خواهد-قدرت-هوش-مصنوعی-گوشی-ها-را-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۴-۱-سلتاویگو-رافینیا-به-تنهایی-بیشتر-از-۱۱-تیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-vought-rising-سریال-پیش-درآمد-پسران-به-خاستگاه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/vought-rising-تاریخ-پخش-و-تریلر-اسپین-آف-the-boys/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کجا-می-توان-بازی-مسابقات-قهرمانی-ucla-در-مقابل-ایندیانا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-لی-سینگالونگ-احساسی-کنار-تخت-را-در-مراقبت-عاشقانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گلبرگ-آریانا-گرانده-در-بالای-جدول-پخش-پاپ-شکوفا-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
