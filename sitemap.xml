@@ -96,6 +96,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیرانداز-فورت-هود-نیدال-حسن-توسط-جوخه-تیراندازی-اعدام-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ویتنی-پورویس-ستاره-16-و-باردار-به-دلیل-قتل-غیرعمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/العربیه-هیات-جمهوری-اسلامی-پس-از-ناکامی-در-دیدار-با/</loc>
+    <loc>https://recart.ir/news/اخراج-سرهنگ-سپاه-از-خاک-کرواسی-احیای-هسته-های-ترور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,17 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کسی-در-چین-لکسوس-نمی-خرد-تعطیلی-نمایندگی-ها-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/در-حمله-به-معدن-طلا-و-مس-در-پاکستان-هشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مینی-ون-هفت-نفره-بیوک-با-صفر-تا-صد-خیره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/باتری-های-دورریخته-شده-حاوی-میلیاردها-دلار-فلزات-ارزشمند-هستند/</loc>
+    <loc>https://recart.ir/news/amazon-echo-time-چه-تفاوتی-با-بقیه-لیست-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یکپارچه-در-سراسر-طیف-سیاسی-معترضان-در-لندن-راهپیمایی-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برونو-فرناندز-به-رکورد-کریستیانو-رونالدو-در-منچستریونایتد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لورنس-روزنتال-آهنگساز-بکت-مرد-لامانچا-و-جزیره-فانتزی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-بینی-نامزدهای-نهایی-گلدن-گلوب-اودیسه-تاریخ-را-تعقیب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارلین-بارت-بازیگر-شیکاگو-مد-در-۴۸-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارگردان-دنیای-گوگو-آلن-دبرتون-درباره-گفتن-داستانی-درباره-هویت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وسواس-چگونه-فیلم-ترسناک-مستقل-کری-بارکر-درها-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معمای-قتل-محبوب-ایتالیایی-در-نتفلیکس-ادامه-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شب-خشونت-آمیز-۲-در-جایگاه-سوم-باکس-آفیس-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
