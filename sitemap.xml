@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقوط-بیت-کوین-به-زیر-۵۰-هزار-دلار-چه-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اقتصاد-در-آیینه-شبکه-های-اجتماعی-بحران-مرغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شناسایی-۵۵-برداشت-غیرمجاز-با-بدافزار-عکس-یادگاری-به-ارزش/</loc>
+    <loc>https://recart.ir/news/چرا-احتمالا-نباید-لپ-تاپ-خود-را-در-جیب-صندلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-به-یاد-نمی-آورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برونو-فرناندز-به-رکورد-کریستیانو-رونالدو-در-منچستریونایتد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنسرت-حماسی-فورت-نایت-دریک-در-داخل-captain-x-reveal/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ونتانا-سور-از-موفقیت-های-نتفلیکس-تا-عناوین-پر-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاستین-بیبر-در-حین-حضور-غافلگیرکننده-در-hitmakers-2026-ورایتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صحنه-باران-primimetime-رابرت-پتینسون-سه-ساعت-طول-کشید-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-بیمهوت-در-صحنه-های-امتیازدهی-تاریخی-هالیوود-فیلمبرداری-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لورنس-روزنتال-آهنگساز-برنده-امی-و-نامزد-اسکار-آهنگساز-معجزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوتایی-aontas-در-مورد-براندازی-ژانر-heist-و-استفاده-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
