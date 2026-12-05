@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تداوم-تنش-ها-در-لبنان-حزب-الله-می-گوید-اعتراضات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سقوط-جنگنده-اف-۱۶-آمریکا-در-نزدیکی-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سقوط-جنگنده-آمریکایی-در-نزدیکی-هرمز-ترامپ-خواستار-افزایش-بودجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حلقه-75-دلاری-pebble-عوامل-هوش-مصنوعی-را-در-اختیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-تمیز-کردن-مرتب-رایانه-شخصی-مهم-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-رئیس-mi6-در-مورد-حملات-سایبری-هوش-مصنوعی-روسیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینتل-کارت-گرافیک-arc-pro-b65-super-را-با-فرکانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
