@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-هر-زمان-بخواهیم-می-توانیم-کار-ایران-را-تمام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-سقوط-اف-۱۶-تا-حمله-به-نفتکش-و-ادعای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استرالیا-سیدنی-با-ادای-احترام-احساس-برانگیز-قربانیان-حمله-بوندای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انگشت-وسط-فریدریش-مرتس-صدر-اعظم-آلمان-زیر-تیغ-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
