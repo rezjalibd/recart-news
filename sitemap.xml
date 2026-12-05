@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حزب-الله-می-گوید-اعتراض-خیابانی-علیه-تصمیم-دولت-لبنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چهار-کشته-در-حمله-روسیه-به-اوکراین-اتحادیه-اروپا-حملات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-جدید-کاخ-سفید-d86fac/</loc>
+    <loc>https://recart.ir/news/زیور-آلات-پلی-استیشن-hallmark-یک-کپی-کنسول-عالی-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-بیت-کوین-به-۴۴-هزار-دلار-سقوط-کرد/</loc>
+    <loc>https://recart.ir/news/آیا-استفاده-از-شیشه-پاک-کن-در-پنل-های-خورشیدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارنامه-هیئت-مدیره-هفتم-نصر-تهران-منتشر-شد-اینترنت-طبقاتی/</loc>
+    <loc>https://recart.ir/news/جک-جانسون-به-عقب-نگاه-می-کند-از-فیلم-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لتیتیا-رایت-می-گوید-انتقام-جویان-روز-قیامت-برای-ادای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/distrokid-می-گوید-شکایت-ai-slop-umg-فقط-یک-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
