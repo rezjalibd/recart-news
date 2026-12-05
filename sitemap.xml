@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-سپاه-درباره-توقیف-شناور-۱-۵-میلیون-دلاری-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعلام-جرم-دادستانی-علیه-روزنامه-شرق-به-دلیل-انتشار-گزارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کانون-نویسندگان-ایران-ماموران-امنیتی-مانع-مراسم-یادبود-محمد-مختاری/</loc>
+    <loc>https://recart.ir/news/بریتانیا-اقدامات-ایران-در-تنگه-هرمز-به-جنگ-منتهی-خواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انفجار-در-یک-مرکز-تحقیقات-هسته-ای-روسیه-پنج-کشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -477,6 +477,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برداشت-وجه-آنلاین-در-۸-صرافی-رمزارزی-از-امروز-مسدود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-با-وارن-بافت-کار-کردم-او-احتمالا-باهوش-ترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افزایش-تا-۲۹۹-درصدی-قیمت-محصولات-فردا-موتورز-جهش-۸/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-بیت-کوین-به-۴۴-هزار-دلار-سقوط-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/طالبان-استفاده-از-نام-زنان-را-ممنوع-نکرده-اند-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-یک-تماس-تلفنی-کاملا-جعلی-با-هشدار-رئیس-mi6/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دانشمندان-به-درک-انعطاف-پذیری-فوق-العاده-tardigrades-نزدیک-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ا-کالا-برای-کاربران-نابینا-دسترس-پذیرتر-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
