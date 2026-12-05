@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محمد-جعفری-سومین-متهم-پرونده-آتش-سوزی-صداوسیمای-اصفهان-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجمع-دوحه-زیر-سایه-نگرانی-از-گسترش-جنگ-ایران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجوز-فعالیت-دوباره-معدن-منگنز-در-رویشگاه-درختان-ا-رس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-های-متناقض-در-ایران-پدافند-ارتش-اف-۱۶-آمریکا-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مزایا-و-معایب-استفاده-از-fitbit-به-جای-ساعت-هوشمند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/5-برنامه-مفید-که-می-توانید-در-مک-مینی-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-دنبال-گوشی-هوشمندی-با-دوربین-عالی-هستید-شما-این/</loc>
+    <loc>https://recart.ir/news/استقلال-پس-از-نیم-روز-معطلی-در-فرودگاه-مهرآباد-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,6 +802,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-union-town-یو-پی-اس-آمازون-و-کارگران-اپلیکیشن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عذرخواهی-لوئیجی-مانژیونه-برای-قتل-مدیرعامل-united-healthcare-من-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پخش-زنده-تگزاس-در-مقابل-جورجیا-نحوه-تماشای-مسابقات-قهرمانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محل-پخش-زنده-میزبانی-آماندا-سیفرید-snl-به-صورت-زنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بعضی-آهنگ-ها-هیچ-وقت-قدیمی-نمی-شوند-موسیقی-چطور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تریلر-انیمیشن-تعاملی-replica-رونمایی-شد-انحصاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستند-پگاه-آهنگرانی-در-میان-پنج-مستند-برتر-سال-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوولوژی-dhurandhar-رانویر-سینگ-برای-اکران-مجدد-ماراتن-به-سینماها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عذرخواهی-تاجرنیا-از-خودش-و-هواداران-استقلال-پس-از-درگیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گریسی-آبرامز-از-تیلور-سویفت-برای-آهنگ-غافلگیرکننده-ایده-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
