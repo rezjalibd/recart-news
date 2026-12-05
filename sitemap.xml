@@ -441,6 +441,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قیمت-گوشی-امروز-۱۴-آذر-موبایل-هایی-که-دیگر-اقتصادی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سقوط-سنگین-بیت-کوین-قیمت-به-زیر-۴۲-هزار-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایمکس-دو-ساعت-مردانه-خوش-قیمت-با-ترکیب-رنگ-قرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سربازان-اوکراینی-به-دنبال-یک-سنسور-هشدار-اولیه-جدید-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-ژنرال-z-هستم-و-ده-ها-سال-از-خودم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نوهیدیا-و-علی-عبا-جلسه-استماع-جنسن-هوانگ-در-سنا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
