@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-بایگانی-جدید-sec-انویدیا-با-ادامه-تحقیقات-huang-روسای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-شده-است-که-درآمد-سالانه-openai-50-میلیارد-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوشی-شیائومی-۱۸-برای-اولین-بار-قدرت-نمایی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-و-قدرت-تغییر-جامعه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
