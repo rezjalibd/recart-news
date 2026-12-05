@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محرومیت-تازه-متقاضیان-ساکن-ایران-از-تحصیل-در-دانشگاه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-سپاه-درباره-توقیف-شناور-۱-۵-میلیون-دلاری-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-های-جدید-از-کمک-روسیه-به-برنامۀ-توسعۀ-موشک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممانعت-نیروهای-امنیتی-از-برگزاری-مراسم-یادبود-مختاری-و-پوینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بالاخره-می-دانیم-چرا-آسیب-به-بخش-پردازش-زبان-مغز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سامسونگ-گلکسی-اس-25-با-ممنوعیت-واردات-آمریکا-به-دلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-خودرو-معروف-تویوتا-۳۳-درصد-سقوط-کرد-آینده-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تباس-رئال-مادرید-فرهنگ-قربانی-نمایی-و-خودمحوری-ایجاد-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-ارسالی-اسکار-ایرلند-aontas-یک-دزدی-وسترن-به-زبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spider-man-beyond-the-spider-verse-پیش-نمایش-تریلر-خطرات-خانواده-را-27b51d/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sanfic-standout-hot-springs-با-سوار-شدن-amore-cine-پشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
