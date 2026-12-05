@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عراقچی-در-دوحه-هنوز-با-مجتبی-خامنه-ای-دیدار-نکرده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عراقچی-از-آغاز-جنگ-مجتبی-خامنه-ای-را-ندیده-ام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اجلاس-اکو-در-تهران-غیبت-رهبران-و-نمایشی-از-تداوم/</loc>
+    <loc>https://recart.ir/news/ملوان-۱-۲-شمس-آذر-ملوان-با-قطبی-هم-باخت-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-جمهور-ترامپ-نام-جنگل-ملی-کالیفرنیا-را-به-نام/</loc>
+    <loc>https://recart.ir/news/خانواده-4-نفره-ما-یک-خانه-در-حومه-شهر-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---بامدادی/</loc>
+    <loc>https://recart.ir/news/چگونه-از-perplexity-پاسخ-های-بهتری-دریافت-کنیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-انویدیا-این-هفته-باید-دوباره-در-مجلس-نمایندگان-آمریکا/</loc>
+    <loc>https://recart.ir/news/تیم-کانینگهام-درگذشت-به-سلامتی-بارفلای-80-ساله-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-کارگردانان-خرس-مزاحم-به-دنبال-برچیدن-قراردادهای-داستان-سرایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/distrokid-می-گوید-شکایت-ai-slop-umg-فقط-یک-بازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مگان-فاهی-برای-تیتر-اقتباسی-از-سریال-smokeshow-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nbc-تاریخ-های-بازگشت-میان-فصل-را-برای-نمایش-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
