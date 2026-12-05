@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرمانده-نیروی-دریایی-سپاه-مطمئن-باشید-محاصره-دریایی-شکسته-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محمد-جعفری-سومین-متهم-پرونده-آتش-سوزی-صداوسیمای-اصفهان-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غیرفعال-شدن-برخی-حساب-های-پولی-چت-جی-پی-تی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجوز-فعالیت-دوباره-معدن-منگنز-در-رویشگاه-درختان-ا-رس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,7 +411,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-حمله-به-معدن-طلا-و-مس-در-پاکستان-هشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-تماشای-تگزاس-در-مقابل-جورجیا-کانال-sec-championship-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نوجوانان-من-برای-کریسمس-به-جای-اسباب-بازی-کارت-هدیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وقتی-هوش-مصنوعی-به-حل-یک-مسئله-ریاضی-1-میلیون/</loc>
+    <loc>https://recart.ir/news/anthropic-و-openai-می-گویند-که-آنها-با-هم-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شکاف-جنسیتی-در-بازار-کار-ایران-مشارکت-اقتصادی-مردان-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واردات-۴۸۵-میلیون-دلاری-موبایل-تا-پایان-شهریور-سهم-۱۹۹/</loc>
+    <loc>https://recart.ir/news/ایلان-ماسک-لوئیس-همیلتون-را-منافق-نامید-پس-از-اینکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تغییر-استراتژی-openai-تمرکز-همه-جانبه-بر-رشد-درآمد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-یک-تماس-تلفنی-کاملا-جعلی-با-هشدار-رئیس-mi6/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/استقلال-پس-از-نیم-روز-معطلی-در-فرودگاه-مهرآباد-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوتایی-aontas-در-مورد-براندازی-ژانر-heist-و-استفاده-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خروج-ویولا-دیویس-از-سری-paramount-ascent/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-آهنگ-های-دعوت-حفار-حصیره-و-اودیسه-قوانین-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غرور-و-تعصب-برای-یک-نسل-جدید-اما-کورین-جک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -862,11 +882,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نحوه-تماشای-اجرای-لیل-جون-در-بازی-فوتبال-کالج-تگزاس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خروج-ویولا-دیویس-از-سری-paramount-ascent/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ufc-fight-night-adesanya-vs-kopylov-livestream-اینجا-جایی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختلاف-بر-سر-مسی-و-رونالدو-در-سوئد-به-قتل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بینندگان-نتفلیکس-هنوز-از-سریال-های-جنایی-سنگین-لذت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بعضی-آهنگ-ها-هیچ-وقت-قدیمی-نمی-شوند-موسیقی-چطور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
