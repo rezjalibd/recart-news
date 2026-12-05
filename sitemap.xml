@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-رئیس-ام-آی۶-ازسرگیری-جنگ-به-نفع-هیچ-کس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دبیرکل-حزب-الله-دولت-لبنان-را-به-گسترش-اعتراضات-تهدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هم-زمان-با-افزایش-شمار-جمرها-در-برخی-زندان-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تداوم-تنش-ها-در-لبنان-حزب-الله-می-گوید-اعتراضات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -262,6 +262,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانواده-من-برای-تعطیلات-به-لندن-رفتند-این-چیزی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قاضی-فدرال-به-مرکز-کندی-اجازه-داد-تا-بازسازی-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سقوط-جنگنده-اف-۱۶-آمریکا-در-نزدیکی-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/زیور-آلات-پلی-استیشن-hallmark-یک-کپی-کنسول-عالی-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ما-هدایای-کریسمس-را-برای-تعطیلات-خانوادگی-کنار-گذاشتیم-نکته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باکس-آفیس-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اروپا-در-خطر-ماندن-با-ماهواره-های-زمین-گیر-هشدار/</loc>
+    <loc>https://recart.ir/news/5-عاملی-که-باید-قبل-از-خرید-xbox-series-x/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-کل-تاریخ-زمین-فقط-سیارک-قاتل-دایناسورها-سریع-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیمان-کار-سابق-ناسا-چرخ-۴۰-هزار-دلاری-یک-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
