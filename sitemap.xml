@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتشار-تصاویر-استفاده-نیروی-نظامی-جمهوری-اسلامی-از-استارلینک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هم-زمان-با-افزایش-شمار-جمرها-در-برخی-زندان-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دادگستری-پس-از-آوازخوانی-یک-زن-و-پوشش-اختیاری-زنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایید-حکم-اعدام-چهار-بازداشت-شده-اعتراضات-دی-در-نجف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
