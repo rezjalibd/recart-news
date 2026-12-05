@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پوچتینو-منچستریونایتد-به-بهترین-شکل-ممکن-با-اعتراضات-هواداران-مواجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اموال-۱۲-شهروند-در-تبریز-به-نفع-اجرایی-فرمان-امام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتشار-اسامی-۱۳-خدمه-مروارید-دریا-سرنوشت-هشت-مفقود-همچنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارنامه-دوره-هفتم-نصر-تهران-اتصال-۱۸-هزار-ip-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پائولو-استریپولی-از-the-spiral-درباره-نوشتن-از-روی-ترس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارلین-بارت-بازیگر-شیکاگو-مد-در-۴۸-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مارلین-بارت-به-یاد-آورد-یکی-از-بازیگران-شیکاگو-هالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -871,7 +881,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مارلین-بارت-بازیگر-شیکاگو-مد-در-۴۸-سالگی-درگذشت/</loc>
+    <loc>https://recart.ir/news/مارلین-بارت-بازیگر-شیکاگو-مد-در-۴۸-سالگی-درگذشت-5b11c5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خروج-ویولا-دیویس-از-سری-paramount-ascent/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-آهنگ-های-دعوت-حفار-حصیره-و-اودیسه-قوانین-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غرور-و-تعصب-برای-یک-نسل-جدید-اما-کورین-جک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
