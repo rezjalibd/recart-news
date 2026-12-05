@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجوز-فعالیت-دوباره-معدن-منگنز-در-رویشگاه-درختان-ا-رس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روایت-های-متناقض-در-ایران-پدافند-ارتش-اف-۱۶-آمریکا-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وقف۲۰-دقیقه-آب-قنات-برای-ادامه-حیات-کهنسال-ترین-درخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-ایران-اطلاعات-زندانیان-آمریکا-را-سرقت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شبکه-اسناد-حقوق-بشر-بلوچستان-سه-شهروند-بر-اثر-تیراندازی/</loc>
+    <loc>https://recart.ir/news/مرگ-یانوش-ماغدون-بوکسور-لهستانی-در-جریان-مبارزه-افتتاحیه-رقابت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رییس-پارلمان-لبنان-هم-زمان-با-افزایش-فشار-واشینگتن-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استرالیا-سیدنی-با-ادای-احترام-احساس-برانگیز-قربانیان-حمله-بوندای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
