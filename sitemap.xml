@@ -221,7 +221,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-انویدیا-در-جلسه-غیرعلنی-استماع-در-کنگره-آمریکا-۲۶۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روسیه-کشورهای-اروپایی-باید-موضع-خود-را-درباره-مذاکرات-اوکراین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خانواده-من-برای-تعطیلات-به-لندن-رفتند-این-چیزی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیلی-هالیدی-نماد-جاز-به-دلیل-محکومیت-به-مواد-مخدر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-بعدی-کاخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-دستور-تغییر-نام-جنگل-ملی-سن-برنادینو-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-مایکل-والتز-سفیر-سازمان-ملل-را-به-عنوان-سخنگوی/</loc>
+    <loc>https://recart.ir/news/ما-هدایای-کریسمس-را-برای-تعطیلات-خانوادگی-کنار-گذاشتیم-نکته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۴-۷۵۰-بیت-کوین-دوران-ساتوشی-ناکاموتو-جابه-جا-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-جهان-برای-عصر-پس-از-نفت-آماده-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
