@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجمع-دوحه-زیر-سایه-نگرانی-از-گسترش-جنگ-ایران-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محمد-جعفری-از-بازداشت-شدگان-اعتراضات-دی-ماه-در-اصفهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-ایران-بدون-جنگی-تمام-عیار-می-تواند-محاصره-دریایی/</loc>
+    <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -231,7 +236,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان/</loc>
+    <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان-46e5e3/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-جدید-کاخ-سفید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جمهوری-چک-همراهی-شیاطین-و-فرشته-های-مرگ-با-نیکلاس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وسواس-چگونه-فیلم-ترسناک-مستقل-کری-بارکر-درها-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معمای-قتل-محبوب-ایتالیایی-در-نتفلیکس-ادامه-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شب-خشونت-آمیز-۲-در-جایگاه-سوم-باکس-آفیس-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تور-r-b-آشر-و-کریس-براون-همه-مهمانان-شگفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-alenoise-تهیه-کننده-پل-زدن-به-j-pop-و-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/u2-اولین-تور-بزرگ-خود-را-از-سال-2019-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
