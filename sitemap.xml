@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رسانه-های-ایران-گوترش-غنی-سازی-۳-۶۷-درصدی-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-۲ترم-محرومیت-از-تحصیل-معین-احکامی-دانشجوی-دانشگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +211,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرسدس-بنز-cla-300l-برقی-به-ایران-می-آید-محصول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غیرفعال-شدن-برخی-حساب-های-پولی-چت-جی-پی-تی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پسر-نمایش-روزانه-از-کباب-جنسن-هوانگ-لذت-برد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-موشکی-ایران-برای-موشک-های-icbm-به-دوست-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -476,6 +476,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شوخی-مدیرعامل-tsmc-هر-دیدار-با-ترامپ-۱۰۰-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باتری-های-دورریخته-شده-حاوی-میلیاردها-دلار-فلزات-ارزشمند-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هواوی-با-پشت-سرگذاشتن-اپل-و-شیائومی-صدرنشین-بازار-گجت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مطالعه-ای-در-نروژ-آموزش-با-تلفن-همراه-می-تواند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ا-کالا-برای-کاربران-نابینا-دسترس-پذیرتر-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تغییرات-برنامه-زمانی-انتشار-اندروید-۱۸-مشخص-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-سرمایه-گذار-آنتروپیک-هوش-مصنوعی-را-کنترل-کنید-یا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آغاز-جهان-خیالی-والت-دیزنی-۱۴-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همدردی-و-خشم-در-چین-پس-از-کباب-کردن-هوانگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایالات-متحده-و-چین-a-i-نژاد-ایجاد-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مستند-پگاه-آهنگرانی-در-میان-پنج-مستند-برتر-سال-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یاسر-آسانی-به-فدراسیون-فوتبال-بازسازی-استادیوم-آزادی-را-زودتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بعضی-آهنگ-ها-هیچ-وقت-قدیمی-نمی-شوند-موسیقی-چطور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شرلی-چن-با-بدن-آسیب-پذیری-و-قلب-می-یابد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینتیا-اریوو-می-خواهد-آهنگ-بعدی-جیمز-باند-را-اجرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
