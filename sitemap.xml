@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عراقچی-از-آغاز-جنگ-مجتبی-خامنه-ای-را-ندیده-ام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تداوم-بی-خبری-از-وضعیت-سه-شهروند-بهایی-بازداشت-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گسترش-اعتصاب-کامیون-داران-درخواست-همبستگی-از-کارگران-معلمان-و/</loc>
+    <loc>https://recart.ir/news/چلسی-۳---۰-لیورپول-آلونسو-سرانجام-طلسم-تیم-محبوبش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-جمهور-ترامپ-نام-جنگل-ملی-کالیفرنیا-را-به-نام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-مایکل-والتز-سفیر-سازمان-ملل-متحد-یکی-از-همکاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/8-برنامه-دیگر-iphone-duo-که-از-صفحه-نمایش-تاشو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-با-تراشه-هوش-مصنوعی-۱۰-برابر-قدرتمندتر-به-مصاف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-زودی-سفر-می-کنید-در-اینجا-نحوه-تنظیم-شناسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tiktok-ویدیوهای-خودآزاری-را-به-حساب-های-جعلی-نوجوانان-سوق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-قدیمی-ترین-نقطه-قرمز-کوچک-جهان-را-پیدا-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-عامل-سابق-github-یک-جوان-14-ساله-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
