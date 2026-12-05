@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سامسونگ-گلکسی-اس-25-با-ممنوعیت-واردات-آمریکا-به-دلیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نحوه-دسترسی-به-برنامه-بازطراحی-شده-chatgpt/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کوهنوردان-توصیه-های-بدی-از-هوش-مصنوعی-دریافت-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تباس-رئال-مادرید-فرهنگ-قربانی-نمایی-و-خودمحوری-ایجاد-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دشمنی-بین-راجر-واترز-و-دیوید-گیلمور-ممکن-است-بدترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/sanfic-standout-hot-springs-با-سوار-شدن-amore-cine-پشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشا-کنید-carly-rae-jepsen-در-حال-بازی-grand-theft/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
