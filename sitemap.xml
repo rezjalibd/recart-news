@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-جهان-برای-عصر-پس-از-نفت-آماده-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریستین-لاگارد-به-ریاست-مجمع-جهانی-اقتصاد-انتخاب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سربازان-اوکراینی-به-دنبال-یک-سنسور-هشدار-اولیه-جدید-هستند/</loc>
+    <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <loc>https://recart.ir/news/همدردی-و-خشم-در-چین-پس-از-کباب-کردن-هوانگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-مدیر-عامل-شرکت-انویدیا-می-گوید-آلیس-هوانگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/commodore-بله-آن-یکی-به-تازگی-یک-تلفن-تاشو-قدیمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
