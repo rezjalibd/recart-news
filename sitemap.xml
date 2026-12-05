@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواداران-حزب-الله-بار-دیگر-با-نیروهای-امنیتی-لبنان-درگیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-هر-زمان-که-بخواهیم-می-توانیم-کار-ایران-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -361,6 +366,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/nvidia-c-e-o-گفت-که-پس-از-سفر-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شهادت-کامل-11-ساعته-جنسن-هوانگ-را-در-درهای-بسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-می-خواهد-جلسات-استماع-جنسن-هوانگ-پایان-یابد-سناتورها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-به-جنسن-هوانگ-ضربه-می-زند---یا-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-آنوئل-aa-را-به-دلیل-داشتن-اسلحه-که-باعث/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
