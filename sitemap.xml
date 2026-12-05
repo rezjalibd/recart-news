@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حزب-الله-می-گوید-اعتراض-خیابانی-علیه-تصمیم-دولت-لبنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سقوط-جنگنده-آمریکایی-در-نزدیکی-هرمز-ترامپ-خواستار-افزایش-بودجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرزیدنت-ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-جدید-کاخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-تمیز-کردن-مرتب-رایانه-شخصی-مهم-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-استفاده-از-شیشه-پاک-کن-در-پنل-های-خورشیدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینتل-کارت-گرافیک-arc-pro-b65-super-را-با-فرکانس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tsmc-ظاهرا-زمان-توسعه-فناوری-ساخت-تراشه-های-۱-نانومتری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
