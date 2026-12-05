@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وریا-غفوری-پس-از-اولین-پیروزی-با-شمس-آذر-خیلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حوثی-ها-در-واکنش-به-پاسخ-نظامی-قاطع-عربستان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حذف-لبران-جیمز-از-جام-ان-بی-ای-آتلانتا-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرنگونی-اف-۱۶-آمریکا-در-نزدیکی-تنگه-هرمز-ترامپ-ایران-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
