@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدام-کشورهای-اروپایی-بیشترین-سهم-از-خانه-های-استیجاری-اجتماعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هواداران-حزب-الله-بار-دیگر-با-نیروهای-امنیتی-لبنان-درگیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-گوشی-تا-خودرو-برقی-چین-چگونه-کنترل-فلزات-حیاتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-می-خواهد-جلسات-استماع-جنسن-هوانگ-پایان-یابد-سناتورها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
