@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعلام-جرم-دادستانی-علیه-روزنامه-شرق-به-دلیل-انتشار-گزارش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تجمع-اعتراضی-هواداران-منچستریونایتد-پوچتینو-با-معترضان-مذاکره-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حبس-یک-شهروند-۶۵-ساله-ایرانی-آلمانی-در-زندان-تهران-بزرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کانون-نویسندگان-ایران-ماموران-امنیتی-مانع-مراسم-یادبود-محمد-مختاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جمعی-از-دانشجویان-دانشگاه-تهران-عاملان-سرکوب-و-فرمان-قتل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وریشه-مرادی-برنده-مشترک-جایزه-بین-المللی-مدافع-حقوق-بشر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-دنبال-گوشی-هوشمندی-با-دوربین-عالی-هستید-شما-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-با-معرفی-زودهنگام-نسخه-بتای-اندروید-۱۸-همه-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ا-کالا-برای-کاربران-نابینا-دسترس-پذیرتر-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییرات-برنامه-زمانی-انتشار-اندروید-۱۸-مشخص-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
