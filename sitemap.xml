@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اجلاس-اکو-در-تهران-غیبت-رهبران-و-نمایشی-از-تداوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گسترش-اعتصاب-کامیون-داران-درخواست-همبستگی-از-کارگران-معلمان-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روز-جهانی-یوزپلنگ-۳۷-یوز-در-سرزمین-مادری-و-روایت/</loc>
+    <loc>https://recart.ir/news/جمهوری-چک-همراهی-شیاطین-و-فرشته-های-مرگ-با-نیکلاس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهادت-کامل-11-ساعته-جنسن-هوانگ-را-در-درهای-بسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-می-توانید-شهادت-کامل-11-ساعته-جنسن-هوانگ-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عذرخواهی-تاجرنیا-از-خودش-و-هواداران-استقلال-پس-از-درگیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-رسانه-ای-استقلال-بخش-عمده-مطالبات-ساپینتو-پرداخت-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-مارشال-ها-ترس-های-کیس-داتون-را-باز-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-داستان-اسباب-بازی-5-اندرو-استانتون-در-مورد-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
