@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-ایده-فریدون-تا-جغرافیای-تحریم-ناپذیر-تهران-با-محاصره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محاسبات-راهبردی-جمهوری-اسلامی-برای-دفن-خامنه-ای-در-مشهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/منابع-حقوق-بشری-به-ایندیپندنت-فارسی-دست-کم-۱۰۵-بازداشتی/</loc>
+    <loc>https://recart.ir/news/پرزیدنت-ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-جدید-کاخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-سازمان-غذا-و-داروی-آمریکا-در-واقع-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-گوشی-تا-خودرو-برقی-چین-چگونه-کنترل-فلزات-حیاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گریسی-آبرامز-از-تیلور-سویفت-برای-آهنگ-غافلگیرکننده-ایده-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برندگان-جایزه-مستند-ida-2026-زمین-بتنی-برنده-بهترین-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارگردان-داستان-اسباب-بازی-5-اندرو-استانتون-در-مورد-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردانان-مرد-عنکبوتی-فراتر-از-آیه-عنکبوتی-فیل-لرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
