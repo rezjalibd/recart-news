@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اموال-۱۲-شهروند-در-تبریز-به-نفع-اجرایی-فرمان-امام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آناتومی---هانس-باهوش-اسبی-که-ریاضی-می-دانست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قالیباف-قانون-اصلاح-ساعات-کاری-ادارات-را-ابلاغ-کرد/</loc>
+    <loc>https://recart.ir/news/هستی-امیری-دانشجوی-کارشناسی-ارشد-حقوق-بشر-دانشگاه-بهشتی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نضال-حسن-عامل-کشتار-۱۳-نظامی-آمریکایی-پس-از-۱۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوترش-حق-غنی-سازی-۳-۶۷-درصدی-ایران-در-ازای-20f308/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوترش-اسرائیل-می-خواهد-منطقه-را-در-بی-ثباتی-نگه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-شهروند-بهائی-بازداشت-شده-همچنان-در-بلاتکلیفی-به-سر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/fortnite-عصر-بعدی-خود-را-با-روش-جدیدی-برای-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/5-ویژگی-آیفون-18-پرو-مکس-که-می-تواند-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محققان-ضایعات-توت-فرنگی-شاید-به-مقابله-با-بیماری-پارکینسون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-و-anthropic-می-گویند-آسیب-پذیری-های-رمزنگاری-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایا-و-معایب-قرار-دادن-کیس-در-مک-بوک-شما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سگی-که-گفته-می-شد-۳۱-سال-عمر-کرده-رکورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حلقه-75-دلاری-pebble-عوامل-هوش-مصنوعی-را-در-اختیار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-تمیز-کردن-مرتب-رایانه-شخصی-مهم-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
