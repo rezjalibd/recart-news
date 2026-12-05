@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آتش-سوزی-در-تونلی-در-استان-فوجیان-چین-دست-کم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایک-والتز-سخنگوی-جدید-کاخ-سفید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انفجار-در-یک-مرکز-تحقیقات-هسته-ای-روسیه-پنج-کشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-دولت-آتی-اسرائیل-و-معافیت-سربازی-طلاب-نقش-احتمالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوگل-با-معرفی-زودهنگام-نسخه-بتای-اندروید-۱۸-همه-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-شاسی-بلند-سال-۲۰۲۶-از-نگاه-موتوروان-مشخص-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-برنامه-جدید-عالی-برای-ذخیره-تقریبا-هر-چیزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تغییرات-برنامه-زمانی-انتشار-اندروید-۱۸-مشخص-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-سرمایه-گذار-آنتروپیک-هوش-مصنوعی-را-کنترل-کنید-یا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نصب-فونت-های-شخصی-شما-هک-نهایی-سفارشی-سازی-kindle/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
