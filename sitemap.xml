@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواوی-گوشی-پرچمدار-با-نمایشگر-عریض-و-چهار-دوربین-عرضه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مزایا-و-معایب-اورکلاک-کردن-پردازنده-گرافیکی-کامپیوتر-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مزایا-و-معایب-استفاده-از-fitbit-به-جای-ساعت-هوشمند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۴-۱-سلتاویگو-رافینیا-به-تنهایی-بیشتر-از-۱۱-تیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لارنس-روزنتال-درگذشت-آهنگساز-نامزد-اسکار-برخورد-تایتان-ها-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-به-عنوان-یک-همکار-از-سابرینا-کارپنتر-سر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارلین-بارت-درگذشت-ستاره-مد-شیکاگو-۴۸-ساله-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
