@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-چهار-ساعت-مچی-با-الهام-از-خودروهای-کلاسیک-ژاپنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هیچ-بانکی-رتبه-a-امنیت-سایبری-نگرفت-رفاه-ملت-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/yo-بازگشته-است-تا-زمانی-را-به-ما-یادآوری-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکی-از-بنیانگذاران-anthropic-بمب-محاسباتی-هوش-مصنوعی-را-رها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
