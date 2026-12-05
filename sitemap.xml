@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سلاح-حزب-الله-و-بن-بست-لبنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سقوط-جنگنده-اف-۱۶-آمریکا-در-نزدیکی-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-gta-6-را-در-حالت-پدر-بازی-کنیم-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقض-معاهده-۵۰-ساله-روسیه-دیگر-اطلاعات-ماهواره-های-نظامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یکی-از-شخصیت-های-جانبی-gta-6-بیش-از-۱۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارخانه-هوش-مصنوعی-ایران-فراخوان-کوره-زمستان-را-منتشر-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-گیتس-حملات-سایبری-مبتنی-بر-هوش-مصنوعی-هر-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استفاده-از-اپ-جمینای-با-عرضه-مدل-gemini-4-neon/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وقتی-شوروی-برای-خاموش-کردن-یک-آتش-بمب-اتمی-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شگفت-انگیز-qwen4-35b-a3b-یک-مدل-وزن-باز-کوچک-سریع-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتایج-آزمایش-دانشمندان-بیشتر-افراد-در-شرایط-اضطراری-به-ربات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راز-گرمای-غیرعادی-ماه-محققان-شواهدی-از-مواد-رادیواکتیو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
