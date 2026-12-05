@@ -481,6 +481,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقوط-تاریخی-بیت-کوین-چرا-بازار-از-هوش-مصنوعی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-همیشه-فکر-می-کردم-که-باید-شغل-رئیسم-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قیمت-بیت-کوین-به-۴۴-هزار-دلار-سقوط-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۴-۷۵۰-بیت-کوین-دوران-ساتوشی-ناکاموتو-جابه-جا-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
