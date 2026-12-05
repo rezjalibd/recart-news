@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-حمله-به-معدن-طلا-و-مس-در-پاکستان-سه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پایگاه-خبری-ویرا-در-استان-ایلام-با-دستور-مقامات-قضایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرسدس-بنز-cla-300l-برقی-به-ایران-می-آید-محصول/</loc>
+    <loc>https://recart.ir/news/فروزینونه-۴-۴-اینتر-فرار-دیوانه-وار-نراتزوری-از-شکست-فقط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,17 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-هر-زمان-بخواهیم-می-توانیم-کار-ایران-را-تمام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/در-حمله-به-معدن-طلا-و-مس-در-پاکستان-هشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باریک-ترین-ساعت-هوشمند-هواوی-در-۱۲-ساعت-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-می-خواهم-کریسمس-جادویی-را-با-هدایایی-که-آنها/</loc>
+    <loc>https://recart.ir/news/anthropic-و-openai-می-گویند-که-در-حال-تسریع-اجرای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-فیزیک-دان-راهکاری-ریاضی-برای-سفر-ایمن-انسان-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یوتوب-درآمدزایی-کاربران-از-آهنگ-های-ساخت-هوش-مصنوعی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پژوهش-جدید-غذاهای-فوق-فرآوری-شده-می-توانند-تنها-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/منچستریونایتد-۳-۱-کاونتری-کونیا-و-فرناندز-رتکلیف-پوچتینو-و-یونایتد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خورخه-تیلن-آرماند-و-آسیا-آرجنتو-در-مورد-تیراندازی-مرگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سویفت-لیدی-گاگا-فیبی-بریجرز-گروه-آهنگ-اصلی-اسکار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-نزدیک-شدن-به-رای-گیری-در-فهرست-نهایی-اسکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیم-کانینگهام-درگذشت-به-سلامتی-بارفلای-80-ساله-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-کارگردانان-خرس-مزاحم-به-دنبال-برچیدن-قراردادهای-داستان-سرایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/eladio-carrión-196-000-دلار-برای-پورتوریکو-با-تورنمنت-گلف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرونده-قتل-پرمخاطب-در-جنایت-واقعی-سوئد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
