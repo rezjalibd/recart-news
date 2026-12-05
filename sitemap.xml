@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-یکشنبه-موفقیت-در-تشکیل-دولت-اسرائیل-را-اعلام-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-پوشی-و-کلیشه-برعکس-بازنمایی-جنسیت-در-دو-روایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوترش-حق-غنی-سازی-۳-۶۷-درصدی-ایران-در-ازای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-بریتانیا-درباره-ازسرگیری-جنگ-ایران-و-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پاک-کردن-حافظه-پنهان-در-مقابل-پاک-کردن-فضای-ذخیره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هواوی-گوشی-پرچمدار-با-نمایشگر-عریض-و-چهار-دوربین-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/anthropic-و-openai-می-گویند-که-آنها-با-هم-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-لوئیس-همیلتون-را-منافق-نامید-پس-از-اینکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
