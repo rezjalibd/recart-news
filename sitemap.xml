@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هم-زمان-با-افزایش-شمار-جمرها-در-برخی-زندان-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-ایران-بدون-جنگی-تمام-عیار-می-تواند-محاصره-دریایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تایید-حکم-اعدام-چهار-بازداشت-شده-اعتراضات-دی-در-نجف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/gb-news-پیشنهاد-دادگاه-را-برای-لغو-جریمه-برای-نقض/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -466,6 +466,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واردات-۴۸۵-میلیون-دلاری-موبایل-تا-پایان-شهریور-سهم-۱۹۹/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارک-نت-همزمان-با-سقوط-بازار-رمزارزها-بیش-از-۴۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انویدیا-با-تأخیر-در-ارائه-گزارش-مالی-۴۰۰-میلیارد-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آژانس-فضایی-اروپا-به-دنبال-برنامه-پرواز-فضایی-انسانی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-ربات-جاروبرقی-و-جاروبرقی-ecovacs-در-حال-حاضر-750/</loc>
+    <loc>https://recart.ir/news/سوئد-جشنواره-نورهای-هفته-نوبل-با-۱۹-اثر-هنری-چهره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اپل-بیش-از-۴۰۰-هزار-اپلیکیشن-برای-آیفون-دوئو-بهینه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیمانکار-سابق-ناسا-اعتراف-کرد-که-سعی-کرده-یک-چرخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
