@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوترش-اسرائیل-می-خواهد-منطقه-را-در-بی-ثباتی-نگه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سه-شهروند-بهائی-بازداشت-شده-همچنان-در-بلاتکلیفی-به-سر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نویدکیا-پس-از-باخت-سپاهان-پنالتی-پرسپولیس-عجیب-بود-نظم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/در-حمله-به-معدن-طلا-و-مس-در-پاکستان-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باتری-های-دورریخته-شده-حاوی-میلیاردها-دلار-فلزات-ارزشمند-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هواوی-با-پشت-سرگذاشتن-اپل-و-شیائومی-صدرنشین-بازار-گجت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/airpods-max-red-جدید-از-قبل-100-دلار-تخفیف-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
