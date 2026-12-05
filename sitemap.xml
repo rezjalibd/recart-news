@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-محرومیت-های-بهداشتی-در-زندان-فشافویه-زندانیان-مجبورند-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دف-نوازی-زنان-برای-مهمانان-خارجی-جمهوری-اسلامی-سانسور-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استاد-حوزه-علمیه-نجف-حمایت-از-مرجعیت-مجتبی-خامنه-ای/</loc>
+    <loc>https://recart.ir/news/مایک-والتز-سخنگوی-جدید-کاخ-سفید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاون-وزارت-بهداشت-بیش-از-۴۸-درصد-مبتلایان-به-آنفلوانزا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-دولت-آتی-اسرائیل-و-معافیت-سربازی-طلاب-نقش-احتمالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غرق-شدن-مروارید-دریا-سومین-جسد-پیدا-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-تاجرنیا-به-ساپینتو-برکناری-تو-بهترین-تصمیم-مدیریتی-ام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-من-اعتماد-کنید-من-یک-دکتر-هستم-یا-هستم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tiktok-ویدیوهای-خودآزاری-را-به-حساب-های-جعلی-نوجوانان-سوق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشمندان-قدیمی-ترین-نقطه-قرمز-کوچک-جهان-را-پیدا-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-سابق-github-یک-جوان-14-ساله-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رئیس-mi6-نسبت-به-خطرات-فاجعه-بار-هوش-مصنوعی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-دکتردکتر-به-روبرا-روایت-تغییر-هویت-یک-پلتفرم-سلامت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خودرو-دوست-داشتنی-رنو-برنده-جایزه-برترین-طراحی-۲۰۲۶-موتوروان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دکتردکتر-دکترساینا-و-هومکا-با-برند-جدید-روبرا-ادغام-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامه-سرگشاده-بیل-گیتس-هوش-مصنوعی-می-تواند-زمینه-ساز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متا-برای-رقابت-با-اپل-و-گوگل-شاید-گوشی-مجهز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
