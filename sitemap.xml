@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تورم-مسکن-در-آبان-به-بیش-از-۳۴-درصد-رسید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اروپا-در-خطر-ماندن-با-ماهواره-های-زمین-گیر-هشدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +462,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-با-تأخیر-در-ارائه-گزارش-مالی-۴۰۰-میلیارد-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزایش-تا-۲۹۹-درصدی-قیمت-محصولات-فردا-موتورز-جهش-۸/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,27 +601,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جدیدترین-ایرپادهای-سطح-پایه-اپل-امروز-تنها-با-قیمت-99/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-mint-mobile-در-سال-2026-50-تخفیف-تمدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگ-ترین-نقشه-کهکشان-راه-شیری-با-۲-۸-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ذرات-ریز-غبار-مریخ-چه-چالشی-برای-طراحی-زیستگاه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-دکتردکتر-به-روبرا-روایت-تغییر-هویت-یک-پلتفرم-سلامت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خودرو-دوست-داشتنی-رنو-برنده-جایزه-برترین-طراحی-۲۰۲۶-موتوروان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دکتردکتر-دکترساینا-و-هومکا-با-برند-جدید-روبرا-ادغام-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامه-سرگشاده-بیل-گیتس-هوش-مصنوعی-می-تواند-زمینه-ساز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متا-برای-رقابت-با-اپل-و-گوگل-شاید-گوشی-مجهز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیمانکار-سابق-ناسا-اعتراف-کرد-که-سعی-کرده-یک-چرخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باور-نکردنی-بزرگ-ترین-اشتباه-جنسن-هوانگ-در-جلسه-استماع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/scale-ai-ده-ها-کارمند-در-تیم-داده-مرزی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-بار-جنسن-هوانگ-انویدیا-در-جلسه-استماع-سنا-خنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-اجرایی-آپولو-می-گوید-openai-ارزیاب-های-مستقل-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارخانه-ایالات-متحده-تراشه-غول-پیکر-تایوان-در-میان-a/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
