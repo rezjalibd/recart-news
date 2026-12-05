@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روسیه-کشورهای-اروپایی-باید-موضع-خود-را-درباره-مذاکرات-اوکراین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-بدون-توافق-با-احزاب-حریدی-به-دنبال-تشکیل-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-مایکل-والتز-سفیر-سازمان-ملل-را-به-عنوان-سخنگوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-دستور-تغییر-نام-جنگل-ملی-سن-برناردینو-به-نام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پد-حرارتی-در-مقابل-خمیر-حرارتی-تفاوت-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بالاخره-می-دانیم-چرا-آسیب-به-بخش-پردازش-زبان-مغز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متخصصان-امنیت-سایبری-در-یک-زودپز-هستند---و-برای/</loc>
+    <loc>https://recart.ir/news/تور-کریسمس-رابرت-ارل-کین-به-سنت-پیچیده-خودش-تبدیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیل-لرد-و-کریس-میلر-دوتایی-مرد-عنکبوتی-فراتر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-مارشال-ها-ترس-های-کیس-داتون-را-باز-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
