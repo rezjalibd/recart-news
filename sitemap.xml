@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دف-نوازی-زنان-برای-مهمانان-خارجی-جمهوری-اسلامی-سانسور-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتشار-اسامی-۱۳-خدمه-مروارید-دریا-سرنوشت-هشت-مفقود-همچنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بغداد-علیه-نیابتی-های-تهران-قاآنی-برای-حفظ-جبهه-عراق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استاد-حوزه-علمیه-نجف-حمایت-از-مرجعیت-مجتبی-خامنه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۴-معترض-در-نجف-آباد-پس-از-تایید-حکمشان-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-هکرهای-مرتبط-با-حکومت-ایران-چند-بازداشتگاه-در-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ufc-fight-night-adesanya-vs-kopylov-livestream-اینجا-جایی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بینندگان-نتفلیکس-هنوز-از-سریال-های-جنایی-سنگین-لذت-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/distrokid-می-گوید-شکایت-ai-slop-umg-فقط-یک-بازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مگان-فاهی-برای-تیتر-اقتباسی-از-سریال-smokeshow-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
