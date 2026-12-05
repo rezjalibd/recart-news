@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محمد-جعفری-از-بازداشت-شدگان-اعتراضات-دی-ماه-در-اصفهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-رئیس-ام-آی۶-ازسرگیری-جنگ-به-نفع-هیچ-کس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انتشار-تصاویر-استفاده-نیروی-نظامی-جمهوری-اسلامی-از-استارلینک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تداوم-تنش-ها-در-لبنان-حزب-الله-می-گوید-اعتراضات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -257,6 +257,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسیه-کشورهای-اروپایی-باید-موضع-خود-را-درباره-مذاکرات-اوکراین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایمپلنت-مغزی-چین-برای-درمان-افسردگی-در-آزمایش-ها-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سلاح-حزب-الله-و-بن-بست-لبنان/</loc>
+    <loc>https://recart.ir/news/پشت-پرده-سقوط-بیت-کوین-تهدید-کوانتومی-کیف-پول-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انویدیا-با-تأخیر-در-ارائه-گزارش-مالی-۴۰۰-میلیارد-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-تا-۲۹۹-درصدی-قیمت-محصولات-فردا-موتورز-جهش-۸/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -796,6 +796,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-تماشای-اجرای-لیل-جون-در-بازی-فوتبال-کالج-تگزاس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خروج-ویولا-دیویس-از-سری-paramount-ascent/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-فاش-می-کند-که-به-دنبال-چه-چیزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/e85-دون-تولیور-برای-یک-تک-آهنگ-ساخته-نشده-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلم-بین-المللی-مدعی-با-۱۴-فیلم-در-کانون-توجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-کانادا-زنان-بیلبورد-کانادا-در-موسیقی-و-جشن-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوج-نایت-می-گوید-هیپ-هاپ-در-مجموع-بهتر-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیبی-بریجرز-در-اولین-بازی-بازیگری-اش-در-primimetime-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرد-عنکبوتی-فراتر-از-آیه-عنکبوتی-نگاه-اول-خطر-پیوندهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیبی-بریجرز-در-اولین-بازیگری-primetime-و-آهنگ-اصلی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
