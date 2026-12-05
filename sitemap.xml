@@ -296,6 +296,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ارتش-چین-اولین-آزمایش-نوع-جدیدی-از-سلاح-فضایی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فضاپیمای-اروپا-کلیپر-در-مسیر-رسیدن-به-مشتری-از-زمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سه-شهروند-بهائی-بازداشت-شده-همچنان-در-بلاتکلیفی-به-سر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-یانوش-ماغدون-بوکسور-لهستانی-در-جریان-مبارزه-افتتاحیه-رقابت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/openai-و-anthropic-می-گویند-آسیب-پذیری-های-رمزنگاری-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/vrm-vram-نیست-اما-هر-دو-برای-رایانه-شما-بسیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غاری-که-تشعشعات-چرنوبیل-هم-بر-آن-اثر-نکرد-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-استفاده-از-شیشه-پاک-کن-در-پنل-های-خورشیدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناسا-امکان-پرورش-توت-فرنگی-و-خیار-را-در-مأموریت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برونو-فرناندز-به-رکورد-کریستیانو-رونالدو-در-منچستریونایتد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-همه-غریبه-ایم-آنتونی-چن-سه-گانه-اش-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-مک-کنا-گریس-گفته-شد-که-او-برای-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-الهام-گرفته-از-سفر-میدانی-به-کارگردانی-الکس-شوملان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-در-آستانه-زیباترین-اسکار-هستیم---اما-رای-دهندگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-که-در-نظر-دارد-تاریخ-اکران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
