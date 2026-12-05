@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/4-راه-آسان-برای-کاهش-زمان-صفحه-نمایش-روزانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-و-anthropic-تایید-می-کنند-که-مدل-هایشان-ضعف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-و-anthropic-نقاط-ضعفی-در-رمزنگاری-اینترنتی-پیدا-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استفاده-غیرمنتظره-از-ابزار-آگاهی-روی-صفحه-siri-که-باید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/8-برنامه-دیگر-iphone-duo-که-از-صفحه-نمایش-تاشو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برونو-فرناندز-به-رکورد-کریستیانو-رونالدو-در-منچستریونایتد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -821,6 +821,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-به-عنوان-یک-همکار-از-سابرینا-کارپنتر-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارلین-بارت-درگذشت-ستاره-مد-شیکاگو-۴۸-ساله-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موشه-روزنتال-از-داستان-کامینگ-اوت-معکوس-در-قلب-درام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کجا-می-توان-بازی-مسابقات-قهرمانی-ucla-در-مقابل-ایندیانا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایک-لی-سینگالونگ-احساسی-کنار-تخت-را-در-مراقبت-عاشقانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گلبرگ-آریانا-گرانده-در-بالای-جدول-پخش-پاپ-شکوفا-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -831,7 +856,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/موشه-روزنتال-از-داستان-کامینگ-اوت-معکوس-در-قلب-درام/</loc>
+    <loc>https://recart.ir/news/موشه-روزنتال-از-داستان-کامینگ-اوت-معکوس-در-قلب-درام-f3f841/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شب-خشونت-آمیز-۲-در-جایگاه-سوم-باکس-آفیس-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-تماشای-اجرای-لیل-جون-در-بازی-فوتبال-کالج-تگزاس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-فاش-می-کند-که-به-دنبال-چه-چیزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/e85-دون-تولیور-برای-یک-تک-آهنگ-ساخته-نشده-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-بین-المللی-مدعی-با-۱۴-فیلم-در-کانون-توجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کجا-می-توان-بازی-تگزاس-در-مقابل-جورجیا-sec-championship/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
