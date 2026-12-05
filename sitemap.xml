@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وقف۲۰-دقیقه-آب-قنات-برای-ادامه-حیات-کهنسال-ترین-درخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-شعیب-قضات-رزدابی-به-۱۰سال-زندان-برای-انتشار-تصاویر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شبکه-اسناد-حقوق-بشر-بلوچستان-سه-شهروند-بر-اثر-تیراندازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نماز-جمعه-هواداران-مقتدی-صدر-در-حمایت-از-نخست-وزیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امکان-استفاده-کاربران-نابینا-از-اپلیکیشن-ا-کالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-بتای-اندروید-۱۸-با-تغییراتی-در-مدیریت-حافظه-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چطور-سیستم-تلفنی-ویپ-مناسب-کسب-وکارمان-را-انتخاب-کنیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیچ-بانکی-در-وضعیت-امنیت-سایبری-مطلوب-نیست-۲۴-بانک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تولید-فقط-۲-خودرو-با-۴-هزار-نیروی-انسانی-سقوط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فناوری-های-جدید-چطور-مصرف-انرژی-لوازم-خانگی-را-کاهش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جت-تجاری-شرکت-bombardier-رکورد-سریع-ترین-هواپیمای-غیرنظامی-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-چهار-ساعت-مچی-با-الهام-از-خودروهای-کلاسیک-ژاپنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -752,41 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یوتیوب-در-حال-قطع-کردن-موسیقی-هوش-مصنوعی-از-درآمد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چمبرلین-به-خود-مجوز-دائمی-برای-داده-های-شما-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیتاسنترهای-هوش-مصنوعی-در-آمریکا-ملزم-به-پرداخت-هزینه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tsmc-در-پنجمین-کارخانه-تولید-تراشه-آریزونا-پیشرفت-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مواد-مخدر-برای-همه-خوب-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کالیفرنیا-به-مشتریان-خسته-از-چت-بات-از-سال-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پارامونت-به-اتهام-ناکامی-در-محافظت-از-کارمندان-در-برابر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/yo-بازگشته-است-تا-زمانی-را-به-ما-یادآوری-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
