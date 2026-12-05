@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واتساپ-برای-مقابله-با-پیام-های-مزاحم-سیستم-امنیتی-جدیدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دنیایی-وجود-دارد-که-در-آن-در-شیب-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارخانه-ایالات-متحده-تراشه-غول-پیکر-تایوان-در-میان-a/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-انویدیا-و-جنسن-هوانگ-باید-برای-تحقیقات-بیشتر-آماده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
