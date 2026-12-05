@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقوط-جنگنده-اف-۱۶-آمریکا-در-نزدیکی-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سقوط-جنگنده-آمریکایی-در-نزدیکی-هرمز-ترامپ-خواستار-افزایش-بودجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرزیدنت-ترامپ-مایک-والتز-را-به-عنوان-سخنگوی-جدید-کاخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقض-معاهده-۵۰-ساله-روسیه-دیگر-اطلاعات-ماهواره-های-نظامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-به-طرز-گیج-کننده-ای-خواهان-تقسیم-واکسن-mmr/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-سازمان-غذا-و-داروی-آمریکا-در-واقع-در-حال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
