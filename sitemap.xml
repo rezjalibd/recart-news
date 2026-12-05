@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-بدون-توافق-با-احزاب-حریدی-به-دنبال-تشکیل-دولت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بریتانیا-اقدامات-ایران-در-تنگه-هرمز-به-جنگ-منتهی-خواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیدا-شدن-سومین-پیکر-در-حادثه-غرق-شدن-کشتی-مروارید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -477,6 +477,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-اقتصاد-مجارستان-با-حمایت-از-مالیات-بر-ثروت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-walmart-united-و-بیشتر-تحت-بررسی-ftc-برای-قیمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-جدید-لئوپارد-۰۷-و-آواتار-۰۷-ویژه-آذرماه-۱۴۰۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استارک-نت-همزمان-با-سقوط-بازار-رمزارزها-بیش-از-۴۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-با-تأخیر-در-ارائه-گزارش-مالی-۴۰۰-میلیارد-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/طالبان-استفاده-از-نام-زنان-را-ممنوع-نکرده-اند-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کامیون-های-سنگین-و-برق-پاک-جاده-ها-چگونه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-دسترسی-به-برنامه-بازطراحی-شده-chatgpt/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاسی-بلند-جدید-bmw-بیش-از-سه-تن-وزن-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تغییر-استراتژی-openai-تمرکز-همه-جانبه-بر-رشد-درآمد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/او-6-بار-از-کار-برکنار-شده-است-از-جمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متخصصان-امنیت-سایبری-در-یک-زودپز-هستند---و-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-به-درک-انعطاف-پذیری-فوق-العاده-tardigrades-نزدیک-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تباس-رئال-مادرید-فرهنگ-قربانی-نمایی-و-خودمحوری-ایجاد-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-فیلم-برتر-در-حال-حاضر-بر-اساس-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-دوست-دارم-پست-باشم-گلن-کلوز-و-جان-مالکوویچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشا-کنید-carly-rae-jepsen-در-حال-بازی-grand-theft/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لتیتیا-رایت-می-گوید-انتقام-جویان-روز-قیامت-برای-ادای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
