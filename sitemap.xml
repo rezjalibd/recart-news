@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آناتومی---هانس-باهوش-اسبی-که-ریاضی-می-دانست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-پاسداران-از-انفجار-پنج-نفتکش-در-شرق-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قالیباف-قانون-اصلاح-ساعات-کاری-ادارات-را-ابلاغ-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بغداد-علیه-نیابتی-های-تهران-قاآنی-برای-حفظ-جبهه-عراق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -421,6 +421,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-مرکز-هنری-بروکلین-به-دلیل-میزبانی-جشن-تعطیلات-palantir/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مینی-ون-هفت-نفره-بیوک-با-صفر-تا-صد-خیره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شوخی-مدیرعامل-tsmc-هر-دیدار-با-ترامپ-۱۰۰-میلیارد-دلار/</loc>
+    <loc>https://recart.ir/news/غاری-که-تشعشعات-چرنوبیل-هم-بر-آن-اثر-نکرد-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-از-perplexity-پاسخ-های-بهتری-دریافت-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برونو-فرناندز-به-رکورد-کریستیانو-رونالدو-در-منچستریونایتد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یانیس-اکونومیدس-و-واسیلیس-بیسبیکیس-در-مورد-رویارویی-با-بحران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-که-در-نظر-دارد-تاریخ-اکران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-دنیای-گوگو-آلن-دبرتون-درباره-گفتن-داستانی-درباره-هویت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
