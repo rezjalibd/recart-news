@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخستین-اعدام-نظامی-در-آمریکا-پس-از-۶۵-سال-نضال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-آمریکا-برای-نخستین-بار-در-۶۵-سال-گذشته-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-موزیک-آمازون-تحویل-سال-2026-خود-را-پیدا-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آتش-سوزی-در-تونلی-در-استان-فوجیان-چین-دست-کم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عذرخواهی-مگان-مک-کین-برای-اظهار-نظر-درباره-پوشش-رژه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنسرت-drake-fortnite-با-19-میلیون-بازیکن-رکورد-جهانی-کنسرت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گالری-عکس-hitmakers-raye-olivia-rodrigo-rosalía-cardi-b-sienna/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/katseye-جایزه-گروه-هیت-میکر-سال-ورایتی-را-می-پذیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-شرم-و-پول-کوزوو-از-میز-شام-برای-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پائولو-استریپولی-از-the-spiral-درباره-نوشتن-از-روی-ترس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارلین-بارت-بازیگر-شیکاگو-مد-در-۴۸-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارلین-بارت-به-یاد-آورد-یکی-از-بازیگران-شیکاگو-هالی-e2de6a/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
