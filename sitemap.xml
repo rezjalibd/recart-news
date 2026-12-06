@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهمیه-بندی-خاموش-نان-در-ایران-دولت-چگونه-خرید-نان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیدار-وزیران-خارجه-ایران-عربستان-و-چهار-کشور-منطقه-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تورم-۹۱-درصدی-شاخص-فلاکت-ایران-را-به-مرز-۱۰۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجمع-دوحه-زیر-سایه-نگرانی-از-گسترش-جنگ-ایران-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محمد-جعفری-از-بازداشت-شدگان-اعتراضات-دی-ماه-در-اصفهان/</loc>
+    <loc>https://recart.ir/news/آیا-باز-کردن-عروق-واقعا-از-حملات-قلبی-در-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روز-پنجم-اعتراضات-لبنان-آیا-بحران-خلع-سلاح-ارتش-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تکامل-جمجمه-انسان-برخلاف-تصور-رایج-صرفا-حاصل-انتخاب-طبیعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آزادی-۹-زن-سرپرست-خانوار-زندانی-در-کمپین-مسئولیت-اجتماعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-سپر-صنفی-تا-تدوین-اطلس-جامع-فاوا-ائتلاف-نصر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-مشکل-کندی-اینترنت-احتمالا-از-اپراتورها-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دستگاه-حضور-و-غیاب-قدیمی-را-تعمیر-کنیم-یا-عوض/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-اقدام-مسئولیت-اجتماعی-مل-ی-گلد-در-روز-مادر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
