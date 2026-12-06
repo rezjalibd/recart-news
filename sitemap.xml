@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میلان-۱-۰-پارما-روسونری-هم-وارد-کورس-قهرمانی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هلند-صدها-نفر-در-لاهه-در-حمایت-از-دیوان-کیفری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تغییر-اینستاگرام-برای-نوجوانان-آمریکا-فید-following-حالا-می-تواند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۱۲-سال-بی-خبری-از-سرنوشت-۲۳۹-نفر-جست-وجو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
