@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افول-قدرت-تهران-و-آینده-چهار-پایتخت-عربی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-جمهوری-اسلامی-ساختار-امنیتی-خود-را-بازسازی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ماتئوس-کونیا-اعتراض-ها-علیه-بازیکنان-منچستریونایتد-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پنج-دانشگاه-برتر-آمریکا-پذیرش-متقاضیان-ساکن-ایران-را-متوقف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-صدور-گواهینامه-موتورسواری-زنان-در-پلیس-راهور-اجرا-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاربر-ایرانی-حالت-برفی-gta-6-را-فعال-کرد-دنیای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-به-معدن-طلا-در-جنوب-پاکستان-۸-گروگان-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-در-یک-سال-بیش-از-یک-میلیون-و-۵۰۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صندوق-های-بیت-کوین-در-یک-هفته-۱-۸-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ثبت-۲۳-۱-همت-خرید-اعتباری-در-بلک-فرایدی-۱۴۰۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دختری-ناشناس-برنده-هانومن-طلایی-جشنواره-فیلم-آسیایی-جوجا-نتپک-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/snl-تماشای-اجرای-e85-دان-تولیور-مدلی-از-آلبوم-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زمین-بتنی-و-میوه-های-ناامیدی-در-میان-برندگان-جایزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-مک-کنا-گریس-گفته-شد-که-او-برای-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
