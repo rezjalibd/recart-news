@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سند-التیام-سوگ-ملی-دولت-تکرار-روایت-حکومتی-از-کشتار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معصومه-امامی-خورشیدی-با-ضربات-چاقوی-همسرش-کشته-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عراقچی-از-آغاز-جنگ-مجتبی-خامنه-ای-را-ندیده-ام/</loc>
+    <loc>https://recart.ir/news/بیرانوند-اول-بهمن-سرباز-نیست-بازگشت-به-تراکتور-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حزب-الله-می-گوید-اعتراض-خیابانی-علیه-تصمیم-دولت-لبنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چهار-کشته-در-حمله-روسیه-به-اوکراین-اتحادیه-اروپا-حملات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تحول-در-دریافت-کارت-ملی-هوشمند-بدون-مراجعه-حضوری-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چند-سوال-برای-مردی-که-غواصی-در-حوضچه-نگهداری-انبار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینورتر-خورشیدی-چیست-و-چگونه-کار-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-تغییر-اندازه-و-حاشیه-نویسی-یک-تصویر-در-mac/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
