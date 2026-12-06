@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایرانی-ام-نمی-توانم-آزمون-تافل-بدهم-هم-پولم-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تهدید-عراقچی-به-تکرار-سرکوب-معترضان-در-آستانه-سالگرد-اعتراضات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسرائیل-۶-شهروند-خود-را-به-اتهام-جاسوسی-برای-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رتکلیف-ترامپ-نیازی-به-توافق-با-تهران-ندارد-می-توان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تجمع-اعتراضی-هواداران-منچستریونایتد-پوچتینو-با-معترضان-مذاکره-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حبس-یک-شهروند-۶۵-ساله-ایرانی-آلمانی-در-زندان-تهران-بزرگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نام-من-بی-بی-نیست-گسترش-همبستگی-جهانی-با-زنان/</loc>
+    <loc>https://recart.ir/news/نوجوانان-در-کدام-کشورهای-اروپایی-بیشترین-وقت-را-صرف-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارتش-چین-اولین-آزمایش-نوع-جدیدی-از-سلاح-فضایی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فضاپیمای-اروپا-کلیپر-در-مسیر-رسیدن-به-مشتری-از-زمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دان-تولیور-vogue-و-e85-را-در-اولین-saturday-night/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آماندا-سیفرید-در-طرح-دختران-بدجنس--esque-snl-با-اسب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/vought-rising-تاریخ-پخش-و-تریلر-اسپین-آف-the-boys/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-می-گوید-زمانی-با-یک-بازیگر-بی-عیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
