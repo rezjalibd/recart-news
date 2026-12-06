@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قهرمانی-کسری-رحمانی-در-رقابت-های-۳۰-هزار-دلاری-تنیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۱۶-زن-ایرانی-با-جرایم-مرتبط-با-مواد-مخدر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایگاه-خبری-ویرا-در-استان-ایلام-با-دستور-مقامات-قضایی/</loc>
+    <loc>https://recart.ir/news/مجمع-دوحه-۲۰۲۶-عربستان-سعودی-مصر-پاکستان-و-ترکیه-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حوثی-ها-اگر-به-صنعا-حمله-شود-برج-الفیصلیه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-اتحادیه-قنادان-تهران-شیرینی-دیگر-به-کالایی-لوکس-تبدیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,6 +482,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-سکه-طلای-بنفش-جهان-در-عربستان-تولید-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرجع-تخصصی-خرید-و-فروش-دوربین-دست-دوم-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نانوربات-های-حساس-به-نور-با-عبور-از-سد-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/11-ویژگی-ios-که-به-شما-کمک-می-کند-بیشترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-استفاده-از-پنل-های-خورشیدی-قابل-حمل-برای-شارژ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-قابلیت-جدید-copilot-code-هر-کاربری-می-تواند-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رادان-زنان-فقط-مجاز-به-موتورسواری-با-موتورسیکلت-های-حداکثر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محصولات-آمریکایی-از-مرکز-ملی-فضای-مجازی-حذف-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
