@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-های-اسرائیلی-معتقدند-تعویق-حمله-به-ایران-می-تواند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-محمد-موسویان-زاده-به-جای-فرزندانش-شمار-بازداشت-شدگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پوچتینو-منچستریونایتد-به-بهترین-شکل-ممکن-با-اعتراضات-هواداران-مواجه/</loc>
+    <loc>https://recart.ir/news/دیدار-مارین-لوپن-با-جورجا-ملونی-آیا-راست-گرایان-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نضال-حسن-عامل-کشتار-۱۳-نظامی-آمریکایی-پس-از-۱۷/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اخراج-سرهنگ-سپاه-از-خاک-کرواسی-احیای-هسته-های-ترور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لپ-تاپ-12-framework-هنوز-ناقص-است-اما-با-لینوکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چهار-دلیل-برای-اینکه-ممکن-است-بخواهید-درباره-ساخت-سرور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-از-همگام-سازی-outlook-داده-های-شخصی-خود-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-یک-مجرم-سایبری-سابق-هستم-در-اینجا-چیزی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-بازرگانی-بریتانیا-درخواست-برای-قانون-جدید-برای-تنظیم-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مخالفت-خانه-های-سینما-تئاتر-و-موسیقی-با-مصوبه-مقابله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لا-مونته-یانگ-پیشگام-مینیمالیسم-آوانگارد-در-91-سالگی-مرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آماندا-سیفرید-و-دان-تولیور-در-snl-اینجا-جایی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمسخر-کیت-هادسون-دنباله-چگونه-یک-پسر-را-در-10/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
