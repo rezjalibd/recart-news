@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معصومه-امامی-خورشیدی-با-ضربات-چاقوی-همسرش-کشته-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تغییر-عنوان-اتهامی-پدر-سوگند-صیادی-مباشرت-در-قتل-عمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تداوم-بی-خبری-از-وضعیت-سه-شهروند-بهایی-بازداشت-شده/</loc>
+    <loc>https://recart.ir/news/ارتش-اسرائیل-می-گوید-فرمانده-شاخه-نظامی-حماس-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چهار-کشته-در-حمله-روسیه-به-اوکراین-اتحادیه-اروپا-حملات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملوان-۱-۲-شمس-آذر-ملوان-با-قطبی-هم-باخت-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چند-سوال-برای-مردی-که-غواصی-در-حوضچه-نگهداری-انبار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مار-۷-۶۷-متری-به-نام-مدوسا-غول-۱۵۹-کیلویی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نحوه-تغییر-اندازه-و-حاشیه-نویسی-یک-تصویر-در-mac/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاک-کردن-حافظه-پنهان-در-مقابل-پاک-کردن-فضای-ذخیره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
