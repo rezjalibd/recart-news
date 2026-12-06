@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئیس-سی-آی-ای-ترامپ-نیازی-به-توافق-با-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رئیس-سیا-سپاه-می-تواند-مجتبی-خامنه-ای-را-برکنار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۴۲-هزار-خودرو-در-انبار-ایران-خودرو-چرا-محصولات-تولیدشده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پوشش-اسلحه-با-گل-و-چادر-برای-کشتار-معترضان-انقلاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عکاس-والپیپر-معروف-ویندوز-xp-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فورتنایت-اینفینیت-رونمایی-شد-عصر-جدید-فورتنایت-با-حالت-اول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همانطور-که-مراکز-داده-چند-برابر-می-شوند-خشم-مردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/3-ابزار-خانه-هوشمند-که-می-توانند-زمستان-را-کمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-کنترلر-nintendo-switch-2-برای-طرفداران-pokémon-pokopia-لذت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-عصر-رمزنگاری-امن-به-پایان-رسیده-است-نبرد-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
