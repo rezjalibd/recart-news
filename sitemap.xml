@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سی-ان-ان-شنود-مکالمات-مقامات-جمهوری-اسلامی-نشان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رییس-سازمان-سیا-ایران-را-سپاه-اداره-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -176,6 +181,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پنج-دانشگاه-برتر-آمریکا-پذیرش-متقاضیان-ساکن-ایران-را-متوقف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-صدور-گواهینامه-موتورسواری-زنان-در-پلیس-راهور-اجرا-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محرومیت-تازه-متقاضیان-ساکن-ایران-از-تحصیل-در-دانشگاه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیشگامان-راهنمای-خرید-سرور-مجازی-ایران-نکات-طلایی-خرید-vps/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادعای-سپاه-درباره-توقیف-شناور-۱-۵-میلیون-دلاری-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سخنگوی-مرکز-ملی-فضای-مجازی-این-مرکز-عملیات-میدانی-امنیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-مشکل-کندی-اینترنت-از-اپراتورها-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/openai-و-anthropic-می-گویند-آسیب-پذیری-های-رمزنگاری-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مخالفت-خانه-های-سینما-تئاتر-و-موسیقی-با-مصوبه-مقابله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دون-تولیور-اولین-مهمان-موزیکال-شنبه-شب-زنده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ملاقات-جنیفر-هادسون-با-پاپ-سرفصل-کنسرت-واتیکان-با-آرتا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/road-house-2-قبل-از-تیزر-تاریخ-اکران-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
