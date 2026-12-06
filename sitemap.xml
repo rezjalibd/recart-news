@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پنج-گزینه-جایگزین-ردیاب-تناسب-اندام-برای-کسانی-که-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اپل-می-تواند-یک-اپ-استور-برای-عوامل-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-نکته-برای-حفظ-کارآمد-پنل-های-خورشیدی-در-زمستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیک-بیلبائو-۱-۱-رئال-مادرید-این-بار-خبری-از-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آندره-ریکاردی-همچنان-پس-از-مرگ-از-طریق-آندره-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-کورنسوت-بعد-از-خروج-جیمز-گان-از-دی-سی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برای-اولین-بار-از-سال-2013-اجرای-باب-دیلن-i/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وقتی-اسکات-کولوم-تغییرات-توپاک-را-در-کلاس-من-اجرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وقتی-اسکات-کولوم-تغییرات-2pac-را-در-کلاس-من-اجرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
