@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گروگان-گیری-در-معدن-مس-و-طلای-پاکستان-هشت-نفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-از-انفجار-پنج-نفتکش-در-شرق-تنگه-هرمز-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سایت-هرانا-مهرداد-بختیاری-با-وجود-مشکلات-کبدی-و-کلیوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-انرژی-قطر-آرزو-کرد-سال-۲۰۲۶-را-از-یاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مشکلات-رایج-دستگاه-های-fitbit-و-نحوه-رفع-آنها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/5-گوشی-اندرویدی-که-عمر-باتری-آنها-از-آیفون-18/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/10-ابزار-کوچک-سرگرم-کننده-که-احتمالا-هرگز-نام-آنها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نحوه-تنظیم-x-mouse-button-control-در-رایانه-ویندوزی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قانون-شارژ-80-20-باتری-گوشی-شما-چیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۴-۱-سلتاویگو-رافینیا-به-تنهایی-بیشتر-از-۱۱-تیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آماندا-سیفرید-و-دان-تولیور-در-snl-اینجا-جایی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تمسخر-کیت-هادسون-دنباله-چگونه-یک-پسر-را-در-10/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آماندا-سیفرید-می-گوید-که-میزبانی-snl-را-مقدار-کمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-واقعیت-از-ما-دور-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارتین-گوندا-درباره-ارتباط-شخصی-اش-با-تراژدی-واقعی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سانتوش-دواخار-کارگردان-گوندال-در-مورد-تبدیل-یک-مراسم-مقدس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-همه-غریبه-ایم-آنتونی-چن-سه-گانه-اش-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
