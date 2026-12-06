@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رسانه-های-اسرائیل-فرماندهان-ارشد-بر-سر-حمله-مجدد-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-محمد-ضیف-تا-نافذ-صبیح-اسرائیل-از-کشته-شدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حوثی-ها-اگر-به-صنعا-حمله-شود-برج-الفیصلیه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وریا-غفوری-پس-از-اولین-پیروزی-با-شمس-آذر-خیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خلاصه-های-سالانه-برنامه-بسیار-زیاد-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وعده-بسته-۲۰-میلیون-تومانی-شب-یلدا-دام-تازه-سارقان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تکامل-جمجمه-انسان-برخلاف-تصور-رایج-صرفا-حاصل-انتخاب-طبیعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خنجر-از-پشت-فروشندگان-در-دوره-کلیدی-کریسمس-به-دلیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-مرکز-پژوهش-های-مجلس-از-هوش-مصنوعی-ایران-ظرفیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-مشکل-کندی-اینترنت-احتمالا-از-اپراتورها-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
