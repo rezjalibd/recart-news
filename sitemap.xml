@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راز-دو-ماده-مرموز-با-ویژگی-های-ناشناخته-در-زمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-اسرائیل-کشته-شدن-فرمانده-شاخه-نظامی-حماس-در-غزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آلمان-پس-از-۸۵-سال-هزاران-اثر-باستانی-غارت-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمله-به-معدن-طلا-در-جنوب-پاکستان-۸-گروگان-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -447,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-دو-دهه-نخست-قرن-۲۱-زمین-۱۷۷-میلیون-هکتار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-با-وارن-بافت-کار-کردم-او-احتمالا-باهوش-ترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سقوط-تاریخی-بیت-کوین-چرا-بازار-از-هوش-مصنوعی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
