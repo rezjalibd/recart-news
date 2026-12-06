@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آرزو-کشور-زندانی-سیاسی-از-دسترسی-به-خدمات-درمانی-محروم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خارجه-آلمان-نشانه-هایی-از-تفاهم-میان-تهران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پنج-دانشگاه-برتر-آمریکا-پذیرش-متقاضیان-ساکن-ایران-را-متوقف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رییس-سازمان-سیا-ایران-را-سپاه-اداره-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,6 +806,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خدانگهدار-شما-black-emperor-merzbow-به-سرفصل-حداکثر-صدای-جشنواره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اجرای-زنده-al-jardine-و-گروه-pet-sounds-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bills-vs-patriots-livestream-نحوه-تماشای-آنلاین-بازی-nfl/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رای-گیری-برندگان-جایزه-lafca-در-حال-انجام-است-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوید-کورنس-وت-در-میان-استودیو-دی-سی-به-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چاک-شومر-در-سال-2028-به-دنبال-انتخاب-مجدد-نخواهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داستان-عشق-صمیمی-در-سریال-درام-جدید-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سی-دی-پلیر-جدیدی-که-میکس-و-اصلاح-آهنگ-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دان-تولیور-پس-از-انتشار-سریال-nitrous-اولین-نمایش-saturday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دختری-ناشناس-برنده-هانومن-طلایی-جشنواره-فیلم-آسیایی-جوجا-نتپک-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
