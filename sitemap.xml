@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-می-توان-به-دلیل-تأخیر-در-بازپرداخت-قرض-خسارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سایت-انرژی-پرس-پتروشیمی-کرمانشاه-به-طور-کامل-از-مدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ebay-حراج-100-میلیون-دلاری-game-informer-vault-توسط-gamestop/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نانوربات-های-حساس-به-نور-با-عبور-از-سد-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حدس-تعمیم-یافته-پوانکاره-اوپن-ای-آی-مدعی-رد-یکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنسول-لگویی-پلی-استیشن-جان-می-گیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سهمیه-استفاده-از-جمینای-ریست-شد-تعداد-کاربران-هفتگی-antigravity/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدل-متن-باز-qwen4-35b-a3b-با-قابلیت-اجرا-روی-لپ-تاپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مخالفت-خانه-های-سینما-تئاتر-و-موسیقی-با-مصوبه-مقابله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داستان-عشق-صمیمی-در-سریال-درام-جدید-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برگزیدگان-هیت-مکر-ورایتی-از-صمیم-قلب-در-مورد-جاده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آماندا-سایفرید-توضیح-می-دهد-که-چرا-او-میزبانی-snl/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
