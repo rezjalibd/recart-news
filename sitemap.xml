@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/8-بهترین-بخاری-فضایی-2026-آزمایش-شده-اندازه-گیری-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ساختمانی-که-با-۶۰۰-کارمند-۹۰-درجه-چرخید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بایننس-برای-مقابله-با-تهدیدهای-هوش-مصنوعی-علیه-رمزنگاری-برنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیانیه-مشترک-openai-و-آنتروپیک-ضعف-هایی-در-رمزنگاری-اینترنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
