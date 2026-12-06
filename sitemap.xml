@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آماندا-سایفرید-توضیح-می-دهد-که-چرا-او-میزبانی-snl/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فریسکو-کینگ-ساموئل-ال-جکسون-و-سیلوستر-استالونه-در-کلیپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یانیس-اکونومیدس-و-واسیلیس-بیسبیکیس-در-مورد-رویارویی-با-بحران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لورنس-روزنتال-آهنگساز-بکت-مرد-لامانچا-و-جزیره-فانتزی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
