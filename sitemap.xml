@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زلنسکی-از-آمریکا-خواست-رویکرد-خود-در-قبال-روسیه-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خارجه-فرانسه-اروپا-هیچ-قصدی-برای-محاصره-منطقه-کالینینگراد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -232,6 +237,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۳۶۲-هزار-قرص-کپتاگون-در-ریف-دمشق-کشف-و-۳/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاوشگر-فضایی-tianwen-2-چین-را-تماشا-کنید-که-نمونه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خبرگزاری-تسنیم-ساختمان-وزارت-ورزش-و-جوانان-دچار-آتش-سوزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعدام-نضال-حسن-به-روایت-خبرنگار-رویترز-که-شاهد-اجرای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حقوق-زنان-حکومت-فراگیر-و-مبارزه-با-تروریسم-محورهای-نشست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قیمت-روز-آیفون-و-آیپد-15-آذر-1405/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باکس-آفیس-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افرادی-که-با-افزایش-سهام-تا-بازنشستگی-زودهنگام-پیش-رفتند/</loc>
+    <loc>https://recart.ir/news/جیمز-راسل-درگذشت-او-فناوری-پشت-دیسک-های-فشرده-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یوتیوب-از-موسیقی-هوش-مصنوعی-پول-زدایی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واقعا-ارزش-گوشی-اندرویدی-قدیمی-شما-چیست-و-کجا-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کنسول-لگویی-پلی-استیشن-جان-می-گیرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولویت-امنیت-کوانتومی-اتریوم-از-بخش-اصلی-ارتقای-سال-۲۰۲۷/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/8-بهترین-بخاری-فضایی-2026-آزمایش-شده-اندازه-گیری-شده/</loc>
+    <loc>https://recart.ir/news/استقلال-صدرنشین-بالقوه-لیگ-برتر-در-پایان-هفته-پانزدهم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ashe-اولین-تک-آهنگ-شماره-1-بریتانیا-را-با-stop/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلیف-ریچارد-مسن-ترین-بازیگر-انفرادی-مرد-شد-که-رتبه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیلی-ری-فیلمنامه-نویس-طلوع-خورشید-در-درو-را-نوشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عذرخواهی-مگان-مک-کین-برای-اظهار-نظر-درباره-پوشش-رژه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنسرت-drake-fortnite-با-19-میلیون-بازیکن-رکورد-جهانی-کنسرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گالری-عکس-hitmakers-raye-olivia-rodrigo-rosalía-cardi-b-sienna/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/katseye-جایزه-گروه-هیت-میکر-سال-ورایتی-را-می-پذیرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/cardi-b-آلبوم-و-تور-سومی-را-تأیید-کرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
