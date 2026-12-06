@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سی-ان-ان-شنود-مکالمات-غافلگیری-تهران-از-سقوط-جنگنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موتورسواری-زنان-در-ایران-به-حجاب-اجباری-و-موتورسیکلت-۷۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-رئیس-ام-آی۶-ازسرگیری-جنگ-به-نفع-هیچ-کس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دبیرکل-حزب-الله-دولت-لبنان-را-به-گسترش-اعتراضات-تهدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/tidal-در-حال-ساخت-یک-پناهگاه-امن-از-ai-music/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حدس-تعمیم-یافته-پوانکاره-اوپن-ای-آی-مدعی-رد-یکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-مشکل-کندی-اینترنت-از-اپراتورها-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غول-تراشه-سازی-تایوان-برای-تولید-تراشه-های-۳-نانومتری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
