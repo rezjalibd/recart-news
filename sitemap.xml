@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مهدی-انصاری-وکیل-دادگستری-برای-تحمل-حبس-راهی-زندان-شیراز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-رسول-اکبری-فعال-کارگری-و-پسرخاله-جاویدنام-صفری-گلدسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-سی-آی-ای-ترامپ-نیازی-به-توافق-با-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-سیا-سپاه-می-تواند-مجتبی-خامنه-ای-را-برکنار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وقتی-اسکات-کولوم-تغییرات-توپاک-را-در-کلاس-من-اجرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وقتی-اسکات-کولوم-تغییرات-2pac-را-در-کلاس-من-اجرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تمسخر-کیت-هادسون-دنباله-چگونه-یک-پسر-را-در-10/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آماندا-سیفرید-می-گوید-که-میزبانی-snl-را-مقدار-کمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنسرت-fortnite-drake-با-جذب-19-میلیون-بازیکن-رکورد-بزرگترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
