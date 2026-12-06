@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ارتش-آمریکا-بر-اساس-ارزیابی-های-اولیه-جنگنده-اف-۱۶-هدف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-آمریکا-یک-نفتکش-مرتبط-با-ایران-را-هدف-قرار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-سازمان-سیا-تا-پایان-ماه-ایران-دیگر-هیچ-درآمد/</loc>
+    <loc>https://recart.ir/news/گردبادها-در-تگزاس-و-آرکانزاس-خانه-ها-را-ویران-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/او-در-سراسر-آفریقا-و-اروپا-و-اکنون-در-ایالات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-رییس-جمهوری-لبنان-به-حزب-الله-در-ششمین-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/snl-از-هووپس-دوحزبی-جلسه-استماع-جنسن-هوانگ-در-سنا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تاد-بلانچ-دادستان-کل-فکر-نمی-کند-که-انویدیا-مرتکب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/می-توانید-تصاویر-خصوصی-خود-را-با-پوشه-قفل-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-به-spotify-wrapped-فکر-کرده-اید-با-کپی-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
