@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقوط-جنگنده-آمریکایی-در-تنگه-هرمز-و-غافلگیری-مقامات-ایرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رییس-سیا-می-گوید-پوتین-بعید-است-پیش-از-بهار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واتس-اپ-در-اروپا-امکان-پیوستن-به-چت-های-گروهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-اقدامات-ایران-در-تنگه-هرمز-به-جنگ-منتهی-خواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
