@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولویت-امنیت-کوانتومی-اتریوم-از-بخش-اصلی-ارتقای-سال-۲۰۲۷/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/8-بهترین-بخاری-فضایی-2026-آزمایش-شده-اندازه-گیری-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-متن-باز-qwen4-35b-a3b-با-قابلیت-اجرا-روی-لپ-تاپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بایننس-برای-مقابله-با-تهدیدهای-هوش-مصنوعی-علیه-رمزنگاری-برنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
