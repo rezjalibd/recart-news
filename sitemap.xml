@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انزوای-جمهوری-اسلامی-نبی-۱۵-میلیون-دلار-در-فیفا-داریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۵-آذر-۱۴۰۵-۶-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پهپاد-dji-mini-4k-چقدر-و-چقدر-می-تواند-پرواز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پشت-پرده-سقوط-بیت-کوین-تهدید-کوانتومی-کیف-پول-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
