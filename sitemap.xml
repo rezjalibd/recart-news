@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-وجود-تعطیلی-گسترده-مدارس-وزیر-آموزش-وپرورش-هشدارها-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شیوع-آنفلوانزا-مدارس-و-دانشگاه-های-چند-استان-تا-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسرائیل-۶-شهروند-خود-را-به-اتهام-جاسوسی-برای-جمهوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رتکلیف-ترامپ-نیازی-به-توافق-با-تهران-ندارد-می-توان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/می-توانید-تصاویر-خصوصی-خود-را-با-پوشه-قفل-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-به-spotify-wrapped-فکر-کرده-اید-با-کپی-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/8-بهترین-بخاری-فضایی-2026-آزمایش-شده-اندازه-گیری-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساختمانی-که-با-۶۰۰-کارمند-۹۰-درجه-چرخید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
