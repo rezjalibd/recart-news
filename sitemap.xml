@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-تقابل-حزب-الله-و-دولت-لبنان-تاکید-نعیم-قاسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همزمان-با-تشدید-حملات-عربستان-و-حوثی-ها-وزیران-خارجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راز-دو-ماده-مرموز-با-ویژگی-های-ناشناخته-در-زمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چلسی-۳---۰-لیورپول-آلونسو-سرانجام-طلسم-تیم-محبوبش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-انویدیا-در-جلسه-غیرعلنی-استماع-در-کنگره-آمریکا-۲۶۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسیه-کشورهای-اروپایی-باید-موضع-خود-را-درباره-مذاکرات-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نانوربات-های-حساس-به-نور-با-عبور-از-سد-دفاعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هواوی-گوشی-پرچمدار-با-نمایشگر-عریض-و-چهار-دوربین-عرضه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مزایا-و-معایب-اورکلاک-کردن-پردازنده-گرافیکی-کامپیوتر-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
