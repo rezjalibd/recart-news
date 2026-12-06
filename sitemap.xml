@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تداوم-اعتراضات-هواداران-حزب-الله-در-بیروت-جوزف-عون-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-وجود-تعطیلی-گسترده-مدارس-وزیر-آموزش-وپرورش-هشدارها-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسرائیل-۶-شهروند-خود-را-به-اتهام-جاسوسی-برای-جمهوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وزیر-خارجه-فرانسه-اروپا-هیچ-قصدی-برای-محاصره-منطقه-کالینینگراد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -232,6 +232,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۳۶۲-هزار-قرص-کپتاگون-در-ریف-دمشق-کشف-و-۳/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طولانی-ترین-ترافیک-تاریخ-از-خوابیدن-راننده-ها-روی-آسفالت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعدام-نضال-حسن-به-روایت-خبرنگار-رویترز-که-شاهد-اجرای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سقوط-جنگنده-آمریکایی-در-تنگه-هرمز-و-غافلگیری-مقامات-ایرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
