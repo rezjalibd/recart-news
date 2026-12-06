@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-محمد-موسویان-زاده-به-جای-فرزندانش-شمار-بازداشت-شدگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روایت-قوه-قضاییه-از-مسمومیت-های-الکلی-فردی-در-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پوچتینو-منچستریونایتد-به-بهترین-شکل-ممکن-با-اعتراضات-هواداران-مواجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اموال-۱۲-شهروند-در-تبریز-به-نفع-اجرایی-فرمان-امام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -491,6 +491,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-و-بهترین-دوستم-هر-سال-8-فرزندمان-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-سرمایه-گذاری-در-شرایط-فعلی-با-۱۰۰-میلیون-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پشت-صحنه-فنی-بلک-فرایدی-دیجی-کالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشاور-تپسی-و-زودکس-انحصار-اسنپ-فود-به-ضرر-مصرف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فراخوان-مرکز-ملی-فضای-مجازی-برای-ورود-شرکت-های-فین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راهنمای-انتخاب-ضدیخ-خودرو-معرفی-۱۰-محصول-پرمعامله-بازار-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولین-سکه-طلای-بنفش-جهان-در-عربستان-تولید-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -571,42 +601,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غذا-خوردن-در-اوماهای-وارن-بافت-صبحانه-مک-دونالد-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افرادی-که-با-افزایش-سهام-تا-بازنشستگی-زودهنگام-پیش-رفتند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-دو-دهه-نخست-قرن-۲۱-زمین-۱۷۷-میلیون-هکتار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرایط-فروش-تویوتا-کرولا-کرولا-کراس-و-rav4-هیبرید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-گوشی-بازار-تا-80-میلیون-تومان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-سری-گلکسی-s27-فاش-شد-گران-تر-از-نسل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نانوربات-های-حساس-به-نور-با-عبور-از-سد-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-از-همگام-سازی-outlook-داده-های-شخصی-خود-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پردازنده-های-نسل-جدید-اینتل-به-مادربرد-جدید-نیاز-دارند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رونق-کدنویسی-هوش-مصنوعی-anthropic-آن-را-به-سمت-جایگزینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-از-توقف-تولید-سایبرتراک-دفاع-کرد-سایبرکب-۱۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوالکام-در-مارس-۲۰۲۷-تراشه-هوش-مصنوعی-برای-موبایل-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-امنیت-رمزنگاری-بیت-کوین-را-تأیید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -761,36 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مکمل-محبوب-افزایش-طول-عمر-می-تواند-خون-رسانی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تحول-در-دریافت-کارت-ملی-هوشمند-بدون-مراجعه-حضوری-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چند-سوال-برای-مردی-که-غواصی-در-حوضچه-نگهداری-انبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مار-۷-۶۷-متری-به-نام-مدوسا-غول-۱۵۹-کیلویی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکی-از-بی-معنی-ترین-برنامه-های-تاریخ-برگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-با-هوش-مصنوعی-یک-استارتاپ-راه-اندازی-کنیم-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مخالفت-خانه-های-سینما-تئاتر-و-موسیقی-با-مصوبه-مقابله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیتر-گابریل-فکر-نمی-کند-هوش-مصنوعی-بشریت-را-نابود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راکی-روی-راکی-سیلوستر-استالونه-با-آنتونی-ایپولیتو-ملاقات-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تمسخر-کیت-هادسون-دنباله-چگونه-یک-پسر-را-در-10/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آماندا-سیفرید-می-گوید-که-میزبانی-snl-را-مقدار-کمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنسرت-fortnite-drake-با-جذب-19-میلیون-بازیکن-رکورد-بزرگترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
