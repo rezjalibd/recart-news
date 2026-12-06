@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعدام-نضال-حسن-به-روایت-خبرنگار-رویترز-که-شاهد-اجرای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سقوط-جنگنده-آمریکایی-در-تنگه-هرمز-و-غافلگیری-مقامات-ایرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-بدون-توافق-با-احزاب-حریدی-به-دنبال-تشکیل-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واتس-اپ-در-اروپا-امکان-پیوستن-به-چت-های-گروهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نویسنده-رقابت-داغ-فاش-می-کند-که-فصل-های-2/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/snl-سرد-باز-جنسن-هوانگ-در-زیر-سوال-سنا-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/road-house-2-ساخته-جیک-جیلنهال-در-سال-2027-منتشر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-vought-rising-پیش-درآمد-پسران-تاریخ-انتشار-آمازون-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
