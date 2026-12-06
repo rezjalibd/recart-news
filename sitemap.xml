@@ -476,6 +476,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واردات-خودرو-در-۱۴۰۵-روی-دور-توقف-بازار-همچنان-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-روز-انواع-خودرو-در-بازار-۱۵-آذر-۱۴۰۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محموله-۵۵-میلیارد-تومانی-لاستیک-و-روغن-موتور-احتکاری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-3-پسر-جوان-دارم-دارم-یاد-می-گیرم-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,27 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-raspberry-pi-5-اکنون-سه-برابر-قیمت-راه-اندازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-مرکز-هنری-بروکلین-به-دلیل-میزبانی-جشن-تعطیلات-palantir/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مینی-ون-هفت-نفره-بیوک-با-صفر-تا-صد-خیره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نانوربات-های-حساس-به-نور-با-عبور-از-سد-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-سپر-صنفی-تا-تدوین-اطلس-جامع-فاوا-ائتلاف-نصر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلگرام-ادز-چیست-و-چگونه-می-توان-در-ایران-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-اقدام-مسئولیت-اجتماعی-مل-ی-گلد-در-روز-مادر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-گیتس-ادعای-ایلان-ماسک-درباره-پیامد-قطع-کمک-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-اپیک-گیمز-جمینای-۴-نئون-چنان-باهوش-است-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
