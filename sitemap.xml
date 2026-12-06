@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گروه-هکری-حنظله-وابسته-به-وزارت-اطلاعات-گادی-آیزنکوت-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سهمیه-بندی-خاموش-نان-در-ایران-دولت-چگونه-خرید-نان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محمد-جعفری-سومین-متهم-پرونده-آتش-سوزی-صداوسیمای-اصفهان-در/</loc>
+    <loc>https://recart.ir/news/از-محمد-ضیف-تا-نافذ-صبیح-اسرائیل-از-کشته-شدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جواد-نکونام-مقابل-پاختاکور-راهی-جز-پیروزی-نداریم-اما-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حوثی-ها-در-واکنش-به-پاسخ-نظامی-قاطع-عربستان-به/</loc>
+    <loc>https://recart.ir/news/رییس-اتحادیه-قنادان-تهران-شیرینی-دیگر-به-کالایی-لوکس-تبدیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان/</loc>
+    <loc>https://recart.ir/news/از-حمایت-میلیارد-دلاری-تا-مطالبه-غرامت-بررسی-حقوقی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرجع-تخصصی-خرید-و-فروش-دوربین-دست-دوم-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-کنسول-بازی-امروز-یکشنبه-۱۵-آذر-پلی-استیشن-۵/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-برای-عشق-در-سراسر-کشور-نقل-مکان-کردم-اخراج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
