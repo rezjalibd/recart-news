@@ -266,6 +266,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آزمایش-بی-سابقه-پکن-چین-با-شلیک-سلاح-ماهواره-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ممنوعیت-شبکه-های-اجتماعی-برای-کودکان-در-استرالیا-به-مسدودشدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رودخانه-ها-و-دریاچه-ها-شاید-مخزن-نادیده-گرفته-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-سرویس-اطلاعاتی-بریتانیا-از-خطرات-بی-سابقه-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دلایلی-که-چرا-نباید-زنگ-ویدیوی-خود-را-برای-ضبط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-سامسونگ-گلکسی-s26-fe-قاتل-پرچم-دار-یا-تکرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-با-استفاده-از-قابلیت-send-later-یک-متن-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کوالکام-در-مارس-۲۰۲۷-تراشه-هوش-مصنوعی-برای-موبایل-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-امنیت-رمزنگاری-بیت-کوین-را-تأیید-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیک-بیلبائو-۱-۱-رئال-مادرید-این-بار-خبری-از-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-کورنس-وت-در-میان-استودیو-دی-سی-به-آینده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-هیچ-جایی-مثل-خانه-نیست-برنده-جایزه-ارمنی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دختری-ناشناس-برنده-هانومن-طلایی-جشنواره-فیلم-آسیایی-جوجا-نتپک-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-تماشای-اجرای-e85-دان-تولیور-مدلی-از-آلبوم-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-داستان-ارواح-آماندا-سایفرید-ترسناک-بد-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
