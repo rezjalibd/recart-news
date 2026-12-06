@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-رسول-اکبری-فعال-کارگری-و-پسرخاله-جاویدنام-صفری-گلدسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مقام-های-اسرائیلی-معتقدند-تعویق-حمله-به-ایران-می-تواند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-سیا-سپاه-می-تواند-مجتبی-خامنه-ای-را-برکنار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-لبنان-خشونت-ها-در-اعتراضات-حامیان-حزب-الله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قراردادهای-صوری-۸۳۰-میلیون-پوندی-انتشار-سند-۹۵۸-صفحه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-و-بهترین-دوستم-هر-سال-8-فرزندمان-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-به-معدن-طلا-در-جنوب-پاکستان-۸-گروگان-از/</loc>
+    <loc>https://recart.ir/news/5-نکته-برای-حفظ-کارآمد-پنل-های-خورشیدی-در-زمستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزیر-بازرگانی-بریتانیا-درخواست-برای-قانون-جدید-برای-تنظیم-هوش/</loc>
+    <loc>https://recart.ir/news/تماشاگران-همچنان-از-فیلم-های-هیجان-انگیز-هلندی-لذت-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فریسکو-کینگ-ساموئل-ال-جکسون-و-سیلوستر-استالونه-در-کلیپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمین-بتنی-و-میوه-های-ناامیدی-در-میان-برندگان-جایزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
