@@ -416,6 +416,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-تصاویر-واقعی-از-هندزفری-گوشواره-ای-شیائومی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهمانی-کریسمس-disney-world-می-تواند-بیش-از-200-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-دو-دهه-نخست-قرن-۲۱-زمین-۱۷۷-میلیون-هکتار/</loc>
+    <loc>https://recart.ir/news/این-احتمال-وجود-دارد-که-nintendo-switch-2-شما-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ولکان-سرور-و-هزینه-های-پنهان-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ائتلاف-نصر-پویا-اعضای-خود-را-با-موزیک-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
