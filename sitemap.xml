@@ -466,6 +466,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/sunrise-on-the-reaping-نیم-میلیارد-را-در-باکس-آفیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باکس-آفیس-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استخراج-رمزارز-با-برق-تجدیدپذیر-مجاز-می-شود-جریمه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قالیباف-سه-اولویت-مجلس-برای-واردات-خودرو-و-ساماندهی-بازار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امی-راسوم-برای-تکان-دادن-شخصیت-خشمگین-خود-تلاش-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-منتقدان-فیلم-لس-آنجلس-2026-فهرست-برندگان-به-روزرسانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ژاکلین-وست-طراح-صحنه-و-لباس-تلماسه-قسمت-سوم-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تماشا-کنید-که-don-toliver-اولین-بازی-شنبه-شب-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آماندا-سیفرید-از-رجینا-جورج-از-دختران-بدجنس-در-صدای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-icg-publicists-east-of-eden-cupertino-در-میان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آماندا-سایفرید-با-اجرای-mamma-mia-اولین-فیلم-snl-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شنبه-شب-زنده-skewers-جلسه-استماع-جنسن-هوانگ-ripe-for-satire-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
