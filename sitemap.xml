@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئیس-سیا-سپاه-می-تواند-مجتبی-خامنه-ای-را-برکنار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخست-وزیر-لبنان-خشونت-ها-در-اعتراضات-حامیان-حزب-الله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-رئیس-ام-آی۶-درباره-بازگشت-جنگ-آیا-ایران-برای/</loc>
+    <loc>https://recart.ir/news/فراتر-از-آفریقا-شش-مقصد-برتر-سافاری-جهان-برای-سفرهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-سی-آی-ای-ترامپ-نیازی-به-توافق-فوری-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +406,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیکلاس-وادیموف-در-فیلم-چه-کسی-هنوز-زنده-است-در/</loc>
+    <loc>https://recart.ir/news/به-روزرسانی-آخر-هفته-snl-شهادت-جنسن-هوانگ-و-تزئینات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قاضی-فدرال-به-مرکز-کندی-اجازه-داد-تا-بازسازی-دو/</loc>
+    <loc>https://recart.ir/news/نوسازی-سبز-۱۵-میلیون-یورویی-بازنشستگان-میلان-خانه-هایشان-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیلی-هالیدی-نماد-جاز-به-دلیل-محکومیت-به-مواد-مخدر/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۵-آذر-۱۴۰۵-۶-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افزایش-۱-۸-میلیارد-تومانی-فولکس-واگن-تایرون-l-شرایط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-14-آذر/</loc>
+    <loc>https://recart.ir/news/همانطور-که-مراکز-داده-چند-برابر-می-شوند-خشم-مردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-عصر-رمزنگاری-امن-به-پایان-رسیده-است-نبرد-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-و-openai-می-گویند-که-در-حال-تسریع-اجرای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
