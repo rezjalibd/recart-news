@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترکیه-برای-گرفتن-اف-۳۵-با-اس-۴۰۰های-روسی-چه-خواهد-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارتش-آمریکا-احتمال-سقوط-اف-۱۶-بر-اثر-آتش-خودی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-بالتیک-به-کانون-تازه-تنش-روسیه-و-ناتو-تبدیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جشنواره-لومیر-فرانسه-به-رهبری-تیری-فرمو-نسخه-2027-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایک-والتز-سخنگوی-جدید-کاخ-سفید-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-وزارت-بهداشت-بیش-از-۴۸-درصد-مبتلایان-به-آنفلوانزا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/10-ابزار-کوچک-سرگرم-کننده-که-احتمالا-هرگز-نام-آنها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اینورتر-خورشیدی-چیست-و-چگونه-کار-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-جانور-خجالتی-زیر-نور-فرابنفش-به-موجودی-رنگارنگ-تبدیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۴-۱-سلتاویگو-رافینیا-به-تنهایی-بیشتر-از-۱۱-تیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برگزیدگان-هیت-مکر-ورایتی-از-صمیم-قلب-در-مورد-جاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-مک-کنا-گریس-گفته-شد-که-او-برای-بازی-28ca78/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یانیس-اکونومیدس-و-واسیلیس-بیسبیکیس-در-مورد-رویارویی-با-بحران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
