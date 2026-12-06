@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حوثی-ها-یک-روز-پس-از-تهدید-برج-الفیصلیه-ریاض/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جابه-جایی-ناوگان-آبی--خاکی-آمریکا-در-میانه-تنش-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محکومیت-هستی-امیری-به-۴سال-زندان-در-پرونده-مراسم-هفتم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-صدور-گواهینامه-موتورسیکلت-زنان-در-ایران-۸-سال-پس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -436,6 +436,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایمکس-سه-ساعت-مچی-با-بدنه-فولادی-و-طراحی-شیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ما-یک-سفر-ساحلی-خانوادگی-با-پروازهای-رفت-و-برگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انزوای-جمهوری-اسلامی-نبی-۱۵-میلیون-دلار-در-فیفا-داریم/</loc>
+    <loc>https://recart.ir/news/اپل-می-تواند-یک-اپ-استور-برای-عوامل-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لپ-تاپ-12-framework-هنوز-ناقص-است-اما-با-لینوکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیک-بیلبائو-۱-۱-رئال-مادرید-این-بار-خبری-از-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وقتی-شرق-عدن-سرنخ-هایش-را-به-ستاره-های-سینما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وقتی-اسکات-کولوم-تغییرات-2pac-را-در-کلاس-من-اجرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امی-راث-طراح-لباس-paper-tiger-و-i-play-rocky/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
