@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تغییر-عنوان-اتهامی-پدر-سوگند-صیادی-مباشرت-در-قتل-عمد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/میلیاردها-دلار-سرمایه-ایران-در-گرداب-سیاست-خارجی-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تداوم-بی-خبری-از-وضعیت-سه-شهروند-بهایی-بازداشت-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سفر-پیچیده-تراکتور-به-ازبکستان-تبریز-زاهدان-پاکستان-تاشکند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,7 +831,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سی-دی-پلیر-جدیدی-که-میکس-و-اصلاح-آهنگ-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دان-تولیور-پس-از-انتشار-سریال-nitrous-اولین-نمایش-saturday/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آماندا-سایفرید-توضیح-می-دهد-که-چرا-او-میزبانی-snl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فریسکو-کینگ-ساموئل-ال-جکسون-و-سیلوستر-استالونه-در-کلیپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمین-بتنی-و-میوه-های-ناامیدی-در-میان-برندگان-جایزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
