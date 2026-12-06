@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رتکلیف-ترامپ-نیازی-به-توافق-با-تهران-ندارد-می-توان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رئیس-سی-آی-ای-ترامپ-نیازی-به-توافق-با-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-جدایی-طلبان-مسلح-بلوچ-به-یک-پروژه-معدنی-در/</loc>
+    <loc>https://recart.ir/news/رییس-سیا-می-گوید-بعید-است-پوتین-پیش-از-بهار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانواده-من-برای-تعطیلات-به-لندن-رفتند-این-چیزی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-روزرسانی-آخر-هفته-snl-شهادت-جنسن-هوانگ-و-تزئینات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سهمیه-استفاده-از-جمینای-ریست-شد-تعداد-کاربران-هفتگی-antigravity/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-متن-باز-qwen4-35b-a3b-با-قابلیت-اجرا-روی-لپ-تاپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بایننس-برای-مقابله-با-تهدیدهای-هوش-مصنوعی-علیه-رمزنگاری-برنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیانیه-مشترک-openai-و-آنتروپیک-ضعف-هایی-در-رمزنگاری-اینترنت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عکاس-والپیپر-معروف-ویندوز-xp-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غاری-که-تشعشعات-چرنوبیل-هم-بر-آن-اثر-نکرد-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/amazon-echo-time-چه-تفاوتی-با-بقیه-لیست-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-راه-آسان-برای-کاهش-زمان-صفحه-نمایش-روزانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/openai-و-anthropic-تایید-می-کنند-که-مدل-هایشان-ضعف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/openai-و-anthropic-نقاط-ضعفی-در-رمزنگاری-اینترنتی-پیدا-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/3-ابزار-خانه-هوشمند-که-می-توانند-زمستان-را-کمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
