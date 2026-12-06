@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میلیاردها-دلار-سرمایه-ایران-در-گرداب-سیاست-خارجی-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-سازمان-سیا-تا-پایان-ماه-ایران-دیگر-هیچ-درآمد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افول-قدرت-تهران-و-آینده-چهار-پایتخت-عربی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-پیچیده-تراکتور-به-ازبکستان-تبریز-زاهدان-پاکستان-تاشکند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-صدور-گواهینامه-موتورسیکلت-زنان-در-ایران-۸-سال-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-دانشگاه-برتر-آمریکا-پذیرش-متقاضیان-ساکن-ایران-را-متوقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
