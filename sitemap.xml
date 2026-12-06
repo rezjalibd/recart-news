@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-روزرسانی-one-ui-9-سامسونگ-ممکن-است-سرعت-گوشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/4-راه-برای-اینکه-آیپد-قدیمی-خود-را-سریعتر-احساس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/techcrunch-mobility-motional-ceo-در-zoox-ai-و-نقش-hyundai/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیکومادرید-۵-۶-رئال-بتیس-جنون-فوتبال-در-متروپولیتانو-سه-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوین-گادلی-موسس-درامر-10-سی-سی-که-پشت-سر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-کورنس-وت-در-میان-استودیو-دی-سی-به-آینده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-هیچ-جایی-مثل-خانه-نیست-برنده-جایزه-ارمنی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
