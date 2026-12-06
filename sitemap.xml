@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-ساعاتی-پیش-از-پایان-مهلت-موفقیت-در-تشکیل-دولت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گادی-آیزنکوت-از-موفقیت-خود-در-تشکیل-دولت-جدید-اسرائیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گادی-آیزنکوت-از-موفقیت-در-تشکیل-دولت-جدید-اسراییل-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-دو-دهه-عقب-گرد-دموکراسی-در-جهان-رو-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشدید-تقابل-حزب-الله-و-دولت-لبنان-تاکید-نعیم-قاسم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همزمان-با-تشدید-حملات-عربستان-و-حوثی-ها-وزیران-خارجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,6 +806,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-خاکستر-و-مداد-رنگی-کارگردان-اوگنی-آفینیفسکی-مقاومت-کودکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آندره-ریکاردی-همچنان-پس-از-مرگ-از-طریق-آندره-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلمبردار-و-طراح-تولید-فیلم-مادرت-مادرت-مادرت-درباره-ایجاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برای-اولین-بار-از-سال-2013-اجرای-باب-دیلن-i/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
