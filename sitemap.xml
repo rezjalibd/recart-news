@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-خیابان-های-نیجر-تا-تیم-ملی-آمریکا-ورزشکاری-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بختیاری-زاده-پیش-از-بازی-با-نفتچی-شرایط-بسیار-خوبی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فراتر-از-آفریقا-شش-مقصد-برتر-سافاری-جهان-برای-سفرهای/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۵-آذر-۱۴۰۵-۶-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-15-آذر/</loc>
+    <loc>https://recart.ir/news/techcrunch-mobility-motional-ceo-در-zoox-ai-و-نقش-hyundai/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/3-روش-برای-استفاده-خوب-از-یک-مانیتور-قدیمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احتمال-پایان-عمر-آیفون-های-سری-۱۱-با-انتشار-ios/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وعده-بسته-۲۰-میلیون-تومانی-شب-یلدا-دام-تازه-سارقان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تکامل-جمجمه-انسان-برخلاف-تصور-رایج-صرفا-حاصل-انتخاب-طبیعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آزادی-۹-زن-سرپرست-خانوار-زندانی-در-کمپین-مسئولیت-اجتماعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-سپر-صنفی-تا-تدوین-اطلس-جامع-فاوا-ائتلاف-نصر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
