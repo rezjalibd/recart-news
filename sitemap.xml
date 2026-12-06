@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شیوع-آنفلوانزا-مدارس-و-دانشگاه-های-چند-استان-تا-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-طلای-جهانی-دوچرخه-سواری-زنان-ایران-برای-زهرا-زارع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهدی-انصاری-وکیل-دادگستری-برای-تحمل-حبس-راهی-زندان-شیراز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرح-صدور-گواهینامه-موتورسواری-زنان-در-پلیس-راهور-اجرا-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاربر-ایرانی-حالت-برفی-gta-6-را-فعال-کرد-دنیای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-سی-آی-ای-ترامپ-نیازی-به-توافق-با-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حقوق-زنان-حکومت-فراگیر-و-مبارزه-با-تروریسم-محورهای-نشست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قراردادهای-صوری-۸۳۰-میلیون-پوندی-انتشار-سند-۹۵۸-صفحه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-نسخه-سهمیه-بندی-شده-تا-بازار-سیاه-سرگردانی-بیماران/</loc>
+    <loc>https://recart.ir/news/نحوه-استفاده-از-حالت-یک-دست-در-گوشی-هوشمند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قطع-برق-مراکز-داده-نگرانی-برای-خدمات-آنلاین-با-وجود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ولکان-سرور-و-هزینه-های-پنهان-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
