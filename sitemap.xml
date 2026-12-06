@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هلند-صدها-نفر-در-لاهه-در-حمایت-از-دیوان-کیفری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سنتکام-اعلام-کرد-یک-هواپیمای-خودی-اف-۱۶-آمریکا-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-آماده-تشکیل-دولت-جدید-اسرائیل-هستم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازگشت-جوخه-آتش-به-ارتش-آمریکا-پس-از-۸۱-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-نفوذ-به-نهادهای-دولتی-آمریکا-کار-هکرهای-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جودو-ژاپن-در-روز-دوم-گرند-اسلم-توکیو-هر-هفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قراردادهای-صوری-۸۳۰-میلیون-پوندی-انتشار-سند-۹۵۸-صفحه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاسیو-بدنه-استیل-و-شیشه-یاقوت-کبود-را-به-ساعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-می-توان-به-دلیل-تأخیر-در-بازپرداخت-قرض-خسارت/</loc>
+    <loc>https://recart.ir/news/4-روش-برای-تست-منبع-تغذیه-رایانه-شخصی-و-اطلاع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/saturday-night-live-jensen-huang-از-nvidia-را-کباب-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیک-بیلبائو-۱-۱-رئال-مادرید-این-بار-خبری-از-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لوک-گرایمز-می-گوید-مارشال-ها-بدون-کلسی-آسبیل-بسیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-که-در-مورد-درخواست-فلورانس-پیو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوک-گرایمز-می-گوید-مارشال-ها-بدون-کلسی-آسبیل-بسیار-a2612b/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-پرندگان-جنگ-نامزد-اسکار-عشق-با-خشم-درگیری-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردانان-به-من-توپ-را-بده-لیز-گاربوس-و-الیزابت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امی-راسوم-برای-تکان-دادن-شخصیت-خشمگین-خود-تلاش-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
