@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روایت-قوه-قضاییه-از-مسمومیت-های-الکلی-فردی-در-تهران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صدور-گواهینامه-موتور-برای-زنان-در-ایران-با-وضع-محدودیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-باران-ساعدی-فعال-مدنی-کرد-به-پنج-سال-حبس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آناتومی---هانس-باهوش-اسبی-که-ریاضی-می-دانست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سپاه-پاسداران-از-انفجار-پنج-نفتکش-در-شرق-تنگه-هرمز/</loc>
+    <loc>https://recart.ir/news/اختلاف-بر-سر-امکانات-درمانی-پایان-زودهنگام-همکاری-پورعلی-گنجی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اخراج-سرهنگ-سپاه-از-خاک-کرواسی-احیای-هسته-های-ترور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروزینونه-۴-۴-اینتر-فرار-دیوانه-وار-نراتزوری-از-شکست-فقط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چاک-شومر-در-سال-2028-به-دنبال-انتخاب-مجدد-نخواهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/داستان-عشق-صمیمی-در-سریال-درام-جدید-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کنسرت-fortnite-drake-با-جذب-19-میلیون-بازیکن-رکورد-بزرگترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برگزیدگان-هیت-مکر-ورایتی-از-صمیم-قلب-در-مورد-جاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
