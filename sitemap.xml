@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خرید-دوپامینی-چرا-جوانان-کره-جنوبی-به-سفارش-های-جعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رادان-فرمانده-انتظامی-رعایت-حجاب-برای-زنان-موتورسوار-الزامی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رییس-سیا-می-گوید-بعید-است-پوتین-پیش-از-بهار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فضاپیمای-اروپا-کلیپر-در-مسیر-رسیدن-به-مشتری-از-زمین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایمپلنت-مغزی-چین-برای-درمان-افسردگی-در-آزمایش-ها-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانواده-من-برای-تعطیلات-به-لندن-رفتند-این-چیزی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/غول-تراشه-سازی-تایوان-برای-تولید-تراشه-های-۳-نانومتری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سهمیه-استفاده-از-جمینای-ریست-شد-تعداد-کاربران-هفتگی-antigravity/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/vrm-vram-نیست-اما-هر-دو-برای-رایانه-شما-بسیار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غاری-که-تشعشعات-چرنوبیل-هم-بر-آن-اثر-نکرد-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
