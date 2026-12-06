@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-رییس-جمهوری-لبنان-به-حزب-الله-در-ششمین-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیرانوند-اول-بهمن-سرباز-نیست-بازگشت-به-تراکتور-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-شبه-نظامیان-به-معدن-طلای-تحت-حفاظت-ارتش-پاکستان-46e5e3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حزب-الله-می-گوید-اعتراض-خیابانی-علیه-تصمیم-دولت-لبنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-بازرگانی-بریتانیا-درخواست-برای-قانون-جدید-برای-تنظیم-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مکمل-محبوب-افزایش-طول-عمر-می-تواند-خون-رسانی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تحول-در-دریافت-کارت-ملی-هوشمند-بدون-مراجعه-حضوری-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-گوشی-اندرویدی-که-عمر-باتری-آنها-از-آیفون-18/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-ابزار-کوچک-سرگرم-کننده-که-احتمالا-هرگز-نام-آنها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینورتر-خورشیدی-چیست-و-چگونه-کار-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
