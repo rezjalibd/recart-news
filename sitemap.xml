@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۱۶-زن-ایرانی-با-جرایم-مرتبط-با-مواد-مخدر-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گروه-هکری-حنظله-وابسته-به-وزارت-اطلاعات-گادی-آیزنکوت-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پایگاه-خبری-ویرا-در-استان-ایلام-با-دستور-مقامات-قضایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرمانده-نیروی-دریایی-سپاه-مطمئن-باشید-محاصره-دریایی-شکسته-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/طرح-مرکز-داده-bedfordshire-با-چالش-قانونی-در-مورد-انتشار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جایگزین-یوتیوب-بدون-تبلیغات-با-پلتفرم-پیرتیوب-آشنا-شوید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خلاصه-های-سالانه-برنامه-بسیار-زیاد-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محصولات-آمریکایی-از-مرکز-ملی-فضای-مجازی-حذف-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیائومی-پیش-فروش-عینک-هوشمند-جدیدش-را-قبل-از-رونمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خنجر-از-پشت-فروشندگان-در-دوره-کلیدی-کریسمس-به-دلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
