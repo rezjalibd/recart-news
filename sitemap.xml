@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ماتئوس-کونیا-اعتراض-ها-علیه-بازیکنان-منچستریونایتد-نیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-هستی-امیری-به-۴سال-زندان-در-پرونده-مراسم-هفتم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کاربر-ایرانی-حالت-برفی-gta-6-را-فعال-کرد-دنیای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیرانداز-فورت-هود-نیدال-حسن-توسط-جوخه-تیراندازی-اعدام-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شیائومی-پیش-فروش-عینک-هوشمند-جدیدش-را-قبل-از-رونمایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خنجر-از-پشت-فروشندگان-در-دوره-کلیدی-کریسمس-به-دلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خرس-های-آبی-احتمالا-می-توانند-تا-هزار-سال-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-احتمالا-نباید-لپ-تاپ-خود-را-در-جیب-صندلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
