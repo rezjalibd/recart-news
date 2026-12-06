@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/باتری-های-خورشیدی-معمولا-چقدر-عمر-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشکلات-رایج-دستگاه-های-fitbit-و-نحوه-رفع-آنها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/6-محصول-و-خدمات-مایکروسافت-در-سال-2026-متوقف-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خطری-فوری-عموم-مردم-را-تهدید-نمی-کند-بیانیه-اوپن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
