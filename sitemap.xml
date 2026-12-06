@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رییس-سیا-می-گوید-آمریکا-به-توافق-صلح-با-حکومت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گروگان-گیری-در-معدن-مس-و-طلای-پاکستان-هشت-نفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سایت-هرانا-مهرداد-بختیاری-با-وجود-مشکلات-کبدی-و-کلیوی/</loc>
+    <loc>https://recart.ir/news/ارتش-آمریکا-برای-نخستین-بار-در-۶۵-سال-گذشته-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آتش-سوزی-در-تونلی-در-استان-فوجیان-چین-دست-کم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-لومیر-فرانسه-به-رهبری-تیری-فرمو-نسخه-2027-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
