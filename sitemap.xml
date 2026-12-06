@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جابه-جایی-ناوگان-آبی--خاکی-آمریکا-در-میانه-تنش-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آرزو-کشور-زندانی-سیاسی-از-دسترسی-به-خدمات-درمانی-محروم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -72,6 +77,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-رسول-اکبری-فعال-کارگری-و-پسرخاله-جاویدنام-صفری-گلدسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دادستان-کل-ایالات-متحده-می-گوید-که-او-معتقد-نیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-ویژه-۱۴-محصول-ایران-خودرو-با-تحویل-۳۰-روزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موج-آنفلوانزا-در-ایران-چرا-امسال-این-قدر-گسترده-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -197,26 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرح-صدور-گواهینامه-موتورسیکلت-زنان-در-ایران-۸-سال-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آغاز-طرح-صدور-گواهینامه-موتورسیکلت-زنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صعود-بوستون-و-ممفیس-به-نیمه-نهایی-جام-ان-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سی-ان-ان-شنود-مکالمات-مقامات-جمهوری-اسلامی-نشان-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-دانشگاه-برتر-آمریکا-پذیرش-متقاضیان-ساکن-ایران-را-متوقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/6-عادت-قدیمی-فناوری-که-در-نهایت-می-توانید-آنها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-حساب-siriusxm-خود-را-لغو-کنیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چهار-دلیل-برای-اینکه-ممکن-است-بخواهید-درباره-ساخت-سرور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیک-بیلبائو-۱-۱-رئال-مادرید-این-بار-خبری-از-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الا-لنگلی-درباره-سلامت-روان-و-کلمه-ای-که-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/امی-راث-طراح-لباس-paper-tiger-و-i-play-rocky/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانواده-لوئیجی-مانژیونه-برای-اولین-بار-در-نامه-های-احساسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
