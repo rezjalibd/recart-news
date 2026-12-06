@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گادی-آیزنکوت-از-موفقیت-در-تشکیل-دولت-جدید-اسرائیل-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارمند-دورکار-یا-جاسوس-کره-شمالی-بریتانیا-درباره-رخنه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-رییس-جمهوری-لبنان-به-حزب-الله-در-ششمین-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیرانوند-اول-بهمن-سرباز-نیست-بازگشت-به-تراکتور-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
