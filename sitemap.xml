@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تورم-۹۱-درصدی-شاخص-فلاکت-ایران-را-به-مرز-۱۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سی-ان-ان-شنود-مکالمات-غافلگیری-تهران-از-سقوط-جنگنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-رئیس-ام-آی۶-ازسرگیری-جنگ-به-نفع-هیچ-کس/</loc>
+    <loc>https://recart.ir/news/۱۲-سال-بی-خبری-از-سرنوشت-۲۳۹-نفر-جست-وجو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تداوم-تنش-ها-در-لبنان-حزب-الله-می-گوید-اعتراضات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-می-توان-به-دلیل-تأخیر-در-بازپرداخت-قرض-خسارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۴-آذر-۱۴۰۵-۵-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-3-پسر-جوان-دارم-دارم-یاد-می-گیرم-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-توسط-یک-پیشساز-روز-قیامت-بزرگ-شدم-حالا-کیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درس-های-کار-و-زندگی-که-وارن-بافت-در-نامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-صدها-نفر-را-برای-تزئینات-کریسمس-خرج-کردیم-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,32 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-معمولا-دسامبر-را-با-فعالیت-های-تعطیلات-برای-بچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باریک-ترین-ساعت-هوشمند-هواوی-در-۱۲-ساعت-بیش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-تماشای-تگزاس-در-مقابل-جورجیا-کانال-sec-championship-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نوجوانان-من-برای-کریسمس-به-جای-اسباب-بازی-کارت-هدیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نانوربات-های-حساس-به-نور-با-عبور-از-سد-دفاعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رمزنگاری-پساکوانتومی-چیست-چقدر-احتمال-افشای-اطلاعات-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فستیوال-نکست-استیم-که-لغو-شد-توسعه-دهندگان-مستقل-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرط-تازه-آموزش-وپرورش-برای-غیرحضوری-شدن-مدارس-چرا-تعطیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدیرعامل-اپیک-گیمز-جمینای-۴-نئون-چنان-باهوش-است-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سخنگوی-مرکز-ملی-فضای-مجازی-این-مرکز-عملیات-میدانی-امنیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-مشکل-کندی-اینترنت-از-اپراتورها-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
