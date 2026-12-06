@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-از-انفجار-پنج-نفتکش-در-شرق-تنگه-هرمز-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وریشه-مرادی-زندانی-سیاسی-محکوم-به-اعدام-جایزه-مدافع-حقوق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تشدید-محرومیت-های-بهداشتی-در-زندان-فشافویه-زندانیان-مجبورند-در/</loc>
+    <loc>https://recart.ir/news/چرا-بالتیک-به-کانون-تازه-تنش-روسیه-و-ناتو-تبدیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معاون-وزارت-بهداشت-بیش-از-۴۸-درصد-مبتلایان-به-آنفلوانزا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوترش-حق-غنی-سازی-۳-۶۷-درصدی-ایران-در-ازای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اینورتر-خورشیدی-چیست-و-چگونه-کار-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نحوه-تغییر-اندازه-و-حاشیه-نویسی-یک-تصویر-در-mac/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نه-برایمان-فرش-قرمز-پهن-نکرده-اند-تک-تاک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-۴-۱-سلتاویگو-رافینیا-به-تنهایی-بیشتر-از-۱۱-تیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابطه-ما-بعد-از-7-ماه-تمام-شد-دوستی-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فریسکو-کینگ-ساموئل-ال-جکسون-و-سیلوستر-استالونه-در-کلیپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زمین-بتنی-و-میوه-های-ناامیدی-در-میان-برندگان-جایزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لورنس-روزنتال-آهنگساز-بکت-مرد-لامانچا-و-جزیره-فانتزی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-نامزدهای-نهایی-گلدن-گلوب-اودیسه-تاریخ-را-تعقیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارلین-بارت-بازیگر-شیکاگو-مد-در-۴۸-سالگی-درگذشت-5b11c5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
