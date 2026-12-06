@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سنتکام-یک-نفتکش-مرتبط-با-ایران-را-هدف-قرار-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حوثی-ها-یک-روز-پس-از-تهدید-برج-الفیصلیه-ریاض/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محکومیت-هستی-امیری-به-۴سال-زندان-در-پرونده-مراسم-هفتم/</loc>
+    <loc>https://recart.ir/news/کارمند-دورکار-یا-جاسوس-کره-شمالی-بریتانیا-درباره-رخنه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-دو-دهه-عقب-گرد-دموکراسی-در-جهان-رو-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جودو-ژاپن-در-روز-دوم-گرند-اسلم-توکیو-هر-هفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قراردادهای-صوری-۸۳۰-میلیون-پوندی-انتشار-سند-۹۵۸-صفحه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدام-می-شنوم-که-برای-بزرگ-کردن-بچه-ها-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سایت-انرژی-پرس-پتروشیمی-کرمانشاه-به-طور-کامل-از-مدار/</loc>
+    <loc>https://recart.ir/news/افتتاح-بزرگ-ترین-پل-روگذر-حیات-وحش-دنیا-گذرگاهی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-اصلاح-خطا-تا-تولید-فوتون-های-درهم-تنیده-۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-احتمال-وجود-دارد-که-nintendo-switch-2-شما-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-زمانی-است-که-نگهداری-چاپگر-قدیمی-شما-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتلتیک-بیلبائو-۱-۱-رئال-مادرید-این-بار-خبری-از-کامبک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هند-با-فیلم-کنسرت-ژوزفین-مینوتاور-زمستان-کامرون---باکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-مستند-contenders-با-هشت-فیلم-در-گفتگوی-فصل-جوایز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ashe-اولین-تک-آهنگ-شماره-1-بریتانیا-را-با-stop/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
