@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ناو-آبی-ـ-خاکی-یو-اس-اس-ماکین-آیلند-وارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تداوم-اعتراضات-هواداران-حزب-الله-در-بیروت-جوزف-عون-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایرانی-ام-نمی-توانم-آزمون-تافل-بدهم-هم-پولم-بر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهدید-عراقچی-به-تکرار-سرکوب-معترضان-در-آستانه-سالگرد-اعتراضات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -421,6 +421,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-دو-مقبره-سلطنتی-دست-نخورده-با-قدمت-۱۶۵۰-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولین-تصاویر-واقعی-از-هندزفری-گوشواره-ای-شیائومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غذا-خوردن-در-اوماهای-وارن-بافت-صبحانه-مک-دونالد-یک/</loc>
+    <loc>https://recart.ir/news/مدیر-عامل-پانگرام-می-گوید-نباید-وانمود-کنیم-که-آشکارساز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/3-ارتقاء-آسان-ابزار-خانه-هوشمند-که-می-توانید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شرط-تازه-آموزش-وپرورش-برای-غیرحضوری-شدن-مدارس-چرا-تعطیلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tidal-در-حال-ساخت-یک-پناهگاه-امن-از-ai-music/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حدس-تعمیم-یافته-پوانکاره-اوپن-ای-آی-مدعی-رد-یکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
