@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-از-موفقیت-خود-در-تشکیل-دولت-جدید-اسرائیل-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-سه-ساعت-مانده-به-پایان-مهلت-از-تشکیل-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رسانه-های-اسرائیل-فرماندهان-ارشد-بر-سر-حمله-مجدد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-محمد-ضیف-تا-نافذ-صبیح-اسرائیل-از-کشته-شدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
