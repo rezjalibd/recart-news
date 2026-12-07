@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محرومیت-شغلی-و-جریمه-نقدی-۱۵-شهروند-بهایی-در-شیراز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنفلوآنزا-در-ایران-به-چهار-برابر-آستانه-هشدار-رسید-وزیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعتراض-تهران-به-سخنان-علی-اف-در-دیدار-با-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صدور-گواهینامه-موتور-برای-زنان-در-ایران-با-وضع-محدودیت/</loc>
+    <loc>https://recart.ir/news/اروپا-امروز-لوپن-از-فرانسه-ایتالیا-و-اسپانیا-می-خواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محکومیت-باران-ساعدی-فعال-مدنی-کرد-به-پنج-سال-حبس/</loc>
+    <loc>https://recart.ir/news/وزارت-بهداشت-افراد-دارای-علائم-عفونت-تنفسی-از-شرکت-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استخراج-زغال-سنگ-بخش-هایی-از-دیوار-بزرگ-چین-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آزمایش-بی-سابقه-پکن-چین-با-شلیک-سلاح-ماهواره-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جستجو-برای-یافتن-هواپیمای-مفقود-شده-پرواز-ام-اچ۳۷۰-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -536,6 +536,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/باکس-آفیس-چین-clayface-از-دی-سی-بالاتر-از-hexed/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باکس-آفیس-2026-ایالات-متحده-با-وجود-فریم-کند-پس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-حمایت-میلیارد-دلاری-تا-مطالبه-غرامت-بررسی-حقوقی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمله-سایبری-برنامه-عرضه-اولیه-سهام-دبلیو-اچ-آی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-سازمان-امور-مالیاتی-نسبت-به-پیام-های-جعلی-لینک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارک-کوبان-می-گوید-که-اضطراب-عامل-هوش-مصنوعی-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سام-آلتمن-می-گوید-استارت-آپ-هایی-با-3-بنیانگذار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معایب-تغییر-از-fitbit-به-apple-watch/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرعت-پهنای-باند-در-سال-2001-در-مقابل-2026-25/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-پاک-کردن-کش-در-اینستاگرام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-از-هووپس-دوحزبی-جلسه-استماع-جنسن-هوانگ-در-سنا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
