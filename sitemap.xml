@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجمع-دوحه-موج-انتقاد-کشورهای-منطقه-از-سیاست-های-منطقه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محسن-عالی-زاده-شهروند-ساکن-گچساران-بازداشت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-محمد-موسویان-زاده-به-جای-فرزندانش-شمار-بازداشت-شدگان/</loc>
+    <loc>https://recart.ir/news/تشدید-تدابیر-امنیتی-دولت-لبنان-در-پی-تداوم-اعتراضات-خیابانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زلنسکی-از-آمریکا-خواست-رویکرد-خود-در-قبال-روسیه-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-فرانسه-اروپا-هیچ-قصدی-برای-محاصره-منطقه-کالینینگراد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عربستان-سعودی-پیشگام-شکل-دهی-به-اوپک-پلاس-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-سایبری-برنامه-عرضه-اولیه-سهام-دبلیو-اچ-آی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-تلویزیون-ها-به-جای-displayport-از-hdmi-استفاده-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/3-موضوعی-که-احتمالا-در-طول-شهادت-هاوارد-لوتنیک-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
