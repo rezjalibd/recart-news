@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روزنامه-ولت-جمهوری-اسلامی-برای-جلوگیری-از-اعتراضات-تازه-سرکوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-شیرین-عبادی-در-واتیکان-درباره-اعدام-ها-و-سرکوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اولین-طلای-جهانی-دوچرخه-سواری-زنان-ایران-برای-زهرا-زارع/</loc>
+    <loc>https://recart.ir/news/از-کارگاه-در-جمهوری-آذربایجان-تا-کاخ-سفید-داستان-فرش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-آیزنکوت-می-تواند-بدون-برخورداری-از-اکثریت-پارلمان-نخست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تشدید-تنش-ها-در-تنگه-هرمز-سنتکام-نفتکشی-را-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-۱۳-هزار-بابانوئل-در-خیابان-های-لیورپول-در-دوی/</loc>
+    <loc>https://recart.ir/news/نروژ-محدوده-ممنوعیت-حفاری-در-دریای-بارنتس-را-در-چارچوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-ساعت-هوشمند-امروز-۱۶-آذر-رشد-چشمگیر-قیمت-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-ها-و-نه-شرکت-های-هوش-مصنوعی-باید-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بزرگترین-بازی-سال-از-ریزترین-جزئیات-تشکیل-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارتاپ-آمریکایی-برای-نخستین-بار-از-آتشفشان-اعماق-اقیانوس-برق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیش-از-۲۰۸-هزار-موقعیت-شغلی-از-سال-۲۰۲۳-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/gptهای-سفارشی-chatgpt-جمعه-بازنشسته-می-شوند-راهنمای-انتقال-داده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریگ-فدریگی-مخالف-بازطراحی-بنیادین-ios-برای-هوش-مصنوعی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-سازمان-امور-مالیاتی-نسبت-به-پیام-های-جعلی-لینک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/واکنش-ای-اف-سی-به-شکایت-پرسپولیس-تهدید-به-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوساس-ایگودارو-آما-کی-آببرس-و-تونی-جی-بلک-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-مدیاوان-پیر-آنتوان-کاپتون-در-مورد-معامله-اسکای-دانس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/cliff-booth-fallout-در-میان-برندگان-جوایز-کالیفرنیا-در-لوکیشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
