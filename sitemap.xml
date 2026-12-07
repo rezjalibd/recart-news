@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-از-انفجار-سه-نفتکش-در-اثر-برخورد-با-مین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تراکتور-در-پرونده-انضباطی-با-ملوان-در-لیگ-زیر-۲۱/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-تشدید-شیوع-آنفلوآنزا-همه-استان-های-ایران-از-آستانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-خواستار-توقف-اعدام-۶-زندانی-سیاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/درام-جو-باک-و-تروی-آیکمن-espn-یک-درس-مهم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-معاملات-و-بسته-های-پخش-جریانی-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-برنامه-های-تلفن-همراه-2026-تست-شده-و-بررسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/t-mobile-business-mobile-طرح-های-توضیح-داده-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/echo-time-آمازون-به-قیمت-جمعه-سیاه-خود-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -577,26 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ما-نمی-توانستیم-بازار-مسکن-سن-دیگو-را-بپردازیم-بنابراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/blue-origin-جف-بزوس-در-تلاش-برای-رسیدن-به-spacex/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-در-حال-خرید-letterboxd-به-قیمت-330-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روزی-که-یک-آتشفشان-میلیون-ها-مسافر-را-در-سراسر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-practical-magic-2-به-30-میلیون-دلار-درآمد-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ye-شکایت-های-تبعیض-نهایی-از-کارمندان-سابق-آکادمی-دوندا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمایا-برنده-جزیره-عشق-آمریکا-اولین-بازیگری-را-در-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-نمی-توانم-اینگونه-زندگی-کنم-جزئیات-نوشته-های-خصوصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رایان-مورفی-جزئیات-ریبوت-glee-را-منتشر-می-کند-اتاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تد-ساراندوس-از-نتفلیکس-در-مورد-چرا-پاملا-عبدی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوید-هاربر-به-هر-چیزی-جز-ارواح-کاری-بارکر-پیوست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشان-می-دهد-که-راه-اندازی-مجدد-نمایش-های-لغو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-2027-بزرگترین-غافلگیری-ها-و-غافلگیری-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-کریسمس-wham-در-هر-دو-جدول-جهانی-بیلبورد-پیشتاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/jyt-واقعا-می-خواهد-با-82major-همکاری-کند-توپ-جینگل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زک-افرون-و-میشل-راندولف-لندمن-در-بازی-های-زمستانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نایب-رئیس-lionsgate-در-فروش-چتر-ما-موقعیت-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
