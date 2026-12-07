@@ -816,6 +816,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نقد-برادوی-گالیله-موزیکال-راک-به-رهبری-رائول-اسپارزا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برندگان-cliff-booth-و-fallout-california-on-location-awards-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/zendaya-stuns-در-نمایش-dune-part-three-در-برلین-آماندا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هند-با-فیلم-کنسرت-ژوزفین-مینوتاور-زمستان-کامرون---باکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
