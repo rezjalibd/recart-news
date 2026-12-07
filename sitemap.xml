@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-شیرین-عبادی-در-واتیکان-درباره-اعدام-ها-و-سرکوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موسسه-گالوپ-نگرش-ایرانیان-به-آینده-به-شکلی-بی-سابقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-طلای-جهانی-دوچرخه-سواری-زنان-ایران-برای-زهرا-زارع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مهدی-انصاری-وکیل-دادگستری-برای-تحمل-حبس-راهی-زندان-شیراز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مثلث-عشق-در-تریلر-روانشناختی-جدید-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیجا-وود-می-گوید-فیلم-ارباب-حلقه-ها-ساخته-اندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایکا-وایتیتی-کال-پن-به-عنوان-تهیه-کنندگان-اجرایی-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/cliff-booth-fallout-در-میان-برندگان-جوایز-کالیفرنیا-در-لوکیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رام-پوتیننی-عنوان-اولین-نگاه-از-اولین-حضور-کارگردانی-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امتیاز-ورایتی-13-برنده-مقام-اول-در-نوزدهمین-جوایز-سالانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
