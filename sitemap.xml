@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اودیسه-فرمانروای-گلدن-گلوب-سینمای-ایران-دست-خالی-ماند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادگاه-انقلاب-سه-زندانی-سیاسی-را-به-اعدام-محکوم-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرح-ناکام-ربودن-کیلیان-امباپه-هدایت-عملیات-از-زندان-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حزب-آیزنکوت-مخالفت-او-با-حمله-به-ایران-را-رد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-مشکوک-شدن-طرفداران-crusader-kings-3-پارادوکس-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/light-phone-iii-اکنون-دارای-یک-کتابخانه-شخص-ثالث-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارگردان-crusader-kings-3-اعتراف-می-کند-که-استفاده-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترند-خطرناک-نوشیدن-شیر-خام-وقتی-اینفلوئنسرها-سلامت-مردم-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-چین-از-یک-حفره-برای-دسترسی-به-تراشه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افتتاحیه-لا-اسکالا-با-اتلو-وردی-در-مرکز-توجه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همه-چیزی-که-برای-کریسمس-می-خواهم-تو-هستی-ماریا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پلیس-تحقیقات-مربوط-به-تجاوز-جنسی-روبی-رز-علیه-کیتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کانیه-وست-دو-دعوای-حقوقی-کارکنان-آکادمی-دوندا-در-مورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستارگان-wicked-جنافر-نیوبری-و-جسی-دیویدسون-در-پرواز-ساوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارگردان-کاماتی-پورا-اکسپرس-در-حال-ساخت-داستان-منجی-ضد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/6-بزرگترین-داستان-انتشارات-موسیقی-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/j-k-رولینگ-فاش-می-کند-که-چه-چیزی-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/a24-todaytix-پلتفرم-localstages-را-برای-تئاتر-اجتماعی-با-الهام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-قسمت-های-جدیدی-از-خیابان-کنجد-پافین-راک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
