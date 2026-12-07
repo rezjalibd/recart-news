@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محکومیت-زندان-یک-مرد-ایرانی-آلمانی-در-هامبورگ-برای-آزار-اینترنتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/منوچهر-فلاح-زندانی-سیاسی-محبوس-در-زندان-لاکان-رشت-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمریکا-نام-۷-نفتکش-مرتبط-با-جمهوری-اسلامی-را-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معاون-پزشکیان-مجتبی-خامنه-ای-مجوز-مذاکره-هسته-ای-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-مجتبی-خامنه-ای-و-قدرت-سپاه-تا-مجادله-دیپلماتیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوسال-حبس-برای-نوجوان-۱۷-ساله-به-دلیل-اعتراضات-دی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگاه-آیزنکوت-به-جمهوری-اسلامی-چگونه-است-آیا-او-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجمع-دوحه-موج-انتقاد-کشورهای-منطقه-از-سیاست-های-منطقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-و-تسلا-به-این-مذاکرات-ادغام-پایان-دادند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازار-خودرو-ایران-در-سال-۱۴۰۵-کمبود-تولید-داریم-یا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قرارداد-کلیشه-ای-نیویورک-تایمز-برای-خرید-letterboxd-به-مبلغ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خیز-غول-فناوری-اسپانیا-برای-تسخیر-بازار-فضا-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-زندگی-در-زمان-جنگ-اینگونه-است-نامه-های-مختصر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرمول-یک-در-ابوظبی-یک-مسابقه-غیرمنتظره-خوب-حتی-اگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-fire-tv-stick-شما-دائما-اتصال-wi-fi-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلسکوپ-جیمز-وب-احتمالا-قدیمی-ترین-نقطه-قرمز-کوچک-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-امنیتی-واتس-اپ-به-کاربران-آیفون-سیستم-عامل-ios/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاول-دورف-نسخه-های-جدید-تلگرام-در-برابر-آسیب-پذیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-از-توقف-جهانی-توسعه-هوش-مصنوعی-به-شرط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-پژوهشگر-امنیت-پخش-یک-ویس-در-تلگرام-می-تواند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افتتاحیه-لا-اسکالا-با-اتلو-وردی-در-مرکز-توجه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آشر-یک-کیف-لوکس-به-یونگ-میامی-هدیه-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جک-کیسی-استرجیل-سیمپسون-و-کنت-میلر-به-نقطه-ماشه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/uzo-aduba-برای-ای-پی-و-احتمالا-بازی-در-درام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرونده-مرموز-در-سریال-جنایی-ایتالیایی-جدید-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الی-منینگ-جین-ویکلاین-از-snl-در-نقش-مهمان-رجی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-تیزر-فیلم-دنباله-سیمپسون-ها-انتقام-جویان-روز-قیامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کیتی-پری-دیگر-به-اتهام-تجاوز-جنسی-به-روبی-رز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شما-می-توانید-همه-چیز-را-ببینید-در-گلدن-گلوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایشگر-هری-پاتر-در-مورد-اینکه-آیا-اقتباس-غارتگران-شناور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایند-ناوارت-به-شوخی-می-گوید-که-همسایه-هایش-ممکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اودیسه-پیشتاز-نامزدهای-گلدن-گلوب-2027-فهرست-کامل-نامزدها-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هفته-منتقدان-کن-سیزدهمین-گروه-مرحله-بعدی-را-معرفی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-هری-پاتر-دومینیک-مک-لافلین-آرابلا-استانتون-و-آلستر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
