@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-مجتبی-خامنه-ای-و-قدرت-سپاه-تا-مجادله-دیپلماتیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دوسال-حبس-برای-نوجوان-۱۷-ساله-به-دلیل-اعتراضات-دی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فروش-ویژه-۱۴-محصول-ایران-خودرو-با-تحویل-۳۰-روزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-آنفلوانزا-در-ایران-چرا-امسال-این-قدر-گسترده-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فراخوان-افتا-برای-توسعه-شبکه-ملی-آزمایشگاه-های-ارزیابی-امنیتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مثبت-شدن-۴۴-۸-درصد-نمونه-های-تنفسی-از-نظر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/4-روش-برای-تست-منبع-تغذیه-رایانه-شخصی-و-اطلاع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مستند-نازا-سریال-سفر-و-شورش-دختران-بهترین-پیشنهادهای-فرهنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -846,7 +846,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-تریلر-beyond-the-spider-verse-می-پرسد-چه-چیزی-مایلز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمز-ویلسون-تهیه-کننده-می-گوید-که-نئون-سواری-naza/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیش-بینی-های-اسکار-موج-اول-منتقدان-و-پیشگامان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-برداشت-خود-را-از-داستان-اسباب-بازی-5/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-از-اولین-نگاه-به-فیلم-عاشقانه-قطب-جنوب-shiver/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
