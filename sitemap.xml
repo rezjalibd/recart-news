@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فراتر-از-مرئی-سه-دانشمندی-که-درک-ما-از-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگ-ترین-گذرگاه-حیات-وحش-جهان-در-کالیفرنیا-افتتاح-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گادی-آیزنکوت-از-موفقیت-در-تشکیل-دولت-جدید-اسراییل-خبر/</loc>
+    <loc>https://recart.ir/news/حمید-بورد-از-مجموعه-اقتصادی-بیت-رهبری-تا-گزینه-وزارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/باکس-آفیس-کره-مهیج-اسرارآمیز-انفجار-سفید-با-عبور-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-کره-مهیج-اسرارآمیز-انفجار-سفید-با-عبور-از-e54f4c/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جوایز-فیلم-مستقل-بریتانیا-مایک-لی-بیل-نای-و-اولیویا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-spider-man-beyond-the-spider-verse-بازگشت-مایلز-مورالس-در-انیمیشن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-2027-به-روز-رسانی-زنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هیئت-داوران-روبن-اوستلوند-در-حالی-روی-صحنه-می-رود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کالیفرنیا-در-مورد-جوایز-لوکیشن-fallout-further-mis-adventures-of-cliff/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لس-جاویس-درباره-الهام-بخشیدن-به-نسل-جدید-فیلمسازان-اسپانیایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرفداران-calico-christmas-لانا-دل-ری-را-به-عنوان-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رامایانا-متخصص-اسکن-واراناسی-volumx-فناوری-دیجیتال-دوگانه-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
