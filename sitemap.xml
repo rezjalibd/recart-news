@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عراقچی-تفاهم-نامه-اسلام-آباد-دیگر-اعتبار-ندارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-عزیز-قاسم-زاده-فعال-صنفی-و-هنرمند-گیلانی-مقابل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محرومیت-شغلی-و-جریمه-نقدی-۱۵-شهروند-بهایی-در-شیراز/</loc>
+    <loc>https://recart.ir/news/شش-پنجره-شیشه-رنگی-معاصر-جدید-در-کلیسای-نوتردام-پاریس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/uta-ربکا-بویس-را-در-بخش-سازندگان-لندن-استخدام-می/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -526,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دولت-ترامپ-بودجه-تسویه-حساب-tiktok-را-برای-طرح-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استارلینک-ایلان-ماسک-چشم-به-جایزه-پهنای-باند-دارد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-letterboxd-را-به-قیمت-330-میلیون-دلار-خریداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/accenture-مدیر-عامل-آمریکایی-خود-را-به-دلیل-رابطه-نامعلوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خیز-غول-فناوری-اسپانیا-برای-تسخیر-بازار-فضا-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/reddit-اکنون-از-پیش-بینی-سن-در-سطح-جهانی-استفاده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/reddit-در-حال-گسترش-تأیید-سن-و-کار-بر-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشکل-اعصاب-خردکن-حذف-پوشه-ها-در-ویندوز-سرانجام-حل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تلگرام-روش-جدیدی-برای-بازیابی-اکانت-ها-راه-اندازی-کرد/</loc>
+    <loc>https://recart.ir/news/افتتاحیه-لا-اسکالا-با-اتلو-وردی-در-مرکز-توجه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اولین-درایو-2027-lucid-gravity-gt-s-یک-suv-الکتریکی-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-ویژگی-مرور-خودکار-gemini-را-در-کروم-آزمایش-کردم/</loc>
+    <loc>https://recart.ir/news/نارضایتی-اورونوف-از-نیمکت-نشینی-اگر-نمی-توانم-به-پرسپولیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,6 +807,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/50-بهترین-آلبوم-2026-staff-picks/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جردن-پتیت-و-برایان-دسلیپ-از-big-loud-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانچسکا-گاردینر-مجری-برنامه-هری-پاتر-به-j-k-rowling/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-کاماتی-پورا-اکسپرس-در-حال-ساخت-داستان-منجی-ضد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/shudder-to-think-اولین-آلبوم-را-از-سال-1997-فاش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-کاماتی-پورا-اکسپرس-در-حال-ساخت-داستان-منجی-ضد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-لیثگو-و-نیک-فراست-گیک-بیرون-آمدند-هری-پاتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لحظه-بزرگ-بن-استیلر-از-فاکر-در-قانون-و-گسترش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عجیب-ترین-رسوایی-های-فرهنگ-پاپ-2026-اد-شیران-سیدنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/disney-shows-lead-2026-award-velma-برای-نمایندگی-برجسته-lgbtq/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-برای-آهنگ-اصلی-داستان-اسباب-بازی-5-نامزد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
