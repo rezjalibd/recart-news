@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جی-دی-ونس-آمریکا-در-مرحله-عملیات-نظامی-گسترده-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرار-یک-زن-محکوم-به-۳۰-سال-حبس-از-زندان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عراقچی-از-آمار-حکومتی-کشتار-دی-دفاع-کرد-جای-هزاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بقائی-موفقیت-آمریکا-را-در-تحریم-ها-و-محاصره-دریایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمایت-تشکل-های-کارگری-و-بازنشستگان-از-جنبش-دانشجویی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتراض-معلمان-کردستان-به-اخراج-و-حبس-دانشجویان-و-استادان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خرید-یک-gpu-دست-دوم-در-اینجا-چیزی-است-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-این-پیشنهاد-شروع-تعطیلات-همچنان-می-توانید-50-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-ترامپ-بودجه-تسویه-حساب-tiktok-را-برای-طرح-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارلینک-ایلان-ماسک-چشم-به-جایزه-پهنای-باند-دارد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کری-کون-با-بازی-در-نقش-دیگری-از-برتا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نشان-می-دهد-که-راه-اندازی-مجدد-نمایش-های-لغو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-2027-بزرگترین-غافلگیری-ها-و-غافلگیری-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آخرین-کریسمس-wham-در-هر-دو-جدول-جهانی-بیلبورد-پیشتاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نینا-گلد-در-حال-کار-در-بریتانیا-و-نیجریه-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تام-کروز-اولین-نامزدی-گلدن-گلوب-را-پس-از-بازگرداندن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بارت-با-چکش-ثور-به-هومر-می-زند-در-نقش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-اینک-نبض-پانک-خود-را-پیدا-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
