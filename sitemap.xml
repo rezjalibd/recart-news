@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ورود-عراق-به-تلاش-های-میانجیگری-میان-تهران-و-واشنگتن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-قلم-تزریقی-تا-قرص-روزانه-وگووی-وارد-داروخانه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هلند-صدها-نفر-در-لاهه-در-حمایت-از-دیوان-کیفری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سنتکام-اعلام-کرد-یک-هواپیمای-خودی-اف-۱۶-آمریکا-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
