@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخست-وزیر-آینده-اسرائیل-کیست-و-دولت-او-چه-ترکیبی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-زلنسکی-نسبت-به-حملات-ترکیبی-روسیه-علیه-بازارهای-مالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طالبان-فعالیت-زنان-را-در-کارزار-واکسیناسیون-فلج-کودکان-ممنوع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حوثی-ها-چگونه-از-جنبشی-محلی-به-قدرتی-منطقه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-از-موفقیت-خود-در-تشکیل-دولت-جدید-اسرائیل-خبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خرید-دوپامینی-در-کره-جنوبی-چرا-نسل-زد-تظاهر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -516,6 +516,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/accenture-مدیر-عامل-آمریکایی-خود-را-به-دلیل-رابطه-نامعلوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوشت-گاو-در-مسیر-سریع-ایلان-ماسک-با-موفق-ترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادغام-پرفروش-تسلا-و-اسپیس-ایکس-متوقف-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نظام-پرداخت-یارانه-و-کالابرگ-تغییر-می-کند-هوشمندسازی-پایگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-صدها-نفر-را-استخدام-کرده-ام-و-به-افراد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کسب-و-کار-پناهگاه-های-لوکس-در-حال-حاضر-رونق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تکنوگلد-به-سامانه-ناظر-معاملات-آنلاین-طلا-متصل-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امنیت-سایبری-شورای-عالی-فضای-مجازی-به-دنبال-حذف-ویندوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جرم-و-جنایت-در-gta-6-را-فراموش-کنید-تازه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیائومی-ساعت-هوشمند-جدیدی-با-بدنه-تیتانیومی-و-شیشه-یاقوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ساخت-آهنگ-با-صدای-خودم-با-هوش-مصنوعی-تجربه-صدای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اف-بی-آی-سازمان-ها-باید-دفاع-سایبری-خود-را/</loc>
+    <loc>https://recart.ir/news/جراحی-زانوی-قهرمان-المپیک-پاریس-آرین-سلیمی-گرنداسلم-چین-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-فیلم-spider-man-beyond-the-spider-verse-مایلز-مورالس-در-آخرین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنده-جایزه-بزرگ-توکیو-کاور-منهول-خواهر-برادر-با-تخفیف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
