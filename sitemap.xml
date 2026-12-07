@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نظرسنجی-ایران-در-صدر-اولویت-های-امنیتی-چپ-میانه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گاردین-به-نقل-از-میانجی-های-منطقه-ای-دمکرات-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موتورسواری-زنان-در-ایران-به-حجاب-اجباری-و-موتورسیکلت-۷۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سند-التیام-سوگ-ملی-دولت-تکرار-روایت-حکومتی-از-کشتار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
