@@ -516,6 +516,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نظام-پرداخت-یارانه-و-کالابرگ-تغییر-می-کند-هوشمندسازی-پایگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتقاد-روزنامه-کیهان-از-دولت-صدور-گواهینامه-موتورسیکلت-زنان-اولویت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افزایش-۴۰-درصدی-قیمت-پژو-۲۰۷-خرید-یک-هاچ-بک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امنیت-سایبری-شورای-عالی-فضای-مجازی-به-دنبال-حذف-ویندوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-مجموعه-بعدی-لاستیک-شما-ممکن-است-بلوتوث-داشته-باشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-اتوماتور-23-ساله-ای-آشنا-شوید-که-سعی-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-امنیت-کودکان-تا-جاسوسی-از-همسر-سابق-روی-دیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
