@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روایت-ناپدیدشدگان-آذربایجان-از-دریچه-دوربین-رضا-دقتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-با-پیشنهاد-مذاکره-درباره-معماری-امنیتی-اروپا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,17 +411,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راز-پرواز-مالزی-با-۲۳۹-سرنشین-۱۲-سال-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/میلیاردر-فرانسوی-در-بدو-ورود-به-دادگاه-رسیدگی-به-اتهامات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جدیدترین-هدفون-های-حذف-نویز-اپل-و-سونی-هرگز-ارزان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-ترامپ-۳۰۰-میلیون-دلار-از-جریمه-تیک-تاک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مقابله-با-قاچاق-و-احتکار-استاندار-تهران-اطلاعات-انبارهای-تهران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنفوس-با-تکمیل-خرید-آلفاگوم-ا-بر-خنک-سازی-مراکز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گلدن-گلوب-2027-نامزد-تیلور-سویفت-تراویس-اسکات-دیمون-آلبارن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/30-بهترین-بازی-ویدیویی-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوئینت-پالترو-نامه-فوری-مدونا-در-دوران-نوجوانی-به-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیس-ویلنوو-در-حال-فکر-کردنم-درباره-انتخاب-فلورنس-پیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
