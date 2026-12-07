@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازنشستگان-در-دست-کم-هشت-شهر-به-جنگ-اعدام-گرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رجال-الفجر-چرا-کارزار-نماز-صبح-کودکان-در-جهان-اسلام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معصومه-امامی-خورشیدی-با-ضربات-چاقوی-همسرش-کشته-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-وزیر-نیرو-خاموشی-ها-همچنان-دو-ساعت-است-امیدواریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,6 +816,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئیس-مارشال-در-مورد-شیاطین-و-عاشقانه-های-میان-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الیجا-وود-داستان-فیلم-جدید-ارباب-حلقه-ها-را-کنایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الا-لنگلی-درباره-سلامت-روان-و-کلمه-ای-که-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/shiver-عاشقانه-قطب-جنوب-با-بازی-اولیویا-دی-جونگ-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
