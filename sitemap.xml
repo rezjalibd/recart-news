@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گاردین-به-نقل-از-میانجی-های-منطقه-ای-دمکرات-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازنشستگان-در-دست-کم-هشت-شهر-به-جنگ-اعدام-گرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سند-التیام-سوگ-ملی-دولت-تکرار-روایت-حکومتی-از-کشتار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معصومه-امامی-خورشیدی-با-ضربات-چاقوی-همسرش-کشته-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرانسوی-خارج-هوش-مصنوعی-در-در-سال-2026-به-بچه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دوربین-اکشن-جدید-اینستا۳۶۰-با-قابلیتی-بی-سابقه-رونمایی-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-حساب-siriusxm-خود-را-لغو-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-دلیلی-است-که-ممکن-است-ایمیل-های-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
