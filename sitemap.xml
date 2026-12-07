@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هتل-های-پیشگام-اروپایی-که-به-گفته-نیویورک-تایمز-سفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گردباد-قطبی-ازهم-پاشیده-و-گرمای-۴۵-درجه-تاثیر-متفاوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنگنده-های-لهستان-یک-هواپیمای-شناسایی-روسیه-را-بر-فراز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاوشگر-فضایی-tianwen-2-چین-را-تماشا-کنید-که-نمونه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طولانی-ترین-ترافیک-تاریخ-از-خوابیدن-راننده-ها-روی-آسفالت/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محموله-۵۵-میلیارد-تومانی-لاستیک-و-روغن-موتور-احتکاری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمله-سایبری-برنامه-عرضه-اولیه-سهام-دبلیو-اچ-آی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-احتمالا-یک-اپ-استور-اختصاصی-برای-عامل-های-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سامسونگ-برای-گلکسی-s27-اولترا-نمایشگر-روشن-تر-کم-مصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمادهای-مختلف-ابری-در-فایل-های-مک-شما-چه-معنایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
