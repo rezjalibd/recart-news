@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بلومبرگ-آمریکا-درخواست-ژاپن-برای-افزایش-تولید-موشک-های-پاتریوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آتش-خودی-یا-هدف-گیری-اشتباه-سنتکام-جنگنده-اف-۱۶-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیدار-مارین-لوپن-با-جورجا-ملونی-آیا-راست-گرایان-اروپا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختلاف-بر-سر-امکانات-درمانی-پایان-زودهنگام-همکاری-پورعلی-گنجی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
