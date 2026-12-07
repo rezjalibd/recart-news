@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حوثی-ها-چگونه-از-جنبشی-محلی-به-قدرتی-منطقه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-از-موفقیت-خود-در-تشکیل-دولت-جدید-اسرائیل-خبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجمع-دوحه-۲۰۲۶-عربستان-سعودی-مصر-پاکستان-و-ترکیه-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسانه-های-اسرائیل-فرماندهان-ارشد-بر-سر-حمله-مجدد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-مهم-است-که-خمیر-حرارتی-رایانه-شخصی-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-اتصال-لپ-تاپ-به-برق-همیشه-بهترین-عملکرد-بازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دلایلی-که-چرا-نباید-زنگ-ویدیوی-خود-را-برای-ضبط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
