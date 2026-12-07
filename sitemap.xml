@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-کار-ببر-سفید-متهم-ایرانی-تبار-در-آلمان-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حزب-یاشار-آیزنکوت-از-حمله-به-جمهوری-اسلامی-حمایت-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زنانی-که-کشته-شدند-و-نامشان-در-اخبار-نیامد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دادستان-اردبیل-برخورد-قاطع-با-بی-حجابی-و-بی-عفتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -421,6 +421,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سود-خالص-۶-ماه-اول-سال-گروه-دیجی-کالا-۳/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرایط-فروش-فوری-فیدلیتی-الیت-و-شوال-۶-بهمن-موتور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جدیدترین-هدفون-های-حذف-نویز-اپل-و-سونی-هرگز-ارزان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دلایل-بسیار-زیاد-خودروی-شما-بسیار-زیاد-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مقابله-با-قاچاق-و-احتکار-استاندار-تهران-اطلاعات-انبارهای-تهران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تهدید-رمزنگاری-هوش-مصنوعی-برای-بیت-کوین-و-بانک-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,51 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اخترشناسان-آماتور-به-کمک-هوش-مصنوعی-کلاد-جرمی-شبیه-سیاره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-امنیتی-واتس-اپ-به-کاربران-آیفون-سیستم-عامل-ios/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاول-دورف-نسخه-های-جدید-تلگرام-در-برابر-آسیب-پذیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-از-توقف-جهانی-توسعه-هوش-مصنوعی-به-شرط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-پژوهشگر-امنیت-پخش-یک-ویس-در-تلگرام-می-تواند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسلا-و-اسپیس-ایکس-از-ادغام-دو-شرکت-منصرف-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-چه-زمانی-طراحان-خودرو-از-خودروهایی-که-طراحی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-در-آینده-انرژی-و-جرم-جای-دلار-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلگرام-روش-جدیدی-برای-بازیابی-اکانت-ها-راه-اندازی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -746,47 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/3-روش-جالب-برای-سفارشی-کردن-صفحه-قفل-آیفون-در/</loc>
+    <loc>https://recart.ir/news/جف-بزوس-و-ادواردو-ساورین-بنیانگذار-فیسبوک-گرین-لایت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانلود-دانشمند-ارشد-openai-یک-برنامه-کاهش-سرعت-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-نگرانی-هایی-را-در-مورد-امنیت-دیجیتال-ایجاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جرم-و-جنایت-در-gta-6-را-فراموش-کنید-تازه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیائومی-ساعت-هوشمند-جدیدی-با-بدنه-تیتانیومی-و-شیشه-یاقوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سال-2026-سال-ساخت-و-ساز-برای-گوشی-های-تاشو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/qiz-security-19-میلیون-دلار-سری-a-جمع-آوری-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امپراتوری-ایلان-ماسک-یکپارچه-نمی-شود-پایان-مذاکرات-ادغام-تسلا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مجموعه-بعدی-لاستیک-شما-ممکن-است-بلوتوث-داشته-باشد/</loc>
+    <loc>https://recart.ir/news/سورپرایزها-و-مخالفت-های-نامزدهای-گلدن-گلوب-دیگر-قطبی-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جراحی-زانوی-قهرمان-المپیک-پاریس-آرین-سلیمی-گرنداسلم-چین-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/التون-جان-در-کنسرت-زنده-بعدی-اسپاتیفای-با-نام-billions/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوئینت-پالترو-نامه-فوری-مدونا-در-دوران-نوجوانی-به-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
