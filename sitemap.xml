@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نتانیاهو-جمهوری-اسلامی-از-روی-کار-آمدن-دولت-آیزنکوت-استقبال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-از-انفجار-سه-نفتکش-در-اثر-برخورد-با-مین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اهورا-محمودی-جوان-۲۷-ساله-ساکن-سنندج-پس-از-ضرب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-تشدید-شیوع-آنفلوآنزا-همه-استان-های-ایران-از-آستانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اینجا-جدیدترین-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پژوهشگران-از-وجود-یک-لایه-رادیواکتیو-وسیع-در-سمت-نزدیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارگردان-crusader-kings-3-اعتراف-می-کند-که-استفاده-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/استقلال-۱-۱-نفتچی-سه-امتیاز-در-دقیقه-۱-۹۰-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تد-ساراندوس-از-نتفلیکس-درباره-تقاضای-تکمیل-نشده-کلیف-بوث/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمایا-اسپینال-برنده-جزیره-عشق-آمریکا-اولین-بازیگری-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهادت-ران-هاوارد-تیلور-شریدان-شان-آستین-و-جرمی-رنر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تد-ساراندوس-از-نتفلیکس-در-مورد-چرا-او-پاملا-عبدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-بینی-اسکار-بهترین-بازیگر-زن-سال-فوق-العاده-ساندرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدرو-پاسکال-پس-از-دریافت-نامزدی-گلدن-گلوب-در-جریان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-هاربر-در-فیلم-هر-چیزی-جز-ارواح-ساخته-کری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کری-کون-با-بازی-در-نقش-دیگری-از-برتا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیندی-کرافورد-پس-از-مرگ-پسرش-پریسلی-گربر-شتر-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کری-کون-با-بازی-در-نقش-دیگری-از-برتا-در-b7d41d/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشان-می-دهد-که-راه-اندازی-مجدد-نمایش-های-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
