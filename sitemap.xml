@@ -201,6 +201,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پنج-اتوبوس-برقی-۱۸-متری-به-تهران-رسید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رصد-هوشمند-ادارات-تهران-اسامی-چهار-اداره-و-دستگاه-پرمصرف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دادستان-کل-ایالات-متحده-می-گوید-که-او-معتقد-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-ویژه-۱۴-محصول-ایران-خودرو-با-تحویل-۳۰-روزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-امنیت-کودکان-تا-جاسوسی-از-همسر-سابق-روی-دیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جراح-آمریکایی-با-هدست-اپل-بیش-از-۱۲۵-عمل-جراحی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سم-آلتمن-تحولات-ناشی-از-هوش-مصنوعی-بیشتر-شبیه-رنسانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/10-مورد-از-جالب-ترین-برنامه-های-meta-quest-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-جایگزین-منبع-باز-می-تواند-dlss-انویدیا-را-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/واکنش-ای-اف-سی-به-شکایت-پرسپولیس-تهدید-به-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیئت-داوران-روبن-اوستلوند-در-حالی-روی-صحنه-می-رود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رامایانا-متخصص-اسکن-واراناسی-volumx-فناوری-دیجیتال-دوگانه-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بن-آهلر-ستاره-عصر-طلایی-امیدوار-است-که-جک-تروتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
