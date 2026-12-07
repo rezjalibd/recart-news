@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرگ-شهروندی-پس-از-درگیری-با-ماموران-در-رابطه-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شماری-از-تشکل-های-دانشجویی-خواستار-سازمان-دهی-اعتراضات-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-شهروندان-به-هشدار-آنفلوانزای-وزارت-بهداشت-برای-یلدا-تجمعات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازنشستگان-در-دست-کم-هشت-شهر-به-جنگ-اعدام-گرانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رجال-الفجر-چرا-کارزار-نماز-صبح-کودکان-در-جهان-اسلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشکل-های-دانشجویی-از-افزایش-فشار-بر-دانشگاه-ها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -416,6 +416,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-در-حال-خرید-letterboxd-به-قیمت-330-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزی-که-یک-آتشفشان-میلیون-ها-مسافر-را-در-سراسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-شیائومی-نسبت-به-افزایش-قیمت-گوشی-ها-در-آستانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/درخت-کریسمس-غول-پیکر-۸۰-متری-در-ساحل-بوتافوگو-ریو/</loc>
+    <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-صدها-نفر-را-استخدام-کرده-ام-و-به-افراد/</loc>
+    <loc>https://recart.ir/news/دانشمند-بودن-در-دنیایی-با-هوش-مصنوعی-به-چه-معناست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cohere-مدل-رونویسی-منبع-باز-خود-را-به-روز-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسلا-و-اسپیس-ایکس-به-مذاکرات-ادغام-پایان-دادند-زیرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقض-اطلاعات-doordash-آدرس-بیش-از-273-میلیون-کاربر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-به-ساخت-مستندی-درباره-تاریخچه-بازی-های-آرکید-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بزرگترین-بازی-سال-از-ریزترین-جزئیات-تشکیل-شده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارتاپ-آمریکایی-برای-نخستین-بار-از-آتشفشان-اعماق-اقیانوس-برق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیش-از-۲۰۸-هزار-موقعیت-شغلی-از-سال-۲۰۲۳-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اخترشناسان-دقیق-ترین-نقشه-سه-بعدی-کهکشان-راه-شیری-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داروی-جدید-چاقی-الی-لیلی-منجر-به-کاهش-وزن-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معضل-هوش-مصنوعی-ژنرال-z-سوار-قطار-شوید-یا-زیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آندری-کارپاتی-از-کلود-برای-تبدیل-ایالات-متحده-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
