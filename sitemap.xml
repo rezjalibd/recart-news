@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نگاه-آیزنکوت-به-جمهوری-اسلامی-چگونه-است-آیا-او-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجمع-دوحه-موج-انتقاد-کشورهای-منطقه-از-سیاست-های-منطقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مقام-های-اسرائیلی-معتقدند-تعویق-حمله-به-ایران-می-تواند/</loc>
+    <loc>https://recart.ir/news/راز-پرواز-مالزی-با-۲۳۹-سرنشین-۱۲-سال-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعدام-با-جوخه-آتش-در-آمریکا-شاهدان-از-لحظه-شلیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقاد-عربستان-قطر-و-ترکیه-از-سیاست-های-منطقه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -256,7 +271,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انتقاد-عربستان-قطر-و-ترکیه-از-سیاست-های-منطقه-ای/</loc>
+    <loc>https://recart.ir/news/انتقاد-عربستان-قطر-و-ترکیه-از-سیاست-های-منطقه-ای-62ad27/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عراقچی-در-دوحه-با-وزرای-خارجه-ترکیه-قطر-و-نروژ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-خیابان-های-نیجر-تا-تیم-ملی-آمریکا-ورزشکاری-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بختیاری-زاده-پیش-از-بازی-با-نفتچی-شرایط-بسیار-خوبی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-پهپادی-حوثی-ها-به-برج-مشهور-ریاض-تلفاتی-گزارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مثبت-شدن-۴۴-۸-درصد-نمونه-های-تنفسی-از-نظر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انویدیا-برای-مقابله-با-قاچاق-تراشه-های-پیشرفته-تدابیر-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استارت-آپ-کدنویسی-vibe-anything-یک-سال-پس-از-رسیدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مستند-نازا-سریال-سفر-و-شورش-دختران-بهترین-پیشنهادهای-فرهنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیم-skydance-با-mediawan-برای-تولید-درام-های-تلویزیونی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-spider-man-beyond-the-spider-verse-مایلز-مورالس-را-در-دنیای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-لحظه-ای-را-که-می-دانست-درباره-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-مارلین-بارت-به-عنوان-بازیگر-واقعا-با-استعداد-توسط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عشق-ممکن-برنده-بهترین-فیلم-در-جوایز-انجمن-منتقدان-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
