@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عباس-آخوندی-پاسخ-می-دهد-چرا-جنگ-ها-در-میدان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پشت-پرده-جشن-دولتی-از-شلاق-پرستو-احمدی-تا-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سنتکام-یک-نفتکش-مرتبط-با-ایران-را-هدف-قرار-داد/</loc>
+    <loc>https://recart.ir/news/چهره-زنانه-راست-افراطی-اروپا-مثلث-لوپن-وایدل-و-ملونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حملات-حوثی-ها-به-ریاض-قدیمی-ترین-آسمان-خراش-عربستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمایت-شورای-کارگران-غیررسمی-نفت-در-روز-دانشجو-از-جنبش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +526,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-شیائومی-نسبت-به-افزایش-قیمت-گوشی-ها-در-آستانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-پلیس-فتا-درباره-کلاهبرداری-با-رسید-جعلی-بانکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سه-سکوی-رمزارز-در-آستانه-اتصال-به-درگاه-پرداخت-غیرحضوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امنیت-سایبری-شورای-عالی-فضای-مجازی-به-دنبال-حذف-ویندوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-ساده-ترین-راه-برای-اضافه-کردن-صفحه-نمایش-carplay/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پرونده-بالقوه---با-عرض-پوزش-موارد---علیه-جنسن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جدایی-احتمالی-آلگری-از-ناپولی-تودور-گزینه-اصلی-جانشینی-سرمربی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/mindy-kaling-بالاخره-آماده-صحبت-در-مورد-آن-است-او/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-ماجراجویی-رویایی-زنی-در-جنگ-با-اوباش-بلغاری-اختصاصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الکسا-نیکولاس-انتقامش-را-می-خواهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکای-جشنواره-فیلم-ساندنس-با-capital-one-به-دارندگان-کارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-اودیسه-پرادا-را-دوست-دارد-مت-دیمون-و-امیلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/obsession-breakout-inde-navarette-nabs-نامزد-گلدن-گلوب-بهترین-بازیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتشارات-موسیقی-جدید-و-آلبوم-های-آینده-در-سال-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-2027-اینجاست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گلدن-گلوب-فهرست-نامزدها-به-روز-رسانی-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوین-گادلی-عضو-موسس-10cc-و-موزیک-ویدیو-پیشگام-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوساس-ایگودارو-آما-کی-آببرس-و-تونی-جی-بلک-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مثلث-عشق-در-تریلر-روانشناختی-جدید-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الیجا-وود-می-گوید-فیلم-ارباب-حلقه-ها-ساخته-اندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایکا-وایتیتی-کال-پن-به-عنوان-تهیه-کنندگان-اجرایی-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
