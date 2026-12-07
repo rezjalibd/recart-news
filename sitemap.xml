@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دردسر-تازه-نخست-وزیر-بریتانیا-روابط-با-مدیران-منچسترسیتی-زیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راز-پرواز-مالزی-با-۲۳۹-سرنشین-۱۲-سال-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شبه-جزیره-ایبری-میزبان-پیشروی-بیشتر-گونه-های-مهاجم-زیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عراقچی-در-دوحه-با-وزرای-خارجه-ترکیه-قطر-و-نروژ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
