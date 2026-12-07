@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عراق-در-سودای-رهایی-از-نفوذ-تهران-الزیدی-چگونه-معادلات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازنشستگان-مخابرات-در-چند-استان-به-تضییع-حقوق-خود-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کمبود-هم-زمان-برق-و-گاز-صنایع-ایران-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رصد-هوشمند-ادارات-تهران-اسامی-چهار-اداره-و-دستگاه-پرمصرف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مارسکا-از-پیش-نویس-حکم-محکومیت-منچسترسیتی-اطلاعی-نداشتم-نگران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زمینی-که-بر-آن-کار-می-کنیم-در-حال-تغییر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انجمن-فین-تک-خواست-محدودیت-های-بانکی-سکوهای-تبادل-رمزارز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خیز-غول-فناوری-اسپانیا-برای-تسخیر-بازار-فضا-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-واچ-با-آیفون-شما-جفت-نمی-شود-ابتدا-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیفون-۲۰-پرو-مکس-بیش-از-۳۰-درصد-در-برابر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترند-خطرناک-نوشیدن-شیر-خام-وقتی-اینفلوئنسرها-سلامت-مردم-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کوین-فایگی-می-گوید-استودیو-مارول-هیچ-علاقه-ای-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کسب-و-کار-باتری-ال-جی-پس-از-حمله-سایبری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلمانی-ها-لامبورگینی-را-به-یک-ابرخودرو-۵-۶-متری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مارسکا-سرمربی-منچسترسیتی-از-پیش-نویس-حکم-محکومیت-منچسترسیتی-اطلاعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیمپ-بیزکیت-به-طرفداری-که-در-نمایش-سال-2001-مرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بچه-های-خون-و-استخوان-جینا-پرینس-بایتوود-در-لاگوس-نیجریه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غافلگیری-و-غافلگیری-از-گلدن-گلوب-تلماسه-قسمت-سوم-ماهرشالا-0b7b82/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
