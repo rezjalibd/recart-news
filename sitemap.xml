@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اهورا-محمودی-جوان-۲۷-ساله-ساکن-سنندج-پس-از-ضرب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-تشدید-شیوع-آنفلوآنزا-همه-استان-های-ایران-از-آستانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آرزو-کشور-زندانی-سیاسی-از-دسترسی-به-خدمات-درمانی-محروم/</loc>
+    <loc>https://recart.ir/news/ارتش-آمریکا-تایید-کرد-که-سقوط-جنگنده-اش-در-تنگه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آتش-خودی-یا-هدف-گیری-اشتباه-سنتکام-جنگنده-اف-۱۶-با/</loc>
+    <loc>https://recart.ir/news/شکاف-۷۵-میلیون-تومانی-میان-درآمد-و-هزینه-کارگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجوز-تازه-دولت-برای-ترخیص-خودروهای-دپوشده-وارداتی-ها-ارزان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امنیت-سایبری-شورای-عالی-فضای-مجازی-به-دنبال-حذف-ویندوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-نگرانی-هایی-را-در-مورد-امنیت-دیجیتال-ایجاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نمایشگر-۳۰۰۰-نیتی-و-زوم-مجازی-۳-برابری-جزئیات-جدیدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جراحی-زانوی-قهرمان-المپیک-پاریس-آرین-سلیمی-گرنداسلم-چین-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -881,6 +881,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شما-می-توانید-همه-چیز-را-ببینید-نامزد-گلدن-گلوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-نامزد-دریافت-گلدن-گلوب-برای-می-دانستم-تو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/التون-جان-در-کنسرت-زنده-بعدی-اسپاتیفای-با-نام-billions/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هیئت-داوران-روبن-اوستلوند-در-حالی-روی-صحنه-می-رود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایلز-مورالس-در-تریلر-مرد-عنکبوتی-فراتر-از-دنیای-عنکبوتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-فیلم-spider-man-beyond-the-spider-verse-مایلز-مورالس-در-آخرین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
