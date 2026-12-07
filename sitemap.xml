@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زری-وروجک-خنده-ای-به-تلخی-تجربه-زن-بودن-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عفو-بین-الملل-خواستار-توقف-حکم-اعدام-نوید-نجاران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/موسسه-گالوپ-نگرش-ایرانیان-به-آینده-به-شکلی-بی-سابقه/</loc>
+    <loc>https://recart.ir/news/تهدید-بمب-گذاری-در-پرواز-ترکیش-ایرلاینز-فرودگاهی-در-کرواسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-اگر-دموکرات-ها-دولت-را-تعطیل-کنند-ناچاریم-نیروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-قلم-تزریقی-تا-قرص-روزانه-وگووی-وارد-داروخانه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیروگاه-اتمی-جدید-در-شرق-انگلستان-چرا-بریتانیا-به-انرژی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فراتر-از-دیدنی-ها-سه-دانشمند-که-درک-ما-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بزرگان-صنعت-فناوری-برای-یکپارچه-سازی-عامل-های-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ربات-سرباز-در-چین-و-اپتیموس-در-راه-بازار-دور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مطالعه-جدید-مصرف-داروی-خواب-ملاتونین-می-تواند-ریسک-نارسایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ورود-رسمی-ائتلاف-سوم-نصر-پویا-نامزدهای-خود-را-معرفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلی-استیشن-5-دوباره-موجود-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/reddit-دسترسی-نوجوانان-به-چت-محتوای-بزرگسالان-و-موارد-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نماد-جعبه-قهوه-ای-کوچک-در-فایل-های-ویندوز-شما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تحول-بزرگ-ویندوز-لپ-تاپ-ها-حالا-به-سرعت-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هدیه-فراموش-نشدنی-بازی-ساز-معروف-به-جوان-مبتلا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اعلام-نامزدهای-جوایز-گلدن-گلوب-۲۰۲۷-اودیسه-با-۹-نامزدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رتبه-بندی-تیلور-سویفت-بیانسه-و-بیشتر-در-فهرست-قدرتمندترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-sopranos-بازسازی-شده-اکنون-در-سراسر-جهان-با-کیفیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیو-فرانکو-آلیسون-بری-و-جسیکا-روث-برای-رهبری-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/xbox-s-blizzard-کنوانسیون-بعدی-طرفداران-blizzcon-را-برای-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لئا-سیدوکس-ستاره-هیولا-ملایم-در-اولین-نامزدی-گلدن-گلوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تجزیه-و-تحلیل-اسامی-گلدن-گلوب-نمایش-بین-المللی-بزرگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تحلیل-گلدن-گلوب-فیلم-های-غیرانگلیسی-زبان-رکورد-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
