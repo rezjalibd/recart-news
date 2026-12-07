@@ -331,6 +331,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/nts-جشنواره-لندن-را-با-صدای-atlas-sound-still-house/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-برای-پرداخت-هزینه-طاق-پیروزی-به-حل-و-فصل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-دخالت-در-امور-فرانسه-تا-تنش-با-ایران-شهردار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-یک-معترض-دی-ماه-از-شکنجه-در-بازداشت-صدای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فایل-های-بازیابی-شده-سال-ها-دستکاری-آزمون-وکالت-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صفحات-گسترده-سایه-دار-scantrons-تغییر-یافته-رسوایی-آزمون-وکالت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاسیو-دو-ساعت-مچی-جدید-با-عمر-باتری-۱۰-ساله/</loc>
+    <loc>https://recart.ir/news/تلاش-های-پوچتینو-برای-بازسازی-منچستریونایتد-روزی-۱۲-ساعت-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -827,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نایب-رئیس-هیئت-مدیره-lionsgate-می-گوید-بسیار-بر-ارزش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-تام-هالند-و-خدمه-مرد-عنکبوتی-روز-کاملا-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-شریدان-و-جرمی-رنر-با-کنگره-صحبت-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تد-ساراندوس-از-نتفلیکس-درباره-تقاضای-تکمیل-نشده-کلیف-بوث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمایا-اسپینال-برنده-جزیره-عشق-آمریکا-اولین-بازیگری-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهادت-ران-هاوارد-تیلور-شریدان-شان-آستین-و-جرمی-رنر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
