@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمایت-تشکل-های-کارگری-و-بازنشستگان-از-جنبش-دانشجویی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعتراض-معلمان-کردستان-به-اخراج-و-حبس-دانشجویان-و-استادان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-وجود-تعطیلی-گسترده-مدارس-وزیر-آموزش-وپرورش-هشدارها-درباره/</loc>
+    <loc>https://recart.ir/news/طالبان-فعالیت-زنان-را-در-کارزار-واکسیناسیون-فلج-کودکان-ممنوع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیزنکوت-سه-ساعت-مانده-به-پایان-مهلت-از-تشکیل-دولت/</loc>
+    <loc>https://recart.ir/news/پاکستان-سازمان-اطلاعاتی-هند-را-به-طراحی-حمله-به-معدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میلیاردرها-در-آنفیلد-موافقت-رسمی-با-واگذاری-بخشی-از-سهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-خودرو-نقشی-در-تعیین-قیمت-خودرو-در-بازار-آزاد/</loc>
+    <loc>https://recart.ir/news/اسپیس-ایکس-و-تسلا-از-ادغام-۳-۴-تریلیون-دلاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -622,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسلا-و-اسپیس-ایکس-از-ادغام-مگا-خود-دست-کشیدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیش-بینی-سم-آلتمن-هوش-مصنوعی-می-تواند-۱۰۰۰-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-سهام-اسپیس-ایکس-تا-چند-روز-دیگر-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/واکنش-ای-اف-سی-به-شکایت-پرسپولیس-تهدید-به-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -856,12 +856,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتظار-طولانی-بود-اما-اینم-تریلر-beyond-the-spider-verse/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولین-تریلر-beyond-the-spider-verse-می-پرسد-چه-چیزی-مایلز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوین-گادلی-عضو-موسس-10cc-و-موزیک-ویدیو-پیشگام-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کوین-گادلی-خواننده-و-درامر-10-سی-سی-مرده-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آکادمی-ivors-تایید-کرد-که-موسیقی-تولید-شده-توسط-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-مدیاوان-پیر-آنتوان-کاپتون-در-مورد-معامله-اسکای-دانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
