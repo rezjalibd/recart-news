@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-مهم-است-که-خمیر-حرارتی-رایانه-شخصی-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تغییر-رنگ-صفحه-نمایش-چیست-و-آیا-می-توان-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-قطعه-رایانه-شخصی-که-هرگز-نباید-دست-دوم-یا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بررسی-سامسونگ-گلکسی-s26-fe-قاتل-پرچم-دار-یا-تکرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-با-استفاده-از-قابلیت-send-later-یک-متن-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مورینیو-به-نظر-می-رسد-هیچ-احترامی-برای-رئال-مادرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مکس-فرستاپن-فاتح-گرندپری-ابوظبی-آخرین-مسابقه-فصل-۲۰۲۶-فرمول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیجا-وود-داستان-فیلم-جدید-ارباب-حلقه-ها-را-کنایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/shiver-عاشقانه-قطب-جنوب-با-بازی-اولیویا-دی-جونگ-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-شیکاگو-مد-به-مارلین-بارت-ادای-احترام-کردند-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
