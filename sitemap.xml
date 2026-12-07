@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادگاه-انقلاب-سه-زندانی-سیاسی-را-به-اعدام-محکوم-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حزب-یاشار-کارشکنی-علیه-حمله-به-ایران-را-رد-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نداشتن-میزبانی-و-پرواز-های-طولانی-دلایل-نکونام-برای-ناکامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-زندان-یک-مرد-ایرانی-آلمانی-در-هامبورگ-برای-آزار-اینترنتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاتس-آیزنکوت-برای-جلوگیری-از-حمله-مشترک-به-ایران-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-اتوبوس-برقی-۱۸-متری-به-تهران-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-مجتبی-خامنه-ای-و-قدرت-سپاه-تا-مجادله-دیپلماتیک/</loc>
+    <loc>https://recart.ir/news/برف-یونان-و-ترکیه-را-سپیدپوش-کرد-موج-سرما-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فراتر-از-مرئی-سه-دانشمندی-که-درک-ما-از-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -541,6 +541,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جادوی-عملی-2-با-درآمد-30-میلیون-دلاری-از-سرگرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دولت-ترامپ-بودجه-تسویه-حساب-tiktok-را-برای-طرح-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/طبق-گزارش-ها-a24-400-میلیون-دلار-به-عنوان-استودیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خیز-غول-فناوری-اسپانیا-برای-تسخیر-بازار-فضا-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرمول-یک-در-ابوظبی-اکنون-دیگر-کسی-مجبور-به-رانندگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اخترشناسان-آماتور-به-کمک-هوش-مصنوعی-کلاد-جرمی-شبیه-سیاره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افتتاحیه-لا-اسکالا-با-اتلو-وردی-در-مرکز-توجه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جلد-قاتلان-کری-آندروود-از-طرفداران-مشتاق-در-جریان-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جک-وایت-هال-میزبان-جوایز-brit-2027-می-شود-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تجاوزات-جنسی-پردیس-های-ما-را-آزار-می-دهد-شهر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-های-گلدن-گلوب-ایند-ناوارت-برای-آرام-کردن-اعصابش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تام-کروز-اولین-نامزدی-گلدن-گلوب-را-پس-از-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-شما-می-توانید-همه-چیز-را-ببینید-تنها-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلماسه-3-تقریبا-به-طور-کامل-توسط-نامزدهای-گلدن-گلوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-های-ozzy-osbourne-s-ozzfest-2027-u-k-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیتی-پری-دیگر-به-اتهام-تجاوز-جنسی-به-روبی-رز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
