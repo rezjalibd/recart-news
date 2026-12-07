@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محسن-عالی-زاده-شهروند-ساکن-گچساران-بازداشت-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محرومیت-شغلی-و-جریمه-نقدی-۱۵-شهروند-بهایی-در-شیراز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-محمد-موسویان-زاده-به-جای-فرزندانش-شمار-بازداشت-شدگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-قوه-قضاییه-از-مسمومیت-های-الکلی-فردی-در-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برزیل-ریو-دو-ژانیرو-در-ساحل-بوتافوگو-درخت-کریسمس-۸۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جستجو-برای-یافتن-هواپیمای-مفقود-شده-پرواز-ام-اچ۳۷۰-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قراردادهای-صوری-۸۳۰-میلیون-پوندی-انتشار-سند-۹۵۸-صفحه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همتی-محدودیت-های-ارزی-برداشته-شد-نگهداری-و-جابه-جایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراخوان-مرکز-ملی-فضای-مجازی-برای-ورود-شرکت-های-فین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهنمای-انتخاب-ضدیخ-خودرو-معرفی-۱۰-محصول-پرمعامله-بازار-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مولداوی-رژه-بابا-نوئل-آغاز-بازار-کریسمس-کیشیناو-را-رقم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
