@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشن-نورهای-۲۰۲۶-در-لیون-شهر-روشن-شد-و-چهره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقاد-عربستان-قطر-و-ترکیه-از-سیاست-های-منطقه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هتل-های-پیشگام-اروپایی-که-به-گفته-نیویورک-تایمز-سفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ممنوعیت-شبکه-های-اجتماعی-برای-کودکان-در-استرالیا-به-مسدودشدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گونه-جدید-دایناسورهای-شکارچی-با-نامی-برگرفته-از-اژدهای-هابیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -447,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قراردادهای-صوری-۸۳۰-میلیون-پوندی-انتشار-سند-۹۵۸-صفحه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاریخ-رونمایی-از-مدل-استاندارد-شیائومی-۱۸-مشخص-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-انواع-خودرو-در-بازار-۱۵-آذر-۱۴۰۵/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمله-سایبری-برنامه-عرضه-اولیه-سهام-دبلیو-اچ-آی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حالت-دونفره-به-بازی-gta-6-آمد-اما-نه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آژانس-امنیت-ملی-آمریکا-شاید-تحقیقات-هوش-مصنوعی-در-زمینه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-احتمالا-برای-ایجنت-های-هوش-مصنوعی-اپ-استور-اختصاصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/افتتاح-بزرگ-ترین-پل-روگذر-حیات-وحش-دنیا-گذرگاهی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-اصلاح-خطا-تا-تولید-فوتون-های-درهم-تنیده-۷/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوربین-های-امنیتی-قدیمی-خود-را-دور-نیندازید-در-عوض/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سامسونگ-برای-گلکسی-s27-اولترا-نمایشگر-روشن-تر-کم-مصرف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
