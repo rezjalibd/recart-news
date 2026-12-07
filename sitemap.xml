@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تراکتور-در-پرونده-انضباطی-با-ملوان-در-لیگ-زیر-۲۱/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جی-دی-ونس-آمریکا-در-مرحله-عملیات-نظامی-گسترده-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-خواستار-توقف-اعدام-۶-زندانی-سیاسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بقائی-موفقیت-آمریکا-را-در-تحریم-ها-و-محاصره-دریایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-ها-حاکی-از-آن-است-که-نقض-داده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خرید-یک-gpu-دست-دوم-در-اینجا-چیزی-است-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دولت-ترامپ-بودجه-تسویه-حساب-tiktok-را-برای-طرح-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیرعامل-اوپن-ای-آی-دولت-آمریکا-به-دلایل-امنیتی-خواهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کتاب-های-kindle-نظرات-نویسنده-ها-را-دریافت-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سونو-می-خواهد-آنچه-را-که-به-عنوان-موسیقی-تولید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-میکروسکوپ-الماس-کوانتومی-آشنا-شوید-به-زودی-می-تواند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-بنیاد-اتریوم-دارایی-خود-را-از-پلتفرم-تورنادو-کش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-توپ-های-فضایی-آیا-پرتاب-جنبشی-می-تواند-جایگزین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فرمول-یک-در-ابوظبی-اکنون-دیگر-کسی-مجبور-به-رانندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-زندگی-در-زمان-جنگ-اینگونه-است-نامه-های-مختصر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرمول-یک-در-ابوظبی-یک-مسابقه-غیرمنتظره-خوب-حتی-اگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-fire-tv-stick-شما-دائما-اتصال-wi-fi-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلسکوپ-جیمز-وب-احتمالا-قدیمی-ترین-نقطه-قرمز-کوچک-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/غذای-نیمروز-روزگار-سپری-شده-یک-فیلمساز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-سونو-با-درخواست-یوتیوب-برای-کاهش-دستمزد-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سال-در-نمودارها-در-اینجا-5-هنرمند-برتر-لاتین-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-رویایی-استودیو-تایلر-پری-10-فیلمساز-برتر-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-هنری-مجموعه-هری-پاتر-می-گوید-برنامه-هایی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتونی-ایپولیتو-که-نامزد-دریافت-جایزه-جهانی-من-راکی-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جین-پروت-خواننده-پیشگام-کانتری-پشت-ملحفه-های-ساتن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فصل-پایانی-نیلوفر-سفید-چشمان-ستاره-با-بازیگران-بازگشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپین-آف-کشتی-کلانتر-با-بازی-نوح-رید-درام-dea/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رتبه-بندی-تیلور-سویفت-بیانسه-و-بیشتر-در-فهرست-قدرتمندترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-sopranos-بازسازی-شده-اکنون-در-سراسر-جهان-با-کیفیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیو-فرانکو-آلیسون-بری-و-جسیکا-روث-برای-رهبری-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایند-ناوارت-در-چالش-برانگیزترین-صحنه-در-وسواس-و-آنچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داستان-عشق-سارا-پیجون-صحبت-می-کند-نامزدی-گلوب-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
