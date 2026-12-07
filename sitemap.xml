@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موسسه-گالوپ-نگرش-ایرانیان-به-آینده-به-شکلی-بی-سابقه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-سازمان-ملل-درباره-خطر-اعدام-شش-نفر-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-رسول-اکبری-فعال-کارگری-و-پسرخاله-جاویدنام-صفری-گلدسته/</loc>
+    <loc>https://recart.ir/news/روایت-یک-معترض-دی-ماه-از-شکنجه-در-بازداشت-صدای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/میلان-۱-۰-پارما-روسونری-هم-وارد-کورس-قهرمانی-شد/</loc>
+    <loc>https://recart.ir/news/دنفوس-با-تکمیل-خرید-آلفاگوم-ا-بر-خنک-سازی-مراکز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ما-یک-سفر-ساحلی-خانوادگی-با-پروازهای-رفت-و-برگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-ها-و-نه-شرکت-های-هوش-مصنوعی-باید-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتشار-۲۱۹-تن-گاز-طبیعی-و-نگرانی-از-تبعات-زیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پژوهشگران-راهی-برای-مقابله-با-تهدید-کامپیوترهای-کوانتومی-علیه-بیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حالت-دونفره-به-بازی-gta-6-آمد-اما-نه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
