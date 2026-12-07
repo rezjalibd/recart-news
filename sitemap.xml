@@ -31,7 +31,17 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دکترین-آیزنکوت-درباره-جمهوری-اسلامی-ایران-چه-می-گوید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اهورا-محمودی-جوانی-که-در-بازداشت-پلیس-سنندج-به-شدت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اهورا-محمودی-جوانی-که-در-بازداشت-پلیس-سنندج-به-شدت-520afe/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عباس-آخوندی-پاسخ-می-دهد-چرا-جنگ-ها-در-میدان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پشت-پرده-جشن-دولتی-از-شلاق-پرستو-احمدی-تا-مجوز/</loc>
+    <loc>https://recart.ir/news/محاکمه-نظامی-آمریکا-به-اتهام-استفاده-از-اطلاعات-محرمانه-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-آیزنکوت-می-تواند-بدون-برخورداری-از-اکثریت-پارلمان-نخست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-دخالت-در-امور-فرانسه-تا-تنش-با-ایران-شهردار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رایان-مورفی-و-لی-میشل-قبلا-درباره-صحبت-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وسواس-فیلمنامه-را-برای-the-indie-powerhouse-که-جنبه-شوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پارک-پینک-holiday-drop-ممکن-است-آخرین-فرصت-شما-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نایب-رئیس-هیئت-مدیره-lionsgate-می-گوید-بسیار-بر-ارزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سنگین-وزن-هالیوود-در-برابر-کنگره-درباره-اعتبار-فیلم-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رایان-مورفی-به-روزرسانی-هایی-در-مورد-glee-monster-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باربی-اولین-عروسک-رسمی-هانوکا-خود-را-با-ژاکت-منورا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-شریدان-و-جرمی-رنر-با-کنگره-صحبت-می-کنند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
