@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زلنسکی-در-لندن-هلند-و-بریتانیا-از-حمایت-های-گستردۀ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تهدید-بمب-گذاری-در-پرواز-ترکیش-ایرلاینز-فرودگاهی-در-کرواسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -292,6 +297,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-۲۰۲۷-اودیسه-پیشتاز-دیگر-غافلگیر-کرد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-دادگستری-ترامپ-ماه-ها-در-مورد-قرارداد-بحث-برانگیز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ورود-عراق-به-تلاش-های-میانجیگری-میان-تهران-و-واشنگتن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعداد-بینندگان-فقط-youtube-در-حال-حاضر-از-بینندگان-فقط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-قلم-تزریقی-تا-قرص-روزانه-وگووی-وارد-داروخانه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رسوایی-هورایزن-نرم-افزاری-که-صدها-انسان-بی-گناه-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-google-و-kaggle-s-ai-evaluation-intensive-بپیوندید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیل-آکمن-سرمایه-گذار-میلیاردر-در-یکی-از-داغ-ترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فولکس-واگن-گلف-بنزینی-برمی-گردد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تسک-بار-ویندوز-۱۱-سریع-تر-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/غذای-نیمروز-روزگار-سپری-شده-یک-فیلمساز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -821,7 +821,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استلا-لفتی-آهنگ-کریسمس-مورد-علاقه-خود-را-صحبت-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پدرو-پاسکال-پس-از-دریافت-نامزدی-گلدن-گلوب-در-جریان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-هاربر-در-فیلم-هر-چیزی-جز-ارواح-ساخته-کری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کری-کون-با-بازی-در-نقش-دیگری-از-برتا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیندی-کرافورد-پس-از-مرگ-پسرش-پریسلی-گربر-شتر-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کری-کون-با-بازی-در-نقش-دیگری-از-برتا-در-b7d41d/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داستان-عشق-سارا-پیجون-صحبت-می-کند-نامزدی-گلوب-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوین-کانر-کارگردان-سرزمینی-که-زمان-فراموش-شد-و-متل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتونی-ایپولیتو-50-سال-پس-از-نامزدی-سیلوستر-استالونه-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همه-چیزی-که-برای-کریسمس-می-خواهم-تو-هستی-ماریا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جعفر-جکسون-ستاره-مایکل-تیم-vfx-project-hail-mary-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نینا-گلد-در-حال-کار-در-بریتانیا-و-نیجریه-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
