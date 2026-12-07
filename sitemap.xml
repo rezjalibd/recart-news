@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گامبیا-جشن-هزاران-نفر-در-بانجول-برای-پیروزی-انتخاباتی-بارو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دردسر-تازه-نخست-وزیر-بریتانیا-روابط-با-مدیران-منچسترسیتی-زیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شبه-جزیره-ایبری-میزبان-پیشروی-بیشتر-گونه-های-مهاجم-زیان/</loc>
+    <loc>https://recart.ir/news/مستمری-دو-میلیونی-قسط-۴۰-میلیونی-سهم-معلولان-از-مسکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پشت-صحنه-فنی-بلک-فرایدی-دیجی-کالا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عربستان-سعودی-پیشگام-شکل-دهی-به-اوپک-پلاس-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-ممکن-است-با-یکی-از-بزرگ-ترین-پرونده-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-ویژگی-pixel-camera-باعث-می-شود-که-در-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مستند-نازا-سریال-سفر-و-شورش-دختران-بهترین-پیشنهادهای-فرهنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-فیلم-spider-man-beyond-the-spider-verse-مایلز-مورالس-در-آخرین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنده-جایزه-بزرگ-توکیو-کاور-منهول-خواهر-برادر-با-تخفیف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الیجا-وود-داستان-فیلم-جدید-ارباب-حلقه-ها-را-کنایه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیس-ویلنوو-برای-بازی-در-نقش-یک-شرور-باند-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-های-اسکار-موج-اول-منتقدان-و-پیشگامان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
