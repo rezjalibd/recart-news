@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-سازمان-ملل-درباره-خطر-اعدام-شش-نفر-در-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طرح-ناکام-ربودن-کیلیان-امباپه-هدایت-عملیات-از-زندان-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حزب-آیزنکوت-مخالفت-او-با-حمله-به-ایران-را-رد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کاتس-آیزنکوت-برای-جلوگیری-از-حمله-مشترک-به-ایران-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پنج-اتوبوس-برقی-۱۸-متری-به-تهران-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رصد-هوشمند-ادارات-تهران-اسامی-چهار-اداره-و-دستگاه-پرمصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رصد-هوشمند-ادارات-تهران-محدودیت-برق-برای-دستگاه-های-پرمصرف/</loc>
+    <loc>https://recart.ir/news/پروتزهای-صورت-در-اوکراین-کمک-به-سربازان-و-غیرنظامیان-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هلند-صدها-نفر-در-لاهه-در-حمایت-از-دیوان-کیفری/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-اسپیس-ایکس-می-گوید-جوشکاران-مرکز-داده-اکنون-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-ها-و-نه-شرکت-های-هوش-مصنوعی-باید-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرونده-بالقوه---با-عرض-پوزش-موارد---علیه-جنسن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-سی-دی-پلیرهای-قابل-حمل-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ice-اعتراف-کرد-که-تمرینی-را-که-مقامات-ارشد-زیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آژانس-امنیت-ملی-آمریکا-شاید-تحقیقات-هوش-مصنوعی-در-زمینه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-احتمالا-برای-ایجنت-های-هوش-مصنوعی-اپ-استور-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-احتمالا-یک-اپ-استور-اختصاصی-برای-عامل-های-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/واکنش-ای-اف-سی-به-شکایت-پرسپولیس-تهدید-به-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/backstreet-boys-هفدهمین-نمایش-residency-را-به-عنوان-بخشی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-فصل-totally-spies-در-یوتیوب-در-ایالات-متحده-منتشر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/roscoe-s-house-of-chicken-and-waffles-درهایش-را-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پخش-زنده-نامزدهای-گلدن-گلوب-را-تماشا-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-برادوی-گالیله-موزیکال-راک-به-رهبری-رائول-اسپارزا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
