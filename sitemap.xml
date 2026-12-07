@@ -636,6 +636,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کسب-و-کار-باتری-ال-جی-پس-از-حمله-سایبری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آلمانی-ها-لامبورگینی-را-به-یک-ابرخودرو-۵-۶-متری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تسلا-و-اسپیس-ایکس-به-دلیل-اختلاف-نظر-در-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داروی-جدید-چاقی-الی-لیلی-منجر-به-کاهش-وزن-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معضل-هوش-مصنوعی-ژنرال-z-سوار-قطار-شوید-یا-زیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/جدایی-احتمالی-آلگری-از-ناپولی-تودور-گزینه-اصلی-جانشینی-سرمربی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,12 +886,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اریکا-بادو-و-کیمیاگر-برای-کنسرت-میز-کوچک-npr-چراغ/</loc>
+    <loc>https://recart.ir/news/غافلگیری-و-غافلگیری-از-گلدن-گلوب-تلماسه-قسمت-سوم-ماهرشالا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غافلگیری-و-غافلگیری-از-گلدن-گلوب-تلماسه-قسمت-سوم-ماهرشالا/</loc>
+    <loc>https://recart.ir/news/بینندگان-در-مورد-درام-لباس-جدید-در-نتفلیکس-بسیار-اختلاف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-برای-می-دانستم-تو-را-می-شناختم-نامزد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اریکا-بادو-و-کیمیاگر-برای-کنسرت-میز-کوچک-npr-چراغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-معرفی-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وسواس-ایند-ناوارت-نامزد-گلدن-گلوب-برای-بازیگر-زن-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تام-کروز-پنج-سال-پس-از-بازگرداندن-سه-جایزه-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
