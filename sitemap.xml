@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-اینجا-اولین-عکس-از-تلسکوپ-فضایی-رومی-جدید-ناسا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-یک-مدیر-عامل-و-مشاور-عمومی-با-هم-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-kindle-نظرات-نویسنده-ها-را-دریافت-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سونو-می-خواهد-آنچه-را-که-به-عنوان-موسیقی-تولید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
