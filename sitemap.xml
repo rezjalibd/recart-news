@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتراض-معلمان-کردستان-به-اخراج-و-حبس-دانشجویان-و-استادان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روزنامه-ولت-جمهوری-اسلامی-برای-جلوگیری-از-اعتراضات-تازه-سرکوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-وجود-تعطیلی-گسترده-مدارس-وزیر-آموزش-وپرورش-هشدارها-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیوع-آنفلوانزا-مدارس-و-دانشگاه-های-چند-استان-تا-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -501,6 +501,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتقاد-روزنامه-کیهان-از-دولت-صدور-گواهینامه-موتورسیکلت-زنان-اولویت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انجمن-فین-تک-خواست-محدودیت-های-بانکی-سکوهای-تبادل-رمزارز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزایش-شدید-قیمت-فیدلیتی-الیت-و-شوال-بهمن-موتور-رشد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-16-آذر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرکت-املاک-و-مستغلات-من-بیش-از-2-میلیارد-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افزایش-۲۳-تا-۴۲-درصدی-محصولات-ایران-خودرو-ری-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همتی-محدودیت-های-ارزی-برداشته-شد-نگهداری-و-جابه-جایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی-5a463c/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-رونمایی-از-مدل-استاندارد-شیائومی-۱۸-مشخص-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-ها-و-نه-شرکت-های-هوش-مصنوعی-باید-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-یک-پروژه-طول-عمر-مخفی-در-بوتان-از-بین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-سرعت-پیشرفت-هوش-مصنوعی-امسال-۶-بار-من/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مقابله-چین-با-محتوای-بی-کیفیت-هوش-مصنوعی-۵۰۰-هزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عینک-هوشمند-شیائومی-ai-glasses-pro-پنجشنبه-با-قابلیت-فیلمبرداری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خرید-چت-جی-پی-تی-اشتراک-های-قانونی-و-ارزان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایلان-ماسک-سهام-اسپیس-ایکس-تا-چند-روز-دیگر-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دبیر-شورای-اطلاع-رسانی-دولت-همه-مکلف-به-اجرای-دقیق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-ممکن-است-با-یکی-از-بزرگ-ترین-پرونده-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فراخوان-افتا-برای-توسعه-شبکه-ملی-آزمایشگاه-های-ارزیابی-امنیتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مثبت-شدن-۴۴-۸-درصد-نمونه-های-تنفسی-از-نظر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-برای-مقابله-با-قاچاق-تراشه-های-پیشرفته-تدابیر-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
