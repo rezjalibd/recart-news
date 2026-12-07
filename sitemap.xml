@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کاتس-آیزنکوت-برای-جلوگیری-از-حمله-مشترک-به-ایران-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-مجتبی-خامنه-ای-و-قدرت-سپاه-تا-مجادله-دیپلماتیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادستان-کل-ایالات-متحده-می-گوید-که-او-معتقد-نیست/</loc>
+    <loc>https://recart.ir/news/از-قلم-تزریقی-تا-قرص-روزانه-وگووی-وارد-داروخانه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سنتکام-اعلام-کرد-یک-هواپیمای-خودی-اف-۱۶-آمریکا-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-آماده-تشکیل-دولت-جدید-اسرائیل-هستم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
