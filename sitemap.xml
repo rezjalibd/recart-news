@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آغاز-طرح-صدور-گواهینامه-موتورسیکلت-برای-زنان-در-ایران-آیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زنانی-که-کشته-شدند-و-نامشان-در-اخبار-نیامد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -151,6 +156,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رصد-هوشمند-ادارات-تهران-محدودیت-برق-برای-دستگاه-های-پرمصرف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادستان-کل-ایالات-متحده-می-گوید-که-او-معتقد-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گروه-هکری-حنظله-وابسته-به-وزارت-اطلاعات-گادی-آیزنکوت-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سهمیه-بندی-خاموش-نان-در-ایران-دولت-چگونه-خرید-نان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیدار-وزیران-خارجه-ایران-عربستان-و-چهار-کشور-منطقه-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
