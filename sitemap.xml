@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنگنده-های-لهستان-یک-هواپیمای-شناسایی-روسیه-را-بر-فراز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-حوثی-ها-به-ریاض-قدیمی-ترین-آسمان-خراش-عربستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طولانی-ترین-ترافیک-تاریخ-از-خوابیدن-راننده-ها-روی-آسفالت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکای-دنس-و-مدیاوان-قرارداد-تولید-فیلمنامه-ای-پنج-ساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-صنعت-نشان-می-دهد-که-موسیقی-تولید-شده-توسط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یوتیوب-درآمدزایی-از-موسیقی-های-کاملا-ساخته-شده-با-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آخرین-سفر-انسان-به-ماه-۱۶-آذر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمادهای-مختلف-ابری-در-فایل-های-مک-شما-چه-معنایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایالتی-که-بیشترین-مراکز-داده-عملیاتی-را-دارد-احتمالا-جایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-گزینه-جایگزین-ردیاب-تناسب-اندام-برای-کسانی-که-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
