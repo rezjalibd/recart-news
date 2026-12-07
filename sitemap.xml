@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حزب-یاشار-آیزنکوت-از-حمله-به-جمهوری-اسلامی-حمایت-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسلامی-رهبری-اجازه-مذاکرات-هسته-ای-را-نداده-است-بروند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیوری-و-جاشوا-پایان-سال-ها-انتظار-آنچه-باید-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتفاق-نظر-جریان-های-راست-چپ-و-میانه-اسرائیل-جمهوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نظرسنجی-ایران-در-صدر-اولویت-های-امنیتی-چپ-میانه-و/</loc>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-با-پیشنهاد-مذاکره-درباره-معماری-امنیتی-اروپا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,12 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعدام-با-جوخه-آتش-در-آمریکا-شاهدان-از-لحظه-شلیک/</loc>
+    <loc>https://recart.ir/news/میلیاردر-فرانسوی-در-بدو-ورود-به-دادگاه-رسیدگی-به-اتهامات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-جنسن-هوانگ-از-پرداخت-مالیات-بر-روی-میلیاردها-سهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ناشر-هری-پاتر-در-توافق-رکوردشکن-حق-نشر-از-انتروپیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-سکوی-رمزارز-در-آستانه-اتصال-به-درگاه-پرداخت-غیرحضوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تهدید-رمزنگاری-هوش-مصنوعی-برای-بیت-کوین-و-بانک-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-درایو-2027-lucid-gravity-gt-s-یک-suv-الکتریکی-دیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/امنیت-سایبری-شورای-عالی-فضای-مجازی-به-دنبال-حذف-ویندوز/</loc>
+    <loc>https://recart.ir/news/30-بهترین-بازی-ویدیویی-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-جئون-دو-یون-به-نامزدی-تاریخی-گلدن-گلوب-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنیس-ویلنوو-در-حال-فکر-کردنم-درباره-انتخاب-فلورنس-پیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-گلدن-گلوب-2027-اینجاست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گلدن-گلوب-فهرست-نامزدها-به-روز-رسانی-زنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
