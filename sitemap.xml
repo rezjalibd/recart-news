@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معاون-پزشکیان-مجتبی-خامنه-ای-مجوز-مذاکره-هسته-ای-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عراقچی-تفاهم-نامه-اسلام-آباد-دیگر-اعتبار-ندارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجمع-دوحه-موج-انتقاد-کشورهای-منطقه-از-سیاست-های-منطقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محسن-عالی-زاده-شهروند-ساکن-گچساران-بازداشت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازار-خودرو-ایران-در-سال-۱۴۰۵-کمبود-تولید-داریم-یا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کاهش-شدید-قیمت-بیت-کوین-رسانه-های-ترامپ-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شکاف-۷۵-میلیون-تومانی-میان-درآمد-و-هزینه-کارگران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خیز-غول-فناوری-اسپانیا-برای-تسخیر-بازار-فضا-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فولکس-واگن-گلف-بنزینی-برمی-گردد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسک-بار-ویندوز-۱۱-سریع-تر-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیزیک-دانان-برای-اولین-بار-حرکت-معکوس-نور-در-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تسلا-و-اسپیس-ایکس-از-ادغام-دو-شرکت-منصرف-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-چه-زمانی-طراحان-خودرو-از-خودروهایی-که-طراحی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-در-آینده-انرژی-و-جرم-جای-دلار-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افتتاحیه-لا-اسکالا-با-اتلو-وردی-در-مرکز-توجه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اندرو-اسکات-می-گوید-که-نامزدی-او-در-گلوب-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شارون-هورگان-تلویزیون-در-دهه-50-شما-مشکل-آشنایی-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-the-simpsons-movie-2-به-تقلید-از-انتقام-جویان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ستارگان-هری-پاتر-دومینیک-مک-لافلین-آرابلا-استانتون-و-آلستر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتونیو-باندراس-به-تیم-سازنده-اقتباس-موزیکال-take-the-lead/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادی-و-لوبیا-نتفلیکس-اولین-نگاه-از-انیمیشن-ریچ-مور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/shudder-to-think-اولین-آلبوم-را-از-سال-1997-فاش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
