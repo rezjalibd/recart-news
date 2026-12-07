@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-جنگل-ملی-سن-برناردینو-را-پس-از-حذف-نام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشدید-تدابیر-امنیتی-دولت-لبنان-در-پی-تداوم-اعتراضات-خیابانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زلنسکی-از-آمریکا-خواست-رویکرد-خود-در-قبال-روسیه-را/</loc>
+    <loc>https://recart.ir/news/لوفت-هانزا-۲-۵۵۲-میلیارد-یورو-برای-خرید-تاپ-پیشنهاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مشاور-تپسی-و-زودکس-انحصار-اسنپ-فود-به-ضرر-مصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عربستان-سعودی-پیشگام-شکل-دهی-به-اوپک-پلاس-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-برای-مقابله-با-قاچاق-تراشه-های-پیشرفته-تدابیر-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-تلویزیون-ها-به-جای-displayport-از-hdmi-استفاده-می/</loc>
+    <loc>https://recart.ir/news/مستند-نازا-سریال-سفر-و-شورش-دختران-بهترین-پیشنهادهای-فرهنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -842,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پدر-ناشناس-cd-درگذشت-مخترعی-که-مسیر-صنعت-موسیقی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوین-گادلی-خواننده-و-درامر-10-سی-سی-مرده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عشق-ممکن-برنده-بهترین-فیلم-در-جوایز-انجمن-منتقدان-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندگان-جایزه-lafca-عشق-احتمالی-بهترین-فیلم-سال-انتخاب-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوین-گادلی-موسس-درامر-10-سی-سی-که-پشت-سر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
