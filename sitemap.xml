@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هتل-های-پیشگام-اروپایی-که-دنیای-سفر-را-دگرگون-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اروپا-امروز-لوپن-از-فرانسه-ایتالیا-و-اسپانیا-می-خواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-در-آستانه-اعلام-تشکیل-دولت-جدید-اسرائیل-تعداد-کرسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۳۶۲-هزار-قرص-کپتاگون-در-ریف-دمشق-کشف-و-۳/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پرویز-فلاحی-پور-بازیگر-سینما-تئاتر-و-تلویزیون-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-ایران-تا-چین-و-آمریکا-بازار-گرم-سریال-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-فیلم-مستقل-بریتانیا-ساختمان-ها-را-می-بینم-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bifas-ساختمان-ها-را-می-بینم-که-مانند-رعد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
