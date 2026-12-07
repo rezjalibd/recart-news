@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اهورا-محمودی-جوانی-که-در-بازداشت-پلیس-سنندج-به-شدت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتانیاهو-جمهوری-اسلامی-از-روی-کار-آمدن-دولت-آیزنکوت-استقبال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تفتیش-منزل-ممنوع-الخروجی-و-تشکیل-پرونده-قضایی-برای-پویان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اهورا-محمودی-جوان-۲۷-ساله-ساکن-سنندج-پس-از-ضرب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راهنمای-هدیه-سلامتی-و-تناسب-اندام-the-verge-s-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داروی-جدید-چاقی-retatrutide-به-عنوان-قوی-ترین-داروی-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-farmer-s-dog-first-impressions-2026-بلیط-سریع-السیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-عامل-allstate-می-گوید-قطع-گسترده-فناوری-ضروری-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ربات-سرباز-در-چین-و-اپتیموس-در-راه-بازار-دور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مطالعه-جدید-مصرف-داروی-خواب-ملاتونین-می-تواند-ریسک-نارسایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ورود-رسمی-ائتلاف-سوم-نصر-پویا-نامزدهای-خود-را-معرفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/استقلال-۱-۱-نفتچی-سه-امتیاز-در-دقیقه-۱-۹۰-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایشگاه-فیلم-کوتاه-thr-presents-2026-پرسش-و-پاسخی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-هاربر-به-هر-چیزی-جز-ارواح-کاری-بارکر-پیوست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لاین-آپ-electric-forest-drops-2027-با-ninajirachi-b2b-porter/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
