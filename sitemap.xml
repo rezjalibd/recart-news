@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بزرگ-ترین-گذرگاه-حیات-وحش-جهان-در-کالیفرنیا-افتتاح-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قرص-لاغری-نوو-از-۲۱-دسامبر-در-داروخانه-های-دانمارک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یوونتوس-۴-۰-اودینزه-پنجمین-پیروزی-خانگی-متوالی-شاگردان-اسپالتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مستمری-دو-میلیونی-قسط-۴۰-میلیونی-سهم-معلولان-از-مسکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -471,6 +471,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تکنوگلد-به-سامانه-ناظر-معاملات-آنلاین-طلا-متصل-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزایش-۴۰-درصدی-قیمت-پژو-۲۰۷-خرید-یک-هاچ-بک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پارادوکس-رقابت-در-اقتصاد-پلتفرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایران-خودرو-نقشی-در-تعیین-قیمت-خودرو-در-بازار-آزاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افزایش-۲۳-تا-۴۲-درصدی-محصولات-ایران-خودرو-ری-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -481,7 +506,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی/</loc>
+    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی-5a463c/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -576,31 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/باکس-آفیس-چین-clayface-از-دی-سی-بالاتر-از-hexed/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-2026-ایالات-متحده-با-وجود-فریم-کند-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sunrise-on-the-reaping-نیم-میلیارد-را-در-باکس-آفیس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-و-بهترین-دوستم-هر-سال-8-فرزندمان-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عربستان-سعودی-پیشگام-شکل-دهی-به-اوپک-پلاس-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-آمریکا-محدود-کردن-پژوهش-های-رمزنگاری-با-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سم-آلتمن-تحولات-ناشی-از-هوش-مصنوعی-بیشتر-شبیه-رنسانس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلاد-code-بدون-اطلاع-کاربران-از-توکن-های-آن-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-زیرساخت-سازمان-نباید-به-یک-موقعیت-جغرافیایی-وابسته-باشد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-بینی-سم-آلتمن-هوش-مصنوعی-می-تواند-۱۰۰۰-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-سهام-اسپیس-ایکس-تا-چند-روز-دیگر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,27 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/4-ویژگی-زیر-رادار-samsung-galaxy-watch-که-ممکن-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ios-در-مقابل-android-چگونه-رویکردهای-امنیتی-آنها-متفاوت-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیکون-با-دوربین-جدید-z70-چند-رکورد-جهانی-در-دنیای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-روزرسانی-one-ui-9-سامسونگ-ممکن-است-سرعت-گوشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-راه-برای-اینکه-آیپد-قدیمی-خود-را-سریعتر-احساس/</loc>
+    <loc>https://recart.ir/news/آخرین-کنسرت-مجید-انتظامی-هم-لغو-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-مارشال-در-مورد-شیاطین-و-عاشقانه-های-میان-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الیجا-وود-داستان-فیلم-جدید-ارباب-حلقه-ها-را-کنایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
