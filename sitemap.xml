@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دوسال-حبس-برای-نوجوان-۱۷-ساله-به-دلیل-اعتراضات-دی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نگاه-آیزنکوت-به-جمهوری-اسلامی-چگونه-است-آیا-او-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موج-آنفلوانزا-در-ایران-چرا-امسال-این-قدر-گسترده-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حذف-الگوریتم-از-اینستاگرام-امکان-پذیر-شد-اما-نه-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-های-آنهات-از-انجلی-پاتیل-با-فیلم-های-علمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیم-skydance-با-mediawan-برای-تولید-درام-های-تلویزیونی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتفلیکس-از-اولین-نگاه-به-فیلم-عاشقانه-قطب-جنوب-shiver/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-لحظه-ای-را-که-می-دانست-درباره-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
