@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عراقچی-از-آمار-حکومتی-کشتار-دی-دفاع-کرد-جای-هزاران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زری-وروجک-خنده-ای-به-تلخی-تجربه-زن-بودن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -161,6 +166,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-مدعی-است-که-یک-قایق-پهپاد-آمریکایی-را-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وینسنت-بولوره-هنگام-ورود-به-دادگاه-پاریس-برای-محاکمه-بنادر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتراض-معلمان-کردستان-به-اخراج-و-حبس-دانشجویان-و-استادان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روزنامه-ولت-جمهوری-اسلامی-برای-جلوگیری-از-اعتراضات-تازه-سرکوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-شیرین-عبادی-در-واتیکان-درباره-اعدام-ها-و-سرکوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شایعه-شده-پردازنده-52-هسته-ای-اینتل-می-تواند-amd/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/توافق-جنجالی-انویدیا-با-دولت-چین-لو-رفت-کمک-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاسیو-دو-ساعت-مچی-جدید-با-عمر-باتری-۱۰-ساله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگان-صنعت-فناوری-برای-یکپارچه-سازی-عامل-های-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/reddit-در-حال-گسترش-تأیید-سن-و-کار-بر-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشکل-اعصاب-خردکن-حذف-پوشه-ها-در-ویندوز-سرانجام-حل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/reddit-اکنون-از-فناوری-پیش-بینی-سن-خود-در-سطح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/غذای-نیمروز-روزگار-سپری-شده-یک-فیلمساز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشا-کنید-آشر-با-هیجان-از-دختر-6-ساله-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/82-صحبت-های-اصلی-درباره-اینکه-چه-چیزی-آنها-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طولانی-ترین-پیشروترین-بیلبورد-داغ-100-شماره-1-choosin-texas/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-منشور-می-گوید-که-شرکت-برای-ذخیره-ویدیو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cbs-برای-فصل-2027-2028-اسپین-آف-sheriff-country-edgewater-medical/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پلیس-تحقیقات-مربوط-به-تجاوز-جنسی-روبی-رز-علیه-کیتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کانیه-وست-دو-دعوای-حقوقی-کارکنان-آکادمی-دوندا-در-مورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-wicked-جنافر-نیوبری-و-جسی-دیویدسون-در-پرواز-ساوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-دختران-رقص-پاپ-2026-دوران-سوئیفتین-40-را-گسترش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-برنده-صورتحساب-حقوقی-600-هزار-دلاری-از-شاکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنت-مک-تیر-برای-سریال-هری-پاتر-پارچه-ای-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
