@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عفو-بین-الملل-خواستار-توقف-حکم-اعدام-نوید-نجاران-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-سقوط-ارزش-پول-ایران-به-سود-دولت-تمام-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-سازمان-ملل-درباره-خطر-اعدام-شش-نفر-در-ایران/</loc>
+    <loc>https://recart.ir/news/صنعت-خودروی-اروپا-چه-سرنوشتی-دارد-و-آیا-می-توان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الوصل-۴-۲-الاتحاد-درخشش-ادامه-دار-مهدی-طارمی-با-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اکوادور-سیل-مرگبار-صدها-خانه-را-در-ساحل-اقیانوس-آرام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فراتر-از-دیدنی-ها-سه-دانشمند-که-فهم-ما-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۶-آذر-۱۴۰۵-۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/blue-origin-بزوس-10-میلیارد-دلار-از-یک-who-s/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارزش-a24-پس-از-سرمایه-گذاری-xn-در-گلدن-گلوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خیز-غول-فناوری-اسپانیا-برای-تسخیر-بازار-فضا-و-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پلی-استیشن-5-دوباره-موجود-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بال-و-doordash-در-حالی-که-تحویل-پهپاد-به-جریان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترس-از-رمزنگاری-هوش-مصنوعی-یک-مشکل-ارتباطی-را-آشکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-این-دستور-هوش-مصنوعی-از-یک-عکس-۱۰-زاویه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوشی-شیائومی-۱۸-بنفش-با-بدنه-شبیه-بلورهای-یخ-خودنمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-با-صبحانه-تاکو-بل-رابطه-عشق-و-نفرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اعلام-نامزدهای-جوایز-گلدن-گلوب-۲۰۲۷-اودیسه-با-۹-نامزدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایند-ناوارت-در-چالش-برانگیزترین-صحنه-در-وسواس-و-آنچه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داستان-عشق-سارا-پیجون-صحبت-می-کند-نامزدی-گلوب-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوین-کانر-کارگردان-سرزمینی-که-زمان-فراموش-شد-و-متل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتونی-ایپولیتو-50-سال-پس-از-نامزدی-سیلوستر-استالونه-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همه-چیزی-که-برای-کریسمس-می-خواهم-تو-هستی-ماریا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جعفر-جکسون-ستاره-مایکل-تیم-vfx-project-hail-mary-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,7 +896,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/همه-چیزی-که-برای-کریسمس-می-خواهم-تو-هستی-ماریا/</loc>
+    <loc>https://recart.ir/news/همه-چیزی-که-برای-کریسمس-می-خواهم-تو-هستی-ماریا-d6e517/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تحلیل-گلدن-گلوب-فیلم-های-غیرانگلیسی-زبان-رکورد-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جلد-قاتلان-کری-آندروود-از-طرفداران-مشتاق-در-جریان-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جک-وایت-هال-میزبان-جوایز-brit-2027-می-شود-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تجاوزات-جنسی-پردیس-های-ما-را-آزار-می-دهد-شهر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-های-گلدن-گلوب-ایند-ناوارت-برای-آرام-کردن-اعصابش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آشر-یک-کیف-لوکس-به-یونگ-میامی-هدیه-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جک-کیسی-استرجیل-سیمپسون-و-کنت-میلر-به-نقطه-ماشه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
