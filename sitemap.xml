@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یکی-از-تنظیمات-whatsapp-ممکن-است-به-آرامی-تلفن-شما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-به-قراردادهای-محرمانه-برای-پروژه-های-مرکز-داده-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نامه-قانونگذار-در-مورد-بررسی-معاملات-مرکز-داده-ایلان-ماسک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تلاش-های-پوچتینو-برای-بازسازی-منچستریونایتد-روزی-۱۲-ساعت-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-کاملا-مطمئنا-اعتبار-مالیاتی-فدرال-فیلم-دیر-یا-زود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-شریدان-و-ران-هاوارد-از-کنگره-می-خواهند-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آن-شب-بسیار-شگفت-انگیز-بود-قبل-از-پخش-ویژه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
