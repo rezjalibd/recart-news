@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خط-ونشان-دوباره-رادان-برای-کافه-ها-و-رستوران-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فولکر-تورک-جمهوری-اسلامی-پس-از-خیزش-دی-سرکوب-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حذف-اجباری-صفحات-اینستاگرام-و-هشدار-به-خانواده-های-جاویدنامان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بسنت-برای-نخستین-بار-در-۴۷-سال-ایران-تا-پایان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-در-امور-حقوق-بشر-خواستار-توقف/</loc>
+    <loc>https://recart.ir/news/راست-افراطی-برای-نخستین-بار-پس-از-جنگ-جهانی-دوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-برنهام-و-زلنسکی-در-داونینگ-استریت-پینگ-پنگ-بازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ضیافت-نوبل-سرآشپزهای-برتر-سوئد-با-غذاهایی-برگرفته-از-سنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/the-verge-s-2026-در-حال-بررسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-احیای-فناوری-یکپارچهسازی-با-سیستمعامل-و-مشکل-ارتباطی-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وضعیت-امنیت-سایبری-شرکت-برق-منطقه-ای-تهران-بررسی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روی-لیتیوم-یون-حرکت-کنید-باتری-های-حرارتی-در-حال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اینستاگرام-هنگامی-که-نوجوانان-با-کلاهبرداران-احتمالی-جنایتکار-ارتباط-برقرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرچمدار-بعدی-ویوو-نمایشگر-بزرگ-تر-باتری-پرظرفیت-تر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کوله-پشتی-لپ-تاپ-برای-کار-مسافرت-و-موارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اودیسه-کریستوفر-نولان-پیشتاز-جوایز-گلدن-گلوب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رادا-مهتا-فیلمساز-sūnna-نقش-ملیله-ای-از-پیوند-فرهنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنیفر-لوپز-به-جشن-بیستمین-سالگرد-o2-arena-پیوست-ترکیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اورلی-شوکا-در-نقشی-تکرارشونده-در-کنار-استنلی-توچی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
