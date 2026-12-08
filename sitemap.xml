@@ -411,6 +411,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برای-پرداخت-قبض-گرمایش-مشکل-دارید-چند-تغییر-کوچک-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برای-۲۰۲۷-و-سال-های-بعد-آماده-ترین-شرکت-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجله-خبری-۱۷-آذر-۱۴۰۵-۸-دسامبر-۲۰۲۶---بامدادی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صادرات-چین-نزدیک-به-یک-سوم-افزایش-یافت-مازاد-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +472,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/50-تخفیف-کد-تبلیغاتی-doordash-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-peacock-40-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-at-t-50-دلار-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -571,36 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-ها-حاکی-از-آن-است-که-نقض-داده-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-یک-gpu-دست-دوم-در-اینجا-چیزی-است-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-این-پیشنهاد-شروع-تعطیلات-همچنان-می-توانید-50-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/blue-origin-بزوس-10-میلیارد-دلار-از-یک-who-s/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-قیمت-نفت-20-درصد-سقوط-کرده-در-حالی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنچه-افراد-باهوش-درباره-شکست-مذاکرات-ادغام-تسلا-و-اسپیس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نخستین-تصاویر-تلسکوپ-فضایی-جدید-ناسا-عظمت-کیهان-را-آشکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -657,6 +657,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-انبار-خانه-30-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-کوپن-دل-20-درصد-تخفیف-برای-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدها-و-معاملات-کوپن-paramount-برای-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوپن-های-wayfair-تا-80-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-ulta-تا-20-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-تخفیف-های-نایک-30-برای-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-حقوقی-ایرانی-در-۱۴۰۵-چیستارا-و-هفت-ابزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویدیویی-هیجان-انگیز-از-ویژگی-now-bar-در-رابط-کاربری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -751,46 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-یک-مدیر-عامل-و-مشاور-عمومی-با-هم-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-کاهش-مالیات-تا-هوش-مصنوعی-شومر-اولویت-های-دموکرات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/5-ابزار-مفیدی-که-می-خواهید-با-لپ-تاپ-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/instinct-و-doordash-برای-تحویل-توسط-نماینده-با-هم-همکاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-عامل-هوش-مصنوعی-مایکروسافت-می-گوید-که-مدل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توافق-nvidia-با-یک-تنظیم-کننده-چینی-عمیق-تر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-به-روز-رسانی-ویندوز-11-دیگر-نیازی-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-هک-که-هر-کاربر-تقویم-گوگل-باید-بداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تلاش-های-پوچتینو-برای-بازسازی-منچستریونایتد-روزی-۱۲-ساعت-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گروه-دخترانه-کی-پاپ-newjeans-به-عنوان-یک-دوتایی-بازمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برونو-مارس-اشتیاق-خود-را-به-کشتی-در-مکزیک-نشان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیت-اوفلین-توضیح-می-دهد-که-چگونه-کریسمس-با-نامزدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
