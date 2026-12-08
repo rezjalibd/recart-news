@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-در-امور-حقوق-بشر-خواستار-توقف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-از-تلاش-برای-ایجاد-سازوکار-تازه-نظارت-بر-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرگ-شهروندی-پس-از-درگیری-با-ماموران-در-رابطه-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شماری-از-تشکل-های-دانشجویی-خواستار-سازمان-دهی-اعتراضات-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -661,6 +661,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-dyson-25-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدهای-تبلیغاتی-chewy-50-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تصاویر-از-تلسکوپ-فضایی-روم-نانسی-گریس-باورنکردنی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درایورهای-استودیو-در-مقابل-درایورهای-آماده-بازی-برای-رایانه-شخصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
