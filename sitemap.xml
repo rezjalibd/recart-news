@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-پاکستان-به-زرنج-طالبان-۳-نیروی-امنیتی-کشته-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خط-ونشان-دوباره-رادان-برای-کافه-ها-و-رستوران-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/توافق-دوساله-فدراسیون-والیبال-با-جولیانی-مربی-ایتالیایی-روی-نیمکت/</loc>
+    <loc>https://recart.ir/news/کلید-قطع-اضطراری-در-بسته-تجاری-جدید-اتحادیه-اروپا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خلاقانه-یا-کم-زحمت-ادای-احترام-بنکسی-به-مایکل-کین/</loc>
+    <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bts-با-تور-رکوردشکن-از-کی-پاپ-در-نمودارهای-boxscore/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سود-خطوط-هوایی-با-وجود-رشد-دوباره-ترافیک-مسافران-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشاوره-سرمایه-گذاری-چیست-و-چرا-سیگنال-خرید-برای-سود/</loc>
+    <loc>https://recart.ir/news/مایکروسافت-خواستار-قوانین-ایمنی-فوری-است-زیرا-می-گوید-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانشمند-ارشد-openai-باید-برای-پیشرفت-هوش-مصنوعی-نقطه-توقف/</loc>
+    <loc>https://recart.ir/news/ماریانا-روندون-و-ماریته-اوگاس-برای-نویسندگی-و-کارگردانی-اقتباسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-pokémon-wild-card-a-trading-card-game-player-with/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برنده-انسی-ویولونیست-در-حالی-که-کارگردان-اروین-هان-وولا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانواده-ناکارآمد-در-سریال-درام-جدید-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-درام-تاریخی-با-نسخه-9-1-در-imdb-هم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
