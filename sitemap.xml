@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدارس-دولتی-اسلامی-بریتانیا-حجاب-را-از-پنج-سالگی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راست-افراطی-برای-اولین-بار-پس-از-جنگ-جهانی-دوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -361,6 +366,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/in-the-megachurch-ryo-asai-در-مراسم-افتتاحیه-پایان-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آینده-چشم-انداز-آینده-مدیران-اجرایی-ایالات-متحده-هشت-پروژه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صدا-و-سیمای-آلمانی-در-تلاقی-به-عنوان-حزب-راست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/rupaul-s-dragcon-رسما-در-سال-2027-با-پخش-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/aoc-برای-سنا-در-سال-2028-نامزد-می-شود-نه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هنوز-دیر-نیست-که-تا-50-تخفیف-vuori-بگیرید-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روزی-که-رهاکردن-۱-۵-میلیون-بادکنک-یک-شهر-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیرعامل-مرتبط-با-مگاسپیید-به-توطئه-برای-انتقال-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پست-شغلی-anthropic-نشان-داد-که-در-حال-ساخت-روبات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروشنده-کوتاه-مدتی-که-ماه-ها-پیش-انویدیا-را-فراخواند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمازون-دوباره-ربات-های-تحویل-را-برای-تحویل-به-مشتریان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آپدیت-جدید-گوگل-پلی-با-پیش-نمایش-قابلیت-های-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هفته-ششم-لیگ-قهرمانان-صدرنشینی-بارسلونا-شکست-سنگین-بایرن-مونیخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -841,17 +841,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/anuel-aa-با-real-hasta-la-muerte-ii-به-انتظار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محاکمه-تجاوز-چندگانه-و-جنایات-جنسی-اریک-واینبرگ-تهیه-کننده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برادران-وارنر-قراردادی-چند-ساله-برای-اولین-نگاه-با-کارگردان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاول-دبلیو-داونز-لوسیا-آنیلو-خالقان-هک-از-مشوق-مالیاتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمپانی-برادران-وارنر-با-مت-ریوز-فیلمساز-بتمن-و-ششمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/برونو-مارس-در-سومین-نمایش-خود-در-مکزیک-در-نقش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برادران-وارنر-قرارداد-چندساله-اولین-نگاه-را-با-مت-ریوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیم-جیمز-get-intimate-را-در-نمایش-کوچک-نیویورک-تماشا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پخش-آنلاین-رایگان-آلن-جکسون-آخرین-نمایش-را-کجا-تماشا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-مرگ-پریسلی-گربر-در-مستند-جدید-ساعت-های-پایانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رفته-اما-فراموش-نشده-نوازندگانی-که-در-سال-2026-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
