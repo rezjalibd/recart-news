@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کردپا-فشار-ماموران-امنیتی-به-خانواده-اوین-یوسفی-فعال-سیاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نگرانی-از-تلاش-نتانیاهو-برای-ایجاد-بحران-مقام-های-آمریکایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اهورا-محمودی-جوان-سنندجی-پس-از-مجروح-شدن-در-بازداشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روز-دانشجو-در-امیرکبیر-هم-زمان-با-حضور-سخنگوی-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نداشتن-میزبانی-و-پرواز-های-طولانی-دلایل-نکونام-برای-ناکامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محکومیت-زندان-یک-مرد-ایرانی-آلمانی-در-هامبورگ-برای-آزار-اینترنتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/منوچهر-فلاح-زندانی-سیاسی-محبوس-در-زندان-لاکان-رشت-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-نام-۷-نفتکش-مرتبط-با-جمهوری-اسلامی-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -671,6 +671,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پرچمدار-جدید-پردازنده-های-لپ-تاپی-اینتل-احتمالا-هیچ-تفاوتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-محقق-سابق-آنتروپیک-می-خواهد-تست-ایمنی-شکسته-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدها-و-کوپن-های-تبلیغاتی-newegg-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-انبار-خانه-30-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
