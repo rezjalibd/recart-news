@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تناقضات-جدی-در-پرونده-دانیال-جهانیان-تولدش-بود-صدایش-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسنت-برای-نخستین-بار-در-۴۷-سال-ایران-تا-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-در-امور-حقوق-بشر-خواستار-توقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیوری-و-جاشوا-پایان-سال-ها-انتظار-آنچه-باید-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-بازداشت-۳شهروند-دیگر-شمار-بازداشت-شدگان-اعتراضات-آبدانان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-شهروندی-پس-از-درگیری-با-ماموران-در-رابطه-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -661,6 +661,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-از-هوش-مصنوعی-اسپیس-ایکس-شکایت-کرد-واحد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-squarespace-50-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدهای-تبلیغاتی-dyson-25-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روتر-وای-فای-شما-می-تواند-در-برابر-دماهای-شدیدتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-و-وکیل-برتر-انویدیا-نمی-توانند-داستان-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تصاویر-از-تلسکوپ-فضایی-روم-نانسی-گریس-باورنکردنی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
