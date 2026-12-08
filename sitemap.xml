@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-و-وکیل-برتر-انویدیا-نمی-توانند-داستان-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولین-تصاویر-از-تلسکوپ-فضایی-روم-نانسی-گریس-باورنکردنی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پژوهشگران-از-وجود-یک-لایه-رادیواکتیو-وسیع-در-سمت-نزدیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تلاش-های-پوچتینو-برای-بازسازی-منچستریونایتد-روزی-۱۲-ساعت-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امی-راسوم-با-شروع-کار-در-فصل-۲-furious-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-پسرهای-ساحلی-فاش-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سلیقه-عالی-و-پیوندهای-قوی-با-استعدادها-تد-ساراندوس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیموتی-باسفیلد-می-گوید-پس-از-اخراج-پرونده-سوء-استفاده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زندایا-هانا-اینبیندر-ساندرا-هولسر-و-سایرین-نامزد-چندین-جایزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
