@@ -31,7 +31,17 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-زندان-لاکان-و-۱۱-فرد-۲۱-شرکت-و-۲/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-پاکستان-به-زرنج-طالبان-۳-نیروی-امنیتی-کشته-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پل-آنکا-دیوید-فاستر-اندی-گارسیا-باربارا-ماندرل-و-دیوید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,17 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عراقچی-آمار-غیردولتی-قربانیان-اعتراضات-دی-را-مضحک-خواند-استقبال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اهورا-محمودی-جوان-۲۷ساله-پس-از-ضرب-وجرح-در-بازداشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کلید-قطع-اضطراری-در-بسته-تجاری-جدید-اتحادیه-اروپا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/aoc-برای-سنا-در-سال-2028-نامزد-می-شود-نه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,12 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انگشت-اتهام-به-سوی-همسرش-مرگ-مشکوک-پدیده-۲۰-ساله/</loc>
+    <loc>https://recart.ir/news/زنان-بیشترین-آسیب-را-از-افزایش-شیوع-کمردرد-متحمل-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدایای-فنی-برای-نوجوانان-از-عملی-تا-عجیب-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اختلال-در-فعالیت-پتروشیمی-ها-تامین-مواد-اولیه-صنایع-پایین/</loc>
+    <loc>https://recart.ir/news/آزمایش-ربات-های-تحویل-آمازون-که-بسته-ها-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/13-میلیون-بیننده-در-یک-هفته-برای-داستان-عجیب-و/</loc>
+    <loc>https://recart.ir/news/ars-live-چگونه-مطمئن-شویم-که-هوش-مصنوعی-به-نفع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-لپ-تاپ-برای-دانشجویان-دانشگاه-2026-مک-بوک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تداوم-مشکل-جیلبریک-چت-بات-های-هوش-مصنوعی-به-کاربر/</loc>
+    <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جزئیات-مدل-های-سری-گلکسی-s27-در-پایگاه-داده-fcc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینتل-با-پردازنده-۵۲-هسته-ای-و-۲۸۸-مگابایت-کش/</loc>
+    <loc>https://recart.ir/news/آری-فولمن-کارگردان-والس-با-بشیر-در-مستند-جدید-تابو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زلدا-پرکینز-قربانی-و-مبارز-هاروی-واینستین-می-گوید-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-های-دیزنی-انگلستان-توسط-bfi-حفظ-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنده-انسی-ویولونیست-در-حالی-که-کارگردان-اروین-هان-وولا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
