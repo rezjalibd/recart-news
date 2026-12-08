@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راست-افراطی-برای-اولین-بار-پس-از-جنگ-جهانی-دوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عذرخواهی-حامی-قدیمی-ترامپ-از-خانواده-اوباما-بابت-توهین-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روایت-سوری-ها-دو-سال-پس-از-سقوط-اسد-فقط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -356,6 +366,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آینده-چشم-انداز-آینده-مدیران-اجرایی-ایالات-متحده-هشت-پروژه-825a33/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسم-حیوان-دست-اموز-بد-کاخ-سفید-دونالد-ترامپ-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/aoc-برای-سنا-در-سال-2028-نامزد-می-شود-نه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایانی-خوش-در-جدال-سخت-با-گل-ولای-۹-راس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-چهار-هزار-سال-زندگی-در-شهر-باستانی-هگرا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ازبکستان-پسماندهای-قدیمی-معدن-را-به-فلزات-نو-برای-گذار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مردی-پس-از-خوردن-سالاد-گوشت-خرس-مملو-از-کرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاربران-کلاسیک-outlook-از-یک-گلوله-مهاجرت-اجباری-2027-طفره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ردیاب-هوشمند-جدید-یوگرین-با-یک-بار-شارژ-تا-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایکروسافت-عوامل-هوش-مصنوعی-از-انسان-ها-فرار-می-کنند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برندگان-مسابقه-عکاسی-شفق-قطبی-۲۰۲۶-مشخص-شدند-رقص-نور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-استفاده-از-claude-را-برای-تحقیق-در-مورد-آسیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزارت-دادگستری-megaspeed-را-به-قاچاق-چیپ-انویدیا-مرتبط-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هفته-ششم-لیگ-قهرمانان-صدرنشینی-بارسلونا-شکست-سنگین-بایرن-مونیخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -841,12 +841,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برونو-مارس-در-سومین-نمایش-خود-در-مکزیک-در-نقش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برادران-وارنر-قرارداد-چندساله-اولین-نگاه-را-با-مت-ریوز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ejae-در-مورد-چه-چیزی-کریسمس-در-نیویورک-را-بسیار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برونو-مارس-در-سومین-نمایش-خود-در-مکزیک-در-نقش/</loc>
+    <loc>https://recart.ir/news/برونو-مارس-در-سومین-نمایش-خود-در-مکزیک-در-نقش-8604be/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/abigail-cowen-و-ryan-bown-در-استرالیا-در-rom-com-stranded/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شگفت-انگیزترین-چیز-در-مورد-100-داغ-آخر-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-music-upfront-connecting-music-biz-برندها-و-آژانس-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
