@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/kai-cenat-قراردادی-را-با-آمازون-امضا-می-کند-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یادآوری-برای-برنده-شدن-در-قرعه-کشی-سالانه-charity-drive/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چشم-بانک-مرکزی-به-دلارهای-مردم-در-پی-توقف-صادرات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انتشار-اولین-تصاویر-تلسکوپ-فضایی-جدید-ناسا-چقدر-جهان-زیباست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nano-banana-3-گوگل-لایه-هایی-را-برای-ویرایش-حرفه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-با-رونمایی-نانو-بنانا-۳-به-قلمرو-فتوشاپ-هجوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/claude-duet-در-مقابل-chatgpt-dots-نحوه-مقایسه-این-عوامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شش-پیشرفت-تلفن-همراه-نوکیا-که-شاید-از-آنها-اطلاعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امیدواری-برای-باز-شدن-پنجره-پول-استقلال-به-حساب-ساپینتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-مک-دونالد-در-مورد-آهنگ-افتتاحیه-حماسی-grand-theft/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویرجینی-افیرا-در-مورد-موفقیت-غافلگیرکننده-گلدن-گلوب-از-ریوسکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کامرون-موناگان-هری-بوش-جوان-در-تریلر-پیش-درآمد-شروع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-اینجا-پنج-خواننده-ای-هستند-که-قسمت-پایانی-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الیزابت-روم-و-ماریو-ون-پیبلز-به-جیسون-لودر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-4-allegiance-پلیس-cbc-با-چالش-های-جدیدی-روبرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-beck-lines-up-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
