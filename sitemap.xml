@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-شبکه-دور-زدن-تحریم-های-تهران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نماینده-مجلس-کل-اروپا-در-تیررس-موشک-های-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کردپا-فشار-ماموران-امنیتی-به-خانواده-اوین-یوسفی-فعال-سیاسی/</loc>
+    <loc>https://recart.ir/news/آمادگی-پنتاگون-برای-خروج-نیروها-از-اروپا-و-توقف-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -257,6 +262,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بزرگ-ترین-خودروساز-چین-در-۴-بازار-اروپایی-از-تسلا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صدا-و-سیمای-آلمانی-در-تلاقی-به-عنوان-حزب-راست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موج-جدید-کلاهبرداری-از-مالکان-خودرو-در-چین-از-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزد-راست-افراطی-آلمان-در-دور-نخست-زأی-گیری-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هفته-ای-۳۵۰-هزار-پوند-قرارداد-دکلان-رایس-با-آرسنال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شرکت-های-هوش-مصنوعی-به-ترس-از-فاجعه-دامن-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-پچ-gta-6-این-اشکال-عجیب-مه-گرما-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-می-توان-میزان-رم-مورد-استفاده-discord-را-کاهش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پس-از-کارایی-و-عملکرد-پلتفرم-جدید-lucid-بر-هزینه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ابزار-ساخت-بازی-با-هوش-مصنوعی-roblox-در-ایالات-متحده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/باشگاه-بارسلونا-نخستین-آکادمی-رسمی-خود-در-سوریه-را-افتتاح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-یک-دقیقه-آنجا-باش-توماس-رت-با-کامیون-هایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-اینجا-پنج-خواننده-ای-هستند-که-قسمت-پایانی-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الیزابت-روم-و-ماریو-ون-پیبلز-به-جیسون-لودر-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فصل-4-allegiance-پلیس-cbc-با-چالش-های-جدیدی-روبرو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تور-beck-lines-up-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-پایانی-سری-هری-پاتر-اولین-نگاه-به-peeves-the/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فینیاس-اولین-ضربه-100-انفرادی-خود-را-با-کاور-ویروسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خاطرات-جدایی-سوفیا-فرانکلین-باباش-را-صدا-کن-یک-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-استرالیایی-کانتری-وید-فورستر-با-آهنگ-های-rodeo-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شوشانا-بین-13-قطعه-ضبط-شده-مورد-علاقه-خود-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چاد-اسمیت-از-red-hot-chili-peppers-می-گوید-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/run-away-with-me-کارلی-ری-جپس-ن-بالاخره-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/schmigadoon-برادوی-تمدید-نهایی-تاریخ-بسته-شدن-را-اعلام-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانه-برکشایرز-جیمز-تیلور-در-آتش-سوزی-فاجعه-آمیز-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
