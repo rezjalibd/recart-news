@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سفر-دیپلمات-پیشین-بریتانیا-به-ایران-و-پشت-صحنه-تورهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهدی-و-مهران-انصاری-دو-وکیل-برای-اجرای-حکم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اودیسه-فرمانروای-گلدن-گلوب-سینمای-ایران-دست-خالی-ماند/</loc>
+    <loc>https://recart.ir/news/هفته-ای-۳۵۰-هزار-پوند-قرارداد-دکلان-رایس-با-آرسنال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قمار-بزرگ-گادی-آیزنکوت-آیا-او-نخست-وزیر-بعدی-اسرائیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هزینه-۵۹۰-هزار-یورویی-برای-نگهداری-مرکز-اسلامی-هامبورگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -492,6 +492,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-سرباز-400000-دلار-در-حمله-مادورو-شرط-بندی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خاک-های-دنیا-۳۲۵-تریلیون-دلار-ارزش-دارند-اما-هیچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جان-والش-40-سال-را-صرف-بالا-رفتن-از-نردبان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حرفه-جان-والش-مدیر-عامل-اخراج-شده-accenture-americas/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-برنامه-های-تلفن-اعتباری-در-سال-2026-تست-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -861,6 +861,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خانواده-ناکارآمد-در-سریال-درام-جدید-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-درام-تاریخی-با-نسخه-9-1-در-imdb-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سم-لوید-از-ادای-احترام-فصل-2-scrubs-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ماریا-کری-برای-خواندن-سرود-ملی-در-سوپر-بول-جان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-جان-لجند-و-لینی-ویلسون-برای-اجرای-برنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مطالعه-جدید-نشان-می-دهد-که-بیش-از-نیمی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
