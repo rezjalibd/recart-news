@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرانک-میلر-خالق-کمیک-های-بتمن-و-شهر-گناه-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نزدیکی-با-مسکو-و-پکن-و-سرکوب-معترضان-حزب-مردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنیامالی-پس-از-انتخاب-معاونش-به-عنوان-دبیرکل-پارالمپیک-مهندسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راست-افراطی-آلمان-فشار-بر-صدا-و-سیمای-عمومی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زهره-حتی-اگر-زمانی-زیست-پذیر-بوده-باشد-خیلی-زود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانسپت-18-میلیون-دلار-جمع-آوری-می-کند-تا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-رئیس-مایکروسافت-هوش-مصنوعی-دارد-از-کنترل-ما-خارج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کنایه-مورینیو-به-پرونده-نگریرا-نمی-خواهیم-انگلیسی-ها-بدانند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-بعدی-جردن-پیل-با-فیلمبرداری-برنامه-ریزی-شده-تابستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-و-ستاره-فیلم-never-stop-chasing-در-فیلمبرداری-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرویس-موزیک-ویدیوی-vevo-پس-از-17-سال-در-اوایل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاربران-جریانی-واقعا-به-انتخاب-های-اشتراک-خود-می-پردازند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-ride-lonesome-بک-در-سال-2027-اجرا-خواهد-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
