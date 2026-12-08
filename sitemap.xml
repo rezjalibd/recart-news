@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانمارک-کنگو-کوما-فرهنگ-حمام-ژاپنی-را-به-کپنهاگ-آورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرانک-میلر-خالق-کمیک-های-بتمن-و-شهر-گناه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راست-افراطی-برای-نخستین-بار-پس-از-جنگ-جهانی-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیامالی-پس-از-انتخاب-معاونش-به-عنوان-دبیرکل-پارالمپیک-مهندسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ربات-homeview-اپل-ممکن-است-سال-آینده-راه-اندازی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/vevo-در-سال-2027-تعطیل-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درک-ترس-سیلیکون-ولی-از-رمزگذاری-شکسته-وب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/magic-the-gathering-قرار-است-در-سال-2027-با-star/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-گروه-تجاری-مرکز-داده-استانداردهای-جدیدی-را-برای-شرکت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-ترسناک-مایکروسافت-انسان-کنترل-هوش-مصنوعی-را-از-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سلام-حدس-شما-غلط-است-لونت-آلپوگه-پسر-نابغه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کنایه-مورینیو-به-پرونده-نگریرا-نمی-خواهیم-انگلیسی-ها-بدانند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شگفت-انگیزترین-چیز-در-مورد-100-داغ-آخر-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجموعه-تلویزیونی-هری-پاتر-به-زودی-در-کریسمس-2026-hbo/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/70-هدیه-تعطیلات-که-سردبیران-ما-برای-سال-2026-دوست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
