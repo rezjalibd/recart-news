@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نماینده-مجلس-کل-اروپا-در-تیررس-موشک-های-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-آیزنکوت-اسرائیل-را-بار-دیگر-وارد-جنگ-با-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رادان-فرمانده-انتظامی-برخورد-با-بدحجابی-بدپوششی-و-کافه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,16 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نگرانی-از-تلاش-نتانیاهو-برای-ایجاد-بحران-مقام-های-آمریکایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اهورا-محمودی-جوان-سنندجی-پس-از-مجروح-شدن-در-بازداشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمله-هوایی-پاکستان-به-ولایت-نیمروز-افغانستان-اسلام-آباد-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -247,6 +247,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلید-قطع-اضطراری-در-بسته-تجاری-جدید-اتحادیه-اروپا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشا-کنید-کاوشگر-چینی-تیان-ون-۲-از-سیارک-کاموئوآلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/the-crown-جدید-قطعا-به-نتفلیکس-خواهد-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/باغ-گیاه-شناسی-اسلوونی-برای-کریسمس-با-۲-۳-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-هدایای-فنی-برای-نوجوانان-از-عملی-تا-عجیب-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-یوتیوب-برای-دریافت-اعتبار-مالیاتی-فدرال-برای-شامل-سازندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-خالق-تعداد-دفعاتی-که-mrbeast-افراد-را-در-اسارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-در-نه-ماهه-۲۰۲۶-نزدیک-به-۶۵۰-میلیون-گردشگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,6 +806,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-همه-می-خواستند-در-آلبوم-ادای-احترام-شین-مک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/destin-conrad-نحوه-تبدیل-شدنش-از-vine-به-نامزد-گرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنده-agt-مت-فرانکو-rustles-up-magic-special-for-netflix/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hbo-از-تریلر-کامل-هری-پاتر-رونمایی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جید-بالاخره-عدالت-پاپ-خود-را-بدست-می-آورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-رسمی-هری-پاتر-hbo-اولین-نگاهی-به-peeves-fluffy/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانک-میلر-در-69-سالگی-درگذشت-نماد-کتاب-کمیک-پشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/trnsmt-بزرگترین-جشنواره-موسیقی-اسکاتلند-پس-از-10-سال-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانه-برکشایرز-جیمز-تیلور-در-آتش-سوزی-فاجعه-آمیز-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bts-و-bad-bunny-نسل-جدید-headliners-را-به-صدر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلمونت-کاملی-دومینیک-سسا-تام-فرانسیس-فرعون-وون-آ-تای-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استوارت-کاپلند-تور-ارکستر-پلیس-دیران-شده-را-طراحی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/50-بهترین-آلبوم-لاتین-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-واقعیت-fallout-shelter-شرکت-کنندگانی-را-در-تلاش-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-fallout-shelter-the-experiment-30-شرکت-کننده-مهارت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/just-picture-it-نتفلیکس-اولین-نگاهی-به-rom-com-میلی-بابی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
