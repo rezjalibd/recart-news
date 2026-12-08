@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زمستان-سخت-ادارات-و-ورزشگاه-ها-به-دلیل-کمبود-گاز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-زندان-لاکان-و-۱۱-فرد-۲۱-شرکت-و-۲/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روز-دانشجو-زیر-سایه-کشتار-دی-و-انتقام-رهبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زندگی-اشرافی-متهم-طراحی-حملات-تروریستی-برای-جمهوری-اسلامی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ساکت-الهامی-زنوزی-حاضر-بود-خرج-تیم-ملی-و-هواپیما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زنان-بیشترین-آسیب-را-از-افزایش-شیوع-کمردرد-متحمل-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-کالج-عالی-متهم-به-گمراه-کردن-دانشجویانی-بود-که/</loc>
+    <loc>https://recart.ir/news/مژه-ای-که-روی-سطح-چشم-می-افتد-واقعا-کجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قابلیت-جدید-واتس-اپ-از-راه-رسید-شناسایی-و-هشدار/</loc>
+    <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <loc>https://recart.ir/news/هارد-راک-حضور-در-جایزه-بزرگ-فرمول-یک-میامی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موزیکال-تحسین-شده-قلب-انتقال-بهار-برادوی-را-تنظیم-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلمونت-کاملی-دومینیک-سسا-تام-فرانسیس-و-دی-فارا-وون-آ-تای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/prime-video-قرارداد-برنامه-نویسی-چند-ساله-کودکان-و-خانواده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هانه-گابی-اودیل-مدل-بلژیکی-و-مدافع-حقوق-افراد-بیناجنسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلمسازان-زندگی-ادامه-دارد-غم-و-اندوه-قلب-و-کمدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-داونی-جونیور-ستاره-انتقام-جویان-روز-قیامت-می-گوید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-انتقام-جویان-روز-قیامت-چونینگ-تیتوم-سیمو-لیو-تیز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینستاگرام-راسل-ویلسون-و-سیارا-را-برای-psa-در-مورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-داونی-جونیور-در-انتقام-جویان-روز-قیامت-به-تاریخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زلدا-پرکینز-قربانی-و-مبارز-هاروی-واینستین-می-گوید-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
