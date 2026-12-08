@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-پس-از-رد-دادخواست-امکان-طرح-مجدد-دعوا-وجود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-ایران-را-یک-روز-تعطیل-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روز-دانشجو-زیر-سایه-کشتار-دی-و-انتقام-رهبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عراقچی-تفاهم-نامه-دیگر-اسلام-آباد-اعتبار-ندارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-عزیز-قاسم-زاده-فعال-صنفی-و-هنرمند-اهل-گیلان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عراق-در-سودای-رهایی-از-نفوذ-تهران-الزیدی-چگونه-معادلات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جورج-میلر-به-عنوان-حامی-موسسه-فیلم-استرالیا-سازمان-جوایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/newjeans-به-عنوان-duo-of-haerin-و-hyein-در-نقش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/امی-راسوم-با-شروع-کار-در-فصل-۲-furious-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-پسرهای-ساحلی-فاش-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
