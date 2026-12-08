@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رفع-تحریم-هشت-شناور-مرتبط-با-ایران-و-احتمال-اوراق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تناقضات-جدی-در-پرونده-دانیال-جهانیان-تولدش-بود-صدایش-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسلامی-رهبری-اجازه-مذاکرات-هسته-ای-را-نداده-است-بروند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیوری-و-جاشوا-پایان-سال-ها-انتظار-آنچه-باید-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -661,6 +661,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-از-شرکت-هوش-مصنوعی-ایلان-ماسک-به-دلیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چری-به-پنهان-کاری-در-فراخوان-هزاران-خودرو-متهم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-مراقبت-های-بهداشتی-تا-هوش-مصنوعی-شومر-اولویت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لگو-شروع-به-ارسال-قطعات-پرینت-سه-بعدی-مانند-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
