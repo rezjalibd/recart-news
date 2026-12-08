@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آخرین-نظرسنجی-ها-برای-انتخابات-ریاست-جمهوری-فرانسه-داوید-لیسنار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزد-راست-افراطی-آلمان-در-دور-نخست-رأی-گیری-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واشینگتن-در-پی-ایجاد-سازوکاری-تازه-برای-نظارت-بر-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موتورسواری-زنان-و-قانونی-که-برابر-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موتورسواری-زنان-قانونی-که-برابر-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صبر-استراتژیک-یا-راهبرد-مبهم-ترامپ-سی-ان-ان-فرمانده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-از-اسپیس-ایکس-ایلان-ماسک-به-دلیل-نقض/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-شرکت-hinge-از-شما-می-خواهد-که-آفلاین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایالات-متحده-به-مواد-معدنی-کمیاب-زمین-نیاز-دارد-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جزئیات-فعالیت-بانک-ها-در-روز-چهارشنبه-۱۸-آذر-اعلام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ال-جی-در-نمایشگاه-ces-2027-ساندبار-h5-و-ساب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-ارتباطات-همه-مسئولیت-امنیت-کودکان-در-فضای-مجازی-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرچمدار-جدید-پردازنده-های-لپ-تاپی-اینتل-احتمالا-هیچ-تفاوتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-محقق-سابق-آنتروپیک-می-خواهد-تست-ایمنی-شکسته-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
