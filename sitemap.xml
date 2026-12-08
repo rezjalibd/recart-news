@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پاکستان-دست-کم-۳۶-فرد-مرتبط-با-حمله-به-معدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سفر-دیپلمات-پیشین-بریتانیا-به-ایران-و-پشت-صحنه-تورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عفو-بین-الملل-خواستار-توقف-حکم-اعدام-نوید-نجاران-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-سقوط-ارزش-پول-ایران-به-سود-دولت-تمام-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سود-خطوط-هوایی-با-وجود-رشد-دوباره-ترافیک-مسافران-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هزینه-۵۹۰-هزار-یورویی-برای-نگهداری-مرکز-اسلامی-هامبورگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -492,6 +497,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشاوره-سرمایه-گذاری-چیست-و-چرا-سیگنال-خرید-برای-سود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دستگاه-کوچکی-که-مسیر-اقتصاد-آمریکا-را-عوض-کرد-۱۷/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مردم-باهوش-از-راهپیمایی-زهران-ممدانی-از-پولدارها-مالیات-بگیرید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-والش-40-سال-را-صرف-بالا-رفتن-از-نردبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
