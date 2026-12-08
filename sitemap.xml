@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شمار-جان-باختگان-مسمومیت-الکلی-در-ایران-به-۸۷-نفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نظرسنجی-گالوپ-نارضایتی-از-سران-حکومت-ایران-به-بالاترین-سطح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تخفیف-در-مجازات-ستاره-پیشین-برزیل-و-رئال-مادرید-روبینیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-چینی-ها-به-بازسازی-ظرفیت-تولید-تسلیحات-ایران-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ejae-در-مورد-چه-چیزی-کریسمس-در-نیویورک-را-بسیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برونو-مارس-در-سومین-نمایش-خود-در-مکزیک-در-نقش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اهدای-25000-دلاری-میشل-یئو-به-خانواده-مرد-کشته-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جسی-آیزنبرگ-می-گوید-بازیگری-لکس-لوتر-به-تهدیدهای-مرگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتخاب-آهنگ-های-تعطیلات-بیلبورد-سنت-های-جشن-و-aperol/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-music-upfront-connecting-music-biz-برندها-و-آژانس-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-نحوه-تماشای-جام-nba-2026-به-صورت-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-مایلی-سایرس-به-امی-نود-به-ویژه-شیرین-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/trinity-برای-نتفلیکس-با-قدرت-باز-می-شود-زیرا-زنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-مایلز-گوینده-ببر-کاغذی-آدام-درایور-و-اسکارلت-جوهانسون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
