@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-متخصصان-چینی-به-بازسازی-صنایع-نظامی-جمهوری-اسلامی-کمک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-متخصصان-چینی-در-کارخانه-یک-شرکت-هوافضای-ایرانی-تحت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عراقچی-تفاهم-نامه-اسلام-آباد-دیگر-اعتبار-ندارد/</loc>
+    <loc>https://recart.ir/news/خلاقانه-یا-کم-زحمت-ادای-احترام-بنکسی-به-مایکل-کین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آلمان-صدها-نفر-علیه-احتمال-تشکیل-نخستین-دولت-ایالتی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/توقف-تلاش-ها-برای-صلح-در-اوکراین-هم-زمان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-اگر-دموکرات-ها-دولت-را-تعطیل-کنند-ناچاریم-نیروهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صنعت-خودروی-اروپا-چه-سرنوشتی-دارد-و-آیا-می-توان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الوصل-۴-۲-الاتحاد-درخشش-ادامه-دار-مهدی-طارمی-با-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارسال-بسته-مشکوک-به-یک-پادگان-نظامی-در-بریتانیا-پلیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
