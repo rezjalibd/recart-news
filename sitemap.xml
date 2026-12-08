@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نزدیکی-با-مسکو-و-پکن-و-سرکوب-معترضان-حزب-مردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/داور-سومالیایی-محروم-از-ورود-به-آمریکا-نخستین-داور-غیراروپایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دو-سال-پس-از-سقوط-اسد-مین-ها-و-مهمات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گواهینامه-موتور-زنان-روغن-ریخته-ای-که-نذر-امام-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قرارداد-تعطیلات-verizon-هنگام-خرید-iphone-18-pro-یا-galaxy/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-گفته-کارشناسان-آداب-معاشرت-9-اشتباهی-که-هرگز-نباید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -531,6 +541,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/باکس-آفیس-برادوی-پس-از-نفخ-روز-شکرگزاری-نفس-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-عامل-شرکت-می-گوید-نیویورک-تایمز-پس-از-خرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مسافران-در-سال-2027-با-درد-بیشتر-قیمت-بلیت-روبرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-آزادی-عشایر-بودن-را-دوست-دارم-در-اینجا-6/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-پس-از-همه-چیزی-که-برای-کریسمس-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیرعامل-مرتبط-با-مگاسپیید-به-توطئه-برای-انتقال-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/anthropic-استفاده-از-claude-را-برای-تحقیق-در-مورد-آسیب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-دادگستری-megaspeed-را-به-قاچاق-چیپ-انویدیا-مرتبط-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-مایکروسافت-می-گوید-مدل-های-هوش-مصنوعی-با-استفاده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مهمترین-مهارت-هایی-که-کارگران-سطح-ابتدایی-به-آن-نیاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-می-گوید-کمبود-تراشه-های-مبتنی-بر-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیستم-پرداخت-هوشمند-اپل-پی-در-پاکستان-فعال-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیک-کلگ-از-وزیران-می-خواهد-که-از-کودکان-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داستان-دو-طرح-تولید-رامایانا-و-فال-نهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/النصر-۳-۱-الغرافه-ناراحتی-رونالدو-از-هم-تیمی-اش-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-پرونده-های-راکفورد-جیم-راکفورد-از-زندان-خارج-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاتریک-ویلسون-به-دنزل-واشنگتن-در-جنایی-تریلر-برای-آمازون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کامرون-دیاز-در-مورد-چگونگی-نزدیک-شدن-او-به-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/outlander-blood-of-my-blood-برای-فصل-3-توسط-starz/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نئون-جهانی-به-فیلم-زندگینامه-ژان-میشل-باسکیا-سامو-زندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-خیانت-تا-عشق-در-دام-2026-سال-پادکست-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/gta-6-جیسون-و-لوسیا-بازیگران-مانی-پرز-دیلن-رورک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
