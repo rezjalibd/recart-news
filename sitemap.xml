@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سی-ان-ان-در-دهمین-ماه-جنگ-ایران-معیار-پیروزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-از-برخورد-چهار-نفتکش-با-مین-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-مدعی-است-که-یک-قایق-پهپاد-آمریکایی-را-که/</loc>
+    <loc>https://recart.ir/news/سی-ان-ان-ارتش-آمریکا-در-هفته-های-اخیر-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قمار-بزرگ-گادی-آیزنکوت-آیا-او-نخست-وزیر-بعدی-اسرائیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ان-بی-سی-نیوز-سامانه-پرداخت-وزارت-خارجه-آمریکا-پس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-زلنسکی-نسبت-به-حملات-ترکیبی-روسیه-علیه-بازارهای-مالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-حلقه-های-قدرت-استودیو-ام-جی-ام-آمازون-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مطالعه-جدید-می-گوید-یوتیوب-از-پخش-کننده-های-رایگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طالبان-فعالیت-زنان-را-در-کارزار-واکسیناسیون-فلج-کودکان-ممنوع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-چین-از-یک-حفره-برای-دستیابی-به-تراشه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-مراقبت-های-بهداشتی-تا-هوش-مصنوعی-شومر-اولویت-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لگو-شروع-به-ارسال-قطعات-پرینت-سه-بعدی-مانند-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روتر-وای-فای-شما-می-تواند-در-برابر-دماهای-شدیدتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-و-وکیل-برتر-انویدیا-نمی-توانند-داستان-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مورد-عجیب-در-میان-انسان-ها-زن-هلندی-۳-دهه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اثر-ماندلا-چرا-هزاران-نفر-خاطراتی-را-به-یاد-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-fitbit-edge-به-طور-خودکار-صفحه-خود-را-هنگامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-میانبرهای-صفحه-قفل-را-در-گوشی-سامسونگ-گلکسی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینجا-جدیدترین-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
