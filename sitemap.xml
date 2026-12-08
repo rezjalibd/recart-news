@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ارتش-و-سپاه-از-انفجار-سه-نفتکش-در-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-شبکه-دور-زدن-تحریم-های-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هفته-صد-وپنجاهم-کارزار-سه-شنبه-های-نه-به-اعدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-یک-شهروند-به-اتهام-قتل-مامور-انتظامی-در-اعتراضات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یادآوری-برای-برنده-شدن-در-قرعه-کشی-سالانه-charity-drive/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سختگیری-درگاه-ملی-مجوزها-بازار-سیاه-اینماد-را-داغ-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شاسی-بلند-قدرتمند-دوج-دورانگو-ارزان-تر-شد-و-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انتشار-اولین-تصاویر-تلسکوپ-فضایی-جدید-ناسا-چقدر-جهان-زیباست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انسان-ها-۴۲هزار-سال-پیش-جانوران-زنده-را-از-دریا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قابلیت-هشدار-پیام-های-کلاهبرداری-به-واتساپ-اضافه-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-چاپ-سه-بعدی-لگو-دنیای-قطعات-مکانیکی-را-متحول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-در-یک-روز-زندگی-مان-را-متحول-کنیم-راهکاری/</loc>
+    <loc>https://recart.ir/news/امیدواری-برای-باز-شدن-پنجره-پول-استقلال-به-حساب-ساپینتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -812,6 +817,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-موزیک-ویدیو-vevo-تعطیل-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/fox-corp-steve-tomsic-درباره-حقوق-جام-جهانی-صحبت-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/asobi-seksu-نسخه-بیستمین-سالگرد-مرکبات-را-اعلام-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جولیا-مرویس-خالق-مد-با-caa-امضا-می-کند-انحصاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تور-beck-lines-up-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-پایانی-سری-هری-پاتر-اولین-نگاه-به-peeves-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-همه-می-خواستند-در-آلبوم-ادای-احترام-شین-مک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/destin-conrad-نحوه-تبدیل-شدنش-از-vine-به-نامزد-گرمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنده-agt-مت-فرانکو-rustles-up-magic-special-for-netflix/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hbo-از-تریلر-کامل-هری-پاتر-رونمایی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
