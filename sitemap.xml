@@ -831,6 +831,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بررسی-مرگ-پریسلی-گربر-در-مستند-جدید-ساعت-های-پایانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رفته-اما-فراموش-نشده-نوازندگانی-که-در-سال-2026-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاتریک-ویلسون-به-دنزل-واشنگتن-در-فیلم-جنایی-در-آمازون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-اینکه-meta-shattered-batman-arkham-shadow-توسعه-دهنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
