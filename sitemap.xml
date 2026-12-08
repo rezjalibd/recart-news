@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روز-دانشجو-زیر-سایه-کشتار-دی-و-انتقام-رهبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زندگی-اشرافی-متهم-طراحی-حملات-تروریستی-برای-جمهوری-اسلامی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازنشستگان-مخابرات-در-چند-استان-به-تضییع-حقوق-خود-از/</loc>
+    <loc>https://recart.ir/news/بریتانیا-برنهام-و-زلنسکی-در-داونینگ-استریت-پینگ-پنگ-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روایت-ناپدیدشدگان-آذربایجان-از-دریچه-دوربین-رضا-دقتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-با-پیشنهاد-مذاکره-درباره-معماری-امنیتی-اروپا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
