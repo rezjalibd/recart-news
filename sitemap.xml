@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تخفیف-در-مجازات-ستاره-پیشین-برزیل-و-رئال-مادرید-روبینیو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-چینی-ها-به-بازسازی-ظرفیت-تولید-تسلیحات-ایران-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایران-از-برخورد-چهار-نفتکش-با-مین-در-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دبیرکل-اتحادیه-عرب-جنگ-ایران-احتمالا-پیش-از-دستیابی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/commodore-callback-جالبترین-و-کاربردی-ترین-تلفن-تاشو-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-سازمان-محیط-زیست-خبر-داد-۱۵-منطقه-محیط-زیستی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گراک-به-نقض-کپی-رایت-متهم-شد-شکایت-نیویورک-تایمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جزئیات-فعالیت-بانک-ها-در-روز-چهارشنبه-۱۸-آذر-اعلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشار-نخستین-تصاویر-خیره-کننده-تلسکوپ-فضایی-رومن-از-قلب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اودیسه-کریستوفر-نولان-پیشتاز-جوایز-گلدن-گلوب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-دی-لوکا-و-پم-عبدی-ناب-سوفیا-فرانکلین-مشکلات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فین-ولفهارد-اولین-تور-استرالیا-را-برای-سال-2027-اعلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دبی-با-گسترش-جاه-طلبی-های-سینما-از-40-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
