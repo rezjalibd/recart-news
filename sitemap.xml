@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حجت-فکری-فعال-مدنی-توسط-نیروهای-اطلاعات-سپاه-در-اردبیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسکات-بسنت-فشارهای-آمریکا-جمهوری-اسلامی-به-آستانه-فروپاشی-رسانده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رویترز-متخصصان-چینی-به-بازسازی-صنایع-نظامی-جمهوری-اسلامی-کمک/</loc>
+    <loc>https://recart.ir/news/مارین-لوپن-این-انحراف-باید-متوقف-شود-حمله-به-کارمزدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازگشت-جادویی-ستاره-۳۸-ساله-ان-بی-ای-۴۷-امتیاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساکت-الهامی-زنوزی-حاضر-بود-خرج-تیم-ملی-و-هواپیما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازار-خودروهای-برقی-در-آمریکا-متزلزل-نشده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,52 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-از-بزرگ-کردن-3-بچه-در-ایالات-متحده-سوختم/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <loc>https://recart.ir/news/انویدیا-مدام-در-مورد-انحراف-تراشه-از-خبرنگاران-مطلع-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/roblox-ابزار-ساخت-بازی-هوش-مصنوعی-خود-را-به-ایالات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-های-کارگری-جهانی-خواستار-مقررات-هوش-مصنوعی-برای-مقابله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/claude-duet-در-مقابل-chatgpt-dots-نحوه-مقایسه-این-عوامل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شش-پیشرفت-تلفن-همراه-نوکیا-که-شاید-از-آنها-اطلاعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-چاپ-سه-بعدی-لگو-دنیای-قطعات-مکانیکی-را-متحول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-در-یک-روز-زندگی-مان-را-متحول-کنیم-راهکاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عرضه-آیفون-افت-کرد-اما-درآمد-اپل-۱۷-درصد-بیشتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماری-جوانا-برای-نخستین-بار-احتمالا-سرطان-زا-اعلام-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -746,57 +791,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-از-اسپیس-ایکس-به-دلیل-نقض-حق-چاپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-commodore-callback-8020-یک-تلفن-سم-زدایی-دیجیتال-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-commodore-callback-8020-جذابیت-نوستالژیک-اصطکاک-واقعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/commodore-callback-جالبترین-و-کاربردی-ترین-تلفن-تاشو-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-سازمان-محیط-زیست-خبر-داد-۱۵-منطقه-محیط-زیستی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گراک-به-نقض-کپی-رایت-متهم-شد-شکایت-نیویورک-تایمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-14-ساعت-منتظر-ماند-تا-درباره-ادغام-اسپیس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماده-تاریک-جهان-شاید-جدول-تناوبی-مخصوص-خود-را-داشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اگر-نوجوانانشان-با-یک-حساب-اینستاگرام-مرتبط-با-کلاهبرداری-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آرتتا-پیش-از-بازی-با-رئال-مادرید-مورینیو-یکی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فینیاس-اولین-ضربه-100-انفرادی-خود-را-با-کاور-ویروسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خاطرات-جدایی-سوفیا-فرانکلین-باباش-را-صدا-کن-یک-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انیماتورهای-قدیمی-مدرسه-ای-سرکش-در-حال-حاضر-در-لبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/منتقدان-هالیوود-ریپورتر-بهترین-تلویزیون-سال-2026-را-انتخاب-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-prime-video-با-استودیوی-کارتون-اندی-هیوارد-قرارداد-برنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
