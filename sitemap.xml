@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجار-در-یک-آپارتمان-در-مسعودیه-تهران-پنج-مصدوم-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازیکنان-منچستریونایتد-از-بیم-اعتراض-هواداران-جداگانه-به-اولدترافورد-رفتند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشته-شدن-اهورا-محمودی-در-بازداشت-پلیس-و-تلاش-حکومت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاکستان-دست-کم-۳۶-فرد-مرتبط-با-حمله-به-معدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/xbox-gta-vi-را-به-تلویزیون-های-هوشمند-سامسونگ-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هندزفری-هوش-مصنوعی-ناتینگ-صدا-هم-ضبط-می-کند-رونمایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرسدس-می-خواهد-از-اگزوز-خودروهای-برقی-شعله-بیرون-بزند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/quiver-یک-خبرخوان-را-معرفی-می-کند-که-از-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-واندرکایند-کریپتو-35-میلیون-دلار-از-a16z-thrive-جمع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-ایرپادهای-شما-گاهی-اوقات-به-طور-نابرابر-شارژ-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-های-هوش-مصنوعی-به-ترس-از-فاجعه-دامن-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امیدواری-برای-باز-شدن-پنجره-پول-استقلال-به-حساب-ساپینتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-در-حال-ساخت-سریال-مستند-درباره-مرگ-مرموز-ربکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/outlander-blood-of-my-blood-برای-فصل-3-توسط-starz/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نئون-جهانی-به-فیلم-زندگینامه-ژان-میشل-باسکیا-سامو-زندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-خیانت-تا-عشق-در-دام-2026-سال-پادکست-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/gta-6-جیسون-و-لوسیا-بازیگران-مانی-پرز-دیلن-رورک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/fox-corp-steve-tomsic-درباره-حقوق-جام-جهانی-صحبت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/asobi-seksu-نسخه-بیستمین-سالگرد-مرکبات-را-اعلام-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جولیا-مرویس-خالق-مد-با-caa-امضا-می-کند-انحصاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/100-بهترین-آهنگ-سال-2026-انتخاب-کارکنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/p-nk-و-carey-hart-درباره-طلاق-صحبت-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زیر-آسمان-های-حومه-آبی-اولین-تریلر-فیلم-درام-ادوارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
