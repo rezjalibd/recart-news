@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افت-آبخوان-های-قزوین-فرونشست-دشت-بوئین-زهرا-به-۳۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-۲سال-حبس-برادران-حدادی-نژاد-از-معترضان-دی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اهورا-محمودی-جوانی-که-در-بازداشت-پلیس-سنندج-به-شدت/</loc>
+    <loc>https://recart.ir/news/مریام-ـوبستر-واژه-غم-انگیز-سال-۲۰۲۶-خود-را-اعلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زلزله-سیاسی-در-آلمان-راست-افراطی-به-ریاست-دولت-محلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بایدن-در-کتاب-تازه-اش-چگونه-پوتین-زلنسکی-ترامپ-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-تعطیلی-احتمالی-دولت-تاثیر-زیادی-بر-جنگ-با-ایران/</loc>
+    <loc>https://recart.ir/news/چشم-بانک-مرکزی-به-دلارهای-مردم-در-پی-توقف-صادرات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -526,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شاسی-بلند-قدرتمند-دوج-دورانگو-ارزان-تر-شد-و-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گاز-تحویلی-به-نیروگاه-ها-۹-۶-درصد-کاهش-یافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خاک-های-دنیا-۳۲۵-تریلیون-دلار-ارزش-دارند-اما-هیچ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-مجلس-برای-مهار-دست-اندازی-ماینرها-به-برق-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -682,6 +682,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماده-تاریک-جهان-شاید-جدول-تناوبی-مخصوص-خود-را-داشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بررسی-نسل-چهارم-yoto-player-و-yoto-mini-2026-راحت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صنعت-مرکز-داده-قول-می-دهد-که-بهتر-عمل-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
