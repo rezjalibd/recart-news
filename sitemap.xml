@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حذف-اجباری-صفحات-اینستاگرام-و-هشدار-به-خانواده-های-جاویدنامان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-همکاری-متخصصان-چینی-با-شرکت-هوافضای-تحریم-شده-جمهوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-در-امور-حقوق-بشر-خواستار-توقف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-از-تلاش-برای-ایجاد-سازوکار-تازه-نظارت-بر-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-وزارت-بهداشت-موج-آنفلوانزا-تا-سه-هفته-دیگر-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-از-chatgpt-نتایج-بهتری-بگیریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تداوم-مشکل-جیلبریک-چت-بات-های-هوش-مصنوعی-به-کاربر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اودیسه-کریستوفر-نولان-پیشتاز-جوایز-گلدن-گلوب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موزیکال-edm-the-heart-با-آهنگی-جدید-به-برادوی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشکلات-بابا-سوفیا-فرانکلین-به-فیلم-نتفلیکس-در-اولین-معامله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اورلی-شوکا-در-نقشی-تکرارشونده-در-کنار-استنلی-توچی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جورج-میلر-به-عنوان-حامی-مؤسسه-فیلم-استرالیا-برای-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکوتر-کریک-و-الی-جیمز-رهبری-فیلم-مستقل-بریتانیایی-غول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
