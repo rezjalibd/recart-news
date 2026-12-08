@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشته-شدن-اهورا-محمودی-در-بازداشت-پلیس-و-تلاش-حکومت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پاکستان-دست-کم-۳۶-فرد-مرتبط-با-حمله-به-معدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عفو-بین-الملل-خواستار-توقف-حکم-اعدام-نوید-نجاران-و/</loc>
+    <loc>https://recart.ir/news/نامزد-راست-افراطی-آلمان-در-دور-نخست-زأی-گیری-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سی-ان-ان-ارتش-آمریکا-در-هفته-های-اخیر-دست/</loc>
+    <loc>https://recart.ir/news/اختلال-در-فعالیت-پتروشیمی-ها-تامین-مواد-اولیه-صنایع-پایین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دستگاه-کوچکی-که-مسیر-اقتصاد-آمریکا-را-عوض-کرد-۱۷/</loc>
+    <loc>https://recart.ir/news/رئیس-مارول-کوین-فایگی-به-هوش-مصنوعی-علاقه-ای-نداریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -677,6 +682,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-inco-می-خواهد-استنتاج-هوش-مصنوعی-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یون-لیتیوم-دیگر-را-جابجا-کنید-باتری-های-حرارتی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اپل-در-نیمه-اول-۲۰۲۷-هشت-محصول-جدید-معرفی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-از-خرداد-۱۴۰۶-دسترسی-افراد-زیر-۱۶-سال-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناسا-نخستین-تصاویر-خیره-کننده-تلسکوپ-فضایی-نانسی-گریس-رومن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لباس-های-دیدنی-و-جسورانه-ستارگان-موسیقی-روی-فرش-قرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایش-های-دیزنی-انگلستان-توسط-bfi-حفظ-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنده-انسی-ویولونیست-در-حالی-که-کارگردان-اروین-هان-وولا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مقایسه-بسته-های-ژانر-directv-myentertainment-در-مقابل-mykids/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناتان-فیلدر-پس-از-موفقیت-در-شما-می-توانید-همه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-برای-خواندن-سرود-ملی-در-سوپر-بول-جان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
