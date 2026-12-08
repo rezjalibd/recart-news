@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صدور-حکم-اعدام-برای-دو-تن-از-بازداشت-شدگان-اعتراضات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حضور-خانواده-محسن-شکاری-بر-مزار-او-در-چهارمین-سالگرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رادان-هشدار-داد-برخورد-با-بدپوششی-و-بدحجابی-و-کافه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تایید-حکم-۲سال-حبس-برادران-حدادی-نژاد-از-معترضان-دی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-نشست-دوحه-درباره-افغانستان-شرکت-کنندگان-بر-ادامه-گفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایید-حکم-اعدام-پیمان-گنجی-از-بازداشت-شدگان-اعتراضات-دی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گالوپ-بدبینی-اقتصادی-ایرانیان-رکورد-زد-و-رضایت-از-عملکرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گواهینامه-موتور-زنان-روغن-ریخته-ای-که-نذر-امام-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/bts-با-تور-رکوردشکن-از-کی-پاپ-در-نمودارهای-boxscore/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیرعامل-مرتبط-با-مگاسپیید-به-توطئه-برای-انتقال-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کانسپت-18-میلیون-دلار-جمع-آوری-می-کند-تا-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-های-کاملا-جدید-ps5-می-توانند-در-سال-2028/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-باتری-magsafe-و-پایه-پایه-mophie-s-juice-pack/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیر-عامل-چینی-متهم-به-هدایت-تراشه-های-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکروسافت-می-گوید-بشریت-کنترل-هوش-مصنوعی-را-از-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/xbox-gta-vi-را-به-تلویزیون-های-هوشمند-سامسونگ-می/</loc>
+    <loc>https://recart.ir/news/کنایه-مورینیو-به-پرونده-نگریرا-نمی-خواهیم-انگلیسی-ها-بدانند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,17 +831,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/poser-سریال-درام-ya-تاریخ-انتشار-نتفلیکس-را-تعیین-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رؤسای-skydance-به-دینگ---و-ستایش---به-ارث/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-سیاه-2026-داستان-خون-آشام-ایان-شور-با-نام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-جدید-جردن-پیل-برای-فیلمبرداری-در-تابستان-2027-داستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/star-wars-magic-the-gathering-set-partnership-چند-ساله-اولین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-عصر-طلایی-زنان-و-قدرت-را-متمرکز-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/ماریا-کری-grand-theft-auto-vi-جیمی-فالون-و-موارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رؤسای-skydance-به-ding---and-proise---slate-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تور-ride-lonesome-بک-در-سال-2027-اجرا-خواهد-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-پرونده-های-راکفورد-جیم-راکفورد-را-از-زندان-بیرون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/movement-2027-ترکیب-فاز-اول-با-حضور-تایتان-های-ژانر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سارا-گلدبرگ-برای-بازی-در-فیلم-ترسناک-فراطبیعی-contact-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرویس-موزیک-ویدیوی-vevo-در-اوایل-سال-2027-خاموش-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زن-انتقام-جو-به-تلویزیون-بازگشت-این-بار-غیرشخصی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
