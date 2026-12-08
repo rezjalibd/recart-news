@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روز-دانشجو-در-امیرکبیر-هم-زمان-با-حضور-سخنگوی-دولت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-متخصصان-چینی-به-بازسازی-صنایع-نظامی-جمهوری-اسلامی-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آمریکا-نام-۷-نفتکش-مرتبط-با-جمهوری-اسلامی-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-پزشکیان-مجتبی-خامنه-ای-مجوز-مذاکره-هسته-ای-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -671,6 +671,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-محقق-سابق-آنتروپیک-می-خواهد-تست-ایمنی-شکسته-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امنیت-خودروهای-چری-زیر-ذره-بین-چرخ-یکی-دیگر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تصمیم-گیری-درباره-تعطیلی-یا-آنلاین-شدن-دانشگاه-ها-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-کوپن-دل-20-درصد-تخفیف-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدها-و-معاملات-کوپن-paramount-برای-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پس-از-شاندیز-کنسرت-علیرضا-قربانی-در-اردبیل-نیز-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسکوتر-کریک-و-الی-جیمز-رهبری-فیلم-مستقل-بریتانیایی-غول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-داخل-حماسه-مجلل-نتفلیکس-empress-of-flames-جایی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-کاملا-مطمئنا-اعتبار-مالیاتی-فدرال-فیلم-دیر-یا-زود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/25-بهترین-هدایای-سفر-به-گفته-سردبیری-که-امسال-بیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-کسی-در-بحران-تولید-لس-آنجلس-مقصر-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
