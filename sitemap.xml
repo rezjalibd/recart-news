@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زندگی-اشرافی-متهم-طراحی-حملات-تروریستی-برای-جمهوری-اسلامی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عراقچی-آمار-غیردولتی-قربانیان-اعتراضات-دی-را-مضحک-خواند-استقبال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اهورا-محمودی-جوان-۲۷ساله-پس-از-ضرب-وجرح-در-بازداشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رییس-سازمان-انرژی-اتمی-مجتبی-خامنه-ای-اجازه-مذاکره-هسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-کار-ببر-سفید-متهم-ایرانی-تبار-در-آلمان-به/</loc>
+    <loc>https://recart.ir/news/ضیافت-نوبل-سرآشپزهای-برتر-سوئد-با-غذاهایی-برگرفته-از-سنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-با-پیشنهاد-مذاکره-درباره-معماری-امنیتی-اروپا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مطالعه-ای-نشان-داد-برگ-های-توت-فرنگی-شاید-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چین-نمی-خواهد-مردم-عاشق-ربات-ها-شوند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخستین-تصاویر-تلسکوپ-فضایی-جدید-ناسا-عظمت-کیهان-را-آشکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وکیل-برتر-انویدیا-می-گوید-او-نمی-داند-که-آیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-چین-از-یک-حفره-برای-دستیابی-به-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
