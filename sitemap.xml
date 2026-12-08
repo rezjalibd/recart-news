@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-یک-شهروند-به-اتهام-قتل-مامور-انتظامی-در-اعتراضات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کردپا-فشار-ماموران-امنیتی-به-خانواده-اوین-یوسفی-فعال-سیاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نداشتن-میزبانی-و-پرواز-های-طولانی-دلایل-نکونام-برای-ناکامی/</loc>
+    <loc>https://recart.ir/news/آسان-ترین-شهرهای-اروپا-برای-گردشگران-ترافیک-روان-و-کمترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زلنسکی-در-لندن-هلند-و-بریتانیا-از-حمایت-های-گستردۀ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهدید-بمب-گذاری-در-پرواز-ترکیش-ایرلاینز-فرودگاهی-در-کرواسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جورج-میلر-به-عنوان-حامی-مؤسسه-فیلم-استرالیا-برای-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسکوتر-کریک-و-الی-جیمز-رهبری-فیلم-مستقل-بریتانیایی-غول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-برای-سفر-بسته-بندی-کنیم-راهنمای-مردانه-برای-لباس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-کاملا-مطمئنا-اعتبار-مالیاتی-فدرال-فیلم-دیر-یا-زود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
