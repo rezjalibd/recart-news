@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-از-تلاش-برای-ایجاد-سازوکار-تازه-نظارت-بر-تحریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سی-ان-ان-در-دهمین-ماه-جنگ-ایران-معیار-پیروزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-شهروندان-به-هشدار-آنفلوانزای-وزارت-بهداشت-برای-یلدا-تجمعات/</loc>
+    <loc>https://recart.ir/news/ترامپ-تعطیلی-احتمالی-دولت-تاثیر-خاصی-بر-جنگ-با-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگران-شبکه-گاز-در-لیما-دو-گور-پیش-هیسپانیک-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مقایسه-هواپیمای-لوکس-ایر-فورس-وان-ترامپ-از-قطر-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حالی-که-مرکز-کندی-پس-از-بسته-شدن-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-اصرار-دارد-که-مرکز-کندی-که-اکنون-بسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
