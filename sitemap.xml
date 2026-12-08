@@ -231,6 +231,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/rupaul-s-dragcon-رسما-در-سال-2027-با-پخش-زنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/aoc-برای-سنا-در-سال-2028-نامزد-می-شود-نه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ممنوعیت-رسانه-های-اجتماعی-نوجوانان-در-ماه-مه-در-بریتانیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساکت-الهامی-زنوزی-حاضر-بود-خرج-تیم-ملی-و-هواپیما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-هدایای-فنی-برای-نوجوانان-از-عملی-تا-عجیب-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/newjeans-به-عنوان-duo-after-label-fallout-ادامه-خواهد-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-آهنگ-های-سال-2026/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,17 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-به-مردم-کمک-می-کند-تا-از-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آرتتا-پیش-از-بازی-با-رئال-مادرید-مورینیو-یکی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستاره-استرالیایی-کانتری-وید-فورستر-با-آهنگ-های-rodeo-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شرکت-prime-video-با-استودیوی-کارتون-اندی-هیوارد-قرارداد-برنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوکاس-دونت-با-نامزد-بین-المللی-اسکار-خود-بزدل-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
