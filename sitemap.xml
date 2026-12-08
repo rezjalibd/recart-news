@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پژمان-بندری-از-بازداشت-شدگان-اعتراضات-دی-ماه-به-پنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمبود-گاز-و-شیوع-آنفولانزا-دولت-ایران-تصمیم-به-تعطیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -131,6 +136,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رئیس-جدید-سازمان-غذا-و-دارو-از-نام-مستعار-زنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-مراسم-افتخارات-مرکز-کندی-۲۰۲۶-جایی-که-پل-آنکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ماموران-امنیتی-هدایای-تولد-جاویدنام-امیرپارسا-اشکبوس-را-با-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توافق-پست-ایران-و-افغانستان-برای-توسعه-تجارت-الکترونیک-فرامرزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سایه-بحران-انرژی-بر-ورزش-ایران-تعطیلی-سه-روزه-اماکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -531,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیر-عامل-شرکت-می-گوید-نیویورک-تایمز-پس-از-خرید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ynon-kreiz-از-skydance-می-گوید-علیرغم-تمام-صحبت-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غول-های-صنعت-رمزارز-برای-ورود-به-عصر-رمزنگاری-پساکوانتومی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیرعامل-مرتبط-با-مگاسپیید-به-توطئه-برای-انتقال-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مطالعه-mit-نشان-می-دهد-که-مراکز-داده-می-توانند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-از-اسپیس-ایکس-شکایت-کرد-تا-گروک-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساختن-بلندگوهای-خود-چقدر-آسان-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-دادگستری-مدیر-اجرایی-که-با-megaspeed-کار-می-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-ابزارک-جدید-ai-اندروید-را-امتحان-کردم-و-عالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جست-وجو-برای-مرموزترین-هواپیمای-گمشده-جهان-دوباره-آغاز-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نرم-افزار-اکسل-دانشمندان-را-وادار-کرد-نام-ژن-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nano-banana-3-گوگل-لایه-هایی-را-برای-ویرایش-حرفه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-با-رونمایی-نانو-بنانا-۳-به-قلمرو-فتوشاپ-هجوم/</loc>
+    <loc>https://recart.ir/news/النصر-۳-۱-الغرافه-ناراحتی-رونالدو-از-هم-تیمی-اش-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/gta-6-جیسون-و-لوسیا-بازیگران-مانی-پرز-دیلن-رورک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bad-bunny-نماد-سال-2026-time-است-صادق-بودن-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
