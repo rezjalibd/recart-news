@@ -361,6 +361,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-اینجا-راه-قانونی-برای-قطع-درخت-کریسمس-خود-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شارژر-مسافرتی-۶۷-واتی-جدیدی-که-با-پریز-برق-بیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/nts-جشنواره-لندن-را-با-صدای-atlas-sound-still-house/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-برای-پرداخت-هزینه-طاق-پیروزی-به-حل-و-فصل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تسلا-و-اسپیس-ایکس-از-مذاکرات-برای-ادغام-صرف-نظر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بلومبرگ-دولت-ترامپ-با-ارائه-مشوق-هایی-شرکت-ها-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ناسا-نخستین-تصاویر-تلسکوپ-فضایی-رومن-از-راه-شیری-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اولین-تصاویر-تلسکوپ-فضایی-رومی-ناسا-در-عصر-جدید-نجوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کالیفرنیا-به-اپراتورهای-بی-سیم-دستور-می-دهد-تا-نقشه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تلاش-های-پوچتینو-برای-بازسازی-منچستریونایتد-روزی-۱۲-ساعت-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماریا-کری-در-سوپر-بول-2027-سرود-ملی-را-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ژانگ-هانروی-پیدا-کردن-افق-خود-بیلبورد-چین-شماره-1/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هریسون-فورد-در-مورد-ترک-بازیگری-وقتی-من-رفتم-بازنشسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/علت-مرگ-مایک-لاو-فاش-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کیت-اوفلین-توضیح-می-دهد-که-چگونه-کریسمس-با-نامزدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیت-اوفلین-کاملا-می-داند-که-در-حال-گذراندن-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-3-جنگ-های-کلاس-آشپزی-سرآشپزهای-انفرادی-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانا-وادینگهام-اتاق-نویسندگان-تد-لاسو-را-برای-پیچش-شگفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-شب-خشونت-آمیز-۲-تامی-ویرکولا-درباره-حذف-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
