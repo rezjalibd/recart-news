@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۷۹-مرد-زنجیرشده-و-یک-راز-۲۷۰۰-ساله-موزه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمادگی-پنتاگون-برای-خروج-نیروها-از-اروپا-و-توقف-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/موج-جدید-کلاهبرداری-از-مالکان-خودرو-در-چین-از-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/باغ-گیاه-شناسی-اسلوونی-برای-کریسمس-با-۲-۳-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزی-که-رهاکردن-۱-۵-میلیون-بادکنک-یک-شهر-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-خالق-تعداد-دفعاتی-که-mrbeast-افراد-را-در-اسارت/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <loc>https://recart.ir/news/اپل-واچ-سری-12-به-پایین-ترین-قیمت-خود-بازگشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-واندرکایند-کریپتو-35-میلیون-دلار-از-a16z-thrive-جمع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-ایرپادهای-شما-گاهی-اوقات-به-طور-نابرابر-شارژ-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-پیش-نوجوان-بسازید-چگونه-عکس-های-بی-گناه-کودکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-های-کارگری-به-نمایندگی-از-200-میلیون-کارگر-گزارشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-واچ-جدید-life360-کودکانی-را-که-گوشی-هوشمند-ندارند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/باشگاه-بارسلونا-نخستین-آکادمی-رسمی-خود-در-سوریه-را-افتتاح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-فیلم-بلند-نوئل-براهام-با-نام-شهر-فرشته-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماریا-کری-برای-خواندن-سرود-ملی-در-super-bowl-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیبی-بریجرز-می-گوید-کامرون-وینتر-عیسی-مسیح-روی-زمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرونده-های-صورتی-برای-طلاق-از-کری-هارت-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مراقبت-محبت-آمیز-ممکن-است-آهنگ-قو-مایک-لی-باشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایلی-سایرس-اولین-نامزد-امی-را-به-عنوان-نامزدهای-جوایز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صندوق-جهانی-سینمای-برلیناله-از-فیلم-های-جدید-اوکراین-ویتنام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-تلویزیونی-بازی-های-ویدیویی-south-of-midnight-مجموعه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایلی-سایرس-اولین-جایزه-امی-را-دریافت-کرد-و-نامزدهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همانطور-که-نتفلیکس-باکس-آفیس-را-برای-cliff-booth-la/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فینیاس-اولین-ضربه-100-انفرادی-خود-را-با-کاور-ویروسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
