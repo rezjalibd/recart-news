@@ -531,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/باکس-آفیس-برادوی-شهرهای-صحرایی-دیگر-به-۲-۷-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ژاکت-نمادین-قرمز-هیجان-انگیز-مایکل-جکسون-در-حراجی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استارت-آپ-سفارش-دهنده-غذا-با-هوش-مصنوعی-یکی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدیرعامل-مرتبط-با-مگاسپیید-به-توطئه-برای-انتقال-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بحران-حافظه-همچنان-ادامه-دارد-سامسونگ-هم-از-افزایش-قیمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-a-i-به-کشاورزان-آمریکایی-کمک-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امیدواری-برای-باز-شدن-پنجره-پول-استقلال-به-حساب-ساپینتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تور-ride-lonesome-بک-در-سال-2027-اجرا-خواهد-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-پرونده-های-راکفورد-جیم-راکفورد-را-از-زندان-بیرون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کمدی-peacock-s-amy-poehler-dig-to-getting-nbc-airing/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انجمن-تولیدکنندگان-نامزدهای-جوایز-pga-2027-برای-جایزه-فیلم-مستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارآگاه-1-میلیارد-دلاری-تلویزیون-کانادا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
