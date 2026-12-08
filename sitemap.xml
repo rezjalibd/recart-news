@@ -456,6 +456,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دستگاه-کوچکی-که-مسیر-اقتصاد-آمریکا-را-عوض-کرد-۱۷/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مردم-باهوش-از-راهپیمایی-زهران-ممدانی-از-پولدارها-مالیات-بگیرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-صندوق-تامینی-جدید-از-یک-تاجر-سابق-balyasny-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاجران-خرده-فروشی-ماه-گذشته-بیشترین-مقدار-سهام-از-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
