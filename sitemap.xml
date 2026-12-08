@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-۲سال-حبس-برادران-حدادی-نژاد-از-معترضان-دی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پایان-نشست-دوحه-درباره-افغانستان-شرکت-کنندگان-بر-ادامه-گفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اهورا-محمودی-جوانی-که-در-بازداشت-پلیس-سنندج-به-شدت-520afe/</loc>
+    <loc>https://recart.ir/news/اروپا-از-موشک-تا-ماه-و-مریخ-اولویت-های-اکتشاف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حامیان-حزب-الله-در-تظاهرات-بیروت-به-سوی-پلیس-مواد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حال-وش-دو-سوختبر-در-خواف-در-پی-تیراندازی-ماموران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موتورسواری-زنان-و-قانونی-که-برابر-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اروپا-در-نه-ماهه-۲۰۲۶-نزدیک-به-۶۵۰-میلیون-گردشگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-خالق-تعداد-دفعاتی-که-mrbeast-افراد-را-در-اسارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-17-آذر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ممدانی-از-برنامه-های-مالیات-بر-ثروتمندان-خبر-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعداد-متقاضیان-فروش-ایران-خودرو-از-۳-میلیون-نفر-عبور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-مردم-کمک-می-کند-تا-از-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیشرفت-های-رمزنگاری-هوش-مصنوعی-یک-خطر---و-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لپ-تاپ-های-سال-2026-همه-چیز-در-مورد-داشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینستاگرام-هنگامی-که-نوجوانان-با-کلاهبرداران-احتمالی-جنایتکار-ارتباط-برقرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرچمدار-بعدی-ویوو-نمایشگر-بزرگ-تر-باتری-پرظرفیت-تر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مورگان-استنلی-8-سهام-برتر-هوش-مصنوعی-خود-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرمایه-گذار-اولیه-اسپیس-ایکس-می-گوید-ایلان-ماسک-حق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-inco-می-خواهد-استنتاج-هوش-مصنوعی-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یون-لیتیوم-دیگر-را-جابجا-کنید-باتری-های-حرارتی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-داخل-openai-s-scramble-to-stop-a-i-agents/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
