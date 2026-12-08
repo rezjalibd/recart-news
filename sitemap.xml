@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راست-افراطی-در-آلمان-برای-نخستین-بار-از-زمان-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خلع-سلاح-و-ممنوعيت-فشفشه-کشمکش-دولت-لبنان-و-حزب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -277,6 +282,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلید-قطع-اضطراری-در-بسته-تجاری-جدید-اتحادیه-اروپا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گلدمن-هشدار-می-دهد-که-ایده-ترامپ-برای-محدود-کردن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۱۲-فرودگاه-پنج-ستاره-جهان-به-عنوان-قطب-هوایی-فقط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استون-هنج-برای-نخستین-بار-پس-از-۵۰۰۰-سال-میزبان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گواهینامه-موتور-زنان-روغن-ریخته-ای-که-نذر-امام-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طرفداران-مک-دونالد-می-گویند-بیشتر-نوستالژی-لطفا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-در-غرب-مستقر-هستیم-اما-چند-ماه-در-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/aoc-برای-مجلس-سنا-نامزد-می-شود-از-بخشودگی-گسترده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-60-سالگی-در-قطب-جنوب-زندگی-و-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,22 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مطالعه-جدید-حق-نسخه-برداری-موسیقی-جهانی-را-51-1/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جهش-پنج-برابری-در-یک-سال-ارزش-صادرات-تسلیحاتی-آلمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-تنگه-هرمز-نفتکش-های-ناوگان-سایه-را-به-تجارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-عربستان-برای-اولین-بار-به-یک-میلیارد-ریال/</loc>
+    <loc>https://recart.ir/news/مدیرعامل-مرتبط-با-مگاسپیید-به-توطئه-برای-انتقال-تراشه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -607,6 +612,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-گروه-تجاری-مرکز-داده-استانداردهای-جدیدی-را-برای-شرکت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-ترسناک-مایکروسافت-انسان-کنترل-هوش-مصنوعی-را-از-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سلام-حدس-شما-غلط-است-لونت-آلپوگه-پسر-نابغه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایالات-متحده-مدیر-عامل-چینی-را-به-انتقال-فناوری-انویدیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-استوارت-شهادت-جنسن-هوانگ-نمی-دانم-را-کباب-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -761,36 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/nano-banana-3-گوگل-می-تواند-تصاویر-شفاف-تولید-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dex-دوربین-یادگیری-زبان-هوش-مصنوعی-خود-را-برای-کودکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-می-خواهد-هنر-هوش-مصنوعی-رشد-کند-و-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-pokémon-go-یک-مدل-هوش-مصنوعی-ساخته-است-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایجاد-و-ویرایش-تصاویر-در-جستجو-با-nano-banana-3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nano-banana-3-بعد-از-فتوشاپ-می-آید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امیدواری-برای-باز-شدن-پنجره-پول-استقلال-به-حساب-ساپینتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همانطور-که-قیمت-بلیت-به-بالاترین-حد-خود-می-رسد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشای-جونگ-کوک-درباره-فعالیت-های-تور-بی-تی-اس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استفانی-هسو-به-blumhouse-atomic-universal-horror-pic-resolution-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/gta-6-صداپیشگان-جیسون-و-لوسیا-مانی-پرز-دیلان-رورک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانه-جیمز-تیلور-در-ماساچوست-در-آتش-سوزی-عظیم-ویران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/step-into-christmas-التون-جان-برای-اولین-بار-به-لطف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانم-هایدی-فلیس-هالیوود-بالاخره-اسرار-را-در-مستند-مهم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
