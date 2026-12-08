@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بایدن-در-کتاب-تازه-اش-چگونه-پوتین-زلنسکی-ترامپ-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-تعطیلی-احتمالی-دولت-تاثیر-زیادی-بر-جنگ-با-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزارت-دادگستری-ترامپ-ماه-ها-در-مورد-قرارداد-بحث-برانگیز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-روز-وحشت-در-لندن-وقتی-مردم-حتی-پاهای-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخستین-تصاویر-تلسکوپ-فضایی-جدید-ناسا-عظمت-کیهان-را-آشکار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخستین-تصاویر-تلسکوپ-فضایی-جدید-رومن-ناسا-عظمت-کیهان-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -652,6 +657,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-qwen-4-35b-تا-۳-برابر-سریع-تر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فایل-های-بازیابی-شده-سال-ها-دستکاری-آزمون-وکالت-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صفحات-گسترده-سایه-دار-scantrons-تغییر-یافته-رسوایی-آزمون-وکالت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهنمای-هدیه-سلامتی-و-تناسب-اندام-the-verge-s-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
