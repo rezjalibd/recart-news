@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حال-وش-دو-سوختبر-در-خواف-در-پی-تیراندازی-ماموران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موتورسواری-زنان-و-قانونی-که-برابر-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-برای-پرداخت-هزینه-طاق-پیروزی-به-حل-و-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سلین-دیون-اقامتگاه-bst-hyde-park-را-گسترش-داد-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
