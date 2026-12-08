@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسکات-بسنت-فشارهای-آمریکا-جمهوری-اسلامی-به-آستانه-فروپاشی-رسانده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-تغییر-احتمالی-دولت-اسرائیل-می-تواند-مسیر-جنگ-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسنت-فروپاشی-اقتصاد-ایران-شتاب-گرفته-تولید-ناخالص-داخلی-آنها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حکم-اعدام-پیمان-گنجی-تایید-شد-چهار-معترض-نجف-آباد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -47,6 +62,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-پاکستان-به-زرنج-طالبان-۳-نیروی-امنیتی-کشته-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-مراسم-افتخارات-مرکز-کندی-۲۰۲۶-جایی-که-پل-آنکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -197,26 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-متخصصان-چینی-به-بازسازی-صنایع-نظامی-جمهوری-اسلامی-کمک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-متخصصان-چینی-در-کارخانه-یک-شرکت-هوافضای-ایرانی-تحت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-ملل-فشار-بر-خانواده-های-فعالان-سیاسی-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-پس-از-رد-دادخواست-امکان-طرح-مجدد-دعوا-وجود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-ایران-را-یک-روز-تعطیل-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -436,6 +436,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/bad-bunny-رکوردها-را-در-بالای-3-نمودار-باکس-امتیاز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/kai-cenat-جوهرهای-اصلی-125-میلیون-دلاری-آمازون-را-انجام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تصمیم-های-خط-مشی-هوشمندی-که-اکنون-گرفته-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیت-کوین-چه-خبر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساتیا-نادلا-می-گوید-این-کلید-ایجاد-تیم-های-موفق/</loc>
+    <loc>https://recart.ir/news/کاربران-آیفون-اکنون-می-توانند-حین-رانندگی-با-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لپ-تاپ-های-سال-2026-همه-چیز-در-مورد-داشته/</loc>
+    <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <loc>https://recart.ir/news/خانه-برکشایرز-جیمز-تیلور-در-آتش-سوزی-فاجعه-آمیز-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دختران-لامبرینی-دیوانه-جهنم-هستند-و-می-خواهند-شما-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/aoc-می-گوید-برای-مجلس-سنا-نامزد-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
