@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-همکاری-متخصصان-چینی-با-شرکت-هوافضای-تحریم-شده-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طراحی-نقشه-ربودن-کیلیان-امباپه-از-داخل-زندان-شش-نوجوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تخفیف-در-مجازات-ستاره-پیشین-برزیل-و-رئال-مادرید-روبینیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سی-ان-ان-در-دهمین-ماه-جنگ-ایران-معیار-پیروزی/</loc>
+    <loc>https://recart.ir/news/آیا-چین-از-فرانسه-و-ایتالیا-پیشی-گرفته-و-سومین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-از-برخورد-چهار-نفتکش-با-مین-در-تنگه-هرمز/</loc>
+    <loc>https://recart.ir/news/لحظه-انتخاب-و-سوگند-اولریش-زیگموند-از-حزب-راست-گرای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-اتحادیه-اروپا-می-تواند-به-ادعای-پست-های-وایرال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپای-امروز-گادی-آیزنکوت-به-دنبال-گسترش-ائتلاف-در-اسرائیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ضیافت-نوبل-سرآشپزهای-برتر-سوئد-منوی-سرشار-از-میراث-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هزاران-دریانورد-گرفتار-در-خلیج-فارس-به-برخی-فقط-روزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مطالعه-ای-نشان-داد-مواد-شیمیایی-در-خوراک-روزمره-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-از-chatgpt-نتایج-بهتری-بگیریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-رسما-پیکسل-۶-و-پیکسل-۶-پرو-را-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سالی-که-تکلش-به-شورای-شهر-آمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جزئیات-مدل-های-سری-گلکسی-s27-در-پایگاه-داده-fcc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینتل-با-پردازنده-۵۲-هسته-ای-و-۲۸۸-مگابایت-کش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اودیسه-کریستوفر-نولان-پیشتاز-جوایز-گلدن-گلوب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرمول-1-می-خواهد-یک-برند-سبک-زندگی-هالیوود-باشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسکوتر-کریک-و-الی-جیمز-رهبری-فیلم-مستقل-بریتانیایی-غول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-داخل-حماسه-مجلل-نتفلیکس-empress-of-flames-جایی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
