@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-ملل-فشار-بر-خانواده-های-فعالان-سیاسی-در-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-پس-از-رد-دادخواست-امکان-طرح-مجدد-دعوا-وجود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عراقچی-تفاهم-نامه-دیگر-اسلام-آباد-اعتبار-ندارد/</loc>
+    <loc>https://recart.ir/news/قطر-انرژی-به-گاز-طبیعی-مایع-آمریکا-روی-آورد-بحران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تظاهرکنندگان-پس-از-حمله-مرگبار-به-مهاجر-چینی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-به-دنبال-ممنوعیت-دو-اوپیوئید-مصنوعی-مرتبط-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-های-انرژی-مزارع-خورشیدی-را-به-نیروگاه-های-موجود/</loc>
+    <loc>https://recart.ir/news/کشورهای-ترک-در-نشست-باکو-پلتفرم-تجاری-راه-اندازی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/درام-جو-باک-و-تروی-آیکمن-espn-یک-درس-مهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/چین-نمی-خواهد-مردم-عاشق-ربات-ها-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادارات-سراسر-کشور-چهارشنبه-۱۸-آذر-تعطیل-است-آموزش-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متا-به-قراردادهای-محرمانه-برای-پروژه-های-مرکز-داده-پایان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تلاش-های-پوچتینو-برای-بازسازی-منچستریونایتد-روزی-۱۲-ساعت-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فین-ولفهارد-اولین-تور-استرالیا-را-برای-سال-2027-اعلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دبی-با-گسترش-جاه-طلبی-های-سینما-از-40-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبی-رز-می-گوید-که-تحقیقات-حمله-کیتی-پری-مکث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sinclair-adam-ware-را-به-معاون-اجرایی-برنامه-نویسی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-u-k-و-جام-جهانی-فیفا-در-میان-برندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
