@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دو-سال-پس-از-سقوط-اسد-مین-ها-و-مهمات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مریام-ـوبستر-واژه-غم-انگیز-سال-۲۰۲۶-خود-را-اعلام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گسترش-هوش-مصنوعی-در-اروپا-با-شکاف-سرمایه-گذاری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/چشم-بانک-مرکزی-به-دلارهای-مردم-در-پی-توقف-صادرات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +531,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیشنهاد-سازمان-امور-مالیاتی-حقوق-کمتر-از-۶۰-میلیون-تومان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مذاکرات-ادغام-اسپیس-ایکس-و-تسلا-به-پایان-رسید-باد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-از-حرفه-رسانه-ای-پرقدرت-نیویورک-دست-کشیدم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شاسی-بلند-قدرتمند-دوج-دورانگو-ارزان-تر-شد-و-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-کالج-عالی-متهم-به-گمراه-کردن-دانشجویانی-بود-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشاوره-سرمایه-گذاری-چیست-و-چرا-سیگنال-خرید-برای-سود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-سرباز-400000-دلار-در-حمله-مادورو-شرط-بندی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خاک-های-دنیا-۳۲۵-تریلیون-دلار-ارزش-دارند-اما-هیچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -682,6 +682,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گراک-به-نقض-کپی-رایت-متهم-شد-شکایت-نیویورک-تایمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-14-ساعت-منتظر-ماند-تا-درباره-ادغام-اسپیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/openai-ادعا-می-کند-که-در-مسئله-ریاضیات-صد-ساله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-نسل-چهارم-yoto-player-و-yoto-mini-2026-راحت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اودیسه-کریستوفر-نولان-پیشتاز-جوایز-گلدن-گلوب-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارک-مایلود-کارگردان-هری-پاتر-می-گوید-از-هیچ-گیگابایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجری-و-کارگردان-هری-پاتر-درباره-چگونگی-تکرار-جانشینی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جورج-میلر-به-عنوان-حامی-موسسه-فیلم-استرالیا-سازمان-جوایز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/newjeans-به-عنوان-duo-of-haerin-و-hyein-در-نقش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گروه-دخترانه-کی-پاپ-newjeans-به-عنوان-یک-دوتایی-بازمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
