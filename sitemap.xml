@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رادان-فرمانده-انتظامی-برخورد-با-بدحجابی-بدپوششی-و-کافه-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حجت-فکری-فعال-مدنی-توسط-نیروهای-اطلاعات-سپاه-در-اردبیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روز-دانشجو-در-امیرکبیر-هم-زمان-با-حضور-سخنگوی-دولت/</loc>
+    <loc>https://recart.ir/news/دیور-در-دوبلین-فرصتی-طلایی-برای-زنده-کردن-هنر-چندصدساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -232,6 +237,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلید-قطع-اضطراری-در-بسته-تجاری-جدید-اتحادیه-اروپا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بزرگ-ترین-خودروساز-چین-در-۴-بازار-اروپایی-از-تسلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ممنوعیت-شبکه-های-اجتماعی-برای-کودکان-در-بریتانیا-از-مه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ببر-فراری-متهم-به-قتل-در-جنوب-هند-نیروهای-کماندو/</loc>
+    <loc>https://recart.ir/news/آمریکا-تحریم-کرد-شبکه-کشتیرانی-مرتبط-با-اوکراینی-ها-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجله-خبری-۱۷-آذر-۱۴۰۵-۸-دسامبر-۲۰۲۶---نیم/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <loc>https://recart.ir/news/nothing-s-ear-note-یک-ضبط-کننده-جلسه-در-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدفون-199-دلاری-nothing-اولین-شرط-این-شرکت-برای-بهره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نوری-یک-عامل-هوش-مصنوعی-راه-اندازی-می-کند-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-این-پرامپت-هوش-مصنوعی-محصولاتتان-را-مثل-برندهای-لوکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موبایلی-برای-نیروهای-مسلح-گوشی-نظامی-سامسونگ-رونمایی-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,27 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خواب-طولانی-با-افزایش-۵۳-درصدی-خطر-مرگ-قلبی-ارتباط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-وزارت-بهداشت-موج-آنفلوانزا-تا-سه-هفته-دیگر-ادامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-از-chatgpt-نتایج-بهتری-بگیریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-رسما-پیکسل-۶-و-پیکسل-۶-پرو-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سالی-که-تکلش-به-شورای-شهر-آمد/</loc>
+    <loc>https://recart.ir/news/باشگاه-بارسلونا-نخستین-آکادمی-رسمی-خود-در-سوریه-را-افتتاح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,6 +802,51 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الا-لنگلی-میراندا-لمبرت-بلیک-شلتون-و-سایرین-به-مجموعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ست-گیتاریست-رولینگ-استونز-رونی-وود-و-گروه-گروه-مهمات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزدهای-جوایز-امی-کودکان-و-خانواده-2027-فاش-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیو-buzzfeed-قرارداد-میکرودرام-جدیدی-را-با-gammatime-امضا-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایلی-سایرس-اولین-نامزد-امی-را-به-عنوان-نامزدهای-جوایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صندوق-جهانی-سینمای-برلیناله-از-فیلم-های-جدید-اوکراین-ویتنام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-تلویزیونی-بازی-های-ویدیویی-south-of-midnight-مجموعه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایلی-سایرس-اولین-جایزه-امی-را-دریافت-کرد-و-نامزدهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همانطور-که-نتفلیکس-باکس-آفیس-را-برای-cliff-booth-la/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -927,56 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موزیکال-تحسین-شده-قلب-انتقال-بهار-برادوی-را-تنظیم-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلمونت-کاملی-دومینیک-سسا-تام-فرانسیس-و-دی-فارا-وون-آ-تای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/prime-video-قرارداد-برنامه-نویسی-چند-ساله-کودکان-و-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هانه-گابی-اودیل-مدل-بلژیکی-و-مدافع-حقوق-افراد-بیناجنسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آری-فولمن-کارگردان-والس-با-بشیر-در-مستند-جدید-تابو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریانا-روندون-و-ماریته-اوگاس-برای-نویسندگی-و-کارگردانی-اقتباسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-pokémon-wild-card-a-trading-card-game-player-with/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-لطف-بازی-gta-vi-run-away-with-me-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-بالر-تا-باربی-لیونل-مسی-جدیدترین-کنباسادور-mattel-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انیماتورهای-قدیمی-مدرسه-ای-سرکش-در-حال-حاضر-در-لبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
