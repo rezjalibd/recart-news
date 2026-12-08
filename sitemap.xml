@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آخرین-دقایق-مروارید-دریا-و-ابهام-ها-دربارۀ-ایمنی-ناوگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سی-ان-ان-ارتش-آمریکا-در-هفته-های-اخیر-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-زلنسکی-نسبت-به-حملات-ترکیبی-روسیه-علیه-بازارهای-مالی/</loc>
+    <loc>https://recart.ir/news/جزییات-شگفت-انگیز-از-پرونده-تخلفات-مالی-منچسترسیتی-پیراهن-۹۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کاهش-شدید-قیمت-بیت-کوین-رسانه-های-ترامپ-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پسر-نابالغ-من-در-حال-انجام-یک-تقویم-ظهور-معکوس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
