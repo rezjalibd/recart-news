@@ -366,6 +366,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دونالد-ترامپ-اصرار-دارد-که-مرکز-کندی-که-اکنون-بسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/imax-مدیر-عامل-چین-دانیل-منوارینگ-را-به-مدیر-عامل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنگنده-های-بریتانیا-پهپاد-پرتاب-شده-به-سوی-ناو-پرنس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارتش-آمریکا-تایید-کرد-که-سقوط-جنگنده-اش-در-تنگه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آدام-مک-کی-می-گوید-سریال-جفری-اپستین-او-توسط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریس-همسورث-سخنرانی-محوری-را-در-انتقام-جویان-روز-قیامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وسواس-فیلمنامه-را-برای-the-indie-powerhouse-که-جنبه-شوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پارک-پینک-holiday-drop-ممکن-است-آخرین-فرصت-شما-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
