@@ -496,6 +496,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فروش-۴۰-هزار-میلیارد-تومانی-دیجی-کالا-در-بلک-فرایدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-مجلس-برای-مهار-دست-اندازی-ماینرها-به-برق-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تایید-شد-قیمت-1300-دلاری-بازی-دستی-ایسر-و-best/</loc>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-خدمات-ابری-آمازون-و-مایکروسافت-را-مشمول-قواعد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ناسا-نخستین-تصاویر-خیره-کننده-تلسکوپ-فضایی-نانسی-گریس-رومن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داروی-پیشگیری-از-میگرن-قاعدگی-در-مرحله-نهایی-آزمایش-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
