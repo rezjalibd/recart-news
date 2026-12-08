@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بدهی-سوریه-به-ایران-چقدر-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماموران-امنیتی-هدایای-تولد-جاویدنام-امیرپارسا-اشکبوس-را-با-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سایه-بحران-انرژی-بر-ورزش-ایران-تعطیلی-سه-روزه-اماکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تراکتور-در-پرونده-انضباطی-با-ملوان-در-لیگ-زیر-۲۱/</loc>
+    <loc>https://recart.ir/news/واشینگتن-در-پی-ایجاد-سازوکاری-تازه-برای-نظارت-بر-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جی-دی-ونس-آمریکا-در-مرحله-عملیات-نظامی-گسترده-علیه/</loc>
+    <loc>https://recart.ir/news/عراقچی-زمان-آن-است-که-آمریکا-تصمیم-خود-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صبر-استراتژیک-یا-راهبرد-مبهم-ترامپ-سی-ان-ان-فرمانده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اثر-جدید-بنکسی-در-لندن-برای-ادای-احترام-به-مایکل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-دقایق-مروارید-دریا-و-ابهام-ها-دربارۀ-ایمنی-ناوگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جزئیات-فعالیت-بانک-ها-در-روز-چهارشنبه-۱۸-آذر-اعلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتشار-نخستین-تصاویر-خیره-کننده-تلسکوپ-فضایی-رومن-از-قلب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-محقق-سابق-آنتروپیک-می-خواهد-تست-ایمنی-شکسته-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امنیت-خودروهای-چری-زیر-ذره-بین-چرخ-یکی-دیگر-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
