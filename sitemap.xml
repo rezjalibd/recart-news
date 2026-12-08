@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-متخصصان-چینی-در-کارخانه-یک-شرکت-هوافضای-ایرانی-تحت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-ملل-فشار-بر-خانواده-های-فعالان-سیاسی-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عراقچی-تفاهم-نامه-اسلام-آباد-دیگر-اعتبار-ندارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-عزیز-قاسم-زاده-فعال-صنفی-و-هنرمند-گیلانی-مقابل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -491,6 +491,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مهاجرانی-کارت-سوخت-جایگاه-ها-در-۱۱-استان-جمع-آوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-عامل-cognition-می-گوید-که-فهرستی-از-نامزدهایی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هدایای-تعطیلات-مورد-علاقه-the-verge-که-50-دلار-یا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/چین-نمی-خواهد-مردم-عاشق-ربات-ها-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داروی-پیشگیری-از-میگرن-قاعدگی-در-مرحله-نهایی-آزمایش-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بی-وای-دی-خودروهای-یخ-زده-را-در-۱۲-دقیقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گلکسی-a18-سامسونگ-در-چه-رنگ-هایی-عرضه-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلسکوپ-رومی-ناسا-چشمان-خود-را-به-روی-بی-نهایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکی-از-تنظیمات-whatsapp-ممکن-است-به-آرامی-تلفن-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
