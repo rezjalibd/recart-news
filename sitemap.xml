@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سایه-بحران-انرژی-بر-ورزش-ایران-تعطیلی-سه-روزه-اماکن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارسال-پیامک-تهدیدآمیز-به-خانواده-های-دادخواه-در-آستانه-سالگرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مراسم-بزرگداشت-روز-دانشجو-توسط-زندانیان-سیاسی-بند-هفت-اوین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جی-دی-ونس-آمریکا-در-مرحله-عملیات-نظامی-گسترده-علیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرار-یک-زن-محکوم-به-۳۰-سال-حبس-از-زندان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عراقچی-از-آمار-حکومتی-کشتار-دی-دفاع-کرد-جای-هزاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,6 +686,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتشار-نخستین-تصاویر-خیره-کننده-تلسکوپ-فضایی-رومن-از-قلب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-ادعا-می-کند-که-در-مسئله-ریاضیات-صد-ساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تصمیم-گیری-درباره-تعطیلی-یا-آنلاین-شدن-دانشگاه-ها-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لباس-های-دیدنی-و-جسورانه-ستارگان-موسیقی-روی-فرش-قرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زلدا-پرکینز-قربانی-و-مبارز-هاروی-واینستین-می-گوید-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریس-همسورث-می-گوید-سخنرانی-ثور-در-انتقام-جویان-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مقایسه-بسته-های-ژانر-directv-myentertainment-در-مقابل-mykids/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
