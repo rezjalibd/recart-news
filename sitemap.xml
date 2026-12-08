@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حکم-اعدام-پیمان-گنجی-تایید-شد-و-سه-زندانی-سیاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجار-در-یک-آپارتمان-در-مسعودیه-تهران-پنج-مصدوم-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -112,6 +117,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-پاکستان-به-زرنج-طالبان-۳-نیروی-امنیتی-کشته-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ریاضیدانان-پاسخ-می-دهند-اسکندر-مقدونی-چگونه-بر-امپراتوری-هخامنشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارسال-پیامک-تهدیدآمیز-به-خانواده-های-دادخواه-در-آستانه-سالگرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مراسم-بزرگداشت-روز-دانشجو-توسط-زندانیان-سیاسی-بند-هفت-اوین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشته-شدن-اهورا-محمودی-در-بازداشت-پلیس-و-تلاش-حکومت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیر-عامل-چینی-متهم-به-هدایت-تراشه-های-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکروسافت-می-گوید-بشریت-کنترل-هوش-مصنوعی-را-از-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/xbox-gta-vi-را-به-تلویزیون-های-هوشمند-سامسونگ-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ابرآتشفشان-توبا-سوختی-برای-فوران-دارد-اما-نه-به-بزرگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-واچ-سری-12-به-پایین-ترین-قیمت-خود-بازگشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/امیدواری-برای-باز-شدن-پنجره-پول-استقلال-به-حساب-ساپینتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/prologue-entertainment-lands-ya-romance-spec-cadets-نوشته-jordana-lewis/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آلدن-ارنرایش-در-اصلاحات-در-نتفلیکس-به-مریل-استریپ-پیوست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هنگامی-که-پرونده-های-ایکس-برنده-های-بزرگی-در-گلوبز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/outlander-blood-of-my-blood-برای-فصل-3-در-starz/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نئون-فیلم-زندگی-نامه-ای-ژان-میشل-باسکیا-با-نام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/میرا-سوروینو-درباره-پیوستن-به-همسر-کریستوفر-بکوس-در-آن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-مک-دونالد-در-مورد-آهنگ-افتتاحیه-حماسی-grand-theft/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویرجینی-افیرا-در-مورد-موفقیت-غافلگیرکننده-گلدن-گلوب-از-ریوسکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کامرون-موناگان-هری-بوش-جوان-در-تریلر-پیش-درآمد-شروع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-موزیک-ویدیو-vevo-تعطیل-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fox-corp-steve-tomsic-درباره-حقوق-جام-جهانی-صحبت-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
