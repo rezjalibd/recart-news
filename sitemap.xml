@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مطالعه-ای-نشان-داد-مواد-شیمیایی-در-خوراک-روزمره-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گسترش-هوش-مصنوعی-در-اروپا-با-شکاف-سرمایه-گذاری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بایدن-در-کتاب-تازه-اش-چگونه-پوتین-زلنسکی-ترامپ-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هفت-فرمان-شریک-gta-6-که-باید-از-آنها-استفاده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزارت-دادگستری-ترامپ-ماه-ها-در-مورد-قرارداد-بحث-برانگیز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/برای-پرداخت-قبض-گرمایش-مشکل-دارید-چند-تغییر-کوچک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-ارزان-در-۲۰۲۷-اقامت-در-حومه-شهر-پرواز-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کد-تبلیغاتی-ال-جی-20-درصد-تخفیف-برای-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/echo-time-آمازون-به-قیمت-جمعه-سیاه-خود-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نخستین-تصاویر-تلسکوپ-فضایی-جدید-ناسا-عظمت-کیهان-را-آشکار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -657,6 +657,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-chewy-50-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدها-و-کوپن-های-تبلیغاتی-newegg-برای-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/درایورهای-استودیو-در-مقابل-درایورهای-آماده-بازی-برای-رایانه-شخصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لایحه-کالیفرنیا-حسابرسان-ایمنی-شخص-ثالث-را-در-شرکت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-اولین-عکس-از-تلسکوپ-فضایی-رومی-جدید-ناسا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
