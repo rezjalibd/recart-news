@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مهدی-و-مهران-انصاری-دو-وکیل-برای-اجرای-حکم-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هفته-صد-وپنجاهم-کارزار-سه-شنبه-های-نه-به-اعدام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگاه-انقلاب-سه-زندانی-سیاسی-را-به-اعدام-محکوم-کرد/</loc>
+    <loc>https://recart.ir/news/سی-ان-ان-از-پیشینه-متهمان-پرونده-حملات-منتسب-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ممنوعیت-شبکه-های-اجتماعی-برای-کودکان-در-بریتانیا-از-مه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ببر-فراری-متهم-به-قتل-در-جنوب-هند-نیروهای-کماندو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ان-بی-سی-نیوز-سامانه-پرداخت-وزارت-خارجه-آمریکا-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محاکمه-نظامی-آمریکا-به-اتهام-استفاده-از-اطلاعات-محرمانه-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واتیکان-در-میدان-سن-پیتر-درخت-کریسمس-را-روشن-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بختیاری-زاده-امیدوارم-فرصت-تقویت-تیم-را-داشته-باشیم-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کاهش-سرعت-هوش-مصنوعی-را-چه-کسی-تعیین-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چین-از-ایجاد-چارچوب-جهانی-برای-ایمنی-هوش-مصنوعی-حمایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -667,6 +672,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مزایای-هوش-مصنوعی-برای-کسب-وکارها-در-اروپا-کجا-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-داخل-openai-s-scramble-to-stop-a-i-agents/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-نوستالژی-و-فناوری-یکپارچهسازی-با-سیستمعامل-امسال-به-جریان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بی-وای-دی-خودروهای-یخ-زده-را-در-۱۲-دقیقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادارات-سراسر-کشور-چهارشنبه-۱۸-آذر-تعطیل-است-آموزش-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رید-هافمن-می-گوید-سال-آینده-یک-طوفان-سایبری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لباس-های-دیدنی-و-جسورانه-ستارگان-موسیقی-روی-فرش-قرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-های-کیندل-در-حال-دریافت-نسخه-خود-از-تفسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-انیمول-با-وجود-سیل-و-موانع-پول-مارول-زندانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آدام-مک-کی-می-گوید-سریال-جفری-اپستین-او-توسط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریس-همسورث-سخنرانی-محوری-را-در-انتقام-جویان-روز-قیامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
