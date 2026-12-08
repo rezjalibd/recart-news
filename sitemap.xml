@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-هوایی-پاکستان-به-ولایت-نیمروز-افغانستان-اسلام-آباد-ده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نشانه-ای-امیدبخش-حفره-نزدیک-به-رکورد-اوزون-جنوبگان-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیور-در-دوبلین-فرصتی-طلایی-برای-زنده-کردن-هنر-چندصدساله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عراقچی-امکان-ادامه-مذاکرات-و-همکاری-با-تیم-جی-دی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سی-ان-ان-از-پیشینه-متهمان-پرونده-حملات-منتسب-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آمریکا-تحریم-کرد-شبکه-کشتیرانی-مرتبط-با-اوکراینی-ها-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدفون-nothing-s-ear-یادداشت-199-دلار-قیمت-دارد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مت-بریتین-رئیس-بی-بی-سی-به-دلیل-نگرانی-از/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <loc>https://recart.ir/news/سیستم-های-انرژی-برای-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روی-لیتیوم-یون-حرکت-کنید-باتری-های-حرارتی-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/باشگاه-بارسلونا-نخستین-آکادمی-رسمی-خود-در-سوریه-را-افتتاح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-نیمه-تاریک-ماه-پینک-فلوید-نخستین-اثر-با-۱۰۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایلی-سایرس-اولین-جایزه-امی-را-برای-آهنگ-هانا-مونتانا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرونده-های-p-nk-برای-طلاق-از-کری-هارت-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کودی-کریستین-کارگردان-فیلم-خرد-درام-تنها-عشق-می-تواند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/jon-rudnitsky-به-نتفلیکس-راه-اندازی-شد-برای-مستند-هیبریدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانک-میلر-تایتان-کتاب-کمیک-پشت-بتمن-بازگشت-شوالیه-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تالار-مشاهیر-راک-اند-رول-2026-نحوه-تماشای-آنلاین-مراسم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الا-لنگلی-مطمئنا-مانند-قفلی-برای-بهترین-آلبوم-کانتری-معاصر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الا-لنگلی-بزرگترین-آهنگ-2026-را-داشت-آیا-او-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مسابقه-برای-آلبوم-سال-گرمی-مملو-از-سوپراستارها-است-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فقط-قتل-ها-در-ساختمان-فصل-ششم-لندن---و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-پروژه-پم-عبدی-و-مایک-دی-لوکا-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هارد-راک-حضور-در-جایزه-بزرگ-فرمول-یک-میامی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موزیکال-تحسین-شده-قلب-انتقال-بهار-برادوی-را-تنظیم-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
