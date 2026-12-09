@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پلیس-مبارزه-با-تروریسم-بریتانیا-جمهوری-اسلامی-در-صدر-پرونده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۴-متهم-به-عضویت-در-لشکر-زینبیون-وابسته-به-سپاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازگشایی-معدن-در-رویشگاه-ارس-های-هزار-ساله-تخریب-به/</loc>
+    <loc>https://recart.ir/news/بد-بانی-در-واکنش-به-استفاده-ترامپ-از-آهنگش-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تغییر-رهبری-اسرائیل-ممکن-است-از-شدت-جنگ-ایران-بکاهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماه-ممکن-است-بیش-از-آنچه-تصور-می-کردیم-خواب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/vevo-در-حال-خاموش-شدن-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/spotify-کاتالوگ-جدیدی-از-کتاب-های-صوتی-نامحدود-اضافه-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-عنوان-شغلی-جدید-در-بازاریابی-وجود-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساپینتو-طلبم-را-گرفتم-پنجره-استقلال-را-باز-می-کنم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/منتقدان-هالیوود-ریپورتر-بهترین-فیلم-های-۲۰۲۶-را-انتخاب-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-westies-برای-فصل-2-در-mgm-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نوح-کاهان-تلویزیونی-را-که-برای-بازی-gta-vi-خریده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -961,22 +971,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/the-westies-برای-فصل-2-در-mgm-تمدید-شد/</loc>
+    <loc>https://recart.ir/news/the-westies-برای-فصل-2-در-mgm-تمدید-شد-0e8be0/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/بازی-ماهی-مرکب-چالش-vip-اولین-نمایش-نتفلیکس-را-تنظیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-های-احیای-به-تعویق-افتاده-dreamgirls-در-پاییز-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-5-از-نیروی-کار-خود-را-اخراج-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
