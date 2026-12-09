@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هفت-واحد-صنفی-در-شهرستان-آباده-توسط-پلیس-اماکن-پلمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دانش-آموزان-از-بی-انگیزگی-نسبت-به-آینده-تحصیلی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تعطیلی-سراسری-هزینه-سنگین-آنفلوآنزا-و-ترس-حکومت-از-شکل/</loc>
+    <loc>https://recart.ir/news/اروپا-برای-جنگ-تجاری-با-چین-آماده-می-شود-آیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانسه-آتش-سوزی-گسترده-مجموعه-شنای-حومه-پاریس-را-ویران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشورهای-عضو-اتحادیه-اروپا-بر-گسترش-پایش-سلامت-قلب-توافق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جلسه-رای-اعتماد-به-دولت-پیشنهادی-گادی-آیزنکوت-پنج-شنبه/</loc>
+    <loc>https://recart.ir/news/لباس-انتقام-نمادین-پرنسس-دیانا-نزدیک-به-۶-۵-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -422,6 +427,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدیه-برای-پسران-12-ساله-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-یک-روز-را-در-سنت-آگوستین-فلوریدا-گذراندم-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-هوش-مصنوعی-ممکن-است-نقطه-کور-بزرگ-اقتصادی-فدرال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-سال-بزرگی-برای-صندوق-های-تامینی-نوامبر-یک-وصله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-نزدیک-به-60-سفر-دریایی-بوده-ام-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-50-خانواده-ثروتمند-آمریکا-رتبه-بندی-شده-آشنا-شوید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -546,6 +581,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/tencent-چین-نزدیک-به-500-میلیون-دلار-بیشتر-در-یوبی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/tencent-چین-۴۸۷-میلیون-دلار-دیگر-در-یوبی-سافت-سرمایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -561,46 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ازبکستان-از-۲۰۲۸-به-جمع-اهداکنندگان-صندوق-توسعه-بانک-جهانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-بازگشت-شریک-پیشین-بابک-زنجانی-به-تجارت-نفت-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دختر-رئیس-جمهوری-ازبکستان-به-رهبری-حزب-حاکم-رسید-گمانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رکوردشکنی-شرکت-سوئیسی-زیر-سایه-جنگ-ایران-ترافیگورا-۸-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترافیگورا-معامله-گر-کالا-چگونه-به-سودی-رکوردشکن-رسید-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قرعه-کشی-۵-میلیونی-ایران-خودرو-در-طرح-عادی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایشگاه-های-آنلاین-خودرو-از-تعارض-منافع-در-کارشناسی-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سطوح-اشتراک-cnbc-retools-با-ویژگی-های-جدید-و-گسترده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-اکتشاف-هوش-مصنوعی-anthropic-رقابتی-را-برای-محافظت-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-اطلس-استایل-شخصی-هوش-مصنوعی-استایلیست-شخصی-شما-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ریاضیدانان-از-ممنوعیت-رمزنگاری-دراکونیایی-آنتروپیک-خوشحال-نیستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپاتیفای-با-کاهش-5-درصدی-تعداد-کارمندان-خود-400-کارگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-باکتری-روده-را-به-داروی-زنده-کبد-چرب-تبدیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محافظت-و-شارژ-هم-زمان-آیفون-قاب-مقاوم-و-باتری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/درس-هایی-برای-زندگی-گفت-وگو-با-تولیب-خون-شاخیدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آبدره-فیلمنامه-را-برای-برنده-نخل-طلای-کن-بخوانید-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جف-بری-و-محمود-یوسف-به-شرکای-مدیریتی-در-محدوده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قسمت-های-جدید-سریال-جنایی-محبوب-کانادایی-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرزمین-پدری-پاول-پاولیکوفسکی-آلمانی-تقسیم-شده-را-هدف-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مکستون-هال-با-بازی-هریت-هربیگ-متن-دیمین-هاردانگ-اولین-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-تلویزیون-آمازون-پیتر-فریدلندر-برنامه-های-خود-را-فاش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-فیلم-های-نتفلیکس-در-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پلتفرم-بازی-نقش-آفرینی-hidden-door-مدل-جدیدی-از-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جولز-بلکین-مجری-کهنه-کار-کنسرت-در-غرب-میانه-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-appian-way-لئوناردو-دی-کاپریو-امضای-قرارداد-گسترده-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-tell-me-lies-meaghan-oppenheimer-سفارش-سریال-درام-hulu/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hulu-درام-جدید-meaghan-oppenheimer-را-به-سریال-سفارش-داد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-با-پارامونت-پیکچرز-قرارداد-اولین-نگاه-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hulu-مستندهای-calvin-klein-را-از-اندرو-روسی-و-رایان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-tell-me-lies-meaghan-oppenheimer-سری-جدید-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
