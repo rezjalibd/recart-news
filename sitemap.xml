@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهدید-تازه-رادان-به-تشدید-سرکوب-پوشش-زنان-از-پلمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادعای-تازه-محققان-اسرائیلی-سپاه-پاسداران-چگونه-از-شبکه-قاچاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قطع-برق-مکرر-در-کرج-به-وسایل-برقی-خانگی-آسیب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزارت-بهداشت-مسمومیت-الکلی-در-۲۲استان-ایران-شمار-جان-باختگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بسنت-مشتی-سرباز-ایران-را-کنترل-می-کنند-تا-پایان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-اطلاعات-ملی-آمریکا-تهران-توطئه-ها-علیه-مقام-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-جمهوری-اسلامی-در-حال-از-دست-دادن-عراق-است/</loc>
+    <loc>https://recart.ir/news/رکوردشکنی-های-تمام-نشدنی-جوکوویچ-بیست-ودومین-حضور-اسطوره-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عذرخواهی-حامی-قدیمی-ترامپ-از-خانواده-اوباما-بابت-توهین-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روایت-سوری-ها-دو-سال-پس-از-سقوط-اسد-فقط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سامانه-های-آنلاین-تامین-اجتماعی-موقتا-از-دسترس-خارج-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میکروب-های-سنگ-خوار-شاید-جهان-را-از-بحران-کمبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرسدس-برقی-با-روح-بنزینی-خودرو-c53-صدای-موتور-شش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-عنوان-شغلی-جدید-در-بازاریابی-وجود-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-یک-مجرم-سایبری-اصلاح-شده-هستم-در-اینجا-4/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لحظه-غیرممکن-ترین-شغل-c-suite-که-بیشترین-ترک-را-ترک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوباما-می-گوید-ماسک-آلتمن-و-آمودی-سال-ها-پیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپاتیفای-۴۰۰-شغل-را-حذف-می-کند-و-قصد-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برادران-روسو-با-انتشار-نامه-ای-از-طرفداران-مارول-خواستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-ظاهر-امیلی-در-پاریس-در-این-مجموعه-هدف-پر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایش-چشم-های-غنا-و-پرسش-و-پاسخ-فیلمساز-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/j-k-rowling-yet-to-meet-key-harry-potter-بازیگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
