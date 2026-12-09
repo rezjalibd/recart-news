@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تلاش-برای-فرار-از-سقوط-پشت-پرده-دفاعیه-منچسترسیتی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-بازگشت-تهران-به-اقتصاد-جهانی-مشروط-به-توقف-تروریسم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رادان-فرمانده-انتظامی-برخورد-با-بدحجابی-بدپوششی-و-کافه-ها/</loc>
+    <loc>https://recart.ir/news/یمن-آسیب-دیدن-بیمارستان-و-زخمی-شدن-۳۱-کارگر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۷۹-مرد-زنجیرشده-و-یک-راز-۲۷۰۰-ساله-موزه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/زیبایی-و-پایداری-دانشگاه-برزیلی-استفاده-از-جلبک-های-دریایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -511,6 +511,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بانک-مرکزی-تولید-و-عرضه-پلاک-های-مدور-طلا-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استقبال-خیره-کننده-از-خودرو-جدید-و-خوش-قیمت-جیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قرار-ملاقات-با-مردان-30-ساله-به-من-کمک-کرد/</loc>
+    <loc>https://recart.ir/news/محدودیت-برای-هوش-مصنوعی-و-سخت-گیری-بر-رایانش-ابری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -622,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سکوی-ملی-هوش-مصنوعی-در-مرحله-نهایی-توسعه-۲۸-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیفون-شما-یک-چراغ-اعلان-چشمک-زن-دارد-در-اینجا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادغام-مگا-تسلا-اسپیس-ایکس-ایلان-ماسک-هرگز-جمع-نمی-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پست-شغلی-anthropic-نشان-داد-که-در-حال-ساخت-روبات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
