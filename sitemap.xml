@@ -31,7 +31,17 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرکوب-و-تهدید-خانواده-های-دادخواه-در-آستانه-نخستین-سالگرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گاز-مونوکسیدکربن-از-ابتدای-پاییز-در-ایران-۱۳۴۱-نفر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سازمان-ملل-رابطه-۱۵۲-کشور-با-طبیعت-را-رتبه-بندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-شهروند-ایرانی--بریتانیایی-به-جاسوسی-از-کارکنان-وزارت-خارجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یاتا-افزایش-۷۳-۳-میلیون-کیلومتری-مسیر-پروازها-در-پی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روابط-ایران-و-عراق-زیر-فشار-آمریکا-عراقچی-نگذاریم-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جرمی-لون-درگذشت-نویسنده-و-کارگردان-دون-خوان-دیمارکو-فیلمنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رده-بهترین-هنرمند-جدید-گرمی-امسال-بازی-هر-کسی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چه-سورپرایزهایی-در-مسابقه-بهترین-آلبوم-رپ-گرمی-2027-وجود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/the-partnership-مایک-لی-و-ماریون-بیلی-در-مراقبت-محبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-400-کارمند-خود-را-در-تغییر-ساختار-کاهش-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برادران-روسو-با-انتشار-نامه-ای-از-طرفداران-مارول-خواستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-ظاهر-امیلی-در-پاریس-در-این-مجموعه-هدف-پر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دبی-40-درصد-تخفیف-فیلم-و-تلویزیون-را-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
