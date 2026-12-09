@@ -376,6 +376,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانا-وایت-می-گوید-که-اوباما-پس-از-لحظه-تهاجمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/in-the-megachurch-ryo-asai-در-مراسم-افتتاحیه-پایان-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استیون-چونگ-مدیر-ارتباطات-کاخ-سفید-می-رود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-جهانی-مطبوعات-تلماسه-3-همه-نگاه-های-وحشی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
