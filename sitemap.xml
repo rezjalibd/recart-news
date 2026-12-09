@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روبیو-راهبرد-آمریکا-فعلا-تشدید-فشار-اقتصادی-بر-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هفت-واحد-صنفی-در-شهرستان-آباده-توسط-پلیس-اماکن-پلمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/متهم-شدن-یک-ایرانی-به-جاسوسی-از-کارکنان-وزارت-خارجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمدید-گذرنامه-بدون-اجازه-شوهر-امتیازی-محدود-برای-زنان-مقیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مصر-با-جذب-سرمایه-گذاری-خارجی-توسعه-بنادر-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دو-سال-پس-از-اسد-نگاهی-به-کارنامه-سیاسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حامیان-میلیاردر-حساب-ترامپ-واقعا-از-شما-می-خواهند-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جی-شاک-کلاسیک-در-لباسی-تازه-کاسیو-از-نسخه-ویژه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-فراری-به-اشتباه-این-شرکت-در-انتخاب-رنگ-نخستین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عواقب-استوری-کنایه-آمیز-مهران-احمدی-با-تصمیم-بختیاری-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-به-صراحت-احساسی-افتخار-می-کنم-مورگان-نویل-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنها-fyre-fest-را-به-عنوان-یک-شوخی-خریداری-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/sk-global-مجموعه-های-هیجان-انگیز-this-will-be-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیمارستان-عمومی-اسکات-کلیفتون-را-برای-بازی-در-نقش-دیلون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستن-ویگ-برای-نتفلیکس-نقش-کمدی-سیا-را-بر-عهده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
