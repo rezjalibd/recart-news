@@ -136,6 +136,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اندرو-تیت-با-اتهامات-جدید-توسط-دادستان-بریتانیا-مورد-هجوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلیس-مبارزه-با-تروریسم-بریتانیا-جمهوری-اسلامی-در-صدر-پرونده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-ایرانی-به-جاسوسی-از-کارکنان-وزارت-خارجه-بریتانیا-متهم/</loc>
+    <loc>https://recart.ir/news/شما-اخراجید-اتحادیه-اروپا-به-دنبال-ممنوعیت-اخراج-کارکنان-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گرم-ترین-نیمه-گرم-سال-در-تاریخ-ثبت-دمای-آلپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-پرورش-مرغ-در-قفس-را-ممنوع-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -297,6 +312,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-داده-در-شرق-لندن-با-استفاده-از-شرکت-رمزنگاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانا-وایت-مدیرعامل-ufc-می-گوید-با-اظهار-نظر-میشل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -391,22 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چین-از-گزارش-کمک-سازمان-اطلاعات-آمریکا-به-شرکت-های/</loc>
+    <loc>https://recart.ir/news/دو-سال-پس-از-اسد-نگاهی-به-کارنامه-سیاسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-خطوط-و-کشتی-های-کروز-رودخانه-ای-جهان-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یمن-آسیب-دیدن-بیمارستان-و-زخمی-شدن-۳۱-کارگر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سومین-حمله-حوثی-ها-به-منطقه-مرکزی-ریاض-در-کمتر/</loc>
+    <loc>https://recart.ir/news/لباس-نمادین-انتقام-دیانا-نزدیک-به-۶-۵-میلیون-یورو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -427,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدست-بازی-سبک-استیل-سری-برای-اولین-بار-با-قیمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/tencent-چین-۴۸۷-میلیون-دلار-دیگر-در-یوبی-سافت-سرمایه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بودجه-بی-بی-سی-به-طور-کامل-بر-سؤالات-نخست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-پورن-هاب-تا-کارخانه-اسلحه-سرمایه-گذار-پلتفرم-پورنو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دارندگان-rivian-می-توانند-از-هفته-آینده-استفاده-از-سیستم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-آزمایش-احتراق-موشک-استارشیپ-پرواز-شانزدهم-را-انجام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ما-در-حال-طراحی-یک-دستیار-تحقیقاتی-هوش-مصنوعی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکروسافت-در-حال-انجام-ماموریتی-برای-بهبود-بازی-رایانه-شخصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/درس-هایی-برای-زندگی-گفت-وگو-با-تولیب-خون-شاخیدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/dominic-fike-امضای-انتشارات-مدیریت-معامله-با-warner-chappell-music/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایبون-ماس-باچرخ-به-سریال-اصلاحات-نتفلیکس-مریل-استریپ-پیوست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستن-ویگ-در-کمدی-کاور-کمدی-سیا-نتفلیکس-بازی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-spaceballs-the-new-one-با-تلماسه-3-جنگ-ستارگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/hbo-در-حال-توسعه-درام-خانوادگی-hasidic-loupe-از-liba/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درامر-journey-deen-castronovo-گروه-را-ترک-می-کند-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-مرد-عنکبوتی-روز-کاملا-جدید-یک-سال-را-صرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-کمدی-فاکس-ماموت-نقش-اصلی-را-بر-عهده-تونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلتفرم-بازی-نقش-آفرینی-hidden-door-مدل-جدیدی-از-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
