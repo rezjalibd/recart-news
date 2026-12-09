@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کاباره-مشهور-کریزی-هورس-پاریس-با-لباس-های-پوشیده-تر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/می-خواهید-روند-پیری-را-کند-کنید-شاید-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-گزارشگران-بدون-مرز-کشتار-گروگان-گیری-و-ارعاب-روزنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عربستان-حمله-حوثی-ها-به-برج-المملکه-ریاض-۱۳-زخمی/</loc>
+    <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جیمی-کیمل-با-پیتبول-ترامپ-استیون-چونگ-یکی-از-بزرگ/</loc>
+    <loc>https://recart.ir/news/سربازی-که-400-هزار-دلار-روی-حمله-مادورو-شرط-بندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نگاهی-به-مهم-ترین-خداحافظی-های-سرمایه-گذاران-و-بنیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-دوچرخه-باری-الکتریکی-lectric-xpedition-2-0-ارزش-بی/</loc>
+    <loc>https://recart.ir/news/بریتانیا-عوامل-ایران-احتمالا-پشت-حمله-سایبری-به-یک-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-فراری-رنگ-آمیزی-لوس-را-عامل-واکنش-منفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-گزارش-برجسته-نابودی-هوش-مصنوعی-را-تا-سال-2030/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانلود-هوش-مصنوعی-جهان-را-ترسیم-می-کند-و-نظریه/</loc>
+    <loc>https://recart.ir/news/پوزیشن-موزیک-پیمان-انتشاراتی-را-با-پاپ-استار-تیناشه-تمدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نگرانی-از-توانایی-هوش-مصنوعی-در-شکستن-رمزنگاری-اینترنت-آنتروپیک/</loc>
+    <loc>https://recart.ir/news/چویین-اولین-تور-سربرگ-ایالات-متحده-را-اعلام-کرد-تاریخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بدافزاری-که-ایران-برای-هک-شرکت-های-آب-آمریکا-استفاده/</loc>
+    <loc>https://recart.ir/news/جشنواره-فیلم-گلاسکو-با-رستگاری-ساخته-تام-نیکول-افتتاح-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارکوس-رایدر-رئیس-سازمان-خیریه-سینما-و-تلویزیون-بریتانیا-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گلدن-گلوب-برای-جشن-گرفتن-ملیسا-مک-کارتی-با-جایزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هورای-برای-تور-ریف-راف-پلاتز-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گلدن-گلوب-ملیسا-مک-کارتی-جایزه-کارول-برنت-را-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازی-ماهی-مرکب-چالش-vip-اولین-نمایش-نتفلیکس-را-تنظیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-های-احیای-به-تعویق-افتاده-dreamgirls-در-پاییز-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-5-از-نیروی-کار-خود-را-اخراج-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخت-خطرناک-ترین-مستند-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسیکا-لنگ-افتخار-دستاورد-شغلی-را-در-aarp-movies-tv/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خواننده-مراکشی-بلژیکی-دیستینکت-پرمخاطب-ترین-هنرمندی-که-به-زبان-عربی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کال-پن-به-جی-ای-بایونا-گونیت-مونگا-کاپور-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آبی-گرمترین-رنگ-است-چگونه-لئا-سیدوکس-و-آدل-اگزارکوپولوس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
