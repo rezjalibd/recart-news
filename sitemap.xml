@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بانک-مرکزی-آمریکا-نرخ-بهره-را-افزایش-داد-وارش-نرخ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۲۰-دقیقه-مشاجره-بی-وقفه-در-نشست-خبری-فیوری-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +462,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اروپا-می-خواهد-فضاپیمای-اختصاصی-خود-را-برای-اعزام-فضانوردانش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-یک-استایلیست-شخصی-هستم-که-با-مشتریان-شرکتی-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عکس-های-کمیاب-زندگی-درون-ارتش-فوق-سری-کره-شمالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهنمای-the-verge-برای-بهترین-هدایای-زیر-100-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لیل-سباستین-تعداد-بیشتری-از-انسان-ها-برای-ویژه-صدمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرونده-مثل-ما-نیست-دریک-برد-کریسمس-ماریا-حکم-پاریس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دانا-وایت-مدیر-عامل-ufc-پس-از-اینکه-مبارز-گفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-به-صراحت-احساسی-افتخار-می-کنم-مورگان-نویل-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
