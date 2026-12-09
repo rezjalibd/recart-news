@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-سراسری-برای-صرفه-جویی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الحسنی-از-کت-مخمل-گوچی-تا-نقشه-قتل-مخالفان-جمهوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/احضار-سفیر-جمهوری-اسلامی-در-پی-تشکیل-پرونده-جاسوسی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریزش-کوه-در-دربند-تهران-هشدار-رانش-زمین-به-کوهنوردان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-وزن-باز-چینی-در-حملات-سایبری-به-اندازه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آژانس-فضایی-ایتالیا-زیستگاهی-برای-پایگاه-ماه-ناسا-خواهد-ساخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۴۰-ساعت-حبس-در-خودرو-کابوس-رانندگانی-که-برف-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عواملی-که-بیدار-می-شوند-چگونه-cuga-گوش-می-دهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -626,7 +641,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-وزن-باز-چینی-در-حملات-سایبری-به-اندازه/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-وزن-باز-چینی-در-حملات-سایبری-به-اندازه-c1bdc9/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-مصرف-اینترنت-آزاد-همراه-اول-را-قطع-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-صدها-شغل-را-با-تغییر-شکل-عملیات-در-میان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-در-حال-راه-اندازی-عامل-هوش-مصنوعی-gemini-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چیزهای-جدید-در-نتفلیکس-در-ژانویه-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -802,6 +807,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سینا-اسپیرو-اولین-مجری-است-که-برای-جوایز-بریت-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-کمدی-فاکس-ماموت-کریس-کلکنر-را-برای-نقش-اصلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تور-taskmaster-تاریخ-باغ-مدیسون-اسکوئر-را-تنظیم-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیسبال-مدرن-دهمین-سالگرد-انتشار-مجدد-روح-القدس-را-اعلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برادران-روسو-از-طرفداران-می-خواهند-انتقام-جویان-روز-قیامت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیکو-عنان-ستاره-پی-دره-و-فرن-لگادوئه-طراح-صحنه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/peacock-feathers-chimes-and-30-rock-چگونه-مجموعه-جشن-صدمین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-داگلاس-با-چند-مورد-از-چیزهای-پدرش-خداحافظی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تری-هچر-نمی-تواند-از-سیاست-محافظه-کارانه-دین-کین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بن-افلک-صاحب-سهام-هنرمند-مت-دیمون-برای-تولید-سریال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/والدین-سلست-ریواس-هرناندز-شکایت-علیه-d4vd-را-رد-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حسن-منهاج-و-رونی-چینگ-مجموعه-کمدی-ویژه-نتفلیکس-حسن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/birdwatchers-تولید-درامدی-کانادایی-شبکه-cbc-با-بازی-برت-دایر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/disney-برای-تلویزیون-پرتغالی-رازهای-خانوادگی-معامله-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
