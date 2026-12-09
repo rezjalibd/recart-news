@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-ملل-تشدید-سرکوب-و-افزایش-اعدام-ها-در-آستانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازگشایی-معدن-در-رویشگاه-ارس-های-هزار-ساله-تخریب-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-ایالات-متحده-مانع-از-تصویب-مجوزهای-برق-بادی-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریاضیدانان-پاسخ-می-دهند-اسکندر-مقدونی-چگونه-بر-امپراتوری-هخامنشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -481,6 +481,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سه-درس-سرآوا-از-خروج-دیجی-کالا-و-هزاردستان-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سعید-محمدی-چانه-زنی-بر-سر-ارزش-گذاری-شرکت-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کد-تبلیغاتی-instacart-15-دلار-تخفیف-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-سرمایه-گذاران-خرده-فروش-گیج-شده-به-فروپاشی-ناگهانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-مانیتور-ضربان-قلب-30-دلاری-به-خوبی-100-دلاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مامورهای-سرکش-و-مدل-های-متوقف-شده-در-سال-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متا-مدل-سبک-muse-ember-1-1-را-با-نصف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایرباد-ناتینگ-ear-note-با-کیس-ضبط-صدا-و-قابلیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتروپیک-مانع-از-تحقیق-با-claude-برای-شکستن-الگوریتم-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-دوباره-رئیس-مایکروسافت-کنترل-هوش-مصنوعی-را-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وقتی-مایکروسافت-مهاجرت-خودکار-2027-را-لغو-می-کند-outlook/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هرکسی-که-حساب-youtube-داشته-باشد-اکنون-می-تواند-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدام-ساعت-هوشمند-اندرویدی-نزدیک-ترین-همتای-اپل-واچ-سری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استفاده-از-کلود-برای-شکستن-رمزنگاری-پرکاربرد-ممنوع-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمپانی-پس-از-شکست-سنگین-بایرن-مونیخ-باید-روی-بازیکنانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جسی-آیزنبرگ-خطاب-به-تیلور-سوئیفت-در-گلدن-گلوب-گفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پادکست-doc-talk-کارگردانان-مدعی-اسکار-آوا-دوورنی-از-چهاردهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/scream-8-moving-forward-با-ستاره-ایزابل-می-و-کارگردانان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
