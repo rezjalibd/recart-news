@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/علی-کریملی-رهبر-مخالفان-حکومت-جمهوری-آذربایجان-به-۱۷-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-کشی-در-آمل-شیرین-پنجو-به-دست-شریک-عاطفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کمبود-گاز-و-شیوع-آنفولانزا-دولت-ایران-تصمیم-به-تعطیلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حکم-اعدام-پیمان-گنجی-تایید-شد-و-سه-زندانی-سیاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شرکت-آمریکایی-۳-میلیارد-یورو-در-پردیس-مرکز-داده-فنلاند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زیبایی-و-پایداری-دانشگاه-برزیلی-استفاده-از-جلبک-های-دریایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سهام-کازینو-کریپتو-ممکن-است-پس-از-مشکلات-قانونی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نگرانی-های-امنیت-سایبری-آنتروپیک-استفاده-از-کلود-برای-شکستن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارت-آپ-فیوژن-realta-آستانه-گرمای-کلیدی-را-در-مسیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تشکیل-کارگروه-با-عضویت-وزارت-ارتباطات-و-مرکز-ملی-فضای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بی-ام-و-شاسی-بلند-برقی-ix-را-بازنشسته-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-walmart-20-تخفیف-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوپن-های-expedia-50-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-خرید-کدهای-تخفیف-60-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فرانک-میلر-خالق-افسانه-ای-کمیک-بتمن-شهر-گناه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/9-تا-5-علاءالدین-مولن-روژ-و-فیلم-های-دیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ثبت-ملی-فیلم-انتقام-جویان-9-به-5-ایستادن-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاسخ-موسسه-فیلم-استرالیا-به-انتقاد-جورج-میلر-از-جوایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-9-تا-5-و-پیدا-کردن-نمو-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روبن-اوستلوند-در-مورد-ویرایش-سیستم-سرگرمی-از-کار-افتاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیریس-ون-هرپن-زیبایی-شناسی-لباس-های-دیگر-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-استرالیا-هری-استایلز-در-استادیوم-باعث-افزایش-در-نمودارهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-کوته-دی-پابلو-در-نقش-زیوا-برای-بستن-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سناتور-جان-کندی-فکر-کرد-جعل-هویت-snl-خوب-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخچه-هالیوود-در-حرکت-طلبکاران-technicolor-کازابلانکا-اکنون-آخرالزمان-پلنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوباما-بیانسه-دان-تولیور-تیناشه-و-بروس-اسپرینگستین-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
