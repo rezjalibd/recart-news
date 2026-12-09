@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روبیو-فشار-بر-جمهوری-اسلامی-تشدید-می-شود-اما-تغییر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روبیو-راهبرد-آمریکا-فعلا-تشدید-فشار-اقتصادی-بر-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متهم-شدن-یک-ایرانی-به-جاسوسی-از-کارکنان-وزارت-خارجه/</loc>
+    <loc>https://recart.ir/news/فدرال-رزرو-آمریکا-نرخ-بهره-را-بالا-برد-و-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کره-شمالی-پس-از-سفر-کیم-به-چین-یک-پرتابه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-قدرت-خیابانی-حزب-الله-در-برابر-دولت-لبنان-ارتش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
