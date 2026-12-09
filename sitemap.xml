@@ -176,6 +176,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الی-گولدینگ-از-شکایت-علیه-مدیران-سابق-به-دلیل-پیوندهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اندرو-تیت-با-اتهامات-جدید-توسط-دادستان-بریتانیا-مورد-هجوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قطع-برق-مکرر-در-کرج-به-وسایل-برقی-خانگی-آسیب/</loc>
+    <loc>https://recart.ir/news/روبیو-زلنسکی-را-به-خاطر-زیر-سوال-بردن-حمایت-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اندرو-تیت-به-اتهام-ارتکاب-جرایم-جنسی-علیه-دختر-15/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بد-بانی-در-واکنش-به-استفاده-ترامپ-از-آهنگش-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انویدیا-به-سرمایه-گذاران-در-مورد-پیامدهای-مالی-احتمالی-رسوایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمازون-سگ-تحویل-ربات-پله-نورد-را-در-تگزاس-آزمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ما-بالاخره-یک-تریلر-برای-spaceballs-2-داریم-و-تعداد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هفته-ششم-لیگ-قهرمانان-اروپا-درخشش-امباپه-کامبک-پورتو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستندهای-بیلی-استرینگ-و-جولی-اندروز-در-جشنواره-فیلم-ساندنس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایش-هنری-لس-آنجلس-در-سال-2027-با-روایت-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرط-بندی-برای-نمایش-کمدی-تعطیلات-با-بودجه-خرد-شیطان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جان-ماگان-و-آنتونیو-خوزه-به-بیلبورد-شماره-1-اسپانیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-دوباره-با-الا-لنگلی-برای-ضبط-آهنگ-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صحبت-های-ماریانا-دی-جیرولامو-از-اسب-وحشی-و-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پت-کیسی-و-جاش-میلر-نویسندگان-شب-خشونت-آمیز-هنگام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
