@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سناتور-ایالت-میسوری-مهلتی-یک-ساله-برای-ساخت-مرکز-داده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-می-گوید-chatgpt-مداخلات-جدیدی-برای-مکالمه-هایی-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شاید-بتوانید-برای-تعطیلات-یک-iphone-duo-تهیه-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هفته-ششم-لیگ-قهرمانان-اروپا-درخشش-امباپه-کامبک-پورتو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -861,17 +861,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جسی-آیزنبرگ-به-شوخی-می-گوید-که-برای-مسابقه-تیلور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمز-کامرون-گرت-وارن-هماهنگ-کننده-شیرین-کاری-آواتار-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-بینی-های-اسکار-بهترین-آهنگ-اصلی---تیلور-سویفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هیمن-بودن-فیلمنامه-را-در-مورد-فعالانی-که-مسیر-حقوق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/آنفولانزا-یا-کووید-این-تست-های-خانگی-به-شما-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمز-کامرون-گرت-وارن-هماهنگ-کننده-شیرین-کاری-آواتار-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-part-3-سه-گانه-علمی-تخیلی-را-با-ترس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الی-گولدینگ-شکایت-علیه-مدیران-سابق-را-متوقف-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-لگوئیزامو-از-ایلان-ماسک-به-عنوان-یک-مرد-ناآموخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
