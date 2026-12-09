@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-جمهوری-اسلامی-در-حال-از-دست-دادن-عراق-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گالوپ-۵۷-درصد-ایرانیان-از-عملکرد-رهبران-جمهوری-اسلامی-ناراضی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-همکاری-متخصصان-چینی-با-شرکت-هوافضای-تحریم-شده-جمهوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طراحی-نقشه-ربودن-کیلیان-امباپه-از-داخل-زندان-شش-نوجوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/chatgpt-قبل-از-حمله-مرگبار-به-مدرسه-کانادا-نزدیک-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-مدیریت-دو-سیم-کارت-در-گوشی-اندرویدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیفون-شما-یک-چراغ-اعلان-چشمک-زن-دارد-در-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واقعیت-جالب-انویدیا-جای-انرون-را-در-s-p-500/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/specter3-جاسازی-برای-جستجوی-علمی-و-بازیابی-پتنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمپانی-پس-از-شکست-سنگین-بایرن-مونیخ-باید-روی-بازیکنانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/scream-8-moving-forward-با-ستاره-ایزابل-می-و-کارگردانان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-این-ماموریت-grand-theft-auto-vi-تقلید-کننده-diddy/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیغ-8-ایزابل-می-در-حال-بازگشت-است-کارگردانی-ونسا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مگی-جیلنهال-در-مورد-عروس-فلاپ-و-کارگردانی-که-پس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مت-ریوز-فیلمساز-بتمن-قراردادی-چندساله-برای-نگاه-اول-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/wildwood-فیلمنامه-پشت-پری-تاریک-laika-از-غم-و-اندوه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادوارد-برنز-فیلم-ساز-فیلم-مستقل-beneath-the-blue-suburban/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدام-آلبوم-منتشر-شده-در-سال-2026-بهترین-آلبوم-شماست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریحانا-ویدیوی-دلخراش-اولین-قدم-های-بیبی-راکی-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
