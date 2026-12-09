@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزارت-بهداشت-مسمومیت-الکلی-در-۲۲استان-ایران-شمار-جان-باختگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-به-معدن-ریکو-دیک-تشدید-تنش-میان-اسلام-آباد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-جمهوری-اسلامی-در-حال-از-دست-دادن-عراق-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گالوپ-۵۷-درصد-ایرانیان-از-عملکرد-رهبران-جمهوری-اسلامی-ناراضی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شیوه-های-تازه-تماشای-مسابقات-چگونه-اقتصاد-ورزش-را-متحول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محاسبه-گر-تورم-مواد-غذایی-حساب-کنید-هزینه-سبد-خرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +531,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مزدا-cx-50-مدل-۲۰۲۷-معرفی-شد-ژاپنی-سرسخت-با-قلب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرمایه-گذاران-می-گویند-تورم-داغ-آنها-را-به-سمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهم-ریخته-یک-تبلیغ-در-مورد-آن-بسازید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-مسابقات-super-bowl-و-masters-شرکت-کرده-ام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وینیل-در-2026-وضعیت-یک-بازمانده-بعید-از-صنعت-موسیقی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -576,31 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مشاغل-جدید-ایجاد-شده-توسط-رونق-ربات-آمازون-دستمزد-بسیار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگاهی-به-مهم-ترین-خداحافظی-های-سرمایه-گذاران-و-بنیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-دوچرخه-باری-الکتریکی-lectric-xpedition-2-0-ارزش-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سهم-دولت-از-فروش-محصولات-ایران-خودرو-از-۳۴۳-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیمه-بازار-ده-ساله-شد-شروع-فصلی-تازه-در-تجربه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-به-احتمال-زیاد-تهران-پشت-حمله-سایبری-تابستان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-عنوان-شغلی-جدید-در-بازاریابی-وجود-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-25-سال-را-در-رهبری-شرکت-گذراندم-و-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-شعار-جدیدی-برای-چشم-انداز-خود-از-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوباما-می-گوید-ماسک-آلتمن-و-آمودی-سال-ها-پیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتصال-هوش-مصنوعی-به-فیگما-ابزاری-جدید-برای-مدیریت-مستقیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-بمب-اتم-تا-هوش-مصنوعی-هشدار-درباره-تکرار-اشتباه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-نفر-از-هر-هفت-نفر-در-جهان-با-ناامنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
