@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دوحه-از-جمهوری-اسلامی-به-شورای-امنیت-سازمان-ملل-شکایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نهمین-روز-اعتراضات-حزب-الله-تشدید-تقابل-با-دولت-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سوریه-ده-ها-هزار-نفر-دومین-سالگرد-سقوط-بشار-اسد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داور-سومالیایی-محروم-از-ورود-به-آمریکا-نخستین-داور-غیراروپایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راست-افراطی-در-آلمان-برای-نخستین-بار-از-زمان-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۸-آذر-۱۴۰۵-۹-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رشد-۲۳۸-درصدی-آن-باکس-در-آبان-۱۴۰۵-پردازش-۱/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عمل-متعادل-کننده-ظریف-فدرال-رزرو-بسیار-پیچیده-تر-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدها-و-معاملات-کوپن-hp-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-از-نقش-جمهوری-اسلامی-در-حمله-سایبری-به-تجهیزات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -642,6 +642,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mit-یک-کامپیوتر-کوانتومی-گوگل-را-در-آزمایشگاه-سیستم-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سالمندانی-که-از-حافظه-استثنایی-برخوردارند-دو-عادت-مشترک-دارند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدیر-عامل-box-می-گوید-که-شرکت-ها-به-رویکرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسنپ-فود-ادعای-هک-و-نشت-اطلاعات-کاربران-را-تکذیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارشیپ-برای-سفر-به-ماه-در-مأموریت-آرتمیس-۴-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
