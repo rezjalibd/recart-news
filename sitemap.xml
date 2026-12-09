@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نتانیاهو-ماموریت-باقی-مانده-اسراییل-سرنگونی-جمهوری-اسلامی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتانیاهو-ماموریت-اسراییل-سرنگونی-جمهوری-اسلامی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-به-معدن-ریکو-دیک-تشدید-تنش-میان-اسلام-آباد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-نخست-وزیر-عراق-با-ماندن-موقت-شبه-نظامیان-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۲۰-دقیقه-مشاجره-بی-وقفه-در-نشست-خبری-فیوری-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بانک-مرکزی-آمریکا-نرخ-بهره-را-افزایش-داد-بهبود-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سربازی-که-400-هزار-دلار-روی-حمله-مادورو-شرط-بندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاید-بتوانید-برای-تعطیلات-یک-iphone-duo-تهیه-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/scotus-تعریف-گسترده-ای-از-مصرف-کننده-را-اتخاذ-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/xbox-اکنون-به-شما-امکان-می-دهد-پس-زمینه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انسان-خردمند-ممکن-است-نخستین-سازنده-تیر-و-کمان-نبوده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عواقب-استوری-کنایه-آمیز-مهران-احمدی-با-تصمیم-بختیاری-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bunker-فیلمنامه-درام-ازدواج-فلوریان-زلر-نوشته-شده-برای-پنه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-استارتاپ-هوش-مصنوعی-است-که-بسیاری-از-هالیوود-معتقدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلماسه-قسمت-سوم-با-بازی-رابرت-پتینسون-زندایا-تیموتی-شالامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-queer-epic-sparking-مکالمات-شام-درباره-فاشیسم-thr-ارائه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nickelodeon-بازی-جدید-cozy-life-sim-با-حضور-باب-اسفنجی-گارفیلد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنگ-ستارگان-دهمین-سالگرد-روگ-وان-را-با-مجموعه-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تجا-ریو-و-نانسی-بسو-برای-درام-ایندی-ویرانگر-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
