@@ -31,12 +31,27 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میراث-پرهزینه-بشار-اسد-برای-مردم-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سرکوب-و-تهدید-خانواده-های-دادخواه-در-آستانه-نخستین-سالگرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/گاز-مونوکسیدکربن-از-ابتدای-پاییز-در-ایران-۱۳۴۱-نفر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-توجه-به-epa-دانشمندان-می-گویند-واضح-است-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-سرباز-400000-دلار-برای-حمله-مادورو-شرط-بندی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهندسان-چینی-در-کارخانه-نظامی-ایران-چه-می-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیام-مجتبی-خامنه-ای-به-اهل-سنت-پس-از-پیشنهاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-شهروند-ایرانی--بریتانیایی-به-جاسوسی-از-کارکنان-وزارت-خارجه/</loc>
+    <loc>https://recart.ir/news/آیزنکوت-در-پی-ائتلاف-با-یهودیت-توراتی-به-نخست-وزیری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دوباره-فکر-کنید-دوری-از-مرکز-داده-شما-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-بهداشت-لیتوانی-سلامت-روان-بخشی-از-تاب-آوری-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نمایشگر-اولد-۱۰-هزار-نیتی-سامسونگ-برای-اولین-بار-وارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساعت-جان-سخت-مجهزبه-دوربین-مخفی-که-عملا-یک-گوشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-عامل-فراری-رنگ-آمیزی-لوس-را-عامل-واکنش-منفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بلژیک-در-کمتر-از-دو-هفته-برای-دومین-بار-مجوز/</loc>
+    <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سامسونگ-برای-گسترش-مراکز-داده-هوش-مصنوعی-شرکت-آمریکایی-خنک/</loc>
+    <loc>https://recart.ir/news/انیمیشن-کوتاه-صبا-از-لیرون-توپاز-کهنه-کار-dreamworks-شگفتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیم-شریدان-از-فیلم-کوتاه-ایرلندی-lucky-liam-دارای-مدرک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حسن-منهاج-و-رونی-چینگ-مجموعه-کمدی-ویژه-نتفلیکس-حسن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ملیسا-مک-کارتی-جایزه-کارول-برنت-گلدن-گلوب-2027-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-sonic-the-hedgehog-4-امی-رز-به-تیم-ملحق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tenzing-ceer-درخشان-من-نامزدهای-جوایز-aacta-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/jade-در-انفرادی-رفتن-پس-از-میکس-کوچولو-و-فرشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیو-لوری-مرد-تحت-تعقیب-در-تریلر-سریال-apple-tv/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-هیلا-مدالیا-و-شیلا-نوینز-به-مسابقه-اسکار-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-ماهی-مرکب-چالش-vip-اولین-نمایش-نتفلیکس-را-تنظیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
