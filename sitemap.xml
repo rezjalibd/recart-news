@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-عدم-حضور-در-اولین-جلسه-دادگاه-موجب-ابطال-دادخواست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتهام-جاسوسی-از-کارکنان-وزارت-خارجه-بریتانیا-برای-ایران-سفیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احضار-سفیر-جمهوری-اسلامی-در-پی-تشکیل-پرونده-جاسوسی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عملیات-طرد-اقتصادی-وزیر-دارایی-آمریکا-می-گوید-ایران-دچار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشست-اکو-در-تهران-فاصله-دیپلماسی-منطقه-ای-تا-گشایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارتش-و-سپاه-از-انفجار-سه-نفتکش-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
