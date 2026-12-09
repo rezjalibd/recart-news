@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انجمن-ترویج-حقوق-شهروندی-خواستار-رسیدگی-فوری-به-گزارش-شکنجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-ملل-تشدید-سرکوب-و-افزایش-اعدام-ها-در-آستانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-پاکستان-به-زرنج-طالبان-۳-نیروی-امنیتی-کشته-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-ایالات-متحده-مانع-از-تصویب-مجوزهای-برق-بادی-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-گزارش-ها-ترامپ-از-اعضای-فدرال-رزرو-خواست-پیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دموکرات-ها-از-نزدیک-شدن-به-توافق-با-کاخ-سفید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زمستان-و-ناترازی-انرژی-بازگشت-شهروندان-به-دوران-کپسول-گاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mit-میزبان-اولین-گردهمایی-سالانه-همکاران-فوق-دکتری-فیزیک-لاین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/31-در-airpods-5-صرفه-جویی-کنید-و-آنها-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/6-پیش-بینی-برای-بازار-مسکن-در-حالی-که-بدترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
