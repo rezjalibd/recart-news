@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-گفته-متخصصان-اطفال-نوزادان-آمریکایی-ممکن-است-نیاز-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکان-اطفال-می-گویند-که-با-افزایش-شیوع-بیماری-نوزادان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نظرسنجی-pew-نشان-می-دهد-که-آمریکایی-ها-امسال-به/</loc>
+    <loc>https://recart.ir/news/آرسنال-۲-۴-رئال-مادرید-صدرنشینی-کهکشانی-ها-با-دبل-امباپه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -812,6 +817,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-تلماسه-قسمت-سوم-این-فیلم-هیجانات-زیادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/7-بزرگترین-افزایش-سرمایه-موسیقی-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوئیس-فرناندز-به-عنوان-رئیس-شرکت-telemundo-بازنشسته-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/telemundo-shake-up-خاویر-پونز-رئیس-جمهور-شد-و-لوئیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
