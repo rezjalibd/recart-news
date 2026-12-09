@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اروپا-امروز-راست-گرایان-افراطی-برای-نخستین-بار-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیل-در-غرب-هرمزگان-جاده-پارسیان-را-بست-و-خودروها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-لبنان-در-آستانه-جنگ-داخلی-است-فعلا-بعید-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مردی-که-در-محافل-اعیان-لندن-رفت-وآمد-داشت-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارگروه-هوش-مصنوعی-ترامپ-مدیران-اجرایی-را-برای-میزگرد-امنیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-ترامپ-نمی-تواند-قوانین-قمار-یوتا-را-مسدود-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهنمای-نهایی-برای-گردش-در-شهر-در-gta-6/</loc>
+    <loc>https://recart.ir/news/زمستان-و-ناترازی-انرژی-بازگشت-شهروندان-به-دوران-کپسول-گاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/6-پیش-بینی-برای-بازار-مسکن-در-حالی-که-بدترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هزاره-بسیاری-از-کارکنان-بخش-تجاری-جین-گلوبال-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
