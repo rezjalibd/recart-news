@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-نخست-وزیر-عراق-با-ماندن-موقت-شبه-نظامیان-مورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-اعدام-چهار-معترض-در-نجف-آباد-پرونده-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شمار-جان-باختگان-مسمومیت-الکلی-در-ایران-به-۸۷-نفر/</loc>
+    <loc>https://recart.ir/news/حتی-یک-قطره-هم-به-آمریکا-نرسید-توافق-ناکام-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کره-شمالی-پس-از-سفر-کیم-به-چین-یک-پرتابه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لهستان-امدادگران-با-گل-ولای-غلیظ-برای-نجات-۹-گاو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانمارک-کنگو-کوما-فرهنگ-حمام-ژاپنی-را-به-کپنهاگ-آورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۸-آذر-۱۴۰۵-۹-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وینیل-در-2026-وضعیت-یک-بازمانده-بعید-از-صنعت-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هک-سرورهای-میزبان-سولانا-و-اتریوم-تأیید-شد-ادعای-سرقت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بانک-مرکزی-تولید-و-عرضه-پلاک-های-مدور-طلا-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-به-احتمال-زیاد-تهران-پشت-حمله-سایبری-تابستان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/او-در-یک-ترکیب-کلاهبرداری-به-دام-افتاد-اکنون-او/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-از-هوش-مصنوعی-برای-پاکسازی-لجن-سیاست-استفاده-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بی-ام-و-شاسی-بلند-برقی-ix-را-بازنشسته-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رشد-۱۳۸-درصدی-درآمد-تپسل-در-بلک-فرایدی-و-ثبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپاتیفای-۴۰۰-شغل-را-حذف-می-کند-و-قصد-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دبی-40-درصد-تخفیف-فیلم-و-تلویزیون-را-در-میان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آهنگ-های-باراک-اوباما-در-سال-2026-تیناشه-رتبویز-کللا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/j-k-rowling-yet-to-meet-key-harry-potter-بازیگران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استفان-روت-درباره-حضور-در-grand-theft-auto-vi-فکر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
