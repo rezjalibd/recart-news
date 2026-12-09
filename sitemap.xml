@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محکومیت-احمد-اصغری-از-معترضان-دی-ماه-به-هفت-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گران-ترین-لباس-محلی-زنانه-ایران-ابریشم-سرخ-بر-تن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تهدید-تازه-رادان-به-تشدید-سرکوب-پوشش-زنان-از-پلمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نیروی-دریایی-آمریکا-از-آغاز-جنگ-با-ایران-۱۴-خودکشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روز-دانشجو-خون-خواهی-خامنه-ای-در-سالن-ها-دادخواهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-حوثی-ها-به-یک-برج-در-ریاض-۱۳-زخمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رکوردشکنی-شرکت-سوئیسی-زیر-سایه-جنگ-ایران-ترافیگورا-۸-میلیارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترافیگورا-معامله-گر-کالا-چگونه-به-سودی-رکوردشکن-رسید-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رشد-۲۳۸-درصدی-آن-باکس-در-آبان-۱۴۰۵-پردازش-۱/</loc>
+    <loc>https://recart.ir/news/نگرانی-از-توانایی-هوش-مصنوعی-در-شکستن-رمزنگاری-اینترنت-آنتروپیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -647,6 +652,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بدافزاری-که-ایران-برای-هک-شرکت-های-آب-آمریکا-استفاده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سامسونگ-مالک-یک-شرکت-بزرگ-آمریکایی-در-حوزه-خنک-سازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ربات-سابق-مرا-از-ضربه-زدن-به-سابقم-و-آزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mit-یک-کامپیوتر-کوانتومی-گوگل-را-در-آزمایشگاه-سیستم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سالمندانی-که-از-حافظه-استثنایی-برخوردارند-دو-عادت-مشترک-دارند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بنر-اعلام-ممنوعیت-استفاده-از-ساز-و-موسیقی-در-آرامستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -891,6 +891,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/rrr-سام-بهادر-و-جانا-نایاگان-روی-تخته-سنگ-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/fleetwood-mac-نمی-تواند-باور-کند-که-همه-آنها-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/9-تا-5-علاءالدین-مولن-روژ-و-فیلم-های-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ثبت-ملی-فیلم-انتقام-جویان-9-به-5-ایستادن-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
