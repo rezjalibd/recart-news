@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یاتا-محدودیت-های-هوایی-ناشی-از-جنگ-ایران-۷۳میلیون-کیلومتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نیروی-دریایی-آمریکا-از-آغاز-جنگ-با-ایران-۱۴-خودکشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-جدید-سازمان-غذا-و-دارو-از-نام-مستعار-زنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-مراسم-افتخارات-مرکز-کندی-۲۰۲۶-جایی-که-پل-آنکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-woop-20-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برگزاری-۵-آزمون-سراسری-با-حضور-بیش-از-۲۱۴-هزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدهای-کوپن-udemy-20-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-تلویزیون-های-سامسونگ-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-استفاده-از-ربات-چت-کلود-را-برای-شکستن-سیستم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-skydance-فکر-می-کند-که-می-تواند-به-اندازه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
