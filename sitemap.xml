@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نتانیاهو-ماموریت-اسراییل-سرنگونی-جمهوری-اسلامی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کمیسر-عالی-حقوق-بشر-سازمان-ملل-از-تداوم-سرکوب-زنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خارجه-آمریکا-می-گوید-ایران-بدون-غنی-سازی-هم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تایید-حکم-اعدام-چهار-معترض-در-نجف-آباد-پرونده-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-ادامه-بحران-انرژی-ایران-به-خاموشی-کوره-های-صنایع/</loc>
+    <loc>https://recart.ir/news/پیکر-ایمان-روزخوش-امدادگر-مفقودشده-شناور-مروارید-دریا-در-بندرانزلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رکوردشکنی-های-تمام-نشدنی-جوکوویچ-بیست-ودومین-حضور-اسطوره-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حتی-یک-قطره-هم-به-آمریکا-نرسید-توافق-ناکام-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چین-از-سلاح-لیزری-قابل-حمل-مجهز-به-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاوشگر-ناسا-در-لبه-منظومه-شمسی-ساختاری-مرموز-کشف-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پارادوکس-jevons-هوش-مصنوعی-ممکن-است-قدرت-خود-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیکولا-جنینگز-در-مورد-هوش-مصنوعی-کارتون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گذار-به-رمزنگاری-پس-کوانتومی-فوری-اما-گیج-کننده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عواقب-استوری-کنایه-آمیز-مهران-احمدی-با-تصمیم-بختیاری-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرلی-چن-و-میکو-مارتینو-در-فیلم-هیجان-انگیز-لیگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کمیته-اجرایی-تبلیغات-تلویزیونی-به-عنوان-گروه-تبلیغاتی-در-سرگرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایمی-رایزنباخ-از-شبکه-سی-بی-اس-در-مورد-تمدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-نه-سرخپوست-کوچک-سرزمین-های-2027-ساخته-لئوناردو-دی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آن-هاتاوی-در-مورد-ساخت-اودیسه-قبلا-هرگز-اینقدر-آسیب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جسی-آیزنبرگ-نظر-خود-را-در-مورد-روش-بازیگری-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تجا-ریو-و-نانسی-بسو-برای-درام-ایندی-ویرانگر-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dominic-fike-امضای-انتشارات-مدیریت-معامله-با-warner-chappell-music/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایبون-ماس-باچرخ-به-سریال-اصلاحات-نتفلیکس-مریل-استریپ-پیوست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستن-ویگ-در-کمدی-کاور-کمدی-سیا-نتفلیکس-بازی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-spaceballs-the-new-one-با-تلماسه-3-جنگ-ستارگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آبدره-فیلمنامه-را-برای-برنده-نخل-طلای-کن-بخوانید-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جف-بری-و-محمود-یوسف-به-شرکای-مدیریتی-در-محدوده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
