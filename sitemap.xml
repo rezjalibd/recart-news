@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهروندان-تهرانی-در-مورد-تعطیلی-سراسری-چه-می-گویند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-سراسری-برای-صرفه-جویی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتهام-جاسوسی-از-کارکنان-وزارت-خارجه-بریتانیا-برای-ایران-سفیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احضار-سفیر-جمهوری-اسلامی-در-پی-تشکیل-پرونده-جاسوسی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/polymarket-در-تلاش-برای-جلوگیری-از-ممنوعیت-سلام-مریم-ادعای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-وزن-باز-چینی-در-حملات-سایبری-به-اندازه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادعای-وزیر-امنیت-بریتانیا-ایران-به-احتمال-زیاد-پشت-حمله/</loc>
+    <loc>https://recart.ir/news/تغییر-قوانین-فوتبال-عربستان-سعودی-افزایش-سهمیه-خارجی-ها-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -807,6 +812,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hulu-درام-جدید-meaghan-oppenheimer-را-به-سریال-سفارش-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-با-پارامونت-پیکچرز-قرارداد-اولین-نگاه-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hulu-مستندهای-calvin-klein-را-از-اندرو-روسی-و-رایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-tell-me-lies-meaghan-oppenheimer-سری-جدید-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بچه-های-سینمای-رم-در-آمریکا-با-حمایت-رنزو-پیانو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستن-ویگ-برای-بازی-در-سریال-کمدی-نتفلیکس-کاور-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تجربه-جدید-واحه-فضایی-inside-meow-wolf-در-لس-آنجلس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ساندنس-با-لین-مانوئل-میراندا-آماندا-سیفرید-و-دنیل-رادکلیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستین-چاوز-ستاره-بازمانده-51-در-مورد-بت-های-نفرین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/radial-entertainment-قرارداد-توزیع-سریع-و-avod-را-برای-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کری-کون-در-مورد-تایید-aoc-برای-سناتور-ایالات-متحده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tiktok-و-iheartmedia-در-حال-اکتشاف-فراتر-از-فید-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sundance-connor-storrie-teletubbies-mamdani-و-amanda-seyfried-projects-pack/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-مستند-تیمبرلیک-می-گوید-جانت-جکسون-بالاخره-آماده-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمدین-تام-سگورا-شرکت-تولیدی-جدید-casa-tres-entertainment-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/peacock-feathers-chimes-and-30-rock-چگونه-مجموعه-جشن-صدمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
