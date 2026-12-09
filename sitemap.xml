@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتقاد-روبیو-از-ناسپاسی-زلنسکی-حملات-متقابل-روسیه-و-اوکراین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شما-اخراجید-اتحادیه-اروپا-به-دنبال-ممنوعیت-اخراج-کارکنان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شکایت-دوحه-از-جمهوری-اسلامی-به-شورای-امنیت-پس-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دو-سال-پس-از-اسد-نگاهی-به-کارنامه-سیاسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-کتابی-مانند-دیروز-که-باید-در-ادامه-بخوانید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/tencent-چین-نزدیک-به-500-میلیون-دلار-بیشتر-در-یوبی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتهام-تکان-دهنده-به-کلودفلر-بزرگ-ترین-تله-ی-جاسوسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-در-آستانه-پرواز-شانزدهم-استارشیپ-آزمایش-احتراق-ثابت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/megaspeed-ارتباط-با-مدیر-عامل-چینی-متهم-به-طرح-تراشه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جزیره-ای-پر-از-هزاران-عروسک-ترسناک-چرا-این-مکان/</loc>
+    <loc>https://recart.ir/news/عواقب-استوری-کنایه-آمیز-مهران-احمدی-با-تصمیم-بختیاری-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -827,6 +832,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لنا-دانهام-داور-جایزه-بوکر-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-queer-epic-sparking-مکالمات-شام-درباره-فاشیسم-thr-ارائه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nickelodeon-بازی-جدید-cozy-life-sim-با-حضور-باب-اسفنجی-گارفیلد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنگ-ستارگان-دهمین-سالگرد-روگ-وان-را-با-مجموعه-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تجا-ریو-و-نانسی-بسو-برای-درام-ایندی-ویرانگر-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رتبه-بندی-تلویزیون-مارشال-ها-به-شماره-۱-در-فصل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/marshals-اولین-نمایش-پاییز-است-که-cbs-بینندگان-35-روزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امی-رایزنباخ-از-شبکه-سی-بی-اس-درباره-موفقیت-غافلگیرکننده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/20-بهترین-اجرای-تلویزیونی-2026-هانتر-شفر-دیوید-هاربر-آنیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/shudder-acquires-boy-harsher-s-boy-harsher-the-lonely-woman/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/70-up-در-ایالات-متحده-از-نئون-به-عنوان-قسمت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hbo-در-حال-توسعه-درام-خانوادگی-hasidic-loupe-از-liba/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
