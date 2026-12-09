@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهریار-شمس-با-وثیقه-۲۰-میلیارد-تومانی-از-زندان-دامغان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انجمن-ترویج-حقوق-شهروندی-خواستار-رسیدگی-فوری-به-گزارش-شکنجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-پاکستان-به-زرنج-طالبان-۳-نیروی-امنیتی-کشته-شدند/</loc>
+    <loc>https://recart.ir/news/روایت-خبرنگار-بی-بی-سی-از-حمله-موشکی-روسیه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارتش-لبنان-هم-زمان-با-راه-بندان-هواداران-حزب-الله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کلید-قطع-اضطراری-در-بسته-تجاری-جدید-اتحادیه-اروپا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-پرقدرت-لوکانو-l7-و-عبور-چری-از-فولکس-واگن/</loc>
+    <loc>https://recart.ir/news/ترامپ-بنا-بر-گزارش-ها-از-مقام-های-فدرال-رزرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرگرمی-های-استراتژیک-سگ-اسرار-نقشه-و-ویژگی-های-پنهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mit-میزبان-اولین-گردهمایی-سالانه-همکاران-فوق-دکتری-فیزیک-لاین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
