@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-انجام-این-کارهای-ساده-تجربه-ipad-خود-را-بهبود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/chatgpt-قبل-از-حمله-مرگبار-به-مدرسه-کانادا-نزدیک-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فرانک-میلر-اسطوره-کتاب-های-مصور-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمپانی-پس-از-شکست-سنگین-بایرن-مونیخ-باید-روی-بازیکنانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-کامل-کنسرت-های-کی-پاپ-2027-در-حال-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-در-مراسم-ناهار-زنان-آکادمی-و-chanel-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جسی-آیزنبرگ-می-گوید-بازیگری-لکس-لوتر-به-تهدیدهای-مرگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتخاب-آهنگ-های-تعطیلات-بیلبورد-سنت-های-جشن-و-aperol/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/newjeans-به-عنوان-یک-دوتایی-با-یک-آلبوم-جدید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
