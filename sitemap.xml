@@ -141,6 +141,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حکم-9-0-دادگاه-عالی-علیه-پارامونت-به-کاربران-کمک-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-خودرو-میلیاردی-گران-کرد-تک-درایو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزارت-بهداشت-مسمومیت-الکلی-در-۲۲استان-ایران-شمار-جان-باختگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-به-معدن-ریکو-دیک-تشدید-تنش-میان-اسلام-آباد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راهنمای-هدیه-the-verge-s-2026-برای-پدران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-در-سال-2028-کامپیوتر-کوانتومی-را-در-mit-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/polymarket-در-حال-راه-اندازی-یک-دفاع-متمم-اول-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شاید-بتوانید-برای-تعطیلات-یک-iphone-duo-تهیه-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کداک-تولید-میکروفیلم-را-به-عنوان-پشتیبان-آنالوگ-با-ماندگاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همانطور-که-گوگل-عامل-هوش-مصنوعی-خود-minis-را-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/chatgpt-بار-دیگر-دانلود-شده-ترین-برنامه-رایگان-آیفون-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عواقب-استوری-کنایه-آمیز-مهران-احمدی-با-تصمیم-بختیاری-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -836,12 +836,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/bunker-فیلمنامه-درام-ازدواج-فلوریان-زلر-نوشته-شده-برای-پنه/</loc>
+    <loc>https://recart.ir/news/پرونده-مثل-ما-نیست-دریک-برد-کریسمس-ماریا-حکم-پاریس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-خنده-دار-ریک-مورانیس-به-پرده-را-در-تریلر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-شریدان-از-جلسه-استماع-کنگره-درباره-اعتبار-مالیاتی-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راه-آپیای-لئوناردو-دی-کاپریو-دوباره-با-فیلم-و-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/این-استارتاپ-هوش-مصنوعی-است-که-بسیاری-از-هالیوود-معتقدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bunker-فیلمنامه-درام-ازدواج-فلوریان-زلر-نوشته-شده-برای-پنه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-استارتاپ-هوش-مصنوعی-است-که-بسیاری-از-هالیوود-معتقدند-5280b6/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-به-صراحت-احساسی-افتخار-می-کنم-مورگان-نویل-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنها-fyre-fest-را-به-عنوان-یک-شوخی-خریداری-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرابی-ترفند-لباس-ذوب-شدن-تور-unraveled-olivia-rodrigo-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیمارستان-عمومی-اسکات-کلیفتون-پس-از-17-سال-در-جسور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لنا-دانهام-داور-جایزه-بوکر-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-queer-epic-sparking-مکالمات-شام-درباره-فاشیسم-thr-ارائه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
