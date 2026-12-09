@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۴-متهم-به-عضویت-در-لشکر-زینبیون-وابسته-به-سپاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویترز-مهدی-شمس-از-صف-اعدام-در-ایران-به-تجارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یاتا-محدودیت-های-هوایی-ناشی-از-جنگ-ایران-۷۳میلیون-کیلومتر/</loc>
+    <loc>https://recart.ir/news/زنگبار-میراث-استون-تاون-صنایع-دستی-خوراک-و-حیات-وحش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-رادارگریزی-پیشرفته-تا-فرماندهی-پهپادهای-رزمی-جنگنده-های-نسل/</loc>
+    <loc>https://recart.ir/news/از-پورن-هاب-تا-کارخانه-اسلحه-سرمایه-گذار-پلتفرم-پورنو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ازبکستان-از-۲۰۲۸-به-جمع-اهداکنندگان-صندوق-توسعه-بانک-جهانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارکنان-مرسدس-بنز-برای-جلوگیری-از-تعطیلی-کارخانه-ها-بدون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آن-باکس-در-آبان-۱۴۰۵-بیش-از-یک-میلیون-مرسوله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بلژیک-در-کمتر-از-دو-هفته-برای-دومین-بار-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/spotify-کاتالوگ-جدیدی-از-کتاب-های-صوتی-نامحدود-اضافه-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دستیار-رانندگی-نقطه-به-نقطه-جدید-rivian-من-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/saaspocalypse-برندگانی-دارد-snowflake-databricks-و-crowdstrike-در-حالی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-bee-eclipse-یادداشت-بردار-100-دلاری-هوش-مصنوعی-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/rivian-ai-and-autonomy-day-2026-به-روزرسانی-های-زنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-amazon-bee-eclipse-ai-notetaking-assistant/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-اسکای-دنس-می-توانیم-از-نظر-تعداد-مخاطبان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -752,41 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یک-عنوان-شغلی-جدید-در-بازاریابی-وجود-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-25-سال-را-در-رهبری-شرکت-گذراندم-و-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-شعار-جدیدی-برای-چشم-انداز-خود-از-آینده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اس-اس-دی-پرسرعت-جدید-سامسونگ-به-پشت-گوشی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-400-نفر-را-به-عنوان-بخشی-از-تمرین-بازسازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-گوشی-های-موتورولا-از-signature-27-تا-razr-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-تعمیر-موبایل-تا-نصب-پنل-خورشیدی-فیکسا-با-شبکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/او-در-یک-ترکیب-کلاهبرداری-به-دام-افتاد-اکنون-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -901,6 +901,51 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نوح-کاهان-تلویزیونی-را-که-برای-بازی-gta-vi-خریده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کالین-از-حساب-ها-و-روباه-در-میان-نامزدهای-تلویزیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-کارگردانان-زیبا-زیبا-لطفا-فیلم-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هال-باروود-فیلمنامه-نویس-sugarland-express-bingo-long-و-macarthur/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tenzing-اپل-حرفه-درخشان-من-از-نتفلیکس-هر-کدام-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-westies-توسط-mgm-برای-فصل-2-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-های-dreamgirls-revival-broadway-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-sonic-the-hedgehog-4-امی-رز-به-تیم-ملحق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tenzing-ceer-درخشان-من-نامزدهای-جوایز-aacta-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/jade-در-انفرادی-رفتن-پس-از-میکس-کوچولو-و-فرشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -932,51 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-5-از-نیروی-کار-خود-را-اخراج-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخت-خطرناک-ترین-مستند-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسیکا-لنگ-افتخار-دستاورد-شغلی-را-در-aarp-movies-tv/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خواننده-مراکشی-بلژیکی-دیستینکت-پرمخاطب-ترین-هنرمندی-که-به-زبان-عربی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کال-پن-به-جی-ای-بایونا-گونیت-مونگا-کاپور-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آبی-گرمترین-رنگ-است-چگونه-لئا-سیدوکس-و-آدل-اگزارکوپولوس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-از-خیلی-چیزها-ناراحت-است-اما-به-نظر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-مک-دونالد-نمی-تواند-باور-کند-که-او-بخشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیل-دان-فیلمساز-fire-lily-در-فیلم-کوتاهی-با-الهام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-از-هیچ-جا-جانشین-ویرجین-ریور-را-اضافه-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
