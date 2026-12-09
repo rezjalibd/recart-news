@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گالوپ-۵۷-درصد-ایرانیان-از-عملکرد-رهبران-جمهوری-اسلامی-ناراضی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پس-از-اعتراض-گسترده-هواداران-احتمال-خرید-منچستریونایتد-از-سوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمار-جان-باختگان-مسمومیت-الکلی-در-ایران-به-۸۷-نفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زمان-صدور-عمومی-گواهینامه-موتورسیکلت-برای-زنان-اعلام-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تخفیف-در-مجازات-ستاره-پیشین-برزیل-و-رئال-مادرید-روبینیو/</loc>
+    <loc>https://recart.ir/news/ماه-ممکن-است-بیش-از-آنچه-تصور-می-کردیم-خواب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تور-جهانی-مطبوعات-تلماسه-3-همه-نگاه-های-وحشی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افتخارات-مرکز-کندی-در-capital-one-arena-شکست-بزرگ-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیش-بینی-های-اسکار-فیلمنامه-اقتباسی---گلدن-گلوب-کریستوفر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چهار-سال-بعد-حضور-gp-t-mobile-در-لاس-وگاس-بیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-می-توانید-امشب-آن-را-در-هوا-احساس-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ریحانا-ویدیوی-دلخراش-اولین-قدم-های-بیبی-راکی-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نبرد-حقوقی-گلدن-گلوب-یک-روز-پس-از-نامزدی-تشدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/star-wars-magic-the-gathering-strike-partnership-چند-ساله-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
