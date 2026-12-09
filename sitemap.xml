@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جزیره-ای-پر-از-هزاران-عروسک-ترسناک-چرا-این-مکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ما-در-حال-طراحی-یک-دستیار-تحقیقاتی-هوش-مصنوعی-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/rivian-از-d2-رونمایی-کرد-یک-رباتاکسی-هدفمند-برای-شبکه/</loc>
+    <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
+    <loc>https://recart.ir/news/birdwatchers-تولید-درامدی-کانادایی-شبکه-cbc-با-بازی-برت-دایر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/disney-برای-تلویزیون-پرتغالی-رازهای-خانوادگی-معامله-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وودی-هارلسون-بازیگر-و-تهیه-کننده-فیلم-کوتاه-فرانسوی-برنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/belinda-و-harina-ستاره-یادداشت-villegas-برای-رهبری-اولین-ویدیوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیزنی-برای-پخش-اپیزودهای-telenovela-رازهای-خانوادگی-در-اوایل-پرتغال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جولیان-مور-در-صورت-نامزدی-اولین-آهنگ-خود-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-رابرت-ریچاردسون-شیطان-سفید-نامزد-اسکار-دوربین-به-فیلمبردار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیمور-بکمامبتوف-فیلمساز-جستجو-پلتفرم-فیلمسازی-با-هوش-مصنوعی-استانیسلاوسکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلویزیون-2-دانمارک-پیش-از-انتشار-تحقیقات-عذرخواهی-بی-قید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/aoc-برای-ریاست-جمهوری-نامزد-نمی-شود-مترقی-ها-نباید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همه-شرط-ها-روی-روزالیا-در-رکورد-سال-مسابقه-گرمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرم-و-پول-تجملاتی-در-اسکار-بین-المللی-است-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدی-پن-بادگلی-و-مگان-فاهی-در-تریلر-شما-سزاوار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
