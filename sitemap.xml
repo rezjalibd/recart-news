@@ -521,6 +521,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هک-سرورهای-میزبان-سولانا-و-اتریوم-تأیید-شد-ادعای-سرقت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارکنان-مرسدس-بنز-برای-جلوگیری-از-تعطیلی-کارخانه-ها-بدون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آن-باکس-در-آبان-۱۴۰۵-بیش-از-یک-میلیون-مرسوله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوسید-با-دو-کراس-اوور-برقی-زیر-۵۰-هزار-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/airpods-pro-3-هنوز-در-قیمت-جمعه-سیاه-خود-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,22 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استقبال-خیره-کننده-از-خودرو-جدید-و-خوش-قیمت-جیلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تخلفات-رانندگی-در-تعیین-قیمت-بیمه-شخص-ثالث-تاثیرگذار-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-درس-سرآوا-از-خروج-دیجی-کالا-و-هزاردستان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سعید-محمدی-چانه-زنی-بر-سر-ارزش-گذاری-شرکت-ها/</loc>
+    <loc>https://recart.ir/news/بریتانیا-به-احتمال-زیاد-تهران-پشت-حمله-سایبری-تابستان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -642,6 +647,56 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدف-مدل-جدید-reflection-robotics-تولید-تک-شات-الکترونیک-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوه-فناوری-امسال-واقعا-گران-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرماندار-نیویورک-می-گوید-بیش-از-500-اصلاحات-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-برای-ایجنت-های-هوش-مصنوعی-dots-آدرس-ایمیل-اختصاصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیکسا-با-شبکه-ای-از-متخصصان-خود-خدمات-جامع-خانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ﻫﻔﺖ-درس-از-وارن-ﺑﺎﻓﺖ-ﻣﺮدی-ﮐﻪ-ﮐﺎر-ﺑﺮاﯾﺶ-ﺧﻮد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرسدس-بنز-می-خواهد-خودروهای-برقی-خود-را-به-اگزوزهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکروسافت-ایجنت-ها-حالا-با-زبانی-غیرقابل-درک-برای-انسان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعمیر-گوشی-سامسونگ-در-تهران-چطور-پیش-از-تعویض-قطعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نسخه-رباتیک-نمایشگر-هوشمند-homeview-اپل-احتمالا-سال-۲۰۲۷-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -732,61 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رشد-۱۳۸-درصدی-درآمد-تپسل-در-بلک-فرایدی-و-ثبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باتری-غول-پیکر-و-دو-دوربین-۲۰۰-مگاپیکسلی-شیائومی-۱۸/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپاتیفای-5-درصد-از-نیروی-کار-خود-در-جهان-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فورتنایت-در-اوج-جنجال-بر-سر-استفاده-از-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-برنامه-نویس-خلاق-آیفون-دوئو-را-به-نمایشگر-هولوگرافیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نماینده-مجلس-اگر-محاصره-اقتصادی-ادامه-پیدا-کند-کابل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افشای-اسناد-جدید-از-قاچاق-تراشه-های-انویدیا-ارتباط-مدیران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگ-ترین-خرید-تاریخ-سامسونگ-غول-کره-ای-modexus-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیل-deal-دورهمی-مدیران-بازاریابی-و-b2b/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-claude-آنتروپیک-یک-سیاره-کوتوله-جدید-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کانوا-دستیار-هوش-مصنوعی-cora-را-برای-طراحی-و-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سکوی-ملی-هوش-مصنوعی-در-مرحله-نهایی-توسعه-۲۸-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آهنگ-های-باراک-اوباما-در-سال-2026-تیناشه-رتبویز-کللا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-ظاهر-امیلی-در-پاریس-در-این-مجموعه-هدف-پر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رادیال-اینترتینمنت-قرار-است-با-wildwood-در-خانه-شرکت-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استفان-روت-درباره-حضور-در-grand-theft-auto-vi-فکر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رکورد-هدیه-65-میلیون-دلاری-شوارتزمن-برای-راه-اندازی-موقوفه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جرمی-لون-فیلمنامه-نویس-نوت-بوک-در-۸۵-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
