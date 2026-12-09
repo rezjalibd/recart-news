@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-بازگشت-تهران-به-اقتصاد-جهانی-مشروط-به-توقف-تروریسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرد-ایرانی-بریتانیایی-متهم-به-جاسوسی-از-کارکنان-وزارت-خارجه-بریتانیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهندسان-چینی-در-کارخانه-نظامی-ایران-چه-می-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حجت-فکری-فعال-مدنی-توسط-نیروهای-اطلاعات-سپاه-در-اردبیل/</loc>
+    <loc>https://recart.ir/news/سومین-حمله-حوثی-ها-به-منطقه-مرکزی-ریاض-در-کمتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسکات-بسنت-فشارهای-آمریکا-جمهوری-اسلامی-به-آستانه-فروپاشی-رسانده/</loc>
+    <loc>https://recart.ir/news/کشورهای-عضو-اتحادیه-اروپا-بر-گسترش-پایش-سلامت-قلب-توافق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جلسه-رای-اعتماد-به-دولت-پیشنهادی-گادی-آیزنکوت-پنج-شنبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۷۹-مرد-زنجیرشده-و-یک-راز-۲۷۰۰-ساله-موزه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمادگی-پنتاگون-برای-خروج-نیروها-از-اروپا-و-توقف-کمک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-هوایی-پاکستان-به-ولایت-نیمروز-افغانستان-اسلام-آباد-ده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشانه-ای-امیدبخش-حفره-نزدیک-به-رکورد-اوزون-جنوبگان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نسخه-تلویزیونی-بازار-به-روزرسانی-شد-از-نصب-برنامه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/raven-symoné-می-گوید-که-نمایش-به-طور-آشکار-همجنس-گرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کایلی-کنترال-شما-را-به-یک-روز-از-زندگی-اجرای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
