@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شکایت-دوحه-از-جمهوری-اسلامی-به-شورای-امنیت-پس-حمله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چین-از-گزارش-کمک-سازمان-اطلاعات-آمریکا-به-شرکت-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سبک-تغذیه-و-گرایش-سیاسی-در-فرانسه-گیاه-خواران-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شرکت-آمریکایی-۳-میلیارد-یورو-در-پردیس-مرکز-داده-فنلاند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -516,6 +516,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نگاهی-به-مهم-ترین-خداحافظی-های-سرمایه-گذاران-و-بنیان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بررسی-دوچرخه-باری-الکتریکی-lectric-xpedition-2-0-ارزش-بی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/احتمال-آسیب-پذیری-۶-میلیون-بیت-کوین-در-برابر-حملات/</loc>
+    <loc>https://recart.ir/news/وزیر-امنیت-بریتانیا-به-احتمال-زیاد-ایران-عامل-حمله-سایبری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -632,6 +637,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-بمب-اتم-تا-هوش-مصنوعی-هشدار-درباره-تکرار-اشتباه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-نفر-از-هر-هفت-نفر-در-جهان-با-ناامنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-woop-20-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برگزاری-۵-آزمون-سراسری-با-حضور-بیش-از-۲۱۴-هزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-کوپن-udemy-20-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپاتیفای-۴۰۰-شغل-را-حذف-می-کند-و-قصد-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/bts-suga-با-حلقه-برای-گوش-گیرهای-نسخه-محدود-همکاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الکس-شارپ-و-لوی-پو-بازیگران-اصلی-فیلم-delos-infinity/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دنیس-گوف-ستاره-آندور-و-نارنیا-با-همیلتون-هادل-امضا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دبی-40-درصد-تخفیف-فیلم-و-تلویزیون-را-برای-بازگرداندن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جسی-آیزنبرگ-خطاب-به-تیلور-سوئیفت-در-گلدن-گلوب-گفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-اعتراف-کرد-که-مری-تایلر-مور-عاشق-دوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-هریسون-رئیس-تور-آسیایی-برای-ارائه-aeg-منصوب-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جرمی-لون-فیلمنامه-نویس-دفترچه-یادداشت-و-نویسنده-و-کارگردان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
