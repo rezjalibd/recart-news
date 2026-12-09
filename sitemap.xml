@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقتصاد-ایران-زیر-فشار-سنگین-جنگ-و-محاصره-ساکنان-بندرعباس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-گسترش-اعتراض-هواداران-رییس-جمهوری-و-ارتش-لبنان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/علی-کریملی-رهبر-مخالفان-حکومت-جمهوری-آذربایجان-به-۱۷-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زن-کشی-در-آمل-شیرین-پنجو-به-دست-شریک-عاطفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -426,6 +426,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راهنمای-the-verge-برای-هدایای-تعطیلات-مقرون-به-صرفه-زیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-واردات-۱۵۰-هزار-خودروی-کارکرده-می-تواند-بازار-خودرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شیوه-های-تازه-تماشای-مسابقات-چگونه-اقتصاد-ورزش-را-متحول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دست-کم-11-نفر-در-تظاهرات-ضد-دیتاسنتر-در-خارج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-از-کلمه-بهینه-سازی-می-ترسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کداک-تولید-میکروفیلم-را-به-عنوان-پشتیبان-آنالوگ-با-ماندگاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیر-عامل-فراری-رنگ-آمیزی-لوس-را-عامل-واکنش-منفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-گزارش-برجسته-نابودی-هوش-مصنوعی-را-تا-سال-2030/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنچه-ما-پیش-بینی-می-کنیم-در-سال-2027-رخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/درس-هایی-برای-زندگی-گفت-وگو-با-تولیب-خون-شاخیدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راب-توما-بنیانگذار-teksupport-شرکت-رویدادهای-زنده-جدید-را-اعلام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/50-سنت-می-گوید-هیپ-هاپ-ستاره-هایش-را-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/caa-فیلمساز-رفیق-کاسپر-کلی-را-امضا-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امی-رایزنباخ-از-cbs-در-pilots-development-slate-matlock-reset/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریستن-ویگ-برای-بازی-در-سریال-کمدی-نتفلیکس-کاور-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تجربه-جدید-واحه-فضایی-inside-meow-wolf-در-لس-آنجلس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینا-اسپیرو-اولین-مجری-است-که-برای-جوایز-بریت-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-کمدی-فاکس-ماموت-کریس-کلکنر-را-برای-نقش-اصلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-taskmaster-تاریخ-باغ-مدیسون-اسکوئر-را-تنظیم-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
