@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-نظر-می-رسد-که-شکست-فاجعه-بار-نیو-گلن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/youtube-اکنون-تصاویر-کوچک-متفاوتی-را-به-افراد-مختلف-نشان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آژانس-فضایی-ایتالیا-زیستگاهی-برای-پایگاه-ماه-ناسا-خواهد-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عواقب-استوری-کنایه-آمیز-مهران-احمدی-با-تصمیم-بختیاری-زاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-کتاب-های-آمازون-در-سال-2026-حقایق-کوچک-بزرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قسمت-های-جدید-سریال-جنایی-محبوب-کانادایی-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرزمین-پدری-پاول-پاولیکوفسکی-آلمانی-تقسیم-شده-را-هدف-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
