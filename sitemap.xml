@@ -471,6 +471,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قیمت-لپ-تاپ-امروز-۱۸-آذر-جهش-سنگین-محصولات-گیمینگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احتمال-آسیب-پذیری-۶-میلیون-بیت-کوین-در-برابر-حملات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوبر-از-جدیدترین-تکشاخ-موتو-برزیل-با-قراردادی-125-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-ibm-ساخت-رایانه-های-شخصی-خود-از-جمله-thinkpad/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
