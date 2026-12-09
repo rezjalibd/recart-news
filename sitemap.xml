@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-بهداشت-لیتوانی-سلامت-روان-بخشی-از-تاب-آوری-اروپا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عربستان-حمله-حوثی-ها-به-برج-المملکه-ریاض-۱۳-زخمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بزرگ-ترین-خودروساز-چین-در-۴-بازار-اروپایی-از-تسلا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هاف-پست-تلاش-دمکرات-ها-برای-محدودیت-تأمین-مالی-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -467,6 +467,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-شغل-برای-هر-13-میلیون-پوند-تجزیه-و-تحلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایرپادهایی-که-آرزو-می-کردم-داشته-باشم-در-حال-حاضر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوبر-از-جدیدترین-تکشاخ-موتو-برزیل-با-قراردادی-125-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
