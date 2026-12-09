@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مورینیو-برای-اولین-بار-در-پلی-آف-بازی-نمی-کنیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روبیو-زلنسکی-را-به-خاطر-زیر-سوال-بردن-حمایت-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اندرو-تیت-به-اتهام-ارتکاب-جرایم-جنسی-علیه-دختر-15/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لباس-انتقام-پرنسس-دایانا-به-بهای-بی-سابقه-۷-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-برنامه-های-تلفن-همراه-خانواده-در-سال-2026-آزمایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/66-بهترین-هدیه-برای-دانشجویان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-پرستار-خانواده-های-فوق-ثروتمند-هستم-مزایایی-مانند-جواهرات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-3-بار-اخراج-شدم-من-آموخته-ام-که-نباید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-ساندبار-هوشمند-bose-در-حال-حاضر-180-دلار-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بنیان-گذاری-که-fig-را-به-آمازون-فروخت-۴۱-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/karta-50-میلیون-دلار-سری-b-جمع-آوری-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرط-بندی-های-astrocade-با-پشتوانه-sequoia-بازی-های-تولید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدارگرد-مریخ-اودیسه-ناسا-به-ماموریت-رکورد-زنی-پایان-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-sec-تایید-می-کند-که-گزارش-سه-ماهه-تاخیری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پارادوکس-jevons-هوش-مصنوعی-ممکن-است-قدرت-خود-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-مهلت-های-ارسال-برای-ارسال-به-موقع-هدایای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هفته-ششم-لیگ-قهرمانان-اروپا-درخشش-امباپه-کامبک-پورتو-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رابرت-پتینسون-در-مورد-نقش-جیمز-باند-این-فراتر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-پروژکتورهای-سینمای-خانگی-سطح-ورودی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برای-بهتر-یا-بدتر-همه-منصفانه-در-فصل-دوم-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-تلماسه-قسمت-سوم-تماشای-عظیم-در-سه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-ماگان-و-آنتونیو-خوزه-به-بیلبورد-شماره-1-اسپانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
