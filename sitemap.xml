@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عربستان-حمله-حوثی-ها-به-برج-المملکه-ریاض-۱۳-زخمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمارش-معکوس-برای-تعطیلی-دولت-آمریکا-دموکرات-ها-به-توافق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بزرگ-ترین-خودروساز-چین-در-۴-بازار-اروپایی-از-تسلا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمی-کیمل-با-پیتبول-ترامپ-استیون-چونگ-یکی-از-بزرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-هکرها-به-بزرگ-ترین-فروشگاه-زنجیره-ای-استرالیا-خرید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زنگ-خطر-برای-امنیت-اینترنت-آنتروپیک-توانایی-کلاد-در-شکستن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رایانه-رومیزی-قدیمی-شما-بیشتر-از-آنچه-فکر-می-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمپانی-پس-از-شکست-سنگین-بایرن-مونیخ-باید-روی-بازیکنانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-هریسون-رئیس-تور-آسیایی-برای-ارائه-aeg-منصوب-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جرمی-لون-فیلمنامه-نویس-دفترچه-یادداشت-و-نویسنده-و-کارگردان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شما-هرگز-عشق-کودکی-جسی-آیزنبرگ-را-حدس-نخواهید-زد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-این-ماموریت-grand-theft-auto-vi-تقلید-کننده-diddy/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیغ-8-ایزابل-می-در-حال-بازگشت-است-کارگردانی-ونسا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مگی-جیلنهال-در-مورد-عروس-فلاپ-و-کارگردانی-که-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-های-اسکار-فیلمنامه-اقتباسی---گلدن-گلوب-کریستوفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
