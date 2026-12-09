@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-ادامه-بحران-انرژی-ایران-به-خاموشی-کوره-های-صنایع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متهم-شدن-یک-ایرانی-به-جاسوسی-از-کارکنان-وزارت-خارجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نظرسنجی-گالوپ-نارضایتی-از-سران-حکومت-ایران-به-بالاترین-سطح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حکم-اعدام-پیمان-گنجی-تایید-شد-و-۵-زندانی-سیاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -521,6 +521,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عمل-متعادل-کننده-ظریف-فدرال-رزرو-بسیار-پیچیده-تر-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-هایی-که-امسال-کارکنان-خود-را-اخراج-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارت-آپ-رباتیک-microagi-در-حال-مذاکره-برای-جذب-بیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشاغل-جدید-ایجاد-شده-توسط-رونق-ربات-آمازون-دستمزد-بسیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نگاهی-به-مهم-ترین-خداحافظی-های-سرمایه-گذاران-و-بنیان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,22 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-می-خواهد-آمریکا-پایین-ترین-نرخ-بهره-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنی-مایر-بنیانگذار-shake-shack-می-گوید-که-خلاص-شدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-راهپیمایی-مالیات-بر-ثروتمندان-ممدانی-شرکت-کردم-چند-استیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-شغل-برای-هر-13-میلیون-پوند-تجزیه-و-تحلیل/</loc>
+    <loc>https://recart.ir/news/بریتانیا-از-نقش-جمهوری-اسلامی-در-حمله-سایبری-به-تجهیزات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -637,6 +642,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارکنان-چهار-بزرگ-از-هفته-های-80-ساعته-فصل-شلوغ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/chamath-palihapitiya-می-گوید-که-دانشگاه-ها-برای-جذب-محققین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-یک-مجرم-سایبری-اصلاح-شده-هستم-در-اینجا-4/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لحظه-غیرممکن-ترین-شغل-c-suite-که-بیشترین-ترک-را-ترک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوباما-می-گوید-ماسک-آلتمن-و-آمودی-سال-ها-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنجال-انویدیا-ادامه-دارد-ادعای-ارتباط-مدیران-مگاسپید-با-دستگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سانتافه-۲۰۲۸-با-چهره-ای-کاملا-متفاوت-معرفی-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-محاصره-اقتصادی-شکسته-نشود-کابل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متا-مدل-سبک-muse-ember-1-1-را-با-نصف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایرباد-ناتینگ-ear-note-با-کیس-ضبط-صدا-و-قابلیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتروپیک-مانع-از-تحقیق-با-claude-برای-شکستن-الگوریتم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-دوباره-رئیس-مایکروسافت-کنترل-هوش-مصنوعی-را-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
