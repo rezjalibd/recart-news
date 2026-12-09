@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخست-وزیر-عراق-در-دیدار-با-عراقچی-بر-تداوم-مقابله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/میراث-پرهزینه-بشار-اسد-برای-مردم-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آمریکا-بازگشت-تهران-به-اقتصاد-جهانی-مشروط-به-توقف-تروریسم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرد-ایرانی-بریتانیایی-متهم-به-جاسوسی-از-کارکنان-وزارت-خارجه-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ما-در-حال-طراحی-یک-دستیار-تحقیقاتی-هوش-مصنوعی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایکروسافت-در-حال-انجام-ماموریتی-برای-بهبود-بازی-رایانه-شخصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-گجت-صورتی-کوچک-از-آمازون-به-مدت-چهار-روز/</loc>
+    <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
+    <loc>https://recart.ir/news/هال-باروود-می-میرد-نویسنده-the-sugarland-express-سازنده-lucasfilm/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hasbro-اولین-سری-از-اسباب-بازی-ها-و-کلکسیون-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نامزدی-پن-بادگلی-و-مگان-فاهی-در-تریلر-شما-سزاوار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-شما-سزاوار-یکدیگر-هستید-پن-بدگلی-و-مگان-فاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بن-افلک-و-مت-دیمون-سریال-dunkin-donuts-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
