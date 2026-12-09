@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-گسترش-اعتراض-هواداران-رییس-جمهوری-و-ارتش-لبنان-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدارس-و-دانشگاه-های-سه-استان-کشور-تا-پایان-آذر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -82,6 +87,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گاز-مونوکسیدکربن-از-ابتدای-پاییز-در-ایران-۱۳۴۱-نفر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایران-خودرو-میلیاردی-گران-کرد-تک-درایو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افغانستان-به-تلافی-بمباران-نیمروز-به-ایالت-بلوچستان-پاکستان-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاهش-۴۹-درصدی-شمار-روزنامه-نگاران-کشته-شده-در-جهان/</loc>
+    <loc>https://recart.ir/news/اتحاد-یهودیت-توراتی-ائتلاف-هفت-کرسی-که-به-کمک-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رویارویی-ومبانیاما-و-تیتوم-در-دیدار-نهایی-راهیابی-اسپرز-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۸-آذر-۱۴۰۵-۹-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وب-سامیت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در-سال-۲۰۲۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-واردات-۱۵۰-هزار-خودروی-کارکرده-می-تواند-بازار-خودرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شیوه-های-تازه-تماشای-مسابقات-چگونه-اقتصاد-ورزش-را-متحول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مزدا-cx-50-مدل-۲۰۲۷-معرفی-شد-ژاپنی-سرسخت-با-قلب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,6 +806,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-قیمت-طلا-و-ایران-تا-مسی-و-جی-تی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-گرفته-شده-ناتالی-هالووی-که-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +827,66 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنیفر-هادسون-با-هیجان-از-احیای-دختران-رویایی-در-برادوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/marshals-و-tracker-پیشتاز-پاییز-l-35-بینندگان-چند-پلتفرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sk-global-مجموعه-های-هیجان-انگیز-this-will-be-the/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیمارستان-عمومی-اسکات-کلیفتون-را-برای-بازی-در-نقش-دیلون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستن-ویگ-برای-نتفلیکس-نقش-کمدی-سیا-را-بر-عهده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-prime-video-cooks-up-bangkok-set-food-competition-competition-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رتبه-بندی-تلویزیون-مارشال-ها-به-شماره-۱-در-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/marshals-اولین-نمایش-پاییز-است-که-cbs-بینندگان-35-روزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امی-رایزنباخ-از-شبکه-سی-بی-اس-درباره-موفقیت-غافلگیرکننده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/20-بهترین-اجرای-تلویزیونی-2026-هانتر-شفر-دیوید-هاربر-آنیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/shudder-acquires-boy-harsher-s-boy-harsher-the-lonely-woman/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/70-up-در-ایالات-متحده-از-نئون-به-عنوان-قسمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -852,11 +917,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جولز-بلکین-مجری-کهنه-کار-کنسرت-در-غرب-میانه-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/prime-video-cooks-up-bangkok-set-food-competition-series-30-dishes/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -917,66 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تور-taskmaster-تاریخ-باغ-مدیسون-اسکوئر-را-تنظیم-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیسبال-مدرن-دهمین-سالگرد-انتشار-مجدد-روح-القدس-را-اعلام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برادران-روسو-از-طرفداران-می-خواهند-انتقام-جویان-روز-قیامت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیکو-عنان-ستاره-پی-دره-و-فرن-لگادوئه-طراح-صحنه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تراویس-کلس-می-گوید-تیلور-سویفت-در-حین-بازی-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکایت-d4vd-لغو-شد-زیرا-والدین-سلست-ریواس-هرناندز-فقط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-از-ادغام-با-استودیوی-تلویزیونی-پارامونت-پارول-آگراوال-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-های-انجمن-جلوه-های-بصری-برگزیدگان-و-میزبان-جوایز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/skybound-رابرت-کرکمن-دیلینی-شیوکاری-را-به-عنوان-معاون-تلویزیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمدین-تام-سگورا-شرکت-تولیدی-casa-tres-entertainment-را-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستند-زهران-ممدانی-درباره-پیشنهادش-برای-شهردار-شدن-نیویورک-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-رقابت-داغ-تا-ساندنس-کتاب-کانر-استوری-با-ترپتین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آرسنال-و-رئال-مادرید-در-اینجا-می-توان-مسابقه-لیگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
