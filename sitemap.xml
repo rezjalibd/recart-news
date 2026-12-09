@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/you-can-see-everything-s-nathan-fielder-به-عنوان-بهترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فهرست-کامل-کنسرت-های-کی-پاپ-2027-در-حال-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اهدای-25000-دلاری-میشل-یئو-به-خانواده-مرد-کشته-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-می-گوید-بازیگری-لکس-لوتر-به-تهدیدهای-مرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
