@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۱۸-آذر-۱۴۰۵-۹-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وب-سامیت-از-ثبت-رکورد-درآمد-۱۰۱-میلیون-یورویی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهم-ریخته-یک-تبلیغ-در-مورد-آن-بسازید/</loc>
+    <loc>https://recart.ir/news/بریتانیا-تحقیق-درباره-سلطه-هوش-مصنوعی-متا-در-واتس-اپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -607,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عواملی-که-بیدار-می-شوند-چگونه-cuga-گوش-می-دهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/google-مینی-های-gemini-را-راه-اندازی-می-کند-دستیارهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علامت-سوال-بزرگ-پیرامون-نقطه-عطف-درآمد-تبلیغاتی-3-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-صددرصد-پیروزی-صدرنشینی-استقلال-و-نفت-آبادان-در-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تراویس-کلس-می-گوید-تیلور-سویفت-در-حین-بازی-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شکایت-d4vd-لغو-شد-زیرا-والدین-سلست-ریواس-هرناندز-فقط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-از-ادغام-با-استودیوی-تلویزیونی-پارامونت-پارول-آگراوال-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-های-انجمن-جلوه-های-بصری-برگزیدگان-و-میزبان-جوایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/skybound-رابرت-کرکمن-دیلینی-شیوکاری-را-به-عنوان-معاون-تلویزیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کمدین-تام-سگورا-شرکت-تولیدی-casa-tres-entertainment-را-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-زهران-ممدانی-درباره-پیشنهادش-برای-شهردار-شدن-نیویورک-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-رقابت-داغ-تا-ساندنس-کتاب-کانر-استوری-با-ترپتین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -832,11 +872,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برندگان-جوایز-aafca-مایکل-بهترین-فیلم-را-می-گیرد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/skybound-رابرت-کرکمن-دیلینی-شیوکاری-را-به-عنوان-معاون-تلویزیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/disney-برای-تلویزیون-پرتغالی-رازهای-خانوادگی-معامله-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وودی-هارلسون-بازیگر-و-تهیه-کننده-فیلم-کوتاه-فرانسوی-برنده-ad1252/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/belinda-و-harina-ستاره-یادداشت-villegas-برای-رهبری-اولین-ویدیوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیزنی-برای-پخش-اپیزودهای-telenovela-رازهای-خانوادگی-در-اوایل-پرتغال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جولیان-مور-در-صورت-نامزدی-اولین-آهنگ-خود-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هال-باروود-می-میرد-نویسنده-the-sugarland-express-سازنده-lucasfilm/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hasbro-اولین-سری-از-اسباب-بازی-ها-و-کلکسیون-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-هنرمند-برتر-هر-پایان-سال-بیلبورد-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
