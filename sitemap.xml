@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیام-مجتبی-خامنه-ای-به-اهل-سنت-پس-از-پیشنهاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-شهروند-ایرانی--بریتانیایی-به-جاسوسی-از-کارکنان-وزارت-خارجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یاتا-افزایش-۷۳-۳-میلیون-کیلومتری-مسیر-پروازها-در-پی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تغییر-احتمالی-دولت-اسرائیل-می-تواند-مسیر-جنگ-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بسنت-فروپاشی-اقتصاد-ایران-شتاب-گرفته-تولید-ناخالص-داخلی-آنها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حکم-اعدام-پیمان-گنجی-تایید-شد-چهار-معترض-نجف-آباد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسنپ-فود-ادعای-هک-و-نشت-اطلاعات-کاربران-را-تکذیب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استارشیپ-برای-سفر-به-ماه-در-مأموریت-آرتمیس-۴-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-دستگاه-roku-شما-دائما-اتصال-wi-fi-خود-را-از/</loc>
+    <loc>https://recart.ir/news/هتل-بوتیک-تازه-افتتاح-شده-در-ژنو-سینمای-خصوصی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -842,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جرمی-لون-فیلمنامه-نویس-نوت-بوک-در-۸۵-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/you-can-see-everything-s-nathan-fielder-به-عنوان-بهترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فهرست-کامل-کنسرت-های-کی-پاپ-2027-در-حال-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-در-مراسم-ناهار-زنان-آکادمی-و-chanel-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
