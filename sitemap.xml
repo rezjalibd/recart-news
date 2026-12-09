@@ -666,6 +666,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موسسه-امنیت-هوش-مصنوعی-می-گوید-که-هوش-مصنوعی-منبع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سرویس-پایه-نقشه-نشان-برای-کسب-وکارهای-نوپا-رایگان-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوه-فناوری-امسال-واقعا-گران-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرماندار-نیویورک-می-گوید-بیش-از-500-اصلاحات-را-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
