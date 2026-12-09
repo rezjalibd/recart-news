@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-محاصره-اقتصادی-شکسته-نشود-کابل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-مدل-سبک-muse-ember-1-1-را-با-نصف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مایکروسافت-عوامل-هوش-مصنوعی-از-انسان-ها-فرار-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمپانی-پس-از-شکست-سنگین-بایرن-مونیخ-باید-روی-بازیکنانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-فقط-قتل-در-ساختمان-که-در-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تولامارین-ها-قرارداد-جهانی-را-با-فرآیند-شبنم-امضا-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/v-و-soledad-o-brien-به-عنوان-تهیه-کننده-اجرایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پادکست-doc-talk-کارگردانان-مدعی-اسکار-آوا-دوورنی-از-چهاردهم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
