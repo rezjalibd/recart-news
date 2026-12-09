@@ -876,6 +876,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دبی-40-درصد-تخفیف-فیلم-و-تلویزیون-را-برای-بازگرداندن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/backstreet-boys-بیستمین-تاریخ-اقامت-را-به-جشن-های-بیستمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راجکومار-رائو-کرتی-سورش-استارت-آپ-درام-رافتار-در-ماه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باراک-اوباما-لیست-پخش-2026-با-حضور-بروس-اسپرینگستین-اولیویا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
