@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-مهدی-شمس-از-صف-اعدام-در-ایران-به-تجارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-احمد-اصغری-از-معترضان-دی-ماه-به-هفت-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نیروی-دریایی-آمریکا-از-آغاز-جنگ-با-ایران-۱۴-خودکشی/</loc>
+    <loc>https://recart.ir/news/زرق-وبرق-طول-عمر-و-احتمالا-بدون-سالاد-خرچنگ-پاریس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بد-بانی-آمریکا-یک-شوی-کمدی-است-در-واکنش-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدارس-دولتی-اسلامی-بریتانیا-حجاب-را-از-پنج-سالگی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راست-افراطی-برای-اولین-بار-پس-از-جنگ-جهانی-دوم/</loc>
+    <loc>https://recart.ir/news/رویترز-بازگشت-شریک-پیشین-بابک-زنجانی-به-تجارت-نفت-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لوسید-با-دو-کراس-اوور-برقی-زیر-۵۰-هزار-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بلژیک-در-کمتر-از-دو-هفته-برای-دومین-بار-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -662,6 +662,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرویس-پایه-نقشه-نشان-برای-کسب-وکارهای-نوپا-رایگان-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-سرما-باعث-سرماخوردگی-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سامانه-های-مدیریت-داستان-موفقیت-crm-طلاین-را-منتشر-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رولزرویس-اسپکتر-فوق-کمیاب-با-الهام-از-جت-مافوق-صوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرماندار-نیویورک-می-گوید-بیش-از-500-اصلاحات-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/openai-برای-ایجنت-های-هوش-مصنوعی-dots-آدرس-ایمیل-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیکسا-با-شبکه-ای-از-متخصصان-خود-خدمات-جامع-خانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ﻫﻔﺖ-درس-از-وارن-ﺑﺎﻓﺖ-ﻣﺮدی-ﮐﻪ-ﮐﺎر-ﺑﺮاﯾﺶ-ﺧﻮد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرسدس-بنز-می-خواهد-خودروهای-برقی-خود-را-به-اگزوزهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -901,6 +901,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جسی-آیزنبرگ-از-خیلی-چیزها-ناراحت-است-اما-به-نظر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مایکل-مک-دونالد-نمی-تواند-باور-کند-که-او-بخشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استرالیایی-ها-در-سال-2026-بیش-از-هر-آهنگ-دیگری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bts-suga-با-حلقه-برای-گوش-گیرهای-نسخه-محدود-همکاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
