@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیروی-دریایی-آمریکا-از-آغاز-جنگ-با-ایران-۱۴-خودکشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روز-دانشجو-خون-خواهی-خامنه-ای-در-سالن-ها-دادخواهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پل-آنکا-دیوید-فاستر-اندی-گارسیا-باربارا-ماندرل-و-دیوید/</loc>
+    <loc>https://recart.ir/news/بالا-رفتن-از-پله-ها-و-حمل-خرید-روزانه-فعالیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوباره-فکر-کنید-دوری-از-مرکز-داده-شما-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-ask-advisor-در-google-analytics-قبل-از-برنامه-ریزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشا-کنید-کاوشگر-چینی-تیان-ون-۲-از-سیارک-کاموئوآلا/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۸-آذر-۱۴۰۵-۹-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -467,6 +472,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارش-بار-رو-به-افزایش-درد-پایین-کمر-بیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کد-تبلیغاتی-instacart-15-دلار-تخفیف-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدها-و-معاملات-کوپن-hp-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-می-خواهد-آمریکا-پایین-ترین-نرخ-بهره-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دنی-مایر-بنیانگذار-shake-shack-می-گوید-که-خلاص-شدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-راهپیمایی-مالیات-بر-ثروتمندان-ممدانی-شرکت-کردم-چند-استیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -571,32 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-گفته-کارشناسان-آداب-معاشرت-9-اشتباهی-که-هرگز-نباید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرفداران-مک-دونالد-می-گویند-بیشتر-نوستالژی-لطفا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-در-غرب-مستقر-هستیم-اما-چند-ماه-در-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/aoc-برای-مجلس-سنا-نامزد-می-شود-از-بخشودگی-گسترده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-در-60-سالگی-در-قطب-جنوب-زندگی-و-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایرپادهایی-که-آرزو-می-کردم-داشته-باشم-در-حال-حاضر/</loc>
+    <loc>https://recart.ir/news/مامورهای-سرکش-و-مدل-های-متوقف-شده-در-سال-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -617,6 +622,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-بی-بی-سی-آموزش-داد-چگونه-بمب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-walmart-20-تخفیف-برای-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوپن-های-expedia-50-تخفیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-خرید-کدهای-تخفیف-60-تخفیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-rover-و-معاملات-ارجاع-برای-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوپن-های-ebay-20-تخفیف-در-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/anthropic-کلود-را-از-تحقیقات-امنیت-سایبری-که-می-تواند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تریلر-انیمه-the-ghost-of-tsushima-بی-رحمی-کوتاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروشنده-ای-که-ماه-ها-پیش-رسوایی-انویدیا-را-فراخواند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-شرکت-پشتیبان-hamburger-helper-از-هوش-مصنوعی-برای-کمک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ربات-homeview-اپل-ممکن-است-سال-آینده-راه-اندازی-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/vevo-در-سال-2027-تعطیل-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درک-ترس-سیلیکون-ولی-از-رمزگذاری-شکسته-وب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
