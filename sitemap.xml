@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تغییر-رهبری-اسرائیل-ممکن-است-از-شدت-جنگ-ایران-بکاهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ماه-ممکن-است-بیش-از-آنچه-تصور-می-کردیم-خواب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خرگوش-بد-کاخ-سفید-ترامپ-را-منفجر-کرد-آنها-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استیون-چونگ-مدیر-ارتباطات-کاخ-سفید-می-رود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
