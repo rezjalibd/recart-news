@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گاز-مونوکسیدکربن-از-ابتدای-پاییز-در-ایران-۱۳۴۱-نفر-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلیس-مبارزه-با-تروریسم-بریتانیا-جمهوری-اسلامی-در-صدر-پرونده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهریار-شمس-با-وثیقه-۲۰-میلیارد-تومانی-از-زندان-دامغان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انجمن-ترویج-حقوق-شهروندی-خواستار-رسیدگی-فوری-به-گزارش-شکنجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-گفته-سازمان-دهندگان-حرفه-ای-10-چیزی-که-قبل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/rivian-به-تازگی-از-یک-رباتاکسی-جدید-که-منحصرا-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-دوران-کودکی-عادی-و-شگفت-انگیز-فرزندان-وارن-بافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حامیان-میلیاردر-حساب-ترامپ-واقعا-از-شما-می-خواهند-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-پورن-هاب-تا-کارخانه-اسلحه-سرمایه-گذار-پلتفرم-پورنو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,22 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیمه-بازار-ده-ساله-شد-شروع-فصلی-تازه-در-تجربه/</loc>
+    <loc>https://recart.ir/news/spotify-صدها-شغل-را-با-تغییر-شکل-عملیات-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شروط-واگذاری-سایپا-اعلام-شد-نماینده-مجلس-ارزش-این-خودروساز/</loc>
+    <loc>https://recart.ir/news/گوگل-در-حال-راه-اندازی-عامل-هوش-مصنوعی-gemini-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بانک-مرکزی-تولید-و-عرضه-پلاک-های-مدور-طلا-با/</loc>
+    <loc>https://recart.ir/news/google-مینی-های-gemini-را-راه-اندازی-می-کند-دستیارهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استقبال-خیره-کننده-از-خودرو-جدید-و-خوش-قیمت-جیلی/</loc>
+    <loc>https://recart.ir/news/علامت-سوال-بزرگ-پیرامون-نقطه-عطف-درآمد-تبلیغاتی-3-میلیارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-تعمیر-موبایل-تا-نصب-پنل-خورشیدی-فیکسا-با-شبکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/او-در-یک-ترکیب-کلاهبرداری-به-دام-افتاد-اکنون-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-از-هوش-مصنوعی-برای-پاکسازی-لجن-سیاست-استفاده-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-به-احتمال-زیاد-تهران-پشت-حمله-سایبری-تابستان-به/</loc>
+    <loc>https://recart.ir/news/the-partnership-مایک-لی-و-ماریون-بیلی-در-مراقبت-محبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دبی-40-درصد-تخفیف-فیلم-و-تلویزیون-را-در-میان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آهنگ-های-باراک-اوباما-در-سال-2026-تیناشه-رتبویز-کللا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
