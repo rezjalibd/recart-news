@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زن-بلوچ-پس-از-انتشار-ویدئوی-انتقادی-به-فرمانداری-سراوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-پاسداران-با-شبکه-ای-سه-لایه-کنترل-ساختار-قدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گاز-مونوکسیدکربن-از-ابتدای-پاییز-در-ایران-۱۳۴۱-نفر-را/</loc>
+    <loc>https://recart.ir/news/چهارده-هزار-کشته-در-تصادفات-هشت-ماه-اخیر-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فدرال-رزرو-آمریکا-نرخ-بهره-را-بالا-برد-و-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بانک-مرکزی-آمریکا-نرخ-ها-را-بالا-برد-و-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همکاری-تیمی-با-هوش-مصنوعی-قابلیت-اکسپلور-به-کلاد-اضافه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عقب-گرد-سامسونگ-گلکسی-s27-احتمالا-مدل-۱۲۸-گیگابایتی-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسیس-g90-جدید-با-طراحی-خیره-کننده-و-نمایشگر-مخفی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هتلی-که-آنجا-نبود-چگونه-یک-کابوس-وحشتناک-سفر-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوربین-داشبورد-با-انرژی-خورشیدی-baseus-به-مدت-دو-هفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/صعود-مقتدرانه-استقلال-به-فینال-لیگ-برتر-کشتی-فرنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/black-doves-برای-فصل-3-در-نتفلیکس-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-پتینسون-می-گوید-ساختن-فیلم-جیمز-باند-فوق-العاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ناتان-فیلدر-و-جنیفر-لارنس-در-مورد-مصلوب-شدن-عیسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناتان-فیلدر-و-جنیفر-لارنس-وحشیانه-ترین-گفتگو-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
