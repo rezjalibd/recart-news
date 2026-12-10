@@ -5,8 +5,16 @@
     <link>https://recart.ir/</link>
     <description>پوشش لحظه‌ای و جامع اخبار فناوری، اقتصاد، ایران و بین‌الملل</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:32:30 +0000</lastBuildDate>
     <atom:link href="https://recart.ir/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>مدارس و دانشگاه‌های ۹ استان ایران تا پایان آذر تعطیل شد</title>
+      <link>https://recart.ir/news/مدارس-و-دانشگاه-های-۹-استان-ایران-تا-پایان-آذر/</link>
+      <guid>https://recart.ir/news/مدارس-و-دانشگاه-های-۹-استان-ایران-تا-پایان-آذر/</guid>
+      <description>رسانه‌های ایران پنج‌شنبه ۱۹ آذر گزارش دادند که آموزش حضوری در مدارس و دانشگاه‌های استان‌های گیلان، لرستان، یزد، کردستان، کرمانشاه، فارس، آذربایجان شرقی و آذربایجان غربی تا پایان آذر تعطیل خواهد بود و فعالیت آموزشی به‌صورت غیرحضوری ادامه خواهد داشت.</description>
+      <category>ایران</category>
+      <source url="https://www.iranintl.com/202612102405">Iran International</source>
+    </item>
     <item>
       <title>شش کشته و مصدوم در حوادث شرکت فولاد روهینا جنوب دزفول</title>
       <link>https://recart.ir/news/شش-کشته-و-مصدوم-در-حوادث-شرکت-فولاد-روهینا-جنوب/</link>
@@ -304,28 +312,20 @@
       <source url="https://www.bbc.com/persian/articles/c6rrgxr5wvglo?at_medium=RSS&amp;at_campaign=rss">BBC Persian</source>
     </item>
     <item>
-      <title>اعضای پیشنهادی دولت احتمالی آیزنکوت چه نگاهی به مساله ایران دارند؟</title>
-      <link>https://recart.ir/news/اعضای-پیشنهادی-دولت-احتمالی-آیزنکوت-چه-نگاهی-به-مساله-ایران/</link>
-      <guid>https://recart.ir/news/اعضای-پیشنهادی-دولت-احتمالی-آیزنکوت-چه-نگاهی-به-مساله-ایران/</guid>
-      <description>رسانه‌های اسرائیل فهرست پیشنهادی وزیران دولت گادی آیزنکوت را منتشر کردند. بررسی مواضع چهره‌های اصلی آن درباره جمهوری اسلامی، طیفی از دیدگاه‌ها را نشان می‌دهد: از حمایت از توافق هسته‌ای با پشتوانه فشار نظامی تا درخواست سرنگونی حکومت ایران.</description>
-      <category>ایران</category>
-      <source url="https://www.iranintl.com/202612090524">Iran International</source>
+      <title>ژینت کولینکا، بازمانده اردوگاه آشویتس و راوی هولاکاست، در ۱۰۱ سالگی درگذشت</title>
+      <link>https://recart.ir/news/ژینت-کولینکا-بازمانده-اردوگاه-آشویتس-و-راوی-هولاکاست-در-۱۰۱/</link>
+      <guid>https://recart.ir/news/ژینت-کولینکا-بازمانده-اردوگاه-آشویتس-و-راوی-هولاکاست-در-۱۰۱/</guid>
+      <description>ژینت کولینکا، از بازماندگان اردوگاه‌های مرگ نازی‌ها که سال‌های پایانی عمر خود را وقف زنده نگه داشتن یاد قربانیان هولاکاست و انتقال خاطرات خود به نسل‌های جوان کرده بود، روز چهارشنبه ۹ دسامبر در سن ۱۰۱ سالگی درگذشت.</description>
+      <category>بین‌الملل</category>
+      <source url="https://parsi.euronews.com/2026/12/10/auschwitz-survivor-and-holocaust-remembrance-advocate-ginette-kolinka-dies-aged-101">Euronews Persian</source>
     </item>
     <item>
-      <title>ناوی پیلای جایزه نوبل صلح را دریافت کرد، اسرائیل حاضر به شرکت در مراسم نشد</title>
-      <link>https://recart.ir/news/ناوی-پیلای-جایزه-نوبل-صلح-را-دریافت-کرد-اسرائیل-حاضر/</link>
-      <guid>https://recart.ir/news/ناوی-پیلای-جایزه-نوبل-صلح-را-دریافت-کرد-اسرائیل-حاضر/</guid>
-      <description>ناوی پیلای، قاضی اهل آفریقای جنوبی،‌ هنگام دریافت جایزه نوبل صلح اقدامات آمریکا و روسیه علیه دیوان کیفری بین‌المللی را « شرم‌آور» خواند و آن را محکوم کرد. مراسم اهدای جایزه نوبل صلح روز پنجشنبه دهم دسامبر در شهر اسلو نروژ برگزار شد. اسرائیل دعوت برای شرکت در این مراسم ر...</description>
+      <title>حفره لایه اوزون بر فراز قطب جنوب بسته شد؛ میراث ۴۰ ساله دانشمندان آلمان شرقی</title>
+      <link>https://recart.ir/news/حفره-لایه-اوزون-بر-فراز-قطب-جنوب-بسته-شد-میراث/</link>
+      <guid>https://recart.ir/news/حفره-لایه-اوزون-بر-فراز-قطب-جنوب-بسته-شد-میراث/</guid>
+      <description>حفره لایه اوزون بر فراز قطب جنوب بسته شده است. داده‌های حاصل از بیش از چهار دهه تحقیقات علمی که دانشمندان آلمان شرقی در سال ۱۹۸۵ آغاز کردند، از ترمیم تدریجی لایه اوزون حکایت دارد؛ روندی که تکمیل آن احتمالا چند دهه دیگر طول خواهد کشید.</description>
       <category>بین‌الملل</category>
-      <source url="https://www.bbc.com/persian/articles/ck8dv2192v27o?at_medium=RSS&amp;at_campaign=rss">BBC Persian</source>
-    </item>
-    <item>
-      <title>جنجال بر سر هزینه‌های آرایش نخست‌وزیر ژاپن</title>
-      <link>https://recart.ir/news/جنجال-بر-سر-هزینه-های-آرایش-نخست-وزیر-ژاپن/</link>
-      <guid>https://recart.ir/news/جنجال-بر-سر-هزینه-های-آرایش-نخست-وزیر-ژاپن/</guid>
-      <description>برای نخستین زنی که به بالاترین مقام اجرایی ژاپن رسیده، جنجال بخشی از ماجرا است، با این حال سانائه تاکایچی، نخست‌وزیر ژاپن، این هفته ناخواسته در کانون توجه قرار گرفته است، آن هم بر سر موضوعی در مرز زندگی شخصی و سیاست قرار می‌گیرد: او چقدر برای ظاهرش هزینه می‌کند؟ به‌ گزا...</description>
-      <category>بین‌الملل</category>
-      <source url="https://www.independentpersian.com/node/423565/%D8%AC%D9%87%D8%A7%D9%86/%D8%AC%D9%86%D8%AC%D8%A7%D9%84-%D8%A8%D8%B1-%D8%B3%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%AE%D8%B3%D8%AA%E2%80%8C%D9%88%D8%B2%DB%8C%D8%B1-%DA%98%D8%A7%D9%BE%D9%86">Independent Persian</source>
+      <source url="https://parsi.euronews.com/2026/12/10/antarctic-ozone-hole-closes-as-four-decades-of-german-research-reveal-recovery">Euronews Persian</source>
     </item>
   </channel>
 </rss>
