@@ -426,6 +426,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/8-تا-از-بهترین-جوراب-های-زیر-25-دلاری-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رکوردشکنی-جنون-آمیز-gta-6-فروش-۶۰-میلیون-نسخه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-rtl-کلمنت-شوبیگ-در-پیشنهاد-2-1-میلیارد-دلاری/</loc>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <loc>https://recart.ir/news/گوگل-پروتکل-خرید-خود-را-به-روز-می-کند-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سازمان-فضایی-ایتالیا-مسئولیت-ساخت-ماژول-زیستی-پایگاه-قمری-ناسا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خرید-سرور-ehp-چرا-انتخاب-نسل-سرور-تصمیمی-۳-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتصال-حمل-ونقل-تلاش-این-کشور-برای-یکپارچگی-دیجیتال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خلق-اجرا-و-زندگی-میان-حملات-هوایی-یک-هفته-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,56 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-ظهور-جهانی-موسیقی-لاتین-در-حال-تغییر-رابطه-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sxsw-music-از-برنامه-هنرمندان-نوظهور-2027-رونمایی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادای-احترام-سینماتک-آمریکا-به-افتخارآفرینان-صنایع-دستی-شامل-کالب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-پلیس-مد-به-e-با-تان-فرانسه-به-عنوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاریخ-اکران-فصل-دوم-سریال-a-knight-of-the-seven/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-کریسمس-رقابت-داغ-با-بازی-رابی-جی-کی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-هالیوود-اخراج-زنان-را-مسلح-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پلیس-مد-به-e-باز-می-گردد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسکات-و-کیپ-رقابت-شدید-ویژه-کریسمس-برای-اکران-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tubi-spotter-و-rock-squad-شراکت-با-4-عنوان-انحصاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -927,56 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موسیقی-متن-osamason-drop-dashes-into-sonic-the-hedgehog-4/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-کریسمس-رقابت-داغ-با-بازی-رابی-جی-کی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایمون-هلمز-درگذشت-مجری-سابق-اخبار-بی-بی-سی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یوتیوب-مرکز-کتاب-های-اختصاصی-را-راه-اندازی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-رقابت-شدید-درباره-کیپ-و-اسکات-برای-اکران-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپین-آف-dancing-with-the-stars-به-لس-آنجلس-بازمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزد-اسکار-عراق-اگر-توسط-یک-زن-کشته-شوی-بهشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عکس-های-اپرا-وینفری-جنیفر-لوپز-و-سایر-افراد-مشهور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/30-بهترین-برنامه-تلویزیونی-تمام-دوران-nbc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیندسی-باکینگهام-با-برچسب-مستقل-به-طور-مخفیانه-کانادایی-امضا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/50-سال-پیش-امروز-راش-تنها-کنسرت-دوران-2112-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
