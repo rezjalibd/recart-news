@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-سازمان-ملل-درباره-وخامت-وضعیت-فاطمه-سپهری-در-زندان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شورای-شهر-والیا-در-ایتالیا-به-۶-ایرانی-محکوم-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-گروسی-به-فتوای-خامنه-ای-اظهارات-دینی-جای-بازرسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-خودرو-و-سایپا-مزایده-خودرو-برگزار-می-کنند-جزئیات/</loc>
+    <loc>https://recart.ir/news/یوروپ-تودی-ترامپ-به-دنبال-روابط-نزدیک-تر-با-متحد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاردی-بی-لیست-کریسمس-دختر-فرهنگ-را-فاش-می-کند/</loc>
+    <loc>https://recart.ir/news/کجا-در-اروپا-کسب-وکارها-بیش-از-همه-به-خدمات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-در-آستانه-تشکیل-دولت-جدید-اسرائیل-تهدید-درباره-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتحاد-یهودیت-توراتی-ائتلاف-هفت-کرسی-که-به-کمک-آیزنکوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماس-جعلی-برنهم-ـ-ماکرون-آیا-اروپا-می-تواند-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-با-حمایت-ارتدکس-های-افراطی-در-آستانه-تشکیل-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چهار-ماه-پس-از-مگا-آتش-سوزی-جنگل-ژیروند-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
