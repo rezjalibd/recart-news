@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الزام-ثبت-هویت-مسافران-مترو-حمل-ونقل-عمومی-در-سایه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپیده-قلیان-مستند-کردن-سرکوب-دی-ماه-به-بازگشت-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/امید-حیدریان-شهروند-اهل-آبدانان-در-تهران-بازداشت-شد/</loc>
+    <loc>https://recart.ir/news/حاشیه-میلیاردرها-ماجرای-نیکی-هیلتون-و-سالاد-لابستر-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوج-گیری-ال-نینو-چرا-سال-۲۰۲۷-بسیار-محتمل-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شانس-لانا-نسیبه-دیپلمات-اماراتی-برای-دبیرکلی-سازمان-ملل-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیکر-ایمان-روزخوش-امدادگر-مفقودشده-شناور-مروارید-دریا-در-بندرانزلی/</loc>
+    <loc>https://recart.ir/news/جنسن-هوانگ-۱۸۹-میلیون-دلار-پاداشش-را-از-دست-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اورا-در-نبرد-حلقه-هوشمند-با-ultrahuman-با-شکست-پتنت/</loc>
+    <loc>https://recart.ir/news/از-آینه-هوشمند-تا-جراحی-رباتیک-نگاهی-به-نوآوری-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آغاز-آئینی-جهانی-برای-ستایش-دانش-۱۹-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/صعود-مقتدرانه-استقلال-به-فینال-لیگ-برتر-کشتی-فرنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیزرهای-برلین-آنتونی-هاپکینز-نیکلاس-گالیتسین-الا-پورنل-و-راشل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برلین-اولین-نمایش-جهانی-جشنواره-2027-را-برگزار-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-نمایش-های-جهانی-برلیناله-شامل-خانه-دار-با-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/black-doves-برای-فصل-3-در-نتفلیکس-تمدید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پل-مک-کارتنی-کوین-گادلی-فوق-العاده-خلاق-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جردن-استفنز-از-پادکست-همه-خوب-هستند-با-میشل-دی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستندهای-ساندنس-برای-درخشش-ستارگان-هالیوود-سیاست-مد-تلویزیون-کودکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازندگان-makkal-kaavalan-در-نبرد-با-cbfc-بر-سر-تغییر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
