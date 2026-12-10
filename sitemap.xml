@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرمانده-سنتکام-کار-ما-هنوز-با-جمهوری-اسلامی-تمام-نشده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پارادوکس-بقا-در-تهران-چگونه-تضعیف-جمهوری-اسلامی-به-سرسختی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرمانده-سنتکام-با-اشاره-به-تشدید-فشارها-بر-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اگر-نتانیاهو-کنار-برود-چه-چالش-هایی-پیش-روی-آیزنکوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیکر-چهارمین-جان-باخته-سانحه-کشتی-مروارید-دریا-پیدا-شد/</loc>
+    <loc>https://recart.ir/news/شمشیر-ناپلئون-از-نبرد-مارنگو-در-پاریس-به-حراج-گذاشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چهارده-هزار-کشته-در-تصادفات-هشت-ماه-اخیر-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فراتر-از-فرش-قرمز-قطر-چگونه-صنعت-سینمای-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-شوهرم-30-روز-فرصت-می-دهم-تا-یک-کار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلسی-گرامر-ستاره-فرس-تر-می-گوید-آمریکایی-هایی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-جمهور-آنتروپیک-بسیار-مطمئن-است-هیچ-یک-از-گزارش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-با-آخرین-a380-ساخته-شده-پرواز-کردم-بین-اندازه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
