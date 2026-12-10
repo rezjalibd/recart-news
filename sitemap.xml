@@ -866,6 +866,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/chicago-med-پس-از-مرگ-در-48-سالگی-به-ادای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوئینت-پالترو-به-یاد-می-آورد-که-رابرت-داونی-جونیور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جمعی-از-تبلیغ-کنندگان-سیاه-و-شهر-نیواورلئان-برای-تولید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/musicares-برنامه-را-برای-حمایت-از-سلامت-و-تندرستی-حرفه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-ویدیویی-twin-peaks-در-راه-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-پتینسون-در-مورد-سال-پرمشغله-اش-و-بازیگری-جیمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
