@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بلغارستان-و-دانمارک-مانع-توافق-اتحادیه-اروپا-بر-سر-بسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حاشیه-میلیاردرها-ماجرای-نیکی-هیلتون-و-سالاد-لابستر-چیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راز-مومیایی-پانچیتا-نزدیک-به-۷۰۰۰-سال-قدمت-جمجمه-دفرمه/</loc>
+    <loc>https://recart.ir/news/آلمان-۴۰۰-موشک-پاتریوت-به-ارزش-۲-۴-میلیارد-یورو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -516,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گران-ترین-گوشی-گلکسی-ساخت-کاویار-با-قیمت-۸۱-هزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-فهرست-برترین-جستجوهای-سال-۲۰۲۶-را-منتشر-کرد-قیمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انویدیا-حقوق-جنسن-هوانگ-مدیر-عامل-شرکت-را-به-1/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-حقوق-جنسن-هوانگ-را-به-1-دلار-کاهش-داده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-آینه-هوشمند-تا-جراحی-رباتیک-نگاهی-به-نوآوری-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -637,6 +637,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سامسونگ-دوام-گوشی-آیفون-دوئو-را-به-تمسخر-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تحول-جمنای-نوت-بوک-حالا-می-توانید-با-یک-دستور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدها-و-کوپن-های-تبلیغاتی-selectblinds-10-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-کار-غیرمنتظره-مارس-اودیسه-قدیمی-ترین-مدارگرد-مریخی-ناسا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/صعود-مقتدرانه-استقلال-به-فینال-لیگ-برتر-کشتی-فرنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,17 +886,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-نمایش-های-جهانی-برلیناله-شامل-خانه-دار-با-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیزرهای-برلین-آنتونی-هاپکینز-نیکلاس-گالیتسین-الا-پورنل-و-راشل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/برلین-اولین-نمایش-جهانی-جشنواره-2027-را-برگزار-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-نمایش-های-جهانی-برلیناله-شامل-خانه-دار-با-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
