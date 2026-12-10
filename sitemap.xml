@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ضارب-سلمان-رشدی-به-۱۰-سال-زندان-دیگر-محکوم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-نخست-وزیر-اسرائیل-شد-و-وعده-داد-با-تهدیدهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراخوان-ده-ها-حزب-و-تشکل-برای-توقف-قتل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خاموشی-های-چندباره-قطع-کلاس-های-آنلاین-و-هزینه-چند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رسوایی-انویدیا-در-حال-تغییر-مدل-کسب-و-کار-چیپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تامین-مالی-مدیریت-شده-اپل-به-وام-دهندگان-اجازه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برندان-کار-رئیس-fcc-نشان-می-دهد-که-تحریم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپانیا-و-ایتالیا-فینالیست-جام-جهانی-فوتبال-زیر-۱۷-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیم-اوهیر-از-پارک-ها-و-تفریحات-دیوید-دستمالچیان-جاناتان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سویفت-در-رویداد-انجمن-آهنگسازان-و-ترانه-نویسان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-دین-ظرافت-و-ظرافت-را-به-کنسرت-میز-کوچک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
