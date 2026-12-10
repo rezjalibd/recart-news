@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خارجه-استونی-به-یورونیوز-جنگ-های-روسیه-و-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کردها-و-جنگ-۴۰-روزه-آیا-طرحی-برای-سرنگونی-حکومت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -126,6 +131,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سریال-زندان-بلافاصله-در-نتفلیکس-موفق-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قاضی-درخواست-خطر-مضاعف-لوئیجی-مانگیونه-را-رد-کرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-خواستار-پایان-سرکوب-ایرانیان-در-داخل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-پوشش-گرم-پزشکیان-تا-مشعل-های-سوزان-جنوب-فشار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-فرمانده-سنتکام-پیش-از-جنگ-هرمز-از-محاسبات-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ماجرای-پهپاد-سرکش-هوش-مصنوعی-که-اپراتورش-را-کشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راهنمای-هدیه-تعطیلات-2026-the-verge-برای-مادران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-مردی-آشنا-شوید-که-ساختار-وحشی-شرکت-آنتروپیک-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمکت-نشینی-کامل-در-لندن-مارکا-رئال-مادرید-دیگر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-جسی-آیزنبرگ-یک-آهنگ-مدعی-جایزه-برای-debut-نوشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیمان-فیلم-و-تلویزیون-جیمز-کامرون-و-لایت-استورم-لند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/molly-shannon-جدیدترین-عضو-نتفلیکس-non-refundable/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاثیرگذارترین-نمایش-های-100-سال-اول-nbc/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-تیم-صدای-کاسه-پشه-یک-فیلم-جنگی-همهجانبه-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/pierce-abernathy-signs-with-range-خالق-محتوای-غذایی-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دی-پی-لوکاس-سال-سرزمین-پدری-در-مورد-اینکه-چرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مورگان-نویل-درباره-پل-مک-کارتنی-مردی-در-حال-فرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-نحوه-خرید-بهترین-هدایای-جنگ-ستارگان-برای-کریسمس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-فیلم-the-spot-claire-danes-ewan-mcgregor-مظنون-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-خروج-یک-لیبل-exec-باعث-الهام-از-هیت-ویروسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
