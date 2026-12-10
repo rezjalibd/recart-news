@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-نخست-وزیر-اسرائیل-شد-و-وعده-داد-با-تهدیدهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اختصاصی-پرونده-شش-زن-بهایی-در-اصفهان-اتهام-شبکه-سازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مای-ساتو-هزاران-نفر-در-اعتراضات-کشته-شدند-و-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پس-از-گلایه-از-وضعیت-باشگاه-غیبت-دو-روزه-محمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -371,6 +371,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بنیامین-نتانیاهو-برکنار-شد-در-حالی-که-گادی-آیزنکوت-رای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگ-شوید-یا-در-تلاش-بمیرید-غول-های-تلویزیون-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنجال-بر-سر-هزینه-های-آرایش-نخست-وزیر-ژاپن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گاردین-بازداشت-های-اخیر-در-اروپا-به-نگرانی-ها-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
