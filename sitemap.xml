@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گاردین-بازداشت-های-اخیر-در-اروپا-به-نگرانی-ها-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اروپا-در-دو-سر-فهرست-جهانی-تازه-تاب-آوری-گردشگری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کجا-در-اروپا-کسب-وکارها-بیش-از-همه-به-خدمات/</loc>
+    <loc>https://recart.ir/news/۲۰-روز-کار-برای-مهمانی-ساده-شب-یلدا-سقوط-قدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فکر-می-کردم-ترک-شغل-شرکتی-باعث-بهبود-تعادل-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-تایم-داریو-آمودئی-مدیرعامل-آنتروپیک-را-شخصیت-سال-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیائومی-18-دارای-بهترین-دوربین-18-پرو-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موج-حملات-سایبری-به-غول-های-جهان-این-بار-نوبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوپن-ای-آی-از-مصرف-واقعی-برق-چت-جی-پی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چطور-ارسال-پیام-در-واتساپ-را-زمان-بندی-کنیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-برای-کباب-کردن-توسط-پنل-اطلاعاتی-مجلس-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-سرانجام-reflex-2-را-برای-کاهش-تأخیر-در-تمام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-گوشی-های-سامسونگ-به-زودی-منسوخ-می-شوند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوباما-خوشبین-نیست-ترامپ-می-تواند-هوش-مصنوعی-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سامسونگ-دوام-گوشی-آیفون-دوئو-را-به-تمسخر-گرفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
