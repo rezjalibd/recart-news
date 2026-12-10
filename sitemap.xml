@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-ناپدید-شدن-آگاتا-کریستی-به-بزرگ-ترین-معمای-زندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعضای-پیشنهادی-دولت-احتمالی-آیزنکوت-چه-نگاهی-به-مساله-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویترز-مهدی-شمس-از-صف-اعدام-در-ایران-به-تجارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محکومیت-احمد-اصغری-از-معترضان-دی-ماه-به-هفت-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الکس-لانیپکون-فیلمساز-پژواک-و-بازیگرانی-چون-ناتالی-امانوئل-لئو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رندی-نیومن-آهنگی-را-درباره-تیلور-سویفت-در-secret-show/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلمساز-ویلیام-دی-کابالرو-در-آنها-رویاهای-نامزد-اسکار-تاریخچه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمز-کامرون-گرت-وارن-هماهنگ-کننده-شیرین-کاری-آواتار-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-های-اسکار-بهترین-آهنگ-اصلی---تیلور-سویفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیمن-بودن-فیلمنامه-را-در-مورد-فعالانی-که-مسیر-حقوق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
