@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روز-جهانی-حقوق-بشر-مای-ساتو-از-حکومت-ایران-خواست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ائتلاف-دانشجویی-شش-دانشگاه-به-کمتر-از-سرنگونی-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/میراث-پرهزینه-بشار-اسد-برای-مردم-ایران/</loc>
+    <loc>https://recart.ir/news/توافق-تجاری-اتحادیه-اروپا-و-هند-کشورهای-عضو-چراغ-سبز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیکر-ایمان-روزخوش-امدادگر-مفقودشده-شناور-مروارید-دریا-در-بندرانزلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییر-نام-مالک-و-پرچم-چگونه-یک-کشتی-از-فهرست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/qvac-transcribepsy2-تشخیص-گفتار-چندزبانه-دقیق-تر-از-تلفن-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همکاری-تیمی-با-هوش-مصنوعی-قابلیت-اکسپلور-به-کلاد-اضافه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-بررسی-حملات-سایبری-توسط-مقامات-سیستم-های-بیکاری-دولتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیستم-استدلال-llm-ها-را-راهنمایی-می-کند-تا-بهترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
