@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راست-افراطی-برای-نخستین-بار-از-زمان-جنگ-جهانی-دوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گرم-کردن-بی-فایده-در-برابر-آرسنال-مورینیو-حتی-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نژاد-سگ-های-اروپا-را-می-توان-به-قرون-وسطی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-داده-در-شرق-لندن-با-استفاده-از-شرکت-رمزنگاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-کمدی-دوستانه-تا-تریلر-تاریک-چن-سیچنگ-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-کننده-چرخ-ثروت-با-بیش-از-300000-دلار-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیش-بینی-های-اسکار-بهترین-صدا---موسیقی-جنگ-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tf1-m6-مذاکرات-ادغام-را-برای-ایجاد-غول-پخش-فرانسوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فلوریان-زلر-در-مورد-یافتن-سمت-لطیف-و-تقریبا-زنانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکایت-اولیویا-دین-برای-آهنگ-هنر-دوست-داشتن-برای-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
