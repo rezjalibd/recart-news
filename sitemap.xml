@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کابوس-ناتمام-پارک-شاپور-آبادان-سرنوشت-نامعلوم-زنان-جوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-محرمانه-فرمانده-سنتکام-پیش-از-حمله-به-ایران-نیویورک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پلیس-مبارزه-با-تروریسم-بریتانیا-جمهوری-اسلامی-در-صدر-پرونده/</loc>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-بر-سر-ایجاد-نسخه-دیجیتال-یورو-به-توافق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گل-گهر-۰-۰-المحرق-بحرین-بدون-برد-بدون-گل-زده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ائتلاف-آیزنکوت-حفظ-برتری-نظامی-بر-ایران-را-اولویت-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استاد-امپریال-کالج-لندن-برای-دانشجویم-اشتراک-کلاد-و-codex/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازی-کردن-به-جای-استریمرها-اختراع-جدید-سونی-از-تجربه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بررسی-sec-تایید-می-کند-که-گزارش-سه-ماهه-تاخیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-به-سرمایه-گذاران-در-مورد-پیامدهای-مالی-احتمالی-رسوایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
