@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۲۵-وزیر-در-دولت-اسرائیل-شرکای-ائتلافی-آیزنکوت-چگونه-وزارتخانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/توافق-ائتلافی-آیزنکوت-به-جلوگیری-از-هسته-ای-شدن-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اپل-جریمه-2-میلیارد-دلاری-اتحادیه-اروپا-را-به-دادگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مقابله-با-بزرگترین-چالش-های-جامعه-با-تخصص-بین-رشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عقب-نشینی-مایکروسافت-مهاجرت-اجباری-به-نسخه-جدید-اوت-لوک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-هوش-مصنوعی-حداقل-17-سیستم-بیکاری-ایالت-آمریکا-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/متا-به-دلیل-مسدود-کردن-عوامل-هوش-مصنوعی-شخص-ثالث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/chatgpt-به-تیرانداز-tumbler-ridge-به-خاطر-کشتار-دسته-جمعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
