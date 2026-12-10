@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپیده-قلیان-مستند-کردن-سرکوب-دی-ماه-به-بازگشت-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روز-جهانی-حقوق-بشر-مای-ساتو-از-حکومت-ایران-خواست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/امید-حیدریان-شهروند-اهل-آبدانان-در-تهران-بازداشت-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-عراق-در-دیدار-با-عراقچی-بر-تداوم-مقابله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تبدیل-ضایعات-غذا-به-خاویار-این-دانه-های-سیاه-بافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/qvac-transcribepsy2-تشخیص-گفتار-چندزبانه-دقیق-تر-از-تلفن-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آغاز-آئینی-جهانی-برای-ستایش-دانش-۱۹-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-بررسی-حملات-سایبری-توسط-مقامات-سیستم-های-بیکاری-دولتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
