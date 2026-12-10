@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-محرمانه-فرمانده-سنتکام-پیش-از-حمله-به-ایران-نیویورک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرمانده-سنتکام-پیش-از-جنگ-با-ایران-خیزش-مردمی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۴-متهم-به-عضویت-در-لشکر-زینبیون-وابسته-به-سپاه/</loc>
+    <loc>https://recart.ir/news/معادلات-انتخابات-فرانسه-به-هم-خورد-شهردار-راست-گرای-کن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانه-های-وارونه-و-صندلی-های-غول-پیکر-باغ-مجسمه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-در-پی-ائتلاف-با-یهودیت-توراتی-به-نخست-وزیری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پل-مک-کارتنی-در-ادای-احترام-قلبی-کوین-گادلی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برندی-کارلیل-بچه-هایش-را-برد-تا-کنسرت-اولیویا-رودریگو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الی-گولدینگ-از-شکایت-علیه-مدیران-سابق-به-دلیل-روابط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقتباس-های-کتاب-به-فیلم-در-سال-2027-منتشر-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
