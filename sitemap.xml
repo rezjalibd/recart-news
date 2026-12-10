@@ -646,6 +646,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خداحافظی-با-کدهای-حجیم-ابزار-جدید-انویدیا-برای-کوچک-سازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آلوم-های-palantir-به-شرط-بندی-ارزش-گذاری-1-35/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همکاری-تیمی-با-هوش-مصنوعی-قابلیت-اکسپلور-به-کلاد-اضافه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عقب-گرد-سامسونگ-گلکسی-s27-احتمالا-مدل-۱۲۸-گیگابایتی-هم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
