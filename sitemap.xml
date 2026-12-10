@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-پاسداران-با-شبکه-ای-سه-لایه-کنترل-ساختار-قدرت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلیس-کردستان-تایید-کرد-۶مامور-در-پرونده-قتل-اهورا-محمودی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حکم-9-0-دادگاه-عالی-علیه-پارامونت-به-کاربران-کمک-می/</loc>
+    <loc>https://recart.ir/news/غزه-سیلاب-های-زمستانی-اردوگاه-ها-را-ویران-کرد-کشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بانک-مرکزی-آمریکا-نرخ-ها-را-بالا-برد-و-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پوتین-بر-تصرف-کامل-زاپوریژیا-تاکید-کرد-چالش-تازه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-مک-لارن-می-گوید-هوش-مصنوعی-به-تیمش-کمک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آغاز-سفر-دریایی-سوپر-هوی-اسپیس-ایکس-بزرگ-ترین-بوستر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارل-پی-می-گوید-هیچ-چیز-قصد-ندارد-بیش-از/</loc>
+    <loc>https://recart.ir/news/صعود-مقتدرانه-استقلال-به-فینال-لیگ-برتر-کشتی-فرنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ستاره-makkal-kaavalan-manikandan-سخن-می-گوید-در-حالی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-قتل-جان-بنت-رمزی-ملیسا-مک-کارتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/tpec-نام-را-تغییر-می-دهد-عضویت-را-فراتر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/chicago-med-پس-از-مرگ-در-48-سالگی-به-ادای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوئینت-پالترو-به-یاد-می-آورد-که-رابرت-داونی-جونیور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
