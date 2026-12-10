@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-از-مالکان-کشتی-خواست-نفتکش-های-بیشتری-از-تنگه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-نمی-توانیم-نیروهایمان-را-از-جنگ-با-ایران-بازگردانیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/می-خواهید-روند-پیری-را-کند-کنید-شاید-باید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-گزارشگران-بدون-مرز-کشتار-گروگان-گیری-و-ارعاب-روزنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پهپاد-رهگیر-جدید-کره-جنوبی-که-برای-شکار-پهپاد-شاهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-سایبری-با-هوش-مصنوعی-سامانه-های-بیمه-بیکاری-۱۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-3-ابزار-ویرایش-هوش-مصنوعی-nano-banana-را-امتحان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-تلویزیون-های-قاب-هنری-2026-سامسونگ-هایسنس-و-tcl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رای-مجلس-به-ممنوعیت-فروش-خودروهای-چینی-در-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الیزابت-وارن-برای-مدیران-هوش-مصنوعی-که-مردم-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
