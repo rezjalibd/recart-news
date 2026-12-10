@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اگر-پیمانکار-به-تعهداتش-عمل-نکند-چگونه-می-توان-خسارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتشار-تصاویر-هوایی-از-عملیات-جست-وجوی-مفقودان-کشتی-مروارید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کمیسر-عالی-حقوق-بشر-سازمان-ملل-از-تداوم-سرکوب-زنان/</loc>
+    <loc>https://recart.ir/news/هشدار-فرمانده-سنتکام-پیش-از-جنگ-سقوط-جمهوری-اسلامی-کم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-برای-بازگرداندن-مهاجران-غیرقانونی-به-کشورهای-مبدا-فشار/</loc>
+    <loc>https://recart.ir/news/نستله-در-حال-بررسی-نفوذ-داده-ها-هکرها-۸۰-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-گوشی-کارکرده-بازار-آذر-۱۴۰۵/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لباس-مسافرتی-من-از-comfrt-نصف-قیمت-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -911,6 +911,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسم-حیوان-دست-اموز-بد-در-جشن-a-year-in/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مکان-های-خیره-کننده-از-آبدره-و-بانک-های-بیرونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لورا-فریدمن-نماینده-مجلس-برای-تصویب-اعتبار-مالیاتی-فدرال-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهیه-کننده-ای-که-در-حین-حمله-به-برند-راسل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
