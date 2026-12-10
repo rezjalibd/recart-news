@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-شکست-دادن-استقلال-سپاهان-قهرمان-لیگ-برتر-کشتی-فرنگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارشناسان-پیشین-سیا-و-پنتاگون-آمریکا-در-نبردها-پیروز-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرمانده-سنتکام-کار-ما-هنوز-با-جمهوری-اسلامی-تمام-نشده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,16 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سپاه-پاسداران-با-شبکه-ای-سه-لایه-کنترل-ساختار-قدرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-کردستان-تایید-کرد-۶مامور-در-پرونده-قتل-اهورا-محمودی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شمشیر-ناپلئون-در-نبرد-مارنگو-در-پاریس-به-حراج-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -261,12 +261,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همکاری-ما-با-اداره-مزرعه-برای-حمایت-از-کشاورزان-ایالات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنگ-تراشه-ها-شدت-می-گیرد-کنگره-آمریکا-به-دنبال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/قدرتمندترین-پاسپورت-های-جهان-رتبه-بندی-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایمون-هولمز-مجری-برنامه-های-gmtv-و-this-morning-بریتانیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حاشیه-میلیاردرها-ماجرای-نیکی-هیلتون-و-سالاد-لابستر-چیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوج-گیری-ال-نینو-چرا-سال-۲۰۲۷-بسیار-محتمل-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توافق-تجاری-اتحادیه-اروپا-و-هند-کشورهای-عضو-چراغ-سبز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یوتیوب-در-حال-راه-اندازی-یک-مرکز-جدید-است-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-طرح-پولی-را-با-فضای-ذخیره-سازی-بیشتر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خداحافظی-با-کدهای-حجیم-ابزار-جدید-انویدیا-برای-کوچک-سازی/</loc>
+    <loc>https://recart.ir/news/خلق-اجرا-و-زندگی-میان-حملات-هوایی-یک-هفته-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جلدهای-بیلبورد-شماره-1-از-2014-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیلبورد-2026-جلد-هر-مجله-امسال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مت-گالا-روسای-مشترک-افراد-مشهور-را-برای-رویداد-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موسیقی-متن-osamason-drop-dashes-into-sonic-the-hedgehog-4/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-vfx-انتقام-جویان-توضیح-می-دهد-که-چرا-cgi/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لابراتوارهای-رسانه-ای-یوروبا-در-حال-احیای-نمایش-بازی-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-رستاخیز-ایمان-ولانی-را-در-نقش-خانم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درام-بازار-سیاه-آب-نبات-قاچاق-برای-افتتاحیه-روتردام-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دو-استادیوم-اختصاصی-پرسپولیس-به-مزایده-گذاشته-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-فیلم-ساندنس-2027-به-فیلم-مستند-بیلی-استرینگ-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
