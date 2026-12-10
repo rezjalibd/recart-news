@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ائتلاف-دانشجویی-شش-دانشگاه-به-کمتر-از-سرنگونی-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-بلوچ-پس-از-انتشار-ویدئوی-انتقادی-به-فرمانداری-سراوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سرکوب-و-تهدید-خانواده-های-دادخواه-در-آستانه-نخستین-سالگرد/</loc>
+    <loc>https://recart.ir/news/کره-شمالی-برای-دومین-روز-پیاپی-موشک-بالستیک-شلیک-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تغییر-نام-مالک-و-پرچم-چگونه-یک-کشتی-از-فهرست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فدرال-رزرو-آمریکا-نرخ-بهره-را-بالا-برد-و-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -891,6 +891,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/black-doves-برای-فصل-3-در-نتفلیکس-تمدید-شد-9444d6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-پتینسون-می-گوید-ساختن-فیلم-جیمز-باند-فوق-العاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازندگان-makkal-kaavalan-در-نبرد-با-cbfc-بر-سر-تغییر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناتان-فیلدر-و-جنیفر-لارنس-در-مورد-مصلوب-شدن-عیسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
