@@ -631,6 +631,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سیستم-استدلال-llm-ها-را-راهنمایی-می-کند-تا-بهترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هتلی-که-آنجا-نبود-چگونه-یک-کابوس-وحشتناک-سفر-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوربین-داشبورد-با-انرژی-خورشیدی-baseus-به-مدت-دو-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-3-ابزار-ویرایش-هوش-مصنوعی-nano-banana-را-امتحان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهلت-خرید-بزرگ-شغل-مایکروسافت-در-ایالات-متحده-فرا-رسیده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/tokenmaxxing-برترین-نوع-ترند-maxxing-نبود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تلویزیون-های-قاب-هنری-2026-سامسونگ-هایسنس-و-tcl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آرتتا-پس-از-شکست-سنگین-عملکردمان-برابر-رئال-مادرید-واقعا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیل-وین-مجموعه-kaskade-برای-جشنواره-موسیقی-همه-ستاره-nba/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلمساز-ویلیام-دی-کابالرو-در-آنها-رویاهای-نامزد-اسکار-تاریخچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کامرون-دیاز-در-آستانه-تور-مطبوعاتی-shrek-5-با-zendaya/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
