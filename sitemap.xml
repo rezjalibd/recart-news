@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهر-والیا-در-ایتالیا-به-۶ایرانی-محکوم-به-اعدام-شهروندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازداشت-پنج-نفر-در-چالوس-به-اتهام-ارتباط-با-گارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-خواستار-پایان-سرکوب-ایرانیان-در-داخل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-پوشش-گرم-پزشکیان-تا-مشعل-های-سوزان-جنوب-فشار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-گسترش-اعتراض-هواداران-رییس-جمهوری-و-ارتش-لبنان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدارس-و-دانشگاه-های-سه-استان-کشور-تا-پایان-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبرئه-دنی-آلوز-از-اتهام-تعرض-جنسی-لغو-قطعی-حکم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهروندان-تهرانی-در-مورد-تعطیلی-سراسری-چه-می-گویند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/توافق-تجاری-جدید-اتحادیه-اروپا-و-هند-صرفه-جویی-سالانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آلمان-۴۰۰-موشک-پاتریوت-به-ارزش-۲-۴-میلیارد-یورو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قیمت-این-گوشی-سامسونگ-معادل-۵۵-دستگاه-آیفون-۱۸-پرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجیک-یک-سوم-کارکنان-خود-را-اخراج-می-کند-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/12-بهترین-هدیه-برای-عاشقان-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-پتینسون-مردی-که-مشاغل-زیادی-دارد-می-گوید-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ریتا-مورنو-اعتراف-کرد-که-پس-از-بازی-در-نقش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-واکنش-های-werwulf-آخرین-فیلم-رابرت-اگرز-شیطان-ترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
