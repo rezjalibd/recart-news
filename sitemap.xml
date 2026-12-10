@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افسران-ارتش-اسرائیل-برای-جنگ-با-جمهوری-اسلامی-آماده-ایم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-محور-سخنرانی-های-آیزنکوت-و-نتانیاهو-پیش-از-رای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تایید-حکم-۲سال-زندان-فرشاد-جبا-از-معترضان-دی-ماه/</loc>
+    <loc>https://recart.ir/news/هاپوئل-بئرشبع-۱-۵-یوونتوس-صدرنشینی-یووه-در-لیگ-اروپا-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-برای-راه-اندازی-یوروی-دیجیتال-با-قابلیت-پرداخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هزار-دوست-هم-کم-است-پرابوو-در-بالی-اندونزی-نو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ابتکار-۹-۲-میلیارد-یورویی-مت-دیمون-برای-رساندن-آب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-برای-تیم-ipo-خود-استخدام-می-کند-دستمزد-325000/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارک-زاکربرگ-و-پریسیلا-چان-چهارمین-زاک-کوچک-را-معرفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وام-گیرندگان-وام-های-دانشجویی-در-خدمات-عمومی-در-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیتی-می-گوید-فروش-سهام-در-بازار-نشانه-های-اقتصاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-شوهرم-هر-کریسمس-و-سال-نو-را-بدون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایشگر-هوشمند-آمازون-echo-show-11-در-حال-حاضر-38/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -571,37 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-32-سالگی-با-مادر-62-ساله-ام-نقل-مکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-همیشه-رویای-زندگی-در-نزدیکی-ساحل-را-داشته-ام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-می-بینم-که-والدین-برای-فرزندان-بزرگسال-خود-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اریک-اشمیت-یک-شرکت-موشکی-تقریبا-ورشکسته-خرید---اکنون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دو-سال-پس-از-یک-تجربه-نزدیک-به-مرگ-فضای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-شوهرم-30-روز-فرصت-می-دهم-تا-یک-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-گجت-های-هوش-مصنوعی-موبایلی-را-در-سال-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیانیه-جنسن-هوانگ-مدیر-عامل-شرکت-به-کنگره-را-بخوانید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجلس-نمایندگان-به-ممنوعیت-خودروهای-چینی-که-اساسا-در-ایالات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مازراتی-لوانته-۲۰۲۸-با-چهره-ای-عضلانی-تر-به-نمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپانیا-و-ایتالیا-فینالیست-جام-جهانی-فوتبال-زیر-۱۷-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کالین-فارل-در-پرایم-ویدیو-تیتر-سریال-درام-ما-شروع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساموئل-براسلو-روزنامه-نگار-تحقیقی-که-برای-هالیوود-ریپورتر-نوشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-nbc100-the-live-celebration-چه-انتظاری-داریم-سورپرایز-دوستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hou-hsiao-hsien-فیلمبردار-مارک-لی-پینگ-بینگ-در-مورد-آلزایمر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بن-دیویس-فیلمبردار-اسب-وحشی-نه-پایان-صمیمی-و-احساسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندی-کارلیل-در-مورد-برنده-شدن-جایزه-باشگاه-مطبوعاتی-لس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشار-خلاصه-پیت-تاونشند-و-کوئست-لاو-به-هیئت-مشاوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/biz-breakdown-بزرگترین-داستان-تجارت-موسیقی-در-سال-2026-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فراز-اوزل-کمدین-کمدی-دینامیک-را-برای-اولین-بار-ویژه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
