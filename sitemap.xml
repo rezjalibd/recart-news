@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-نمی-توانیم-نیروهایمان-را-از-جنگ-با-ایران-بازگردانیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۲۵-وزیر-در-دولت-اسرائیل-شرکای-ائتلافی-آیزنکوت-چگونه-وزارتخانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-گزارشگران-بدون-مرز-کشتار-گروگان-گیری-و-ارعاب-روزنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-جریمه-2-میلیارد-دلاری-اتحادیه-اروپا-را-به-دادگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
