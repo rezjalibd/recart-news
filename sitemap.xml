@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-همراه-با-خشونت-بهزاد-علی-بخشی-فعال-مدنی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شهر-والیا-در-ایتالیا-به-۶ایرانی-محکوم-به-اعدام-شهروندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-گسترش-اعتراض-هواداران-رییس-جمهوری-و-ارتش-لبنان-به/</loc>
+    <loc>https://recart.ir/news/بازگشت-قطار-یورواستار-اسنو-به-آلپ-فرانسه-آنچه-باید-بدانید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گرمایش-زمین-برای-نخستین-بار-در-ماه-نوامبر-از-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمریکا-قصد-دارد-در-سال-۲۰۲۷-یک-رهگیر-موشکی-فضایی/</loc>
+    <loc>https://recart.ir/news/بازگشت-به-دهه-۶۰-در-سرزمین-نفت-و-گاز-صف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حامیان-نتانیاهو-در-آستانه-رای-اعتماد-به-دولت-آیزنکوت-تجمع/</loc>
+    <loc>https://recart.ir/news/صادرات-سالانه-خودروی-چین-برای-نخستین-بار-از-۱۰-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-معاملات-عضویت-sam-s-club-برای-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کد-تبلیغاتی-برویل-700-دلار-تخفیف-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-این-گوشی-سامسونگ-معادل-۵۵-دستگاه-آیفون-۱۸-پرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شکاف-عمیق-در-فوتبال-زنان-هشدار-اتحادیه-جهانی-بازیکنان-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صعود-مقتدرانه-استقلال-به-فینال-لیگ-برتر-کشتی-فرنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -891,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اخبار-کانال-4-در-میان-تغییر-به-داستان-گویی-دیجیتال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کار-اولیه-خالق-مرد-اره-ای-برقی-با-اجازه-دادن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پل-مک-کارتنی-در-ادای-احترام-قلبی-کوین-گادلی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندی-کارلیل-بچه-هایش-را-برد-تا-کنسرت-اولیویا-رودریگو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریتا-مورنو-اعتراف-کرد-که-پس-از-بازی-در-نقش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
