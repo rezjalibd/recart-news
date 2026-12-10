@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-برج-های-سوخته-تا-موجودات-فضایی-راز-مرموز-gta/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عقب-نشینی-مایکروسافت-مهاجرت-اجباری-به-نسخه-جدید-اوت-لوک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متن-های-بدون-مهر-و-موم-نقش-ادعایی-آلیس-هوانگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آرتتا-پس-از-شکست-سنگین-عملکردمان-برابر-رئال-مادرید-واقعا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/zach-braff-فصل-2-پایانی-scrubs-و-معنی-های-صحنه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاجول-در-کابهی-خوشی-کبی-غم-در-25-سالگی-شاهرخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کامرون-دیاز-در-آستانه-تور-مطبوعاتی-shrek-5-با-zendaya/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-کمدی-دوستانه-تا-تریلر-تاریک-چن-سیچنگ-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-کننده-چرخ-ثروت-با-بیش-از-300000-دلار-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
