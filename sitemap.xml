@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اروپا-در-دو-سر-فهرست-جهانی-تازه-تاب-آوری-گردشگری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هواداران-حزب-الله-برای-جلوگیری-از-برگزاری-نشست-کابینه-لبنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کجا-در-اروپا-کسب-وکارها-بیش-از-همه-به-خدمات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-در-آستانه-تشکیل-دولت-جدید-اسرائیل-تهدید-درباره-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوشی-تاشو-عریض-هواوی-سرانجام-وارد-بازار-جهانی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیائومی-۱۸-رسما-معرفی-شد-دو-دوربین-۲۰۰-مگاپیکسلی-لایکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دانلود-پیش-بینی-روز-رستاخیز-هوش-مصنوعی-و-پایان-پمپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تحول-جمنای-نوت-بوک-حالا-می-توانید-با-یک-دستور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبدیل-ضایعات-غذا-به-خاویار-این-دانه-های-سیاه-بافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساسی-و-چیپس-و-ماست-وقتی-تبلیغات-زکریا-ابعاد-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -911,6 +911,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جاکوب-الوردی-مارگو-رابی-آئودرا-مک-دونالد-و-مجیک-جانسون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کلی-کلارکسون-نگاهی-به-زندگی-دوستی-و-نحوه-مطابقت-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیونا-لو-از-9-1-1-tribute-nashville-season-2-کیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-سال-2025-خالقان-زن-رهبران-برترین-نمایش-های-استریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
