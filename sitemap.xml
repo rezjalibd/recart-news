@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روزهای-سخت-هندزفری-های-اقتصادی-کاربران-به-محصولات-پریمیوم-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-برای-تیم-ipo-خود-استخدام-می-کند-دستمزد-325000/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-می-گوید-پس-از-توقف-45-میلیارد-دلاری/</loc>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <loc>https://recart.ir/news/fcc-نتوانسته-است-آخرین-خال-dji-را-شکست-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادوبی-ادغام-با-عامل-هوش-مصنوعی-meta-s-muse-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جیمی-کیمل-درباره-ناتوانی-ترامپ-در-مهار-نرخ-بهره-هنر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تأمین-مالی-مدیریت-شده-جدید-اپل-در-صورت-عدم-پرداخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپانیا-و-ایتالیا-فینالیست-جام-جهانی-فوتبال-زیر-۱۷-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پس-از-جلسه-استماع-مجلس-حامیان-اعتبار-مالیاتی-فیلم-هنوز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-دین-هنر-دوست-داشتن-را-به-میز-کوچک-npr/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماریا-کری-تنها-زنی-است-که-سرود-ملی-را-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کالین-فارل-به-تاپ-لاین-سری-ما-در-پایان-شروع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جعفر-جکسون-در-مورد-سه-سال-آماده-سازی-خود-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لنا-دانهام-از-موزیکال-10-چیزی-که-از-تو-متنفرم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لباس-های-بچه-باشگاه-شهرت-دیرهنگام-تنها-جیب-بر-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادوارد-برنز-از-پیشنهاد-مالیاتی-فدرال-فیلم-حمایت-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کالین-فارل-در-فیلم-پرایم-ویدیو-اقتباسی-a24-از-رمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حفار-تبدیل-تام-کروز-به-یک-غول-نفتی-با-استفاده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بن-دیویس-فیلمبردار-اسب-وحشی-نه-پایان-صمیمی-و-احساسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
