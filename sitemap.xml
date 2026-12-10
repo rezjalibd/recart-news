@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوی-برفی-غول-پیکر-با-تمسخر-روابط-ترامپ-و-اپستین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پوتین-در-نشست-خبری-سالانه-توان-هسته-ای-روسیه-چندین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راست-افراطی-برای-نخستین-بار-از-زمان-جنگ-جهانی-دوم/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۱۹-آذر-۱۴۰۵-۱۰-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وکیل-جی-زی-می-گوید-که-خواننده-رپ-طرز-فکرش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-معاملات-عضویت-sam-s-club-برای-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
