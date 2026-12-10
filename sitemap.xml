@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیکر-چهارمین-جان-باخته-سانحه-کشتی-مروارید-دریا-پیدا-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-سوم-ایرانیان-در-رنج-تصویر-جامعه-پس-از-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-سرباز-400000-دلار-برای-حمله-مادورو-شرط-بندی-کرد/</loc>
+    <loc>https://recart.ir/news/کشورهای-عضو-اتحادیه-اروپا-بر-سر-چارچوب-ایجاد-یوروی-دیجیتال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پارلمان-اسرائیل-امروز-درباره-تشکیل-دولت-گادی-آیزنکوت-تصمیم-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-درباره-نقص-فنی-در-هزاران-هواپیمای-ایرباس-خطر-خاموش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زلنسکی-به-پاریس-می-رود-تقویت-پدافند-هوایی-اوکراین-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحاد-یهودیت-توراتی-ائتلاف-هفت-کرسی-که-به-کمک-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رکورد-تاریخی-رشد-پوشش-گیاهی-در-شمالگان-شکسته-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پردانلودترین-برنامه-های-۲۰۲۶-آیفون-معرفی-شدند-چت-جی-پی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سوخت-مدارگرد-مریخ-اودیسه-ناسا-پس-از-25-سال-تمام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چراغ-۴۵-سانتی-متری-در-جیب-شما-محصول-متفاوت-نیوور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
