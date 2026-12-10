@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواداران-حزب-الله-برای-جلوگیری-از-برگزاری-نشست-کابینه-لبنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قطر-و-هلند-در-جریان-سفر-پادشاه-هلند-به-دوحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-در-آستانه-تشکیل-دولت-جدید-اسرائیل-تهدید-درباره-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-با-توافقی-برای-ایجاد-نسخه-دیجیتال-یورو-موافقت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -911,6 +911,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شخصیت-سال-2026-تایم-مدیر-عامل-آنتروپیک-داریو-آمودی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سول-باندی-و-فرد-برل-تهیه-کنندگان-فیلم-های-عنکبوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/superfake-ریور-گالو-بازیگران-را-تشکیل-می-دهد-و-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/unknownia-از-dash-shaw-توسط-match-factory-قبل-از-نمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اخبار-کانال-4-در-میان-تغییر-به-داستان-گویی-دیجیتال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کار-اولیه-خالق-مرد-اره-ای-برقی-با-اجازه-دادن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
