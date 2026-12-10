@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شوک-دیپلمات-ها-در-بروکسل-بحران-سیاسی-اسپانیا-مذاکرات-بودجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-جمهوری-اسلامی-در-آشفتگی-کامل-به-سر-می-برد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ماکرون-خواستار-اتحاد-اروپا-در-استفاده-نظامی-از-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گرمایش-زمین-برای-نخستین-بار-در-ماه-نوامبر-از-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایهود-اولمرت-نتانیاهو-را-مردی-نفرین-شده-خواند-و-فضای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلاش-واشینگتن-برای-احیای-مذاکرات-اسرائیل-و-سوریه-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیمی-کیمل-درباره-ناتوانی-ترامپ-در-مهار-نرخ-بهره-هنر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تأمین-مالی-مدیریت-شده-جدید-اپل-در-صورت-عدم-پرداخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجلس-نمایندگان-به-ممنوعیت-خودروهای-چینی-که-اساسا-در-ایالات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مازراتی-لوانته-۲۰۲۸-با-چهره-ای-عضلانی-تر-به-نمایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پروژه-جسورانه-آی-دروید-اجرای-مستقیم-سیستم-عامل-آیفون-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/instinct-عامل-هوش-مصنوعی-خود-را-با-پشتیبانی-rcs-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -731,6 +756,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کارگردانان-born-of-the-tide-توضیح-می-دهند-که-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/داریو-آمودی-رهبر-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -761,37 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-یک-هفته-عینک-جدید-هوش-مصنوعی-گوگل-را-زدم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارت-آپ-های-هوش-مصنوعی-در-حال-رقابت-برای-ساختن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-عینک-هوشمند-warby-parker-و-gentle-monster-google-lens/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-انتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیائومی-18-دارای-بهترین-دوربین-18-پرو-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-حملات-سایبری-به-غول-های-جهان-این-بار-نوبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خلق-اجرا-و-زندگی-میان-حملات-هوایی-یک-هفته-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/rivian-r2-2027-بیش-از-اینها-تبلیغات-را-برآورده-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-سریال-مشابه-غرور-و-تعصب-نتفلیکس-که-باید-بعدا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -802,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سویفت-از-رندی-نیومن-در-ضیافت-2026-انجمن-آهنگسازان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزالیند-چائو-زوئه-چائو-و-مانی-جاسینتو-راپ-فیلمبرداری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-کریسمس-رقابت-داغ-سینماها-را-در-سال-آینده-داغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/50-سال-پیش-امروز-راش-تنها-کنسرت-دوران-2112-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قرارداد-مستند-سان-تریک-شبکه-5-اسکای-دنس-و-روپرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمیته-مجلس-نمایندگان-در-مورد-مشوق-مالیاتی-فدرال-فیلم-و-a730fd/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زندگی-چاک-آقای-هیچ-کس-علیه-پوتین-پربیننده-ترین-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/grupo-frontera-جشنواره-تگزاس-را-با-حضور-carin-león-yandel/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/harbourview-equity-partners-قرارداد-300-میلیون-دلاری-اوراق-بهادار-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
