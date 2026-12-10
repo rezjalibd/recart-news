@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حملات-هوش-مصنوعی-حداقل-17-سیستم-بیکاری-ایالت-آمریکا-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارل-پی-می-گوید-هیچ-چیز-قصد-ندارد-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاربران-قدرت-openai-مقدار-زیادی-از-آب-و-انرژی-مصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آرتتا-پس-از-شکست-سنگین-عملکردمان-برابر-رئال-مادرید-واقعا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هر-آنچه-تاکنون-درباره-اقتباس-فیلم-قصاب-و-مرغ-سیاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدام-یک-از-فیلم-های-اضافه-شده-امسال-به-فهرست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شمارش-معکوس-10-آهنگ-داغ-لاتین-بیلبورد-برای-12-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
