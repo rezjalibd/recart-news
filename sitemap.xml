@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مای-ساتو-هزاران-نفر-در-اعتراضات-کشته-شدند-و-خانواده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معین-هرگلی-جوان-۱۹-ساله-با-شلیک-نیروهای-بسیج-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبیو-راهبرد-آمریکا-فعلا-تشدید-فشار-اقتصادی-بر-جمهوری-اسلامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هفت-واحد-صنفی-در-شهرستان-آباده-توسط-پلیس-اماکن-پلمب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-یک-مرکز-داده-را-ضبط-می-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فراتر-از-اسکن-ساده-معرفی-decepticon-عامل-هوشمند-و-خودآگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-هدایا-برای-gym-bros-fitness-tech-and-workout-gear/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اطلاعات-گذرنامه-رهبران-جهان-به-دلیل-نقص-در-سیستم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حملات-سایبری-با-هوش-مصنوعی-سامانه-های-بیمه-بیکاری-۱۷-e28473/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رابرت-پتینسون-درباره-جیمز-باند-نمی-فهمم-امسال-چه-بلایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -906,6 +906,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/air-studios-مجموعه-پادکست-را-با-میزبانی-منتقد-فیلم-آمون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-پلوپد-وسواس-آمریکا-را-در-مورد-پرکننده-لب-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سریال-هلندی-نتفلیکس-در-رتبه-اول-در-سراسر-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیزرهای-برلین-آنتونی-هاپکینز-نیکلاس-گالیتسین-الا-پورنل-و-راشل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برلین-اولین-نمایش-جهانی-جشنواره-2027-را-برگزار-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/black-doves-برای-فصل-3-در-نتفلیکس-تمدید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
