@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آناتومی---انفجار-هالیفاکس-شهری-که-در-چند-ثانیه-نابود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مراکز-تحصیلی-بیشتر-نقاط-ایران-تا-آخر-آذر-تعطیل-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محرومیت-۹-زندانی-سیاسی-بند-زنان-اوین-از-تماس-تلفنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایید-حکم-۲سال-زندان-جواد-چیره-نژاد-از-معترضان-دی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/10-بازپخش-فوق-العاده-آخر-سال-که-اسپاتیفای-بسته-بندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-می-گوید-انویدیا-برای-مبارزه-با-قاچاق-تراشه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رقابت-برای-نسل-بعدی-اینترنت-آمریکا-توسعه-شبکه-6g-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-مصدومیت-در-بایرن-مونیخ-اولیسه-هم-مصدوم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوک-دیویس-نویسنده-تنزینگ-در-مورد-تاریخچه-قلبی-خود-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوتاه-دانمارکی-زن-خانواده-از-برنده-اسکار-کیم-مگنوسون-انتخابی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/trüebadour-جنیفر-ژانگ-برای-افتتاحیه-رقص-با-فیلم-های-نیویورک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/erik-bloodaxe-is-out-for-blood-در-تریلر-bloodaxe-آمازون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-پتینسون-می-گوید-که-تنها-20-دقیقه-قبل-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیم-اوهیر-از-پارک-ها-و-تفریحات-دیوید-دستمالچیان-جاناتان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/lionsgate-و-mediawan-در-حال-مذاکره-درباره-ادغام-احتمالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
