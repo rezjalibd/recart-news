@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-بررسی-حملات-سایبری-توسط-مقامات-سیستم-های-بیکاری-دولتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سیستم-استدلال-llm-ها-را-راهنمایی-می-کند-تا-بهترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spaceballs-the-new-one-تیزر-star-wars-dune-avatar-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاربران-نیرو-openai-مصرف-آب-و-انرژی-را-افزایش-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
