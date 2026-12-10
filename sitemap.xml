@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/strictlyvc-به-googleplex-می-رود-به-astro-teller-و-gideon/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بنیانگذار-متا-می-گوید-که-متا-یک-رقیب-muse-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-nih-می-گوید-تحقیق-درباره-سندرم-هاوانا-دستکاری-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فقط-هوش-مصنوعی-می-تواند-عصبی-را-درک-کند-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-قلب-نمی-تواند-خودش-را-ترمیم-کند-دانشمندان-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناسا-برای-ساخت-نخستین-سکونتگاه-ماه-با-آژانس-فضایی-ایتالیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
