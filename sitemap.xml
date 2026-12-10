@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-کروکودیل-ها-در-شکنجه-گاه-باند-قاچاق-مواد-مخدر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-تازه-انجمن-قلب-آمریکا-مصرف-منظم-ماری-جوانا-سلامت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/میلان-۳---۰-ساندرلند-سه-گل-در-۳۸-دقیقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بنیامین-نتانیاهو-از-سمت-نخست-وزیری-اسرائیل-سرنگون-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بنیامین-نتانیاهو-برکنار-شد-در-حالی-که-گادی-آیزنکوت-رای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگ-شوید-یا-در-تلاش-بمیرید-غول-های-تلویزیون-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیر-nih-می-گوید-تحقیق-درباره-سندرم-هاوانا-دستکاری-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-به-شرکت-ها-کمک-می-کنم-از-داده-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-آخرالزمان-خوش-اومدید-اون-ساید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-مصدومیت-در-بایرن-مونیخ-اولیسه-هم-مصدوم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دان-مک-لین-خواننده-و-ترانه-سرا-american-pie-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,11 +952,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پخش-ویژه-صدمین-سالگرد-nbc-در-کجا-پخش-شود-ادای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دان-مک-لین-خواننده-و-ترانه-سرای-american-pie-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
