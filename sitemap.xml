@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آزمون-رای-اعتماد-دولت-آیزنکوت-در-کنست-از-ترکیب-کابینه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معادلات-انتخابات-فرانسه-به-هم-خورد-شهردار-راست-گرای-کن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خانه-های-وارونه-و-صندلی-های-غول-پیکر-باغ-مجسمه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دانکل-فلاوته-یا-خطای-پیش-بینی-مه-چرا-قیمت-برق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -501,6 +501,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایلان-ماسک-می-خواهد-یک-میلیون-مرکز-داده-فضایی-بسازد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وکیل-جی-زی-می-گوید-که-خواننده-رپ-طرز-فکرش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-معاملات-عضویت-sam-s-club-برای-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خبر-ناخوشایند-برای-طرفداران-سامسونگ-گوشی-های-گلکسی-a-قربانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شارژر-140-واتی-anker-می-تواند-چهار-گجت-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استارتاپ-جستجوی-هوش-مصنوعی-exa-با-ارزش-گذاری-7-میلیارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
