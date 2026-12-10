@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شش-کشته-و-مصدوم-در-حوادث-شرکت-فولاد-روهینا-جنوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فشارهای-امنیتی-و-محدودیت-ها-علیه-حدود-۵۰-زندانی-سیاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محرومیت-۹-زندانی-سیاسی-بند-زنان-اوین-از-تماس-تلفنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روبیو-تغییر-رژیم-در-ایران-لزوما-سیاست-آمریکا-نیست-فشار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روژان-حیدریان-شهروند-۱۸-ساله-در-شهرستان-ایوان-بازداشت-شد/</loc>
+    <loc>https://recart.ir/news/ناوی-پیلای-جایزه-نوبل-صلح-را-دریافت-کرد-اسرائیل-حاضر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پارلمان-اسرائیل-امروز-درباره-تشکیل-دولت-گادی-آیزنکوت-تصمیم-می/</loc>
+    <loc>https://recart.ir/news/سنتکام-آمریکا-مانع-فروش-بیش-از-۳۵-میلیارد-دلار-نفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +591,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/20-تخفیف-با-کد-nanny-نیکی-هیلتون-داغترین-غذای-این/</loc>
+    <loc>https://recart.ir/news/جانبازان-سوپرشارژ-تسلا-20-میلیون-دلار-برای-تامین-انرژی-خودروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دوگانگی-انسان-درخواست-های-مک-دونالدز-پالمر-لاکی-و-برایان/</loc>
+    <loc>https://recart.ir/news/زنگ-خطر-برای-بانک-ها-و-رمزارزها-برآورد-میلیارد-دلاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازارهای-پیش-بینی-به-مناطقی-دست-می-زنند-که-کتاب/</loc>
+    <loc>https://recart.ir/news/اتصال-حمل-ونقل-تلاش-این-کشور-برای-یکپارچگی-دیجیتال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -652,6 +657,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-یک-هفته-عینک-جدید-هوش-مصنوعی-گوگل-را-زدم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارت-آپ-های-هوش-مصنوعی-در-حال-رقابت-برای-ساختن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-عینک-هوشمند-warby-parker-و-gentle-monster-google-lens/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-رونق-هوش-مصنوعی-نسل-بعدی-vcهای-silicon-valley-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکتی-که-saaspocalypse-را-پیش-بینی-کرده-بود-درباره-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-مدیرعامل-انویدیا-در-جلسه-استماع-درهای-بسته-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وعده-تازه-ایلان-ماسک-خودرو-تسلا-راننده-را-به-فرودگاه/</loc>
+    <loc>https://recart.ir/news/دو-استادیوم-اختصاصی-پرسپولیس-به-مزایده-گذاشته-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -911,6 +916,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-ساندنس-2027-به-فیلم-مستند-بیلی-استرینگ-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-روتردام-با-آب-نبات-کینگز-افتتاح-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الکس-پونس-با-موسیقی-اسلنگ-امضا-می-کند-او-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جاکوب-الوردی-مارگو-رابی-آئودرا-مک-دونالد-و-مجیک-جانسون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلی-کلارکسون-نگاهی-به-زندگی-دوستی-و-نحوه-مطابقت-آن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارگو-رابی-آئودرا-مک-دونالد-و-جیکوب-الوردی-به-عنوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شخصیت-سال-2026-تایم-مدیر-عامل-آنتروپیک-داریو-آمودی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
