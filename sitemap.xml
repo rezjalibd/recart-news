@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مای-ساتو-در-روز-جهانی-حقوق-بشر-خواستار-پایان-سرکوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الزام-ثبت-هویت-مسافران-مترو-حمل-ونقل-عمومی-در-سایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داور-اسرائیلی-انتخاب-ریکاردو-آلوز-برای-پرونده-تراکتور-در-دادگاه/</loc>
+    <loc>https://recart.ir/news/تلاش-واشینگتن-برای-احیای-مذاکرات-سوریه-و-اسرائیل-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راز-مومیایی-پانچیتا-حدود-۷۰۰۰-سال-قدمت-جمجمه-دفرمه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آلمان-۴۰۰-موشک-پاتریوت-به-ارزش-۲-۴-میلیارد-یورو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-گوشی-کارکرده-بازار-آذر-۱۴۰۵/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لباس-مسافرتی-من-از-comfrt-نصف-قیمت-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کولت-کرس-به-مدت-11-روز-به-عنوان-مدیرعامل-موقت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-کوپن-های-abercrombie-برای-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
