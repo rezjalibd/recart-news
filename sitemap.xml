@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کردها-و-جنگ-۴۰-روزه-آیا-طرحی-برای-سرنگونی-حکومت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-مانع-دستیابی-ایران-به-توانمندی-هسته-ای-خواهیم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-فرمانده-سنتکام-پیش-از-جنگ-هرمز-از-محاسبات-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مای-ساتو-در-روز-جهانی-حقوق-بشر-خواستار-پایان-سرکوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هزار-دوست-هم-کم-است-پرابوو-در-بالی-اندونزی-نو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صندوق-بین-المللی-پول-تأیید-کرد-صادرات-دریایی-نفت-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۹-آذر-۱۴۰۵-۱۰-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -566,6 +576,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/kpop-demon-hunters-مجموعه-کودکان-انبار-سفال-را-با-ملافه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استوارت-موفق-به-نجات-جهان-نشد-و-آخر-هفته-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلسی-گرامر-ستاره-فرس-تر-می-گوید-آمریکایی-هایی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هدایای-فنی-عالی-برای-سرگرمی-در-فضای-باز-از-بلندگوهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سنتکام-آمریکا-مانع-فروش-بیش-از-۳۵-میلیارد-دلار-نفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جانبازان-سوپرشارژ-تسلا-20-میلیون-دلار-برای-تامین-انرژی-خودروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیمکت-نشینی-کامل-در-لندن-مارکا-رئال-مادرید-دیگر-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مزایده-استادیوم-های-۶-هزار-میلیاردی-پرسپولیس-به-دلیل-بدهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +822,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-رژه-سیاه-از-my-chemical-romance-به-یک-نمودار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-ستاره-های-پاپ-در-لیست-آلبوم-ها-و-آهنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-انیشتین-متیو-گری-گابلر-و-ملیسا-فومرو-برای-حل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوئینت-پالترو-در-پادکست-goop-و-ظاهر-احتمالی-avengers-doomsday/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,7 +891,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوئینت-پالترو-در-پادکست-goop-و-ظاهر-احتمالی-avengers-doomsday/</loc>
+    <loc>https://recart.ir/news/گوئینت-پالترو-در-پادکست-goop-و-ظاهر-احتمالی-avengers-doomsday-4edc1c/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-خروج-یک-لیبل-exec-باعث-الهام-از-هیت-ویروسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sxsw-به-استعدادهای-نوظهور-با-کلاس-2027-ویترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-اجراهای-فیلم-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیلاری-داف-و-تایلا-در-میان-داوران-مهمان-فصل-نوزدهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-هوش-مصنوعی-kling-به-ساخت-انیمیشن-چینی-born-of/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ران-هاوارد-جرمی-رنر-و-شان-آستین-برای-اعتبار-مالیاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
