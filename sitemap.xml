@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازی-کردن-به-جای-استریمرها-اختراع-جدید-سونی-از-تجربه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدهای-تبلیغاتی-naturepedic-20-تخفیف-به-علاوه-بالش-رایگان-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انویدیا-به-سرمایه-گذاران-در-مورد-پیامدهای-مالی-احتمالی-رسوایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-سگ-تحویل-ربات-پله-نورد-را-در-تگزاس-آزمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
