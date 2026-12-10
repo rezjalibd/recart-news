@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ماکرون-خواستار-اتحاد-اروپا-در-استفاده-نظامی-از-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ائتلاف-تحت-رهبری-عربستان-حملات-گسترده-ای-علیه-یمن-انجام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -287,6 +292,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قدرتمندترین-پاسپورت-های-جهان-رتبه-بندی-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-از-امضای-لایحه-جدید-پرونده-های-اپشتین-زمان-تلف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تلاش-واشینگتن-برای-احیای-مذاکرات-سوریه-و-اسرائیل-هم-زمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nvidia-saga-یک-تغییرگر-بازی-برای-روابط-اروپا-با-ایالات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تعطیلی-۴۵درصد-کارگاه-های-کوچک-تولید-کفش-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ابتکار-۹-۲-میلیارد-یورویی-مت-دیمون-برای-رساندن-آب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رکوردشکنی-جنون-آمیز-gta-6-فروش-۶۰-میلیون-نسخه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نستله-در-حال-بررسی-نفوذ-داده-ها-هکرها-۸۰-میلیون/</loc>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <loc>https://recart.ir/news/instinct-عامل-هوش-مصنوعی-خود-را-با-پشتیبانی-rcs-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-حقوق-جنسن-هوانگ-را-به-1-دلار-کاهش-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عینک-هوشمند-شیائومی-با-دوربین-4k-و-قابلیت-ردیابی-چشم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اوپن-ای-آی-از-مصرف-واقعی-برق-چت-جی-پی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چطور-ارسال-پیام-در-واتساپ-را-زمان-بندی-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوشی-تاشو-عریض-هواوی-سرانجام-وارد-بازار-جهانی-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خلق-اجرا-و-زندگی-میان-حملات-هوایی-یک-هفته-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-رئیس-جدید-آشنا-شوید-felipe-holguin-از-لاتین-یونیورسال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-basic-اشلی-پارک-و-لیتون-میستر-توسط-inaugural-entertainment/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جرمی-رنر-شان-آستین-هشدار-می-دهند-شغل-های-خوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تهیه-کننده-اسب-های-آهسته-فیلم-ها-و-فصل-پنجم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/harbourview-equity-partners-قرارداد-300-میلیون-دلاری-اوراق-بهادار-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انیمیشن-علمی-تخیلی-ماه-ماهی-که-در-آمریکای-شمالی-توسط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/amc-global-media-فروش-تبلیغات-را-برای-کانال-های-fast/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکیرا-سال-رکوردشکنی-و-طرز-فکر-موسیقی-جدید-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکیرا-ظاهر-تور-نمادین-و-لباس-soltera-را-خراب-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
