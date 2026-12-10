@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نگرانی-از-تکرار-جنگ-داخلی-در-لبنان-چرا-رویارویی-دولت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایگلوهای-برفی-فنلاند-و-شاله-های-دولومیت-در-صدر-محبوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پوتین-بر-تصرف-کامل-زاپوریژیا-تاکید-کرد-چالش-تازه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پوتین-بر-تصرف-کامل-مناطق-زاپوریژیا-و-دونتسک-اوکراین-تاکید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آغاز-سفر-دریایی-سوپر-هوی-اسپیس-ایکس-بزرگ-ترین-بوستر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-تازه-chatgpt-به-تهدیدهای-خشونت-آمیز-از-هشدار-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارل-پی-می-گوید-هیچ-چیز-قصد-ندارد-بیش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-از-یک-بحران-حسابداری-طفره-رفت-توانایی-آن-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
