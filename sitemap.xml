@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-سفر-اعلام-نشده-رئیس-اف-بی-آی-به-روسیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جلسۀ-رأی-اعتماد-در-اسرائیل-آیزنکوت-وعدۀ-جلوگیری-از-دستیابی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیزنکوت-کابینه-پیشنهادی-خود-را-اعلام-کرد-اختلافات-بر-سر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۱۹-آذر-۱۴۰۵-۱۰-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ابتکار-۹-۲-میلیارد-یورویی-مت-دیمون-برای-رساندن-آب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدفون-xm4c-سونی-اکنون-ارزان-تر-از-جمعه-سیاه-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-حقوق-سالانه-جنسن-هوانگ-را-تا-سال-2028-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نستله-تحقیق-درباره-نشت-داده-ها-هکرها-۸۰-میلیون-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چهار-تشکل-مستقل-کارگری-و-بازنشستگی-خواستار-تعیین-حداقل-دستمزد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارتقای-نوت-بوک-gemini-نوید-93-درصد-کمتر-توهم-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارگردانان-born-of-the-tide-توضیح-می-دهند-که-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مزایده-استادیوم-های-۶-هزار-میلیاردی-پرسپولیس-به-دلیل-بدهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,51 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-مشترک-انتقام-جویان-روز-قیامت-می-گوید-کار-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هنر-بازیگری-هیومن-بودن-داشتن-شخصیت-های-ناتوان-بسیار-متفاوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استودیوی-تاپیک-یاسمین-دقیقیان-و-کیت-گلدینگ-را-تبلیغ-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گربه-خارق-العاده-می-خواهد-شما-را-به-کارناوال-سواری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/pierce-abernathy-signs-with-range-خالق-محتوای-غذایی-اختصاصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دی-پی-لوکاس-سال-سرزمین-پدری-در-مورد-اینکه-چرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مورگان-نویل-درباره-پل-مک-کارتنی-مردی-در-حال-فرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-اینجا-نحوه-خرید-بهترین-هدایای-جنگ-ستارگان-برای-کریسمس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-فیلم-the-spot-claire-danes-ewan-mcgregor-مظنون-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -932,51 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-رئیس-جدید-آشنا-شوید-felipe-holguin-از-لاتین-یونیورسال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-basic-اشلی-پارک-و-لیتون-میستر-توسط-inaugural-entertainment/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جرمی-رنر-شان-آستین-هشدار-می-دهند-شغل-های-خوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهیه-کننده-اسب-های-آهسته-فیلم-ها-و-فصل-پنجم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الا-لنگلی-تور-قاصدک-2027-خود-را-تمدید-کرد-اینجا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-پنجم-و-سریال-see-saw-strike-قرارداد-تلویزیونی-بریتانیا-شامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمیته-مجلس-نمایندگان-در-مورد-مشوق-مالیاتی-فدرال-فیلم-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-اجراهای-فیلم-2026-142a71/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حالی-که-nbc-100-ساله-می-شود-وارن-لیتلفیلد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-های-المپیک-بازیگران-پشت-هومن-بودن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
