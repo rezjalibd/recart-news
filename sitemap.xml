@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کمبود-انرژی-و-شیوع-آنفلوانزا-مراکز-تحصیلی-بیشتر-نقاط-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-با-هشدار-درباره-تهدید-ایران-به-استقبال-رای-اعتماد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازداشت-همراه-با-خشونت-بهزاد-علی-بخشی-فعال-مدنی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شهر-والیا-در-ایتالیا-به-۶ایرانی-محکوم-به-اعدام-شهروندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-نشست-تخصصی-خروج-از-سرمایه-گذاری-مطرح-شد-اگزیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لباس-انتقام-جویانه-پرنسس-دایانا-5-8-میلیون-دلار-فروخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استوارت-موفق-به-نجات-جهان-نشد-و-آخر-هفته-پنج/</loc>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <loc>https://recart.ir/news/gemini-در-کروم-اکنون-می-تواند-به-طور-خودکار-مهارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کداک-در-حال-بازگرداندن-میکروفیلم-است-و-آن-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فقط-هوش-مصنوعی-می-تواند-عصبی-را-درک-کند-این/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-قلب-نمی-تواند-خودش-را-ترمیم-کند-دانشمندان-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ناسا-برای-ساخت-نخستین-سکونتگاه-ماه-با-آژانس-فضایی-ایتالیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-آخرالزمان-خوش-اومدید-اون-ساید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-اولین-کامپیوتر-کوانتومی-تجاری-خود-را-در-اختیار-دانشگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -756,41 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانشمندان-ربات-خوراکی-ساختند-که-به-کمک-نجات-یافتگان-حوادث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یوتیوب-در-حال-راه-اندازی-یک-مرکز-جدید-است-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متا-طرح-پولی-را-با-فضای-ذخیره-سازی-بیشتر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/muse-اکنون-با-adobe-hubspot-و-پلتفرم-های-تجاری-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پشت-صحنه-ساخت-دوربین-آیفون-اپل-آزمایشگاه-پیشرفته-اش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وقتی-ایمیلی-را-در-جیمیل-به-عنوان-هرزنامه-علامت-گذاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایالات-متحده-به-مواد-معدنی-خاکی-کمیاب-نیاز-دارد-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمکت-نشینی-کامل-در-لندن-مارکا-رئال-مادرید-دیگر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خلق-اجرا-و-زندگی-میان-حملات-هوایی-یک-هفته-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/dunk-and-egg-در-تیزر-knight-of-the-seven-kingdoms/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -822,6 +827,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حفار-تبدیل-تام-کروز-به-یک-غول-نفتی-با-استفاده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بن-دیویس-فیلمبردار-اسب-وحشی-نه-پایان-صمیمی-و-احساسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برندی-کارلیل-در-مورد-برنده-شدن-جایزه-باشگاه-مطبوعاتی-لس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پل-گرلونگ-مجری-برنامه-vought-rising-قرارداد-کلی-تلویزیون-سونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوروتی-وانگ-ستاره-واقعیت-با-iag-امضا-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دی-پی-لوکاس-زال-سرزمین-پدری-درباره-اینکه-چرا-سادگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماهرشالا-علی-بری-جنکینز-فیلم-مهتاب-10-ساله-و-مادر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوئینت-پالترو-در-پادکست-goop-و-ظاهر-احتمالی-avengers-doomsday-4edc1c/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
