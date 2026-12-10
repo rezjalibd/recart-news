@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-پوشش-گرم-پزشکیان-تا-مشعل-های-سوزان-جنوب-فشار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-فرمانده-سنتکام-پیش-از-جنگ-هرمز-از-محاسبات-او/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مای-ساتو-در-روز-جهانی-حقوق-بشر-خواستار-پایان-سرکوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-سراسری-برای-صرفه-جویی-در/</loc>
+    <loc>https://recart.ir/news/ایهود-اولمرت-نتانیاهو-را-مردی-نفرین-شده-خواند-و-فضای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/الحسنی-از-کت-مخمل-گوچی-تا-نقشه-قتل-مخالفان-جمهوری/</loc>
+    <loc>https://recart.ir/news/تلاش-واشینگتن-برای-احیای-مذاکرات-اسرائیل-و-سوریه-هم-زمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مورینیو-برای-اولین-بار-در-پلی-آف-بازی-نمی-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روبیو-زلنسکی-را-به-خاطر-زیر-سوال-بردن-حمایت-ترامپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آلمان-۴۰۰-موشک-پاتریوت-به-ارزش-۲-۴-میلیارد-یورو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ضیافت-۲-۶-میلیون-ساله-کشف-قدیمی-ترین-شواهد-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-گوشی-کارکرده-بازار-آذر-۱۴۰۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجیک-یک-سوم-کارکنان-خود-را-اخراج-می-کند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کولت-کرس-به-مدت-11-روز-به-عنوان-مدیرعامل-موقت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کار-اولیه-خالق-مرد-اره-ای-برقی-با-اجازه-دادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/post-malone-فقط-یک-شب-نمایش-حرفه-ای-را-ارائه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-واکنش-های-werwulf-آخرین-فیلم-رابرت-اگرز-شیطان-ترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیل-وین-مجموعه-kaskade-برای-جشنواره-موسیقی-همه-ستاره-nba/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
