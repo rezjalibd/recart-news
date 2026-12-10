@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آکادمی-سلطنتی-زبان-اسپانیایی-پس-از-۳-قرن-اینس-فرناندس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-کشف-کدهای-چینی-در-نرم-افزارهای-نظامی-دومینوی-هک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرهنگستان-زبان-اسپانیایی-پس-از-سه-قرن-اینس-فرناندس-اوردونییس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هواداران-حزب-الله-برای-جلوگیری-از-برگزاری-نشست-کابینه-لبنان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطر-و-هلند-در-جریان-سفر-پادشاه-هلند-به-دوحه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جست-وجو-برای-یافتن-ببر-فراری-در-هند-دو-فیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-مدیرعامل-انویدیا-در-جلسه-استماع-درهای-بسته-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/gemini-در-کروم-اکنون-می-تواند-به-طور-خودکار-مهارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فیکسا-پلتفرمی-برای-ارائه-خدمات-خانه-و-زندگی-رسما-رونمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نیمکت-نشینی-کامل-در-لندن-مارکا-رئال-مادرید-دیگر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -831,6 +831,51 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولیویا-دین-ظرافت-و-ظرافت-را-به-کنسرت-میز-کوچک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/zendaya-channels-mother-monster-در-نمادین-throwback-لیدی-گاگا-نگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحاد-مجدد-سونی-با-jt-mollner-در-حالی-که-tristar/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیندن-entertainment-signs-the-mummy-book-of-the-dead-s/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سارا-پیجون-به-سریال-اصلاحات-نتفلیکس-مریل-استریپ-پیوست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لنا-دانهام-از-موزیکال-10-چیزی-که-از-تو-متنفرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لباس-های-بچه-باشگاه-شهرت-دیرهنگام-تنها-جیب-بر-زنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادوارد-برنز-از-پیشنهاد-مالیاتی-فدرال-فیلم-حمایت-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کالین-فارل-در-فیلم-پرایم-ویدیو-اقتباسی-a24-از-رمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حفار-تبدیل-تام-کروز-به-یک-غول-نفتی-با-استفاده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,11 +902,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فراز-اوزل-کمدین-کمدی-دینامیک-را-برای-اولین-بار-ویژه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لنا-دانهام-از-موزیکال-10-چیزی-که-از-تو-متنفرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-ستاره-های-پاپ-در-لیست-آلبوم-ها-و-آهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-انیشتین-متیو-گری-گابلر-و-ملیسا-فومرو-برای-حل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوئینت-پالترو-در-پادکست-goop-و-ظاهر-احتمالی-avengers-doomsday/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-رودریگو-می-گوید-همه-با-قلب-باید-از-طرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوئیس-فرناندز-به-عنوان-رئیس-شرکت-telemundo-enterprises-بازنشسته-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چوکو-و-آری-اسیری-کارگردانان-کلاریسا-در-مورد-اقتباس-ویرجینیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمدی-پول-جدید-مکی-لیپر-بازیگران-4-به-عنوان-سریال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-انیشتین-متیو-گری-گابلر-و-ملیسا-فومرو-دو-نفر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پل-گرلونگ-مجری-برنامه-vought-rising-قرارداد-کلی-تلویزیون-سونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
