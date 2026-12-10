@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-گلایه-از-وضعیت-باشگاه-غیبت-دو-روزه-محمد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هاپوئل-بئرشبع-۱-۵-یوونتوس-صدرنشینی-یووه-در-لیگ-اروپا-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اروپا-در-دو-سر-فهرست-جهانی-تازه-تاب-آوری-گردشگری/</loc>
+    <loc>https://recart.ir/news/صندوق-بین-المللی-پول-صادرات-دریایی-نفت-ایران-به-صفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-برای-اولین-بار-با-ایرباس-a380-امارات-پرواز-کردم/</loc>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <loc>https://recart.ir/news/جنسن-هوانگ-متعهد-شد-که-تجارت-تراشه-های-انویدیا-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-انویدیا-آنقدر-بزرگ-است-که-شکست-بخورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برندگان-مسابقه-بین-المللی-عکاسی-منظره-۲۰۲۶-معرفی-شدند-قاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-روز-رسانی-های-جدید-synthid-detector/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-پروتکل-خرید-خود-را-به-روز-می-کند-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-فضایی-ایتالیا-مسئولیت-ساخت-ماژول-زیستی-پایگاه-قمری-ناسا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپانیا-و-ایتالیا-فینالیست-جام-جهانی-فوتبال-زیر-۱۷-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-فلیت-وود-مک-تا-لیدی-گاگا-این-هنرمندان-اغلب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mediawan-و-lionsgate-در-حال-مذاکره-بر-سر-ادغام-احتمالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لیندن-entertainment-signs-the-mummy-book-of-the-dead-s/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سارا-پیجون-به-سریال-اصلاحات-نتفلیکس-مریل-استریپ-پیوست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لنا-دانهام-از-موزیکال-10-چیزی-که-از-تو-متنفرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
