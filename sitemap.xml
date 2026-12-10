@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایگلوهای-برفی-فنلاند-و-شاله-های-دولومیت-در-صدر-محبوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتریش-خدمت-سربازی-اجباری-را-از-شش-به-۹-ماه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-پهپادی-به-هلی-کوپتر-رئیس-جمهوری-کلمبیا-ناکام-ماند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انتقاد-روبیو-از-ناسپاسی-زلنسکی-حملات-متقابل-روسیه-و-اوکراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شما-اخراجید-اتحادیه-اروپا-به-دنبال-ممنوعیت-اخراج-کارکنان-به/</loc>
+    <loc>https://recart.ir/news/سنای-فرانسه-بودجه-۲۰۲۷-را-تصویب-کرد-اما-بن-بست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنچه-افراد-باهوش-پس-از-افزایش-نرخ-بهره-فدرال-رزرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پهپاد-رهگیر-جدید-کره-جنوبی-که-برای-شکار-پهپاد-شاهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-تازه-chatgpt-به-تهدیدهای-خشونت-آمیز-از-هشدار-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/house-house-تایید-کرد-که-بازی-untitled-goose-را-از/</loc>
+    <loc>https://recart.ir/news/منوسفر-آیا-می-توان-زن-ستیزی-آنلاین-را-بدون-کنترل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوئینت-پالترو-به-یاد-می-آورد-که-رابرت-داونی-جونیور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جمعی-از-تبلیغ-کنندگان-سیاه-و-شهر-نیواورلئان-برای-تولید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
