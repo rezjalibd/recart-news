@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتشار-تصاویر-هوایی-از-عملیات-جست-وجوی-مفقودان-کشتی-مروارید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فراخوان-ده-ها-حزب-و-تشکل-برای-توقف-قتل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خاموشی-های-چندباره-قطع-کلاس-های-آنلاین-و-هزینه-چند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مای-ساتو-هزاران-نفر-در-اعتراضات-کشته-شدند-و-خانواده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-آمریکا-می-گوید-ایران-بدون-غنی-سازی-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روبیو-فشار-بر-جمهوری-اسلامی-تشدید-می-شود-اما-تغییر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روبیو-راهبرد-آمریکا-فعلا-تشدید-فشار-اقتصادی-بر-جمهوری-اسلامی/</loc>
+    <loc>https://recart.ir/news/تمدید-قرارداد-اونای-امری-با-استون-ویلا-تا-۲۰۳۱/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-برای-بازگرداندن-مهاجران-غیرقانونی-به-کشورهای-مبدا-فشار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-از-ترن-هوایی-می-ترسیم-و-باز-هم-سوارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
