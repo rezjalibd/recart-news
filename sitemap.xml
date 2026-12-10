@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-برای-چهارمین-بار-قطعنامه-محدود-کردن-اختیارات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دانشمندان-به-دنبال-متوقف-کردن-پارکینسون-پیش-از-تشخیص-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همکاری-ما-با-اداره-مزرعه-برای-حمایت-از-کشاورزان-ایالات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنگ-تراشه-ها-شدت-می-گیرد-کنگره-آمریکا-به-دنبال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دوست-دختر-دان-مک-لین-پاریس-دیلن-عزادار-مرگ-نوازنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/televisaunivision-خوان-پابلو-نیومن-را-به-عنوان-مدیر-عامل-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راهنمای-کمک-به-خواهران-عصر-بعدی-خانه-مد-لوکس-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لوک-دیویس-نویسنده-تنزینگ-در-مورد-تاریخچه-قلبی-خود-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوتاه-دانمارکی-زن-خانواده-از-برنده-اسکار-کیم-مگنوسون-انتخابی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/trüebadour-جنیفر-ژانگ-برای-افتتاحیه-رقص-با-فیلم-های-نیویورک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
