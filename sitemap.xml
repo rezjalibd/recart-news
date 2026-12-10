@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روبیو-تغییر-رژیم-در-ایران-لزوما-سیاست-آمریکا-نیست-فشار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روژان-حیدریان-شهروند-۱۸-ساله-در-شهرستان-ایوان-بازداشت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تهدید-تازه-رادان-به-تشدید-سرکوب-پوشش-زنان-از-پلمب/</loc>
+    <loc>https://recart.ir/news/گرم-کردن-بی-فایده-در-برابر-آرسنال-مورینیو-حتی-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-داده-در-شرق-لندن-با-استفاده-از-شرکت-رمزنگاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانا-وایت-مدیرعامل-ufc-می-گوید-با-اظهار-نظر-میشل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/musicares-برنامه-را-برای-حمایت-از-سلامت-و-تندرستی-حرفه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-ویدیویی-twin-peaks-در-راه-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رابرت-پتینسون-در-مورد-سال-پرمشغله-اش-و-بازیگری-جیمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدام-یک-از-فیلم-های-اضافه-شده-امسال-به-فهرست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایش-هنری-لس-آنجلس-در-سال-2027-با-روایت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرط-بندی-برای-نمایش-کمدی-تعطیلات-با-بودجه-خرد-شیطان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/33-بهترین-هدیه-کریسمس-برای-والدین-برای-خرید-آنلاین-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشانه-های-دومینیک-فیک-با-وارنر-چاپل-primary-wave-هیئت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
