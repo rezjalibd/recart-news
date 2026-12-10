@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-با-هشدار-درباره-تهدید-ایران-به-استقبال-رای-اعتماد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صندوق-بین-المللی-پول-جنگ-به-اقتصاد-ایران-آسیبی-سنگین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خارجه-استونی-به-یورونیوز-جنگ-های-روسیه-و-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-پنج-نفر-در-چالوس-به-اتهام-ارتباط-با-گارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارشگر-ویژه-سازمان-ملل-خواستار-پایان-سرکوب-ایرانیان-در-داخل/</loc>
+    <loc>https://recart.ir/news/فرهنگستان-زبان-اسپانیایی-پس-از-سه-قرن-اینس-فرناندس-اوردونییس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -311,6 +316,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-مدل-های-باز-اهمیت-دارند-و-تیم-ها-چه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماهواره-های-آمریکایی-از-فضای-داخلی-هواپیمای-فضایی-مرموز-چین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زمین-بازی-در-حال-گسترش-به-کشورها-و-زبان-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جست-وجو-برای-یافتن-ببر-فراری-در-هند-دو-فیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آینده-نامعلوم-جایزه-جنجالی-اینفانتینو-جایزه-صلح-فیفا-امسال-اهدا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-فرمانده-سنتکام-پیش-از-جنگ-سقوط-جمهوری-اسلامی-کم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمدید-قرارداد-اونای-امری-با-استون-ویلا-تا-۲۰۳۱/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +586,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/slash-ارائه-15-گیتار-کلاسیک-از-مجموعه-برای-جمع-آوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/kpop-demon-hunters-مجموعه-کودکان-انبار-سفال-را-با-ملافه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/استوارت-موفق-به-نجات-جهان-نشد-و-آخر-هفته-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رقصیدن-با-ستاره-ها-حرفه-ای-بعدی-برای-نقل-مکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,6 +826,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتشار-خلاصه-پیت-تاونشند-و-کوئست-لاو-به-هیئت-مشاوران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/biz-breakdown-بزرگترین-داستان-تجارت-موسیقی-در-سال-2026-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوئینت-پالترو-در-پادکست-goop-و-ظاهر-احتمالی-avengers-doomsday-4edc1c/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-شاید-یک-هفته-و-نیم-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
