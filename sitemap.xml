@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/توافق-ائتلافی-آیزنکوت-به-جلوگیری-از-هسته-ای-شدن-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راست-افراطی-برای-نخستین-بار-از-زمان-جنگ-جهانی-دوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مقابله-با-بزرگترین-چالش-های-جامعه-با-تخصص-بین-رشته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نژاد-سگ-های-اروپا-را-می-توان-به-قرون-وسطی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازی-ویدیویی-twin-peaks-دارای-دیوید-لینچ-استیت-و-مارک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نبرد-اولیویا-دین-با-کپی-رایت-با-ناشر-بیل-ویترز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرونده-مدنی-d4vd-wrongful-death-توسط-خانواده-slain-teen-رد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/chicago-med-به-ادای-احترام-به-مارلین-بارت-در-قسمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الی-گولدینگ-از-شکایت-علیه-مدیران-سابق-به-دلیل-روابط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شمارش-معکوس-10-آهنگ-داغ-لاتین-بیلبورد-برای-12-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الی-گولدینگ-به-دعوای-حقوقی-علیه-مدیران-سابق-به-دلیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-اسکار-بهترین-جلوه-های-بصری---ابرقهرمانان-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-عامل-شرکت-kinepolis-eddy-duquenne-برای-cinemacon-honor-آماده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-از-جلسه-استماع-کنگره-سینماها-و-سازندگان-برای-دریافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
