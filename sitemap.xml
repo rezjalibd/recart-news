@@ -591,12 +591,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هدایای-فنی-عالی-برای-سرگرمی-در-فضای-باز-از-بلندگوهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جانبازان-سوپرشارژ-تسلا-20-میلیون-دلار-برای-تامین-انرژی-خودروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زنگ-خطر-برای-بانک-ها-و-رمزارزها-برآورد-میلیارد-دلاری/</loc>
+    <loc>https://recart.ir/news/هنگ-کنگ-از-مسابقه-دو-تا-خوشنویسی-ربات-ها-توانایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -657,6 +662,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-عینک-هوشمند-گوگل-بهترین-ظرف-برای-gemini-تا-کنون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنامه-مازراتی-برای-بازگشت-به-اوج-همکاری-با-خودروسازان-چینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خرید-سرور-ehp-چرا-انتخاب-نسل-سرور-تصمیمی-۳-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-بلندگوی-بلوتوث-2026-jbl-sonos-marshall-و-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتریوم-برای-عصر-پساکوانتومی-آماده-می-شود-۱۸-ساعت-فعالیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-فهرست-پردانلودترین-اپلیکیشن-ها-و-بازی-های-آیفون-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-ظاهرا-برنامه-ای-برای-عرضه-آیفون-ایر-۳-ندارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرکت-چینی-رکورد-جهانی-پایداری-پلاسما-در-همجوشی-هسته-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -916,6 +916,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/درام-بازار-سیاه-آب-نبات-قاچاق-برای-افتتاحیه-روتردام-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جشنواره-فیلم-ساندنس-2027-به-فیلم-مستند-بیلی-استرینگ-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/roku-inks-deal-for-true-crime-youtube-series-dr-جنون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جاکوب-الوردی-مارگو-رابی-آئودرا-مک-دونالد-و-مجیک-جانسون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
