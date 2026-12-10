@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-از-ترن-هوایی-می-ترسیم-و-باز-هم-سوارش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-از-مالکان-کشتی-خواست-نفتکش-های-بیشتری-از-تنگه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کاباره-مشهور-کریزی-هورس-پاریس-با-لباس-های-پوشیده-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/می-خواهید-روند-پیری-را-کند-کنید-شاید-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-واکنش-های-werwulf-آخرین-فیلم-رابرت-اگرز-شیطان-ترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لیل-وین-مجموعه-kaskade-برای-جشنواره-موسیقی-همه-ستاره-nba/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رندی-نیومن-آهنگی-را-درباره-تیلور-سویفت-در-secret-show/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلمساز-ویلیام-دی-کابالرو-در-آنها-رویاهای-نامزد-اسکار-تاریخچه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
