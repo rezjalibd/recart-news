@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اختصاصی-پرونده-شش-زن-بهایی-در-اصفهان-اتهام-شبکه-سازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افسران-ارتش-اسرائیل-برای-جنگ-با-جمهوری-اسلامی-آماده-ایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مای-ساتو-هزاران-نفر-در-اعتراضات-کشته-شدند-و-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معین-هرگلی-جوان-۱۹-ساله-با-شلیک-نیروهای-بسیج-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تامین-مالی-مدیریت-شده-اپل-به-وام-دهندگان-اجازه-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-متعهد-شد-که-تجارت-تراشه-های-انویدیا-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شیائومی-واچ-۶-با-بدنه-تیتانیومی-و-شارژدهی-هفت-روزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اسپانیا-و-ایتالیا-فینالیست-جام-جهانی-فوتبال-زیر-۱۷-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/lionsgate-و-mediawan-در-حال-مذاکره-درباره-ادغام-احتمالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیندسی-باکینگهام-اکنون-یک-هنرمند-راک-مستقل-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جرمی-رنر-به-کنگره-نمایش-هایی-مانند-تیراندازی-شهردار-کینگستاون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولیویا-دین-ظرافت-و-ظرافت-را-به-کنسرت-میز-کوچک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/zendaya-channels-mother-monster-در-نمادین-throwback-لیدی-گاگا-نگاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحاد-مجدد-سونی-با-jt-mollner-در-حالی-که-tristar/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیندن-entertainment-signs-the-mummy-book-of-the-dead-s/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
