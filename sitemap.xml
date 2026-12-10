@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محرومیت-۹-زندانی-سیاسی-بند-زنان-اوین-از-تماس-تلفنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-۲سال-زندان-جواد-چیره-نژاد-از-معترضان-دی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نتانیاهو-ماموریت-باقی-مانده-اسراییل-سرنگونی-جمهوری-اسلامی-است/</loc>
+    <loc>https://recart.ir/news/جنجال-بر-سر-هزینه-های-آرایش-نخست-وزیر-ژاپن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پارلمان-اسرائیل-امروز-درباره-تشکیل-دولت-گادی-آیزنکوت-تصمیم-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یوروپ-تودی-ترامپ-به-دنبال-روابط-نزدیک-تر-با-متحد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-انتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-تایم-داریو-آمودئی-مدیرعامل-آنتروپیک-را-شخصیت-سال-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-برای-کباب-کردن-توسط-پنل-اطلاعاتی-مجلس-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساسی-و-چیپس-و-ماست-وقتی-تبلیغات-زکریا-ابعاد-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -911,6 +911,56 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الکس-پونس-با-موسیقی-اسلنگ-امضا-می-کند-او-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوکس-پرت-ستاره-هری-پاتر-می-گوید-با-بازی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رایان-پیوی-قرارداد-چند-ساله-و-چند-تصویری-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متی-متسون-برای-بررسی-آیین-های-غذایی-کارکنان-رستوران-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-موش-و-گربه-در-تریلر-جنایی-جدید-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تروی-سیوان-می-گوید-سرمایه-گذاری-سمت-برند-سبک-زندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-اولین-مجموعه-کنسرت-های-فیلمبرداری-شده-در-اتاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/scream-queens-inde-navarette-و-jessica-lange-deep-deep-on/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-مستند-درک-جارمن-ادوارد-دوم-توسط-یانوس-فیلمز-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/roku-inks-deal-for-true-crime-youtube-series-dr-جنون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جاکوب-الوردی-مارگو-رابی-آئودرا-مک-دونالد-و-مجیک-جانسون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -927,56 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شخصیت-سال-2026-تایم-مدیر-عامل-آنتروپیک-داریو-آمودی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سول-باندی-و-فرد-برل-تهیه-کنندگان-فیلم-های-عنکبوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/superfake-ریور-گالو-بازیگران-را-تشکیل-می-دهد-و-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/embracer-boss-در-بحث-های-پارک-موضوعی-ارباب-حلقه-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسم-حیوان-دست-اموز-بد-در-جشن-a-year-in/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مکان-های-خیره-کننده-از-آبدره-و-بانک-های-بیرونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/air-studios-مجموعه-پادکست-را-با-میزبانی-منتقد-فیلم-آمون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-پلوپد-وسواس-آمریکا-را-در-مورد-پرکننده-لب-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-هلندی-نتفلیکس-در-رتبه-اول-در-سراسر-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارلین-بارت-از-ادای-احترام-فصل-دوازدهم-شیکاگو-مد-کیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیونا-لو-از-9-1-1-tribute-nashville-season-2-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
