@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پلیس-کردستان-تایید-کرد-۶مامور-در-پرونده-قتل-اهورا-محمودی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-نتانیاهو-کنار-برود-چه-چالش-هایی-پیش-روی-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-خودرو-میلیاردی-گران-کرد-تک-درایو/</loc>
+    <loc>https://recart.ir/news/حمله-پهپادی-به-هلی-کوپتر-رئیس-جمهوری-کلمبیا-ناکام-ماند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوکراین-پیکر-زن-زیر-آوار-مرکز-خرید-چرنیهیف-پیدا-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خط-مستقیم-از-کرملین-اما-اعداد-پوتین-جور-در-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شما-اخراجید-اتحادیه-اروپا-به-دنبال-ممنوعیت-اخراج-کارکنان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرم-ترین-نیمه-گرم-سال-در-تاریخ-ثبت-دمای-آلپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-پرورش-مرغ-در-قفس-را-ممنوع-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-برای-جنگ-تجاری-با-چین-آماده-می-شود-آیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-استارت-آپ-هوش-مصنوعی-از-ربات-ها-برای-شکستن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اطلاعات-گذرنامه-رهبران-جهان-به-دلیل-نقص-در-سیستم-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-سایبری-با-هوش-مصنوعی-سامانه-های-بیمه-بیکاری-۱۷-e28473/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انویدیا-به-تازگی-اخطارهای-جدیدی-درباره-مشکلات-کسب-و-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سناتور-ایالت-میسوری-مهلتی-یک-ساله-برای-ساخت-مرکز-داده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گره-گشایی-از-پرونده-ساپینتو-و-خبر-خوب-برای-سهراب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-تریلر-sonic-the-hedgehog-4-پر-از-جنجال-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-قتل-جان-بنت-رمزی-ملیسا-مک-کارتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-قتل-جان-بنت-رمزی-سریال-جنایی-واقعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جمعی-از-تبلیغ-کنندگان-سیاه-و-شهر-نیواورلئان-برای-تولید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هر-آنچه-تاکنون-درباره-اقتباس-فیلم-قصاب-و-مرغ-سیاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-ویدیویی-twin-peaks-دارای-دیوید-لینچ-استیت-و-مارک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
