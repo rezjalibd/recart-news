@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-۲سال-زندان-جواد-چیره-نژاد-از-معترضان-دی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-پیمانکار-به-تعهداتش-عمل-نکند-چگونه-می-توان-خسارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتانیاهو-ماموریت-باقی-مانده-اسراییل-سرنگونی-جمهوری-اسلامی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتانیاهو-ماموریت-اسراییل-سرنگونی-جمهوری-اسلامی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,22 +581,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اوبر-ویژگی-های-شارژ-ev-را-راه-اندازی-می-کند/</loc>
+    <loc>https://recart.ir/news/20-تخفیف-با-کد-nanny-نیکی-هیلتون-داغترین-غذای-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حقوق-مدیرعامل-انویدیا-به-یک-دلار-کاهش-یافت/</loc>
+    <loc>https://recart.ir/news/دوگانگی-انسان-درخواست-های-مک-دونالدز-پالمر-لاکی-و-برایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انتقال-ev-در-راه-است-تکلیف-پمپ-بنزین-ها-چه/</loc>
+    <loc>https://recart.ir/news/بازارهای-پیش-بینی-به-مناطقی-دست-می-زنند-که-کتاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-با-هواپیمای-باریک-بدنه-ایرباس-a321xlr-ایبریا-در-سراسر/</loc>
+    <loc>https://recart.ir/news/فکر-می-کردم-ترک-شغل-شرکتی-باعث-بهبود-تعادل-کار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجله-تایم-داریو-آمودئی-مدیرعامل-آنتروپیک-را-شخصیت-سال-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -642,6 +647,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتانیا-از-طرح-دفاع-سایبری-در-برابر-تهدیدهای-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-پیش-بینی-روز-رستاخیز-هوش-مصنوعی-و-پایان-پمپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/qvac-transcribepsy2-تشخیص-گفتار-چندزبانه-دقیق-تر-از-تلفن-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همکاری-تیمی-با-هوش-مصنوعی-قابلیت-اکسپلور-به-کلاد-اضافه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساسی-و-چیپس-و-ماست-وقتی-تبلیغات-زکریا-ابعاد-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -911,6 +911,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کلی-کلارکسون-نگاهی-به-زندگی-دوستی-و-نحوه-مطابقت-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مارگو-رابی-آئودرا-مک-دونالد-و-جیکوب-الوردی-به-عنوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شخصیت-سال-2026-تایم-مدیر-عامل-آنتروپیک-داریو-آمودی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-سال-2025-خالقان-زن-رهبران-برترین-نمایش-های-استریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-ucla-هالیوود-نشان-می-دهد-که-زنان-نقش-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/unknownia-از-dash-shaw-توسط-match-factory-قبل-از-نمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
