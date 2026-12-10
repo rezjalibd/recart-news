@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرمانده-سنتکام-پیش-از-جنگ-با-ایران-خیزش-مردمی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-ناپدید-شدن-آگاتا-کریستی-به-بزرگ-ترین-معمای-زندگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۴-متهم-به-عضویت-در-لشکر-زینبیون-وابسته-به-سپاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویترز-مهدی-شمس-از-صف-اعدام-در-ایران-به-تجارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
