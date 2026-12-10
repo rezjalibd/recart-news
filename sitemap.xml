@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-نرگس-محمدی-درباره-تشدید-فشار-بر-خانواده-های-کشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-همراه-با-خشونت-بهزاد-علی-بخشی-فعال-مدنی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اقتصاد-ایران-زیر-فشار-سنگین-جنگ-و-محاصره-ساکنان-بندرعباس/</loc>
+    <loc>https://recart.ir/news/پوتین-در-نشست-خبری-سالانه-توان-هسته-ای-روسیه-چندین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راست-افراطی-برای-نخستین-بار-از-زمان-جنگ-جهانی-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرم-کردن-بی-فایده-در-برابر-آرسنال-مورینیو-حتی-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -641,6 +641,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-مدیرعامل-انویدیا-در-جلسه-استماع-درهای-بسته-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وعده-تازه-ایلان-ماسک-خودرو-تسلا-راننده-را-به-فرودگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنسن-هوانگ-برای-کباب-کردن-توسط-پنل-اطلاعاتی-مجلس-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تخفیف-چیرپ-67-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-تخفیف-های-barkbox-تا-50-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شکاف-عمیق-در-فوتبال-زنان-هشدار-اتحادیه-جهانی-بازیکنان-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -896,6 +896,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-سال-2025-خالقان-زن-رهبران-برترین-نمایش-های-استریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-ucla-هالیوود-نشان-می-دهد-که-زنان-نقش-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/unknownia-از-dash-shaw-توسط-match-factory-قبل-از-نمایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اخبار-کانال-4-در-میان-تغییر-به-داستان-گویی-دیجیتال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-قتل-جان-بنت-رمزی-سریال-جنایی-واقعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-فیبی-بریجرز-با-پانچ-برادرز-برای-مرا-بکش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رانبیر-کاپور-ویکی-کاوشال-در-تریلر-تماشایی-عشق-و-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پل-مک-کارتنی-در-ادای-احترام-قلبی-کوین-گادلی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
