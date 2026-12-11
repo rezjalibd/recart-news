@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهدید-آیزنکوت-توسط-عضو-مجلس-مسیر-نتانیاهو-را-برود-هزینه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وعده-وزیر-علوم-فردا-مجوز-حضور-دانشجویان-کارشناسی-در-خوابگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بحران-انرژی-و-شیوع-آنفلوانزا-بار-دیگر-ایران-را-تعطیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-تهران-تا-تل-آویو-نازنین-شریفیان-زن-ایرانی-تباری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-anuel-aa-پس-از-چند-سال-چالش-برانگیز-جایگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-اسپیکرهای-کامپیوتر-و-دسکتاپ-تست-شده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اشتباهات-هالیوود-در-مورد-مخاطبان-خانوادگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/in-waves-چگونه-یک-خاطرات-گرافیکی-از-عشق-و-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیدار-مجدد-پیوندهای-خانوادگی-مردیث-باکستر-به-دلیل-بیماری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/loco-x-volver-و-بیشتر-از-maluma-و-grupo-niche/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-تور-برتر-راک-پردرآمد-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-برترین-هنرمند-لاتین-جدید-سال-از-بازی-در-پارتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارک-روفالو-ماریسا-تومی-مو-عامر-و-مایکل-الی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mike-reflect-در-مورد-روابط-یک-طرفه-را-در-ویدیوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مراقب-باش-دریک-برای-اولین-بار-پس-از-14-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توضیح-پایان-فصل-سوم-percy-jackson-the-olympians-همه-نشانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
