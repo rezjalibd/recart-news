@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گروهی-نزدیک-به-حزب-کارگر-خواستار-اخراج-سفیر-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آناتومی---انفجار-هالیفاکس-شهری-که-در-چند-ثانیه-نابود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فشارهای-امنیتی-و-محدودیت-ها-علیه-حدود-۵۰-زندانی-سیاسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محرومیت-۹-زندانی-سیاسی-بند-زنان-اوین-از-تماس-تلفنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,6 +451,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-گزینه-های-youtube-tv-با-این-سرویس-های-پخش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/26-بهترین-وب-سایت-برای-کشف-هدایای-منحصر-به-فرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلی-استیشن-5-احتمالا-برای-مدت-زمان-بسیار-محدودی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,22 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-هدفون-quietcomfort-ultra-bose-به-تازگی-به-یک-رکورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-دست-کم-گرفتم-که-پس-از-نقل-مکان-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مکمل-های-منیزیم-وعده-خواب-بهتر-و-استرس-کمتر-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-game-awards-2026-همه-بزرگترین-اخبار-و-تریلرها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سوالات-واقعی-در-مورد-جنگ-تراشه-های-آمریکا-با-چین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خیلی-چیزها-را-که-به-یاد-نمی-آورد-جنسن-هوانگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدل-های-رونویسی-جمینی-جدید-گوگل-مستقیما-در-برنامه-تعبیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وب-سایت-allstate-دوباره-از-کار-افتاده-است-در-حالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وب-سایت-های-بیکاری-در-حداقل-17-ایالت-مورد-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-مصدومیت-در-بایرن-مونیخ-اولیسه-هم-مصدوم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آهنگساز-مصنوعی-دیمون-آلبارن-و-کارگردان-لوکا-گوادانینو-درباره-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-هملت-اندرو-اسکات-از-تکامل-جسورانه-اسکور-السینور-الهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمودار-سازمانی-مجموعه-های-تلویزیونی-skydance-s-warner-bros-ترکیبی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیوی-تلویزیونی-برادران-وارنر-ساختاری-را-زیر-نظر-channing-dungey/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دان-مک-لین-درگذشت-خواننده-و-ترانه-سرای-american-pie/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
