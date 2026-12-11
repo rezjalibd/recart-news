@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مولوی-عبدالحمید-بخش-بزرگی-از-مردم-با-اعدام-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دستور-ویژه-دادستان-زابل-برای-شناسایی-و-برخورد-با-مرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -72,6 +77,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ورود-صداوسیما-به-برنامه-دولت-برای-کاهش-مصرف-انرژی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حسابرسی-دریافته-است-که-دو-سوم-از-مراکز-داده-پیشنهادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-وضعیت-جسمی-فاطمه-سپهری-در-زندان-وکیل-آباد-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کانادا-پنج-مقام-و-دو-نهاد-جمهوری-اسلامی-را-تحریم/</loc>
+    <loc>https://recart.ir/news/بریتانیا-بچه-کرگدن-کمیاب-در-باغ-وحش-چستر-توجه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تداوم-تنش-های-تجاری-میان-بروکسل-و-پکن-روسای-کمیسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۰-آذر-۱۴۰۵-۱۱-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارزان-ترین-و-گران-ترین-roombas-irobot-را-آزمایش-کردم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پل-دیتریش-استراتژیست-برتر-نحوه-محافظت-از-سبد-سهام-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-41-سالگی-به-یک-شهر-ساحلی-اروپایی-نقل-مکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -477,6 +492,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خنده-دار-ترین-عکس-های-حیات-وحش-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-حقوق-پخش-جام-جهانی-مردان-فیفا-را-برای-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خودرو-های-چینی-پس-از-۵-سال-بی-ارزش-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-نگاه-نکنید-اما-منحنی-بازده-دوباره-به-وارونگی-نزدیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/15-شغل-پردرآمد-که-نیازی-به-مدرک-دانشگاهی-ندارند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-کارم-را-رها-کردم-و-یک-شرکت-خانه-شیرینی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کارشناسان-درباره-خطر-پهپادهای-مجهز-به-هوش-مصنوعی-روسیه-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هک-اطلاعات-گذرنامه-شاهزاده-هری-بیل-گیتس-و-سایر-رهبران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خطرات-هوش-مصنوعی-قبل-از-استقرار-فناوری-نیاز-به-بررسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-حال-حاضر-طرح-تمدید-شنود-بدون-حکم-به-کنگره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چه-چیزی-به-عنوان-مرگ-ناشی-از-سرخک-به-حساب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ابراز-نگرانی-آنتروپیک-از-کنترل-هوش-مصنوعی-توسعه-مدل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایجنت-muse-متا-و-کوپایلوت-مایکروسافت-حالا-به-ابزارهای-ادوبی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ابداع-تصادفی-دانشمندان-حباب-هایی-که-چند-روز-دوام-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-سایبری-به-نستله-هکرها-۸۰-میلیون-دلار-باج-می/</loc>
+    <loc>https://recart.ir/news/تاج-قهرمانی-شطرنج-جهان-بر-سر-نابغه-۲۱-ساله-ازبکستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,12 +821,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/cameron-whitcomb-wyatt-flores-درباره-شهرت-تنهایی-و-سلامت-روان/</loc>
+    <loc>https://recart.ir/news/کینگزلی-بن-آدیر-در-فیلم-بعدی-جاش-جولیانو-به-نام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برت-گلمن-و-زکری-گوردون-سرفصل-دهه-70-la-set-the/</loc>
+    <loc>https://recart.ir/news/برت-گلمن-و-زکری-گوردون-سرفصل-دهه-70-لس-آنجلس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آهنگ-جدید-dead-man-s-bones-blue-light-را-بشنوید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لودویگ-گورانسون-موسیقی-اودیسه-را-با-35-گونگ-برنزی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عصر-طلایی-با-تیفانی-و-شرکت-می-درخشد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استفان-جیمز-برای-بازی-در-molepeople-از-پارامونت-پریمال-بلومهاوس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cameron-whitcomb-wyatt-flores-درباره-شهرت-تنهایی-و-سلامت-روان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پرایم-ویدیو-با-افزایش-رتبه-بندی-لیگ-هارتلند-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-bioshock-در-memento-mori-reveal-و-چرا-کارگردان-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-بخش-ویژه-nbc-100-آهنگ-theme-friends-را-کاور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرعت-تریلر-sonic-4-به-رکوردشکنی-161-میلیون-بازدید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-داونی-جونیور-درباره-چرا-انتقام-جویان-روز-قیامت-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-لترمن-و-کانن-اوبراین-خاطرات-سرکوب-شده-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گاوین-نیوسام-مدیر-اجرایی-را-منصوب-کرد-که-استارت-آپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
