@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عضو-مجلس-خبرگان-مسئولان-باید-با-بی-حجابی-فساد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-رئیس-جمهور-یزدی-تا-معاون-تهرانی-وزیر-خارجه-ایرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جشنواره-خواجه-عطا-بازخوانی-سنت-های-دریایی-و-زندگی-ساحل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گروسی-مذاکرات-درباره-خروج-مواد-هسته-ای-از-ایران-متوقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رایان-فیتزپاتریک-با-تام-هنکس-در-مورد-انتخاب-نامطلوب-سارتوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mj-lenderman-آهنگ-تعطیلات-j-christmas-را-به-اشتراک-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mrbeast-بازی-beast-games-را-به-کولوسئوم-برد-برخی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شرکت-مادر-لگو-شرکت-تم-پارک-گروه-سرگرمی-مرلین-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ویدیوی-پرایم-آمازون-با-افزایش-رتبه-بندی-لیگ-هارتلند-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/jon-hamm-صدای-خود-را-به-این-داستانی-درباره-گربه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-مهیج-فرانسوی-آب-مرده-با-بازی-لورا-اسمت-بازیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میسان-هریمن-مستند-برنده-جایزه-ida-concrete-land-به-عنوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرصت-طلب-یک-فیلم-هیجان-انگیز-آرژانتینی-به-سبک-قصه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-traitors-u-k-برنامه-انتشار-فصل-5-تریلر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
