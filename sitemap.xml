@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-تهران-تا-تل-آویو-نازنین-شریفیان-زن-ایرانی-تباری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خواهر-آتش-نشان-کاپشن-سفید-خطاب-به-عراقچی-فهرست-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پارادوکس-بقا-در-تهران-چگونه-تضعیف-جمهوری-اسلامی-به-سرسختی/</loc>
+    <loc>https://recart.ir/news/پدر-همسر-شاهزاده-بریتانیا-اتهام-نگهداری-تصاویر-سوءاستفاده-جنسی-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دانشمندان-به-دنبال-متوقف-کردن-پارکینسون-پیش-از-تشخیص-آن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکایت-لالیگا-از-شعارهای-توهین-آمیز-هواداران-بیلبائو-علیه-وینیسیوس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عقب-نشینی-مایکروسافت-پس-از-سال-ها-انتقاد-جست-وجوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ذره-ای-فراموش-شده-شاید-علت-وجود-ما-را-توضیح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدها-و-کوپن-های-تبلیغاتی-l-l-bean-75-تخفیف/</loc>
+    <loc>https://recart.ir/news/لیگ-برتر-کشتی-آزاد-بانک-شهر-با-درخشش-ستاره-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,6 +872,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاپا-اسیدو-خاطرات-آلن-ریکمن-را-هنگام-فیلمبرداری-هری-پاتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/consumidor-final-یک-فیلم-هیجان-انگیز-آرژانتینی-به-سبک-قصه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شی-میچل-لباسی-را-برای-نمایش-baywatch-از-کارمن-الکترا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-بازی-لیدی-گاگا-می-خواهد-جهان-را-تغییر-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ژلی-رول-کاملا-از-خودش-منزجر-است-و-از-طرفداران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پست-مالون-دهمین-سالگرد-stony-را-با-8-آهنگ-منتشر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
