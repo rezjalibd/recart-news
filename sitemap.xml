@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/علی-غفاری-از-بازداشتی-های-دی-ماه-به-سه-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مرگ-۹۸-نفر-بر-اثر-مسمومیت-با-مونوکسیدکربن-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-طرح-گشودن-جبهه-ای-زمینی-در-غرب-ایران-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهای-افشای-ثروت-مقامات-کرملین-روزنامه-نگار-تحقیقی-روس-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-در-شرف-ایجاد-نابرابری-درآمدی-است-که-قبلا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فردا-سراسر-کشور-تعطیل-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیاده-روی-طولانی-یا-چند-نوبت-کوتاه-کدام-روش-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدها-و-کوپن-های-تبلیغاتی-priceline-10-تخفیف-در-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زیرنویس-دقیق-تر-و-تشخیص-صدا-در-محیط-های-شلوغ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سهراب-بختیاری-زاده-قهرمانی-پایان-فصل-مهم-است-نه-نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پائولو-سورنتینو-با-اقتباس-از-سریال-حق-همه-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پائولو-سورنتینو-کارگردان-پاپ-جوان-با-حق-همه-حق-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-پائولو-سورنتینو-به-تلویزیون-با-سریال-های-نتفلیکس-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هلند-از-یک-فیلم-سوئدی-نتفلیکس-لذت-می-برد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سدی-فراست-نیکی-ویلان-راپ-مرده-سکسی-طنزی-ترسناک-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-ایویس-جشنواره-گلاستونبری-توسط-انجمن-ناشران-موسیقی-بریتانیا-تجلیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-مایر-در-سوگ-مرگ-پدر-ریچارد-مایر-از-قبل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جفری-جتوریان-کارگردان-unmarry-به-عنوان-رئیس-جشنواره-فیلم-puregold/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
