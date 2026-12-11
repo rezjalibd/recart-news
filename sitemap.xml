@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-درآمد-اشتراکی-آهنگ-های-هوش-مصنوعی-در-یوتیوب-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/google-s-synthid-detector-اکنون-در-حال-بررسی-فراداده-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/openai-می-گوید-که-gpt-6-3-astra-اکنون-به-صورت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-گوکش-در-ژنو-جاوگیر-سینداروف-قهرمان-شطرنج-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تور-جزییات-yo-la-tengo-بهار-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/umg-به-دعوی-مالکیت-موسیقی-خواننده-نسخه-جدید-جانی-گیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تام-و-جری-جان-مایر-به-رتبه-اول-جدول-پخش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
