@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گروسی-مذاکرات-درباره-خروج-مواد-هسته-ای-از-ایران-متوقف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راه-پدربزرگ-نوه-محمدعلی-کلی-صدای-ورزشکار-ایرانی-محکوم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدارس-دانشگاه-ها-و-خوابگاه-های-دانشجویی-تهران-تا-پایان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بخش-آنلاین-gta-6-هنوز-آماده-نیست-انتشار-احتمالی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ال-نینو-سرعت-افزایش-دی-اکسیدکربن-در-جو-زمین-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتشار-شبیه-ساز-simbox-اجرای-اکوسیستم-اپل-روی-لینوکس-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-برنامه-خرید-هوش-مصنوعی-مورد-نفرت-زیادی-قرار-گرفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bioshock-بعدی-یک-شوتر-جدید-به-نام-memento-mori-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
