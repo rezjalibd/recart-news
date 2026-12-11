@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-نخست-وزیری-نتانیاهو-فرصتی-برای-تغییر-مسیر-جنگ-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حملات-روسیه-به-شهرهای-اوکراین-دست-کم-چهار-کشته-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شکایت-لالیگا-از-شعارهای-توهین-آمیز-هواداران-بیلبائو-علیه-وینیسیوس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-کروکودیل-ها-در-شکنجه-گاه-باند-قاچاق-مواد-مخدر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وریا-غفوری-دست-تقدیر-مرا-مقابل-استقلال-قرار-داد-هرگز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلم-هفته-فرهنگ-یورونیوز-نازا-مستند-برنده-جایزه-ای-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پست-مالون-دهمین-سالگرد-stony-را-با-8-آهنگ-منتشر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عدالت-51-آهنگ-gta-vi-را-با-گروه-های-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
