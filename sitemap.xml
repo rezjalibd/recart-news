@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-به-دنبال-تحریم-ایران-به-اتهام-دستکاری-دمای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جمهوری-آذربایجان-از-تنش-ایران-و-آمریکا-چه-سودی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قبض-های-ناگهانی-کدام-کشورهای-اروپایی-بیشتر-در-پرداخت-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پوتین-تهران-در-گذشته-خرید-برخی-سامانه-های-پدافند-هوایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ژینت-کولینکا-بازمانده-اردوگاه-آشویتس-و-راوی-هولاکاست-در-۱۰۱/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حفره-لایه-اوزون-بر-فراز-قطب-جنوب-بسته-شد-میراث/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-costco-می-گوید-قطعی-های-اخیر-فناوری-باعث-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کلادفلر-برای-مقابله-با-حملات-تزریق-کد-یک-آپدیت-فوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آسیب-پذیری-حیاتی-ویندوز-تحت-بهره-برداری-انبوه-توسط-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قانونگذار-می-گوید-نقض-داده-های-fbi-اطلاعات-شخصی-100000/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
