@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خارجه-فرانسه-پاریس-و-پکن-بر-لزوم-مهار-انسانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۴۷-سال-با-لبنان-و-فلسطین-و-دیگر-هیچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گادی-آیزنکوت-نخست-وزیر-جدید-اسرائیل-کیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشکیل-دولت-اقلیت-در-اسرائیل-آیزنکوت-با-۵۸-رای-موافق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ریزش-دوباره-سهام-فناوری-با-تشدید-نگرانی-ها-از-آینده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رئیس-انویدیا-متعهد-شد-تدابیر-تازه-ای-برای-جلوگیری-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-costco-می-گوید-قطعی-های-اخیر-فناوری-باعث-شد/</loc>
+    <loc>https://recart.ir/news/دن-مکلین-خواننده-ترانه-آمریکن-پای-در-۸۱-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -852,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/werwulf-رابرت-اگرز-اولین-واکنش-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-مستند-و-کنسرت-تور-پشت-صحنه-آریانا-گرانده-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/gta-vi-heists-بازی-سال-در-جوایز-بازی-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/grand-theft-auto-vi-با-پیروزی-در-بازی-سال-رکورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
