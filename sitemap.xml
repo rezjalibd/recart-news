@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسرائیل-شامپاین-رقص-و-فشفشه-در-تل-آویو-به-مناسبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اروپا-امروز-تعویق-مذاکرات-بودجه-اتحادیه-اروپا-پس-از-مخالفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-برای-چهارمین-بار-قطعنامه-محدود-کردن-اختیارات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شوک-دیپلمات-ها-در-بروکسل-بحران-سیاسی-اسپانیا-مذاکرات-بودجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-جمهوری-اسلامی-در-آشفتگی-کامل-به-سر-می-برد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماکرون-خواستار-اتحاد-اروپا-در-استفاده-نظامی-از-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
