@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-اماکن-ورزشی-برای-چهارمین-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-دارو-در-ایران-انتقال-محموله-از-هند-با-هواپیمای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-محور-سخنرانی-های-آیزنکوت-و-نتانیاهو-پیش-از-رای/</loc>
+    <loc>https://recart.ir/news/درخت-های-کریسمس-چگونه-به-حفاظت-از-طبیعت-کمک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پلیس-اسکاتلند-۱۸-مورد-تعرض-جنسی-با-استفاده-از-دارو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فون-درلاین-اعلام-کرد-برای-ریاست-کمیسیون-اروپا-دوباره-نامزد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -896,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/jon-hamm-صدای-خود-را-به-این-داستانی-درباره-گربه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سریال-مهیج-فرانسوی-آب-مرده-با-بازی-لورا-اسمت-بازیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاپا-اسیدو-خاطرات-آلن-ریکمن-را-هنگام-فیلمبرداری-هری-پاتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/consumidor-final-یک-فیلم-هیجان-انگیز-آرژانتینی-به-سبک-قصه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
