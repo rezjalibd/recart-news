@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نتانیاهو-خطاب-به-مردم-ایران-به-مبارزه-با-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-انصراف-رنجبر-مقابل-حریف-اسرائیلی-تا-حذف-حاجی-موسایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صندوق-بین-المللی-پول-جنگ-به-اقتصاد-ایران-آسیبی-سنگین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-استونی-به-یورونیوز-جنگ-های-روسیه-و-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقتصاد-بریتانیا-درجا-زد-افت-فروش-خودرو-و-احتمال-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طولانی-ترین-پرواز-جهان-و-شلوغ-ترین-مسیرها-سفرهای-هوایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-لاجیتک-و-تخفیف-تا-100-دلار-تخفیف/</loc>
+    <loc>https://recart.ir/news/ایلان-ماسک-تا-۱۰-سال-دیگر-همه-می-توانند-بهتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ببر-فراری-در-هند-به-رغم-اصابت-داروی-بیهوشی-باز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روش-رایگانی-که-عملکرد-کارت-های-گرافیک-سری-geforce-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکات-وو-مدیر-عامل-cognition-می-گوید-معتقد-است-عامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-شواهد-از-وجود-ساختار-محافظی-ناشناخته-در-لبه-منظومه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
