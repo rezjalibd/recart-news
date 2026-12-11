@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/vmware-اکنون-برای-دسترسی-به-مقالات-پشتیبانی-به-ورودهای-تأیید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مریلند-وضعیت-اضطراری-اعلام-کرد-زیرا-حملات-سایبری-بر-وب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسناد-سفر-برای-چهره-های-فناوری-خانواده-سلطنتی-و-رهبران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هوگو-لوریس-کاپیتان-تیم-ملی-فرانسه-از-فوتبال-خداحافظی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیلی-استیونز-به-یافتن-راه-های-جدید-برای-تحقیر-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رایان-راتینو-سرآشپز-با-ستاره-چند-میشلین-اولین-حضور-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زوج-کامل-فصل-2-جلو-نمی-رود-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شر-از-مناقصه-کنسرواتوری-کالیفرنیا-برای-الیجا-بلو-آلمن-صرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صنعتگران-werwulf-در-مورد-خلق-موسیقی-غم-انگیز-و-احساسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
