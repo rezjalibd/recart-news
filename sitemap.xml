@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سخنگوی-وزارت-آموزش-و-پرورش-ابتلای-۹۴هزار-دانش-آموز-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حراست-کوی-دانشگاه-دانشجویان-معترض-به-تعطیلی-خوابگاه-ها-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعتراضات-دانشجویان-به-تعطیلی-دانشگاه-ها-و-تخلیه-اجباری-خوابگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تداوم-بازداشت-و-بی-خبری-از-دلال-نعیمی-شهروند-بهایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مریم-حیدری-مترجم-اهل-اهواز-برنده-جایزه-بین-المللی-ابن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-گورهای-۶۳۰۰-ساله-کودکان-در-تپه-تاریخی-چشمه-علی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فاطمه-تدریسی-زندانی-سیاسی-به-زندان-کچویی-کرج-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتراض-شوراهای-صنفی-۹-دانشگاه-تهران-به-تعطیلی-خوابگاه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -436,6 +436,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برای-قرار-گرفتن-در-1-برتر-در-هر-ایالت-ایالات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یکی-از-بنیانگذاران-آنتروپیک-از-طریق-حساب-های-ترامپ-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازار-بدهی-ترمز-تجارت-هوش-مصنوعی-را-به-هم-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پس-از-حادثه-امنیت-سایبری-در-گروه-مالی-اصلی-حساب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/10-کتابی-مانند-خدمتکار-خانه-که-باید-در-ادامه-بخوانید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اقتصاد-بریتانیا-درجا-زد-افت-فروش-خودرو-و-احتمال-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-پس-از-۸۰-سال-به-مکانی-ممنوعه-در-همسایگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طولانی-ترین-پرواز-جهان-و-شلوغ-ترین-مسیرها-سفرهای-هوایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۲۰-آذر-۱۴۰۵-۱۱-دسامبر-۲۰۲۶---نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اروپا-در-رقابت-های-کوانتومی-دست-بالا-را-دارد-حالا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-زنان-بیشتر-از-مردان-از-کمردرد-رنج-می-برند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دن-آیوز-می-گوید-که-شرکت-بزرگ-فناوری-در-موقعیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نگهبان-خورشیدی-خودرو-این-دوربین-ثبت-وقایع-حتی-کشیدن-دستگیره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارتریج-های-بازی-نینتندو-به-لطف-epilogue-به-مهمانی-کدنویسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تاج-قهرمانی-شطرنج-جهان-بر-سر-نابغه-۲۱-ساله-ازبکستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شارون-آزبورن-این-خواننده-رپ-و-یک-خواننده-محبوب-سول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-مشکل-فیلم-هایی-مانند-naza-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ملاقات-مجدد-تیموتی-شالامه-با-لوکا-گوادانینو-برای-داستان-کارآگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مگی-سیف-در-میان-آخرین-افزوده-ها-به-سنگ-خانواده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مگی-جیلنهال-در-مورد-اینکه-چرا-داکوتا-جانسون-و-الن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایان-مک-کلن-و-چانینگ-تیتوم-در-حین-فیلمبرداری-لحظه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رومئو-سانتوس-و-پرنس-رویس-سرانجام-با-هم-همکاری-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
