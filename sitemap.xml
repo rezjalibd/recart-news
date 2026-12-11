@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزودن-آب-لیموترش-به-غذاهای-نشاسته-دار-می-تواند-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گادی-آیزنکوت-رهبر-جدید-اسرائیل-است-پایان-یک-دوران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-مدل-های-باز-اهمیت-دارند-و-تیم-ها-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماهواره-های-آمریکایی-از-فضای-داخلی-هواپیمای-فضایی-مرموز-چین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
