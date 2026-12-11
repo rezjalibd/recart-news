@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجموعه-قسمت-های-فصل-دوم-مجموعه-بازی-های-ویدیویی-سطح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیدار-مجدد-30-rock-جک-مک-براییر-و-تریسی-مورگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استفان-آمل-از-baywatch-نقش-مهمان-همسر-کاساندرا-جین-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -911,11 +921,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دیدار-مجدد-30-rock-jack-mcbrayer-و-tracy-morgan-slam/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بازی-ویدیویی-ارباب-حلقه-ها-لگولاس-در-حال-ساخت-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/میراث-دان-مک-لین-در-نمودارهای-بیلبورد-پای-آمریکایی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسلایتر-و-رابرت-دنیرو-در-تبلیغات-جدید-snl-با-اشلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
