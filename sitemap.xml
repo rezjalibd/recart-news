@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-پس-از-دیدار-با-نتانیاهو-دشمنان-بدانند-در-اسرائیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسپانیا-دوباره-در-کانون-بحث-مهاجرت-اتحادیه-اروپا-رکوردشکنی-ورود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پایان-نخست-وزیری-نتانیاهو-فرصتی-برای-تغییر-مسیر-جنگ-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حملات-روسیه-به-شهرهای-اوکراین-دست-کم-چهار-کشته-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -801,6 +801,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تقریبا-دو-دهه-پس-از-مرگ-او-برند-مایکل-جکسون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-داخل-رونق-کتاب-به-صفحه-جیسون-ریچمن-از-uta/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سال-در-هالیوود-26-مورد-از-بهترین-داستان-های-thr/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خائنان-برمی-گردد-بی-بی-سی-فصل-پنجم-را-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمدین-دانمارکی-از-خشم-درباره-سریال-شوخی-به-سبک-شوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sundance-bound-serra-boarded-by-cercamon-انحصاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
