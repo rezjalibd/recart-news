@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/احضار-و-تهدید-شماری-از-معترضان-دی-ماه-۱۴۰۴-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عضو-مجلس-خبرگان-مسئولان-باید-با-بی-حجابی-فساد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جشنواره-خواجه-عطا-بازخوانی-سنت-های-دریایی-و-زندگی-ساحل/</loc>
+    <loc>https://recart.ir/news/شکایت-اتحادیه-باشگاه-های-اروپا-از-یوفا-آیا-قوانین-رقابتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-قانون-داروهای-حیاتی-را-تصویب-کرد-کمبود-داروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -242,6 +252,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چهار-نفر-از-جمله-یک-ژنرال-ارتش-در-انفجار-خودرو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-شاسی-بلند-چینی-در-تست-تصادف-اروپا-امتیاز-۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آخرین-تلاش-دیپلماتیک-گوترش-برای-قبرس-توافق-بر-سر-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پدر-همسر-شاهزاده-بریتانیا-اتهام-نگهداری-تصاویر-سوءاستفاده-جنسی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-نخست-وزیری-نتانیاهو-فرصتی-برای-تغییر-مسیر-جنگ-ایران/</loc>
+    <loc>https://recart.ir/news/ایران-بدون-درآمد-نفتی-با-دشوارترین-بودجه-چند-دهه-اخیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-مدیران-نفت-و-گاز-آمار-متفاوتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دانشگاه-استرالیایی-فونتی-طراحی-کرد-که-جلوی-خزش-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنسن-هوانگ-یک-روز-بد-دیگر-در-کنگره-داشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/chatgpt-حساب-کاربران-مشکوک-به-رفتار-خشونت-آمیز-را-۲۴/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/همچون-فصل-قبل-بانک-شهر-با-پیروزی-بر-استقلال-قهرمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-بخش-ویژه-nbc-100-آهنگ-theme-friends-را-کاور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرعت-تریلر-sonic-4-به-رکوردشکنی-161-میلیون-بازدید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رابرت-داونی-جونیور-درباره-چرا-انتقام-جویان-روز-قیامت-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سوزان-هومل-مدیر-اجرایی-سابق-lionsgate-به-عنوان-رئیس-توزیع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/la-gradiva-پیشتاز-نامزدهای-جوایز-لومیر-فرانسه-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-کشتن-کاسترو-آل-پاچینو-در-یک-تریلر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تداوم-صدرنشینی-خاتون-بم-پرسپولیس-با-پیروزی-سه-گله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
