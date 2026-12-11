@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-رئیس-جمهور-یزدی-تا-معاون-تهرانی-وزیر-خارجه-ایرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درگیری-در-کوی-دانشگاه-تهران-اعتراض-ها-به-تخلیۀ-خوابگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غرور-ملی-محصول-موفقیت-یا-تسکینی-برای-ناکامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گروسی-مذاکرات-درباره-خروج-مواد-هسته-ای-از-ایران-متوقف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راه-پدربزرگ-نوه-محمدعلی-کلی-صدای-ورزشکار-ایرانی-محکوم-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-کل-آژانس-بین-المللی-انرژی-اتمی-ادامه-جنگ-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قانون-جدید-مجوز-منجر-به-خطوط-و-خطوط-لوله-بیشتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نگهبان-خورشیدی-خودرو-این-دوربین-ثبت-وقایع-حتی-کشیدن-دستگیره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارتریج-های-بازی-نینتندو-به-لطف-epilogue-به-مهمانی-کدنویسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,22 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چیپس-در-مرکز-همه-چیز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اطلاعات-گذرنامه-رهبران-جهان-به-دلیل-نقص-در-سیستم-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-سرپناه-تا-استقلال-بررسی-تطبیقی-خانه-های-امن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویدیوی-پرایم-آمازون-با-افزایش-رتبه-بندی-لیگ-هارتلند-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/26-ستاره-فرار-سال-2026-ایند-ناوارت-آدلا-دروسکی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستاره-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-آیونا-بل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-traitors-u-k-برنامه-انتشار-فصل-5-تریلر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سال-2026-سالی-بود-برای-آدم-های-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تویوتا-با-یک-کوپه-خشن-به-نمایشگاه-خودرو-توکیو-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خائنان-برمی-گردد-بی-بی-سی-فصل-پنجم-را-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
