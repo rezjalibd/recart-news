@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شورای-هماهنگی-فرهنگیان-از-جان-باختن-یک-کولبر-۱۵-ساله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رضا-محمدحسینی-از-زندان-قزلحصار-برای-پایان-دادن-به-سرکوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-انصراف-رنجبر-مقابل-حریف-اسرائیلی-تا-حذف-حاجی-موسایی/</loc>
+    <loc>https://recart.ir/news/بریتانیا-ادعای-چین-درباره-گسترش-روابط-نظامی-دو-کشور-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-فیلمسازان-یک-در-میلیون-با-یک-خانواده-پناهنده-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/احتمال-افشای-اطلاعات-گذرنامه-شاهزاده-هری-مگان-و-میلیون-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +596,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/umg-و-temasek-برای-خرید-کاتالوگ-های-چینی-800-میلیون/</loc>
+    <loc>https://recart.ir/news/صفر-پس-از-میلاد-تولد-مسیح-برکات-بیشتری-نسبت-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چارلی-کاکس-می-گوید-دردویل-بالقوه-در-بازسازی-مرا-نگران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-سابق-رادیو-عمومی-نیویورک-به-دلیل-تبعیض-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کدام-آهنگ-رتبه-اول-را-در-جدول-پایان-سال-billboard/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اشتباهات-هالیوود-در-مورد-مخاطبان-خانوادگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/in-waves-چگونه-یک-خاطرات-گرافیکی-از-عشق-و-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیدار-مجدد-پیوندهای-خانوادگی-مردیث-باکستر-به-دلیل-بیماری-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
