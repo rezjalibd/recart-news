@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کوچک-زاده-درباره-گواهینامه-موتورسیکلت-زنان-پس-فاحشگی-را-هم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تهدید-آیزنکوت-توسط-عضو-مجلس-مسیر-نتانیاهو-را-برود-هزینه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -121,6 +126,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادغام-nexstar-و-tegna-همچنان-به-حالت-تعلیق-در-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-سوخت-در-آستانه-زمستان-تعطیلی-دوباره-سراسر-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرگ-۹۸-نفر-بر-اثر-مسمومیت-با-مونوکسیدکربن-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادعای-تازه-سپاه-درباره-انفجار-دو-نفتکش-در-تنگه-هرمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-انرژی-و-شیوع-آنفلوانزا-بار-دیگر-ایران-را-تعطیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کامپیوترهای-کوانتومی-چگونه-کار-می-کنند-و-چرا-تهدیدی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بارش-شهابی-جوزایی-۱۴۰۵-یکشنبه-شب-چه-ساعتی-آسمان-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیمه-درمانی-curative-بیش-از-دو-برابر-بیشتر-از-آنچه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تعمیر-عینک-های-ar-specs-snap-آسان-نخواهد-بود-طبق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرنوشت-نامشخص-گوشی-فوق-باریک-اپل-نسل-سوم-آیفون-ایر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/محمد-نوازی-سرمربی-داماش-گیلان-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گردان-اجرایی-wmg-تیم-رهبری-کلیدی-را-برای-بخش-همگام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیزر-جدید-انتقام-جویان-روز-قیامت-از-همه-کلاه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سالواتوره-دی-کیریکو-نویسنده-ی-همکار-the-spiral-cinetic-signs/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/annasophia-robb-و-jonah-hauer-king-در-تاپ-لاین-rom-com-netflix/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-تور-برتر-راک-پردرآمد-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
