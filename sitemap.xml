@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مریم-حیدری-مترجم-اهل-اهواز-برنده-جایزه-بین-المللی-ابن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشف-گورهای-۶۳۰۰-ساله-کودکان-در-تپه-تاریخی-چشمه-علی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرمانده-سنتکام-با-اشاره-به-تشدید-فشارها-بر-جمهوری-اسلامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شش-مأمور-پلیس-در-ارتباط-با-مرگ-اهورا-محمودی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-موج-فروش-سهام-فناوری-همزمان-با-بالا-گرفتن-نگرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ریزش-دوباره-سهام-فناوری-با-تشدید-نگرانی-ها-از-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مردم-به-ترس-خود-از-اتکای-بیش-از-حد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-سفر-انسان-به-ماه-۲۰-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-داستانی-بازی-god-of-war-laufey-پخش-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیدی-گاگا-شخصیت-شرور-ویچر-۴-شد-نمایش-تریلر-حیرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
