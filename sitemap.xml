@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-تصمیم-گیری-درباره-ایران-را-به-سال-آینده-موکول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-مهاجم-سلمان-رشدی-به-۱۰-سال-حبس-اضافی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-جلسه-جنجالی-پارلمان-اسرائیل-برای-رای-اعتماد-به-نخست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-به-دنبال-تحریم-ایران-به-اتهام-دستکاری-دمای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
