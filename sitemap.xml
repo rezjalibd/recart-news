@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-انرژی-و-شیوع-آنفلوانزا-بار-دیگر-ایران-را-تعطیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-تهران-تا-تل-آویو-نازنین-شریفیان-زن-ایرانی-تباری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فرمانده-سنتکام-کار-ما-هنوز-با-جمهوری-اسلامی-تمام-نشده/</loc>
+    <loc>https://recart.ir/news/هکر-آمریکایی-مدعی-نفوذ-به-سامانه-های-آنلاین-گذرنامه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پانچ-میمون-محبوب-جهان-در-باغ-وحش-ایچیکاوا-ژاپن-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گاردین-تغییر-مقررات-بریتانیا-دریافت-اقامت-دائم-را-برای-۵۱۷/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قبض-های-ناگهانی-کدام-کشورهای-اروپایی-بیشتر-در-پرداخت-آن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزودن-آب-لیموترش-به-غذاهای-نشاسته-دار-می-تواند-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گادی-آیزنکوت-رهبر-جدید-اسرائیل-است-پایان-یک-دوران-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-رد-مواد-رادیواکتیو-ماری-کوری-هنوز-در-محل-کارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
