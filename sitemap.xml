@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-برنامه-خرید-هوش-مصنوعی-مورد-نفرت-زیادی-قرار-گرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/bioshock-بعدی-یک-شوتر-جدید-به-نام-memento-mori-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادوبی-ادغام-با-عامل-هوش-مصنوعی-meta-s-muse-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-مصدومیت-در-بایرن-مونیخ-اولیسه-هم-مصدوم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میراث-دان-مک-لین-در-نمودارهای-بیلبورد-پای-آمریکایی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سیدنی-سوینی-با-بازی-hollow-از-لیندسی-اندرسون-بیر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-های-آواتار-آینده-تحت-تأثیر-حرکت-skydance-جیمز-کامرون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
