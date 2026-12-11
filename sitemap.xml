@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-قله-گاز-و-برق-نیست-ناتوانی-جمهوری-اسلامی-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوهستان-های-ایران-در-نبود-حفاظت-قانونی-با-معدن-کاوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-اماکن-ورزشی-برای-چهارمین-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اختصاصی-پرونده-شش-زن-بهایی-در-اصفهان-اتهام-شبکه-سازی/</loc>
+    <loc>https://recart.ir/news/مهار-یا-سرنگونی-جمهوری-اسلامی-دو-نسخه-متفاوت-در-واشنگتن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افسران-ارتش-اسرائیل-برای-جنگ-با-جمهوری-اسلامی-آماده-ایم/</loc>
+    <loc>https://recart.ir/news/اوکراین-حملات-روسیه-در-اودسا-و-دنیپرو-دو-نفر-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسرائیل-شامپاین-رقص-و-فشفشه-در-تل-آویو-به-مناسبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-امروز-تعویق-مذاکرات-بودجه-اتحادیه-اروپا-پس-از-مخالفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-برای-چهارمین-بار-قطعنامه-محدود-کردن-اختیارات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
