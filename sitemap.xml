@@ -201,6 +201,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدارس-دانشگاه-ها-و-خوابگاه-های-دانشجویی-تهران-تا-پایان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بخش-آنلاین-gta-6-هنوز-آماده-نیست-انتشار-احتمالی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/polymarket-از-یوتا-شکایت-کرد-و-می-گوید-ممنوعیت-قمار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تقریبا-هر-قاضی-فعلی-دیوان-عالی-به-دانشکده-حقوق-هاروارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کلادفلر-برای-مقابله-با-حملات-تزریق-کد-یک-آپدیت-فوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آپدیت-اضطراری-ویندوز-برای-مقابله-با-حملات-فعال-منتشر-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/gta-vi-برنده-بهترین-بازی-سال-به-دلیل-اینکه-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آسیب-پذیری-حیاتی-ویندوز-تحت-بهره-برداری-انبوه-ده-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اشتراک-گذاری-سریع-اندروید-می-تواند-به-طور-خودکار-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-مصدومیت-در-بایرن-مونیخ-اولیسه-هم-مصدوم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ژلی-رول-کاملا-از-خودش-منزجر-است-و-از-طرفداران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/seinfeld-reunion-reimagines-s-original-pitch-meeting---ویژه-صدمین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/9-بزرگ-ترین-افشاگری-از-اولین-قسمت-های-تیمبرلیک-nsync/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
