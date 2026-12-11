@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/احضار-مریم-حقیقت-شاعر-ایرانی-به-دادگاه-برای-اجرای-حکم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واکنش-بسنت-به-بحران-سلامت-در-ایران-اکسیوس-سپاه-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آناتومی--تونل-برلین-چگونه-بزرگ-ترین-شنود-قرن-قبل-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رزمایش-ارتش-اسراییل-برای-مقابله-با-تهدیدهای-موشکی-و-پهپادی/</loc>
+    <loc>https://recart.ir/news/یهودیان-سوریه-برای-نخستین-بار-پس-از-یک-دهه-جشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/علی-غفاری-از-بازداشتی-های-دی-ماه-به-سه-سال/</loc>
+    <loc>https://recart.ir/news/اکسیوس-سپاه-پیشنهاد-آمریکا-برای-ارسال-دارو-و-بنزین-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آهنگ-جدید-the-weeknd-و-justice-premiere-در-دنیای-gta/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الک-بالدوین-می-گوید-دونالد-ترامپ-آمریکایی-ها-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/احتمال-افشای-اطلاعات-گذرنامه-شاهزاده-هری-مگان-و-میلیون-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,6 +581,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوتی-از-دوچی-در-دعوای-10-میلیون-دلاری-به-دلیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/kpop-demon-hunters-اولین-خط-خانه-ممتاز-را-با-pottery/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نبرد-sunrise-on-the-reaping-و-zero-a-d-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-حقوق-پخش-جام-جهانی-مردانه-فیفا-را-برای-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-در-حال-ساخت-یک-دیوار-64-فوتی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دن-آیوز-می-گوید-که-شرکت-بزرگ-فناوری-در-موقعیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/محمد-نوازی-سرمربی-داماش-گیلان-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/slayyyter-2027-اینجاست-که-از-کجا-می-توان-بلیط-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-جوهر-فیلم-اصلی-کنسرت-جورج-مایکل-در-آخر-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-جدید-جولی-اندروز-از-r-j-کاتلر-قصد-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/باب-اودنکرک-فیلم-ها-را-پادزهری-برای-آمریکای-تقسیم-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حامیان-اعتبار-مالیاتی-هالیوود-به-سال-2027-نگاه-می-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-صفر-پس-از-میلاد-تولد-مسیح-اثر-آلخاندرو-مونته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-طرفداران-تیلور-سویفت-فکر-می-کنند-که-در-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
