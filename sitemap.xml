@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روایت-فایننشال-تایمز-از-شکست-طرح-آمریکا-و-اسرائیل-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بریتانیا-بچه-کرگدن-کمیاب-در-باغ-وحش-چستر-توجه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینسایدر-بین-المللی-نتانیاهو-برکنار-شد-داخل-هاگوارتز-مدعیان-اولیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درخت-های-کریسمس-چگونه-به-حفاظت-از-طبیعت-کمک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-بیل-گیتس-تا-امانوئل-مکرون-یک-آسیب-پذیری-امنیتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-پنهان-کاری-و-فریب-بازرسان-تا-ساخت-زبانی-مرموز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هک-اطلاعات-گذرنامه-شاهزاده-هری-بیل-گیتس-و-سایر-رهبران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/op-ed-ai-remixing-tools-به-زودی-به-شما-اجازه-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیر-عامل-آنتروپیک-تأثیر-snl-را-دوست-ندارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تاج-قهرمانی-شطرنج-جهان-بر-سر-نابغه-۲۱-ساله-ازبکستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استخوان-های-مرد-مرده-در-تصنیف-جدید-نور-آبی-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آهنگ-انتقام-جویان-روز-قیامت-به-صورت-آنلاین-کاهش-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-در-فصل-پنجم-و-آخر-تولید-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تونی-والاس-از-uta-در-bad-bunny-و-بزرگترین-لحظات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپ-اد-چرا-انتخاب-تگزاس-ممکن-است-برای-مدت-طولانی-جزو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-جیمی-مک-دونالد-بر-شانس-ها-غلبه-کرد-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرایم-ویدیو-با-افزایش-رتبه-بندی-لیگ-هارتلند-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
