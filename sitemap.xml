@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-تنگه-هرمز-و-صلح-اوکراین-تا-مهار-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیوع-ابولا-در-کنگو-شدیدتر-شد-شمار-مبتلایان-از-۱۳/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/درخت-های-کریسمس-چگونه-به-حفاظت-از-طبیعت-کمک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپای-کمتر-شناخته-شده-سافاری-غواصی-و-نقاط-داغ-تنوع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قبض-های-غیرمنتظره-کدام-کشورهای-اروپایی-بیشتر-در-پرداخت-آن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-اسکاتلند-۱۸-مورد-تعرض-جنسی-با-استفاده-از-دارو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الیزابت-وارن-در-حال-تیز-کردن-چاقوهای-خود-برای-صنعت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهبود-۶-بیمار-مبتلا-به-افسردگی-نتیجه-امیدوارکننده-ایمپلنت-مغزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیفون-دوئو-در-آزمایش-cnet-پس-از-یک-میلیون-بار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-از-مدل-های-جدید-جمینای-برای-رونویسی-دقیق-مکالمات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
