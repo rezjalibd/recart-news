@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازی-injustice-3-از-dc-برای-سال-2027-با-مبارزان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجموعه-قسمت-های-فصل-دوم-مجموعه-بازی-های-ویدیویی-سطح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازیگران-the-office-برای-اولین-بار-پس-از-13-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میراث-دان-مک-لین-در-نمودارهای-بیلبورد-پای-آمریکایی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
