@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خطای-انسانی-توجیه-سرنگونی-هواپیمای-اوکراینی-که-مقام-قضایی-درباره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-وضعیت-جسمی-فاطمه-سپهری-در-زندان-وکیل-آباد-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شاغلان-و-بازنشستگان-از-کاهش-قدرت-خرید-می-گویند-حقوق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایید-احکام-حبس-چهار-شهروندی-که-در-مراسم-چهلم-جاویدنامان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-بقایای-یک-فیل-۲-۶-میلیون-ساله-در-اتیوپی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نگرش-آلمان-به-پمپ-های-حرارتی-تغییر-کرده-و-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +462,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ابتکار-۹-۲-میلیارد-یورویی-مت-دیمون-برای-رساندن-آب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شلبی-سوپر-اسنیک-۲۰۲۷-رونمایی-شد-موستانگ-سرکش-با-موتور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سیتی-می-گوید-فروش-سهام-در-بازار-نشانه-های-اقتصاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-و-شوهرم-هر-کریسمس-و-سال-نو-را-بدون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ادامه-ریزش-سهام-فناوری-همزمان-با-تشدید-نگرانی-ها-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عامل-هوش-مصنوعی-instinct-برنامه-خود-را-قبل-از-حذف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-بدون-نصب-آنریل-انجین-5-9-امکان-اجرای-مستقیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جی-تی-ای-۶-بهترین-بازی-سال-۲۰۲۶-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توسعه-دهنده-big-walk-می-گوید-فلسطین-را-آزاد-کنید/</loc>
+    <loc>https://recart.ir/news/انتقال-به-تراکتور-منتفی-است-مدیران-باشگاه-و-تارتار-مخالف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جانت-جکسون-از-جاستین-تیمبرلیک-دفاع-می-کند-و-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میلو-ونتیمیلیا-روح-زیبا-هیدن-پانتییر-را-به-یاد-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
