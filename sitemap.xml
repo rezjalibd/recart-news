@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرگ-۹۸-نفر-بر-اثر-مسمومیت-با-مونوکسیدکربن-در-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-تازه-سپاه-درباره-انفجار-دو-نفتکش-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهای-افشای-ثروت-مقامات-کرملین-روزنامه-نگار-تحقیقی-روس-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-شکست-دادن-استقلال-سپاهان-قهرمان-لیگ-برتر-کشتی-فرنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهراب-بختیاری-زاده-قهرمانی-پایان-فصل-مهم-است-نه-نیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لیگ-برتر-کشتی-آزاد-بانک-شهر-با-درخشش-ستاره-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -881,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هلند-از-یک-فیلم-سوئدی-نتفلیکس-لذت-می-برد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یونیورسال-موزیک-temasek-سنگاپور-در-حال-برنامه-ریزی-800-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جفری-جتوریان-کارگردان-unmarry-به-عنوان-رئیس-جشنواره-فیلم-puregold/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رامایانا-فیلم-پرفروش-205-میلیون-دلاری-هند-خدمات-اجاره-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-رودریگو-با-به-نظر-می-رسد-بسیار-غمگین-سلطنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
