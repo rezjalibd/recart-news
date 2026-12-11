@@ -596,7 +596,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صفر-پس-از-میلاد-تولد-مسیح-برکات-بیشتری-نسبت-به/</loc>
+    <loc>https://recart.ir/news/gotye-از-doechii-برای-10-میلیون-دلار-برای-نمونه-اضطراب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/discord-در-حال-حذف-electron-برای-یک-مشتری-جدید-مبتنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/والپیپر-اصلی-ویندوز-۱۱-نونوار-شد-دانلود-نسخه-های-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیزیک-دانان-برای-اولین-بار-درهم-تنیدگی-کوانتومی-میان-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
