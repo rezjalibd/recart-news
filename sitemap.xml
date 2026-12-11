@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پزشکیان-خطاب-به-ترامپ-و-بسنت-کلید-برق-دست-خودم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-دوباره-سراسری-و-اعتراض-دانشجویان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جمهوری-اسلامی-برای-اداره-کشور-به-تعطیلی-آن-روی-آورده/</loc>
+    <loc>https://recart.ir/news/نتانیاهو-از-قدرت-کنار-رفته-است-اما-از-هم-اکنون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشت-کشور-اروپایی-در-حال-ساخت-یک-خودروی-زرهی-موسوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هرم-شیشه-ای-جی-پی-مورگان-بلندتر-از-برج-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-ها-به-پایان-دوران-نتانیاهو-محسن-رضایی-شکست-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زلزله-ای-تازه-ساکنان-پایتخت-ونزوئلا-را-به-خیابان-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرانسه-و-چین-خواستار-بازگشایی-بدون-قیدوشرط-تنگه-هرمز-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آژانس-بین-المللی-انرژی-تقاضای-جهانی-نفت-در-۲۰۲۷-خیلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -541,6 +541,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-تصاویر-ردمی-پد-۳-تبلت-اقتصادی-شیائومی-با-رنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استریم-های-اینفلوئنسر-تله-تله-های-خیریه-جدید-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-یک-نقاشی-نورمن-راکول-به-یک-شهر-کوچک-نیوانگلند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خودرو-های-چینی-پس-از-۵-سال-بی-ارزش-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -662,6 +662,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-همه-چیز-شبیه-gta-vi-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/fyre-fest-بیلی-مک-فارلند-را-در-زندان-فرود-آورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تداوم-صدرنشینی-خاتون-بم-پرسپولیس-با-پیروزی-سه-گله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تمجید-برنی-سندرز-از-نامزد-اسکار-naza-درباره-حقیقت-بسیار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزی-باید-مرا-کارگردانی-کنی-سباستین-استن-و-اولیویا-وایلد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دریک-آرو-مدیر-اجرایی-a-r-برای-رهبری-استراتژی-خلاق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سریال-مهیج-فرانسوی-آب-مرده-با-بازی-لورا-اسمت-بازیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میسان-هریمن-مستند-برنده-جایزه-ida-concrete-land-به-عنوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرصت-طلب-یک-فیلم-هیجان-انگیز-آرژانتینی-به-سبک-قصه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
