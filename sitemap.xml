@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گسترش-اعتراضات-دانشجویان-به-تعطیلی-دانشگاه-ها-و-تخلیه-اجباری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتانیاهو-خطاب-به-مردم-ایران-به-مبارزه-با-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صندوق-بین-المللی-پول-جنگ-به-اقتصاد-ایران-آسیبی-سنگین/</loc>
+    <loc>https://recart.ir/news/تداوم-تنش-های-تجاری-میان-بروکسل-و-پکن-روسای-کمیسیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فون-درلاین-اعلام-کرد-برای-ریاست-کمیسیون-اروپا-دوباره-نامزد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-جلسه-جنجالی-پارلمان-اسرائیل-برای-رای-اعتماد-به-نخست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -656,6 +656,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ما-نمی-توانیم-به-مدیران-عامل-فناوری-میلیاردر-اجازه-دهیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/chatgpt-حساب-کاربران-مشکوک-به-رفتار-خشونت-آمیز-را-۲۴/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روش-رایگانی-که-عملکرد-کارت-های-گرافیک-سری-geforce-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سهراب-بختیاری-زاده-قهرمانی-پایان-فصل-مهم-است-نه-نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -856,6 +856,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سال-2026-سالی-بود-برای-آدم-های-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تویوتا-با-یک-کوپه-خشن-به-نمایشگاه-خودرو-توکیو-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-ابرشرور-جدید-فیلم-آشنا-شوید-قدرت-او-پول-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -882,6 +892,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خائنان-برمی-گردد-بی-بی-سی-فصل-پنجم-را-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/werwulf-رابرت-اگرز-اولین-واکنش-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میلو-ونتیمیلیا-هیدن-پانتییر-را-پس-از-مرگ-تکان-دهنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-گارفیلد-جلف-با-صدای-lamorne-morris-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-brit-2027-برای-جمع-آوری-جایزه-مشارکت-برجسته-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
