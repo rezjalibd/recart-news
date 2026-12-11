@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کمبود-گاز-و-تخلیه-اجباری-خوابگاه-ها-وقتی-دانشجویان-هزینه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گسترش-اعتراضات-دانشجویان-به-تعطیلی-دانشگاه-ها-و-تخلیه-اجباری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کمبود-انرژی-و-شیوع-آنفلوانزا-مراکز-تحصیلی-بیشتر-نقاط-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-با-هشدار-درباره-تهدید-ایران-به-استقبال-رای-اعتماد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-ذخایر-نفت-آمریکا-قیمت-نفت-خام-را-کاهش-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اقتصاد-بریتانیا-درجا-زد-افت-فروش-خودرو-و-احتمال-افزایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +536,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دولت-فدرال-به-تازگی-نوشیدنی-ها-و-آدامس-های-thc/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-شوهرم-نقش-های-سنتی-والدین-را-برعکس-کردیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حساب-ترامپ-فرزندتان-را-بررسی-کنید---ممکن-است-سهم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دانشمندان-پس-از-۸۰-سال-به-مکانی-ممنوعه-در-همسایگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,22 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مثل-دایه-نیکی-هیلتون-غذا-خوردم-و-سالاد-خرچنگ-54/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شلبی-سوپر-اسنیک-۲۰۲۷-رونمایی-شد-موستانگ-سرکش-با-موتور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بنیانگذاران-سابق-نیروهای-ویژه-24-5-میلیون-دلار-جمع-آوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کد-تخفیف-hydrow-تا-150-دلار-صرفه-جویی-کنید-دسامبر/</loc>
+    <loc>https://recart.ir/news/حمله-سایبری-به-وزارت-کشور-جمهوری-چک-عاملان-حمله-هنوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پس-از-اعتراض-چمبرلین-تصمیم-می-گیرد-که-مالک-داده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مردم-به-ترس-خود-از-اتکای-بیش-از-حد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
