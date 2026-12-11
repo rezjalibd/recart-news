@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-وضعیت-جسمی-فاطمه-سپهری-در-زندان-وکیل-آباد-چه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانادا-پنج-مقام-و-دو-نهاد-جمهوری-اسلامی-را-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجموعه-ای-از-نخستین-اسکناس-های-بانک-شاهنشاهی-ایران-فروخته/</loc>
+    <loc>https://recart.ir/news/واکنش-ها-به-پایان-دوران-نتانیاهو-محسن-رضایی-شکست-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زلزله-ای-تازه-ساکنان-پایتخت-ونزوئلا-را-به-خیابان-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-کشف-کدهای-چینی-در-نرم-افزارهای-نظامی-دومینوی-هک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرهنگستان-زبان-اسپانیایی-پس-از-سه-قرن-اینس-فرناندس-اوردونییس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلاروس-شماری-از-زندانیان-سیاسی-را-آزاد-می-کند-آیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
