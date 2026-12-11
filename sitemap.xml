@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رضا-محمدحسینی-از-زندان-قزلحصار-برای-پایان-دادن-به-سرکوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احضار-مریم-حقیقت-شاعر-ایرانی-به-دادگاه-برای-اجرای-حکم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-انصراف-رنجبر-مقابل-حریف-اسرائیلی-تا-حذف-حاجی-موسایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-فصل-بی-بی-با-قدردانی-ایرانیان-از-او-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-ماه-ها-گرانی-سرسام-آور-قیمت-تراشه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انویدیا-پس-از-سقوط-سهامش-سهام-اضافی-را-به-استخدام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +596,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوتی-از-دوچی-به-مبلغ-10-میلیون-دلار-به-خاطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوتی-از-دوچی-در-دعوای-10-میلیون-دلاری-به-دلیل/</loc>
+    <loc>https://recart.ir/news/صفر-پس-از-میلاد-تولد-مسیح-برکات-بیشتری-نسبت-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-کار-گوکش-در-ژنو-جاوگیر-سینداروف-قهرمان-شطرنج-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوگو-لوریس-کاپیتان-تیم-ملی-فرانسه-از-فوتبال-خداحافظی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -836,6 +841,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-جوهر-فیلم-کنسرت-جورج-مایکل-آخر-هفته-پیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-هیگینز-snl-را-ترک-کرد-و-مستقیما-به-تماس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مالک-لگو-شرکت-پارک-تم-مرلین-اپراتور-لگولند-را-خریداری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-بازیگران-رقابت-داغ-در-این-استراحتگاه-مکزیکی-خانه-نشین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,11 +867,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قسمت-پایانی-پرسی-جکسون-و-المپیکی-ها-فصل-3-صحنه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-جوهر-فیلم-اصلی-کنسرت-جورج-مایکل-آخر-هفته-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لوئیس-میگل-تاریخ-ششم-را-در-estadio-gnp-seguros-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قوانین-موسیقی-کانتری-به-عنوان-گواهینامه-های-برتر-riaa-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مردیث-باکستر-در-نشست-family-ties-در-nbc100-غایب-47cf2d/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شماره-۱-برای-همیشه-پای-آمریکایی-اثر-دان-مک-لین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
