@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تداوم-بازداشت-و-بی-خبری-از-دلال-نعیمی-شهروند-بهایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مولوی-عبدالحمید-بخش-بزرگی-از-مردم-با-اعدام-ها-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خطای-انسانی-توجیه-سرنگونی-هواپیمای-اوکراینی-که-مقام-قضایی-درباره/</loc>
+    <loc>https://recart.ir/news/بودجه-اتحادیه-اروپا-فشار-کنگره-آمریکا-بر-اتحادیه-اروپا-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-تاتاگدون-می-ترسید-واژه-های-سال-فرهنگ-یورونیوز-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۰-آذر-۱۴۰۵-۱۱-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -511,6 +511,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نبرد-sunrise-on-the-reaping-و-zero-a-d-the/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتفلیکس-به-قرارداد-حقوق-جام-جهانی-ایالات-متحده-نزدیک-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قایق-تفریحی-که-از-سوپرقایق-تفریحی-gabe-newell-مدیرعامل-valve/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کارشناسان-درباره-خطر-پهپادهای-مجهز-به-هوش-مصنوعی-روسیه-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعمیر-عینک-های-ar-specs-snap-آسان-نخواهد-بود-طبق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرنوشت-نامشخص-گوشی-فوق-باریک-اپل-نسل-سوم-آیفون-ایر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/الیزابت-وارن-در-حال-تیز-کردن-چاقوهای-خود-برای-صنعت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/aura-s-holiday-sale-2026-هدیه-ای-عالی-در-لحظه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تاج-قهرمانی-شطرنج-جهان-بر-سر-نابغه-۲۱-ساله-ازبکستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آهنگ-تو-خیلی-غمگین-به-نظر-می-رسی-از-اولیویا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلمبرداری-از-برای-فصل-پنجم-و-آخر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یونیورسال-در-گفتگو-برای-بسته-داغ-پنج-دسامبر-با-تیموتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انجمن-تولیدکنندگان-نامزدهای-جوایز-pga-2027-را-برای-برنامه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزدهای-جوایز-کودک-ورزش-و-فیلم-کوتاه-انجمن-تولیدکنندگان-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گروه-the-weeknd-و-michael-mcdonald-را-برای-یک-دوئت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرگوری-کاسونیچ-فیلمساز-elevate-entertainment-signs/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سباستین-استن-می-گوید-بتمن-2-به-ترتیب-زمانی-فیلمبرداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-bioshock-در-مورد-memento-mori-reveal-و-چرا-کارگردان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تراویس-کلس-شایعات-بارداری-تیلور-سویفت-را-با-اظهار-نظری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکای-بلک-شانون-تورنتون-و-جیسون-لندن-بازیگران-در-زیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
