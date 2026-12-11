@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترمیم-دیپلماسی-اسرائيل-در-دوره-پسا-نتانیاهو-لاپید-و-مسئول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حمله-روسیه-به-اتوبوس-ها-در-زاپوریژیا-۲۵-کشته-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-بانک-ها-نظامیان-و-ورزشکاران-روسیه-را-تحریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محکومیت-مهاجم-سلمان-رشدی-به-۱۰-سال-حبس-اضافی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-بریتانیا-در-عصر-هوش-مصنوعی-به-اعتبار-مالیاتی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-باید-به-هر-قیمتی-دوباره-مسلح-شود-مناظره-نمایندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وقت-آن-است-که-انویدیا-بزرگ-شود---برای-بهتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تهدید-مدیران-هوش-مصنوعی-به-زندان-سنای-آمریکا-وارد-عمل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشف-سرنخ-های-بیشتر-از-سازوکار-جوان-شدن-دوباره-عروس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تحقیق-جدید-هوش-مصنوعی-شاید-همان-چیزی-را-درباره-سیاست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محققان-با-آزمایش-روی-موش-ها-کلید-مهار-درد-التهاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محقق-پس-از-کشف-نقص-های-کنترل-مرزی-به-گذرنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اکنون-همه-چیز-شبیه-gta-vi-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-نمودار-بی-بی-سی-از-پخش-آهنگ-بی-مزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوپرمارکت-ها-بانک-ها-ادارات-دولتی-استرالیا-از-یک-هفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/rocket-report-starlink-دیگر-به-falcon-9-متکی-نیست-سوپر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانلود-قمار-ivf-هوش-مصنوعی-و-طرح-ضد-قاچاق-انویدیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کاناوارو-تا-جام-ملت-های-آسیا-سرمربی-تیم-ملی-ازبکستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -811,17 +811,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رومئو-سانتوس-و-پرنس-رویس-سرانجام-با-هم-همکاری-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مهاجم-امروز-به-جرم-نفرت-در-رویارویی-با-کریگ-ملوین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-بدترین-اجرای-جولیان-مور-بهترین-اجرای-او-تاکنون-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-مادر-بومی-چونگ-کیت-آن-از-فیلم-درام-زنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/j-k-رولینگ-در-اولین-نمایش-جهانی-سریال-هری-پاتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گروه-the-weeknd-و-michael-mcdonald-را-برای-یک-دوئت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/گرگوری-کاسونیچ-فیلمساز-elevate-entertainment-signs/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-بدترین-اجرای-جولیان-مور-بهترین-اجرای-او-تاکنون-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/26-ستاره-فرار-سال-2026-ایند-ناوارت-آدلا-دروسکی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-بازی-های-گرسنگی-طلوع-آفتاب-در-درو-آیونا-بل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تقریبا-دو-دهه-پس-از-مرگ-او-برند-مایکل-جکسون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-داخل-رونق-کتاب-به-صفحه-جیسون-ریچمن-از-uta/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سال-در-هالیوود-26-مورد-از-بهترین-داستان-های-thr/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
