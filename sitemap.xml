@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برکناری-بی-بی-پس-از-۱۷-سال-زمامداری-واکنش-شهروندان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مردم-نجف-آباد-برای-توقف-اعدام-چهار-معترض-انقلاب-ملی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ورود-صداوسیما-به-برنامه-دولت-برای-کاهش-مصرف-انرژی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کانادا-پنج-مقام-و-دو-نهاد-جمهوری-اسلامی-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بخش-آنلاین-gta-6-هنوز-آماده-نیست-انتشار-احتمالی-در/</loc>
+    <loc>https://recart.ir/news/از-توطئه-حمله-به-کنیسه-ها-تا-جاسوسی-از-دیپلمات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دولت-لبنان-تسلیم-فشار-حزب-الله-برای-توقف-پرونده-قاچاق/</loc>
+    <loc>https://recart.ir/news/وقتی-شوروی-پول-نوشابه-های-پپسی-را-با-زیردریایی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بنیانگذاران-سابق-نیروهای-ویژه-24-5-میلیون-دلار-جمع-آوری/</loc>
+    <loc>https://recart.ir/news/دانشگاه-استرالیایی-فونتی-طراحی-کرد-که-جلوی-خزش-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فردا-سراسر-کشور-تعطیل-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیاده-روی-طولانی-یا-چند-نوبت-کوتاه-کدام-روش-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جمینای-نوت-بوک-حالا-با-مدل-های-جدید-گوگل-پاسخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
