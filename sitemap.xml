@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ورود-صداوسیما-به-برنامه-دولت-برای-کاهش-مصرف-انرژی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-سوخت-در-آستانه-زمستان-تعطیلی-دوباره-سراسر-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نازنین-شریفیان-زن-ایرانی-عضو-کابینه-آیزنکوت-کیست/</loc>
+    <loc>https://recart.ir/news/چهار-نفر-از-جمله-یک-ژنرال-ارتش-در-انفجار-خودرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-تردد-کشتی-هایی-را-که-به-بنادر-اسرائیل-رفت/</loc>
+    <loc>https://recart.ir/news/خنده-دار-ترین-عکس-های-حیات-وحش-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نگرش-آلمان-به-پمپ-های-حرارتی-تغییر-کرده-و-می/</loc>
+    <loc>https://recart.ir/news/الیزابت-وارن-در-حال-تیز-کردن-چاقوهای-خود-برای-صنعت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/aura-s-holiday-sale-2026-هدیه-ای-عالی-در-لحظه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتظار-می-رود-که-گاوین-نیوسام-امروز-تدابیر-ایمنی-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-گیتس-می-گوید-سناریوی-هوش-مصنوعی-کابوس-او-یکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -681,7 +701,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/الیزابت-وارن-در-حال-تیز-کردن-چاقوهای-خود-برای-صنعت/</loc>
+    <loc>https://recart.ir/news/الیزابت-وارن-در-حال-تیز-کردن-چاقوهای-خود-برای-صنعت-6b0386/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترنس-تائو-می-گوید-هوش-مصنوعی-شرایط-را-برای-دانش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-به-کلاس-علوم-کامپیوتر-استنفورد-رفتم-سوال-بزرگ-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fyre-fest-بیلی-مک-فارلند-را-در-زندان-فرود-آورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چهار-پیشرفت-نه-چندان-موفق-که-سال-2027-را-شکل/</loc>
+    <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گروه-موسیقی-یونیورسال-temasek-سرمایه-گذاری-مشترک-800-میلیون-دلاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیگ-برتر-کشتی-آزاد-بانک-شهر-با-درخشش-ستاره-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
