@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهام-انویدیا-به-طور-کامل-رشد-هوانگ-خود-را-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/the-game-awards-2026-همه-بزرگترین-اخبار-و-تریلرها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیانیه-جنسن-هوانگ-مدیر-عامل-شرکت-به-کنگره-را-بخوانید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-مصدومیت-در-بایرن-مونیخ-اولیسه-هم-مصدوم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاستین-تیمبرلیک-درباره-جنت-جکسون-بریتنی-اسپیرز-و-dwi-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mistletoe-murders-برای-فصل-4-گسترش-یافته-توسط-hallmark-تمدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راین-ویلسون-می-گوید-دفتر-او-را-از-بدهی-17000/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقره-نامزد-اسکار-به-اعماق-معدن-بولیوی-می-رود-جایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آدام-مک-کی-می-گوید-همه-از-سریال-جفری-اپستین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپرا-وینفری-جنیفر-لوپز-و-نوآ-وایل-نان-تست-برونلو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگر-کلسی-گرامر-می-گوید-آمریکایی-هایی-که-از-نظر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
