@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-دوباره-سراسری-و-اعتراض-دانشجویان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمیدرضا-غریبی-فعال-مدنی-اهل-ساوه-بازداشت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ضارب-سلمان-رشدی-به-۱۰-سال-زندان-دیگر-محکوم-شد/</loc>
+    <loc>https://recart.ir/news/افتخاری-تاریخی-برای-یک-قهرمان-چهارپا-سگ-نظامی-لهستانی-صاحب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مالیات-بر-ویپ-و-تنباکوی-گرم-شده-در-اتحادیه-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرانسه-و-چین-خواستار-بازگشایی-بدون-قیدوشرط-تنگه-هرمز-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بقایای-موشک-فضایی-چین-در-آسمان-شب-پرتغال-مشاهده-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نشست-چهارساعته-پوتین-از-حمله-خرس-ها-تا-تهدید-غرب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سوپرمارکت-ها-بانک-ها-ادارات-دولتی-استرالیا-از-یک-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/rocket-report-starlink-دیگر-به-falcon-9-متکی-نیست-سوپر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دانلود-قمار-ivf-هوش-مصنوعی-و-طرح-ضد-قاچاق-انویدیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چهار-پیشرفت-نه-چندان-موفق-که-سال-2027-را-شکل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-در-حال-نفوذ-به-ivf-است-ما-نمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تداوم-صدرنشینی-خاتون-بم-پرسپولیس-با-پیروزی-سه-گله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دریک-آرو-مدیر-اجرایی-a-r-برای-رهبری-استراتژی-خلاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوجو-سیوا-به-اینترنت-می-گوید-که-می-تواند-خط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-مالبای-را-به-عنوان-اولین-سریال-فرانسوی-کانادایی-فیلمنامه-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/26-بهترین-آلبوم-هیپ-هاپ-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-تریلر-دوبله-انگلیسی-witch-on-the-holy-night-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سوزان-هومل-مدیر-اجرایی-سابق-lionsgate-به-عنوان-رئیس-توزیع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/la-gradiva-پیشتاز-نامزدهای-جوایز-لومیر-فرانسه-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرصت-طلب-یک-فیلم-هیجان-انگیز-آرژانتینی-به-سبک-قصه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-traitors-u-k-برنامه-انتشار-فصل-5-تریلر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خائنان-برمی-گردد-بی-بی-سی-فصل-پنجم-را-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمدین-دانمارکی-از-خشم-درباره-سریال-شوخی-به-سبک-شوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sundance-bound-serra-boarded-by-cercamon-انحصاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-لومیر-اولین-فیلم-بریک-آتش-la-gradiva-نامزدهای-برتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پائولو-سورنتینو-با-اقتباس-از-سریال-حق-همه-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
