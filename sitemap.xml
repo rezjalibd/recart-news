@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-انصراف-رنجبر-مقابل-حریف-اسرائیلی-تا-حذف-حاجی-موسایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-فصل-بی-بی-با-قدردانی-ایرانیان-از-او-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تعطیلی-دوباره-در-ایران-شنبه-برای-مهار-آنفلوانزا-و-صرفه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کردها-و-جنگ-۴۰-روزه-آیا-طرحی-برای-سرنگونی-حکومت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-مانع-دستیابی-ایران-به-توانمندی-هسته-ای-خواهیم-شد/</loc>
+    <loc>https://recart.ir/news/محکومیت-مهاجم-سلمان-رشدی-به-۱۰-سال-حبس-اضافی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جمهوری-آذربایجان-از-تنش-ایران-و-آمریکا-چه-سودی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/طولانی-ترین-پرواز-جهان-و-شلوغ-ترین-مسیرها-سفرهای-هوایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +526,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانشمندان-پس-از-۸۰-سال-به-مکانی-ممنوعه-در-همسایگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استیون-بارتلت-با-نگاهی-فراتر-از-دفترچه-خاطرات-یک-مدیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-maytag-15-تخفیف-برای-لوازم-خانگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ریزش-تازه-سهام-فناوری-در-بازارهای-جهانی-همزمان-با-افزایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -642,6 +642,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-به-عنوان-شخصیت-سال-۲۰۲۶-مجله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/chatgpt-حساب-کاربران-مشکوک-به-رفتار-خشونت-آمیز-را-۲۴/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عامل-هوش-مصنوعی-instinct-برنامه-خود-را-قبل-از-حذف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سهراب-بختیاری-زاده-قهرمانی-پایان-فصل-مهم-است-نه-نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کمدین-دانمارکی-از-خشم-درباره-سریال-شوخی-به-سبک-شوی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/sundance-bound-serra-boarded-by-cercamon-انحصاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-brit-2027-برای-جمع-آوری-جایزه-مشارکت-برجسته-اولین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-روز-بد-کامرون-دیاز-از-طریق-کمدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
