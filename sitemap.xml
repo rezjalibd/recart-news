@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دستور-ویژه-دادستان-زابل-برای-شناسایی-و-برخورد-با-مرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احضار-و-تهدید-شماری-از-معترضان-دی-ماه-۱۴۰۴-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گروسی-جنگ-۱۲روزه-موفقیت-آمیز-و-ادامه-جنگ-اشتباه-بود/</loc>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-بانک-ها-نظامیان-و-ورزشکاران-روسیه-را-تحریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سه-دهه-پس-از-پایان-جنگ-بوسنی-هنوز-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -252,6 +262,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چهار-نفر-از-جمله-یک-ژنرال-ارتش-در-انفجار-خودرو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دهن-کجی-بزرگ-ترین-خودروساز-چین-به-لندروور-شاسی-بلند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپا-باید-به-هر-قیمتی-دوباره-مسلح-شود-مناظره-نمایندگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فراخوان-تولیدکنندگان-انیمیشن-اروپایی-برای-سهمیه-پخش-برای-کارتون-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هکر-آمریکایی-مدعی-نفوذ-به-سامانه-های-آنلاین-گذرنامه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پانچ-میمون-محبوب-جهان-در-باغ-وحش-ایچیکاوا-ژاپن-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محقق-پس-از-کشف-نقص-های-کنترل-مرزی-به-گذرنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-می-خواهید-از-نیش-پشه-جلوگیری-کنید-آبجو-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-موشک-فوق-سنگین-در-راه-فلوریدا-لاکهید-برای-آزمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کاناوارو-تا-جام-ملت-های-آسیا-سرمربی-تیم-ملی-ازبکستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گروه-the-weeknd-و-michael-mcdonald-را-برای-یک-دوئت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گرگوری-کاسونیچ-فیلمساز-elevate-entertainment-signs/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-بدترین-اجرای-جولیان-مور-بهترین-اجرای-او-تاکنون-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سباستین-استن-می-گوید-بتمن-2-به-ترتیب-زمانی-فیلمبرداری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-bioshock-در-مورد-memento-mori-reveal-و-چرا-کارگردان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سال-در-هالیوود-26-مورد-از-بهترین-داستان-های-thr/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/25-سالگی-آلبوم-rock-steady-گروه-no-doubt-رتبه-بندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/6-آلبوم-جدیدی-که-اکنون-باید-به-آنها-گوش-دهید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حال-حاضر-یک-مستند-درباره-موج-آبی-2026-وجود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آهنگ-gta-vi-the-weeknd-و-justice-my-only-vice/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-bfi-و-یونیورسال-نسل-بعدی-پروجکشنیست-های-فیلم-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
