@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-تازه-سپاه-درباره-انفجار-دو-نفتکش-در-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-انرژی-و-شیوع-آنفلوانزا-بار-دیگر-ایران-را-تعطیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-شکست-دادن-استقلال-سپاهان-قهرمان-لیگ-برتر-کشتی-فرنگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارشناسان-پیشین-سیا-و-پنتاگون-آمریکا-در-نبردها-پیروز-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیاده-روی-طولانی-یا-چند-نوبت-کوتاه-کدام-روش-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جمینای-نوت-بوک-حالا-با-مدل-های-جدید-گوگل-پاسخ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرویس-های-نقشه-نشان-برای-کسب-وکارهای-نوپا-و-خلاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترنس-تائو-می-گوید-هوش-مصنوعی-شرایط-را-برای-دانش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محدودیت-تازه-برای-آیفون-های-اقساطی-قطع-دسترسی-به-اپلیکیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-hellofresh-55-تخفیف-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تخفیف-birdfy-15-تخفیف-در-سراسر-سایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لیگ-برتر-کشتی-آزاد-بانک-شهر-با-درخشش-ستاره-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -877,6 +877,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/15-نکته-ای-که-احتمالا-درباره-داستان-کریسمس-نمی-دانستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یونیورسال-موزیک-temasek-سنگاپور-در-حال-برنامه-ریزی-800-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولیویا-رودریگو-با-به-نظر-می-رسد-بسیار-غمگین-سلطنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-تریلر-بازی-لیدی-گاگا-را-در-the-witcher-4/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
