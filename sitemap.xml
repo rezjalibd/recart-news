@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قبض-های-ناگهانی-کدام-کشورهای-اروپایی-بیشتر-در-پرداخت-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افزودن-آب-لیموترش-به-غذاهای-نشاسته-دار-می-تواند-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حفره-لایه-اوزون-بر-فراز-قطب-جنوب-بسته-شد-میراث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مدل-های-باز-اهمیت-دارند-و-تیم-ها-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پست-مالون-دهمین-سالگرد-stony-را-با-8-آهنگ-منتشر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عدالت-51-آهنگ-gta-vi-را-با-گروه-های-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-سلامتی-بازگشت-ستاره-های-نمایش-به-بار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/9-بزرگ-ترین-افشاگری-از-اولین-قسمت-های-تیمبرلیک-nsync/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fallout-فصل-3-را-به-اشتراک-می-گذارد-اسنیک-پیک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیدی-گاگا-نقش-ویچر-چهارم-را-در-جوایز-بازی-شگفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
