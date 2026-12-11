@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-آیزنکوت-را-به-کاخ-سفید-دعوت-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-پوتین-با-آتش-بس-در-اوکراین-برای-تعطیلات-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتانیاهو-از-قدرت-کنار-رفته-است-اما-از-هم-اکنون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشت-کشور-اروپایی-در-حال-ساخت-یک-خودروی-زرهی-موسوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپین-آف-موتورسیکلت-برقی-هارلی-دیویدسون-livewire-اعلام-ورشکستگی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cdc-سرانجام-همه-مرگ-و-میرهای-ناشی-از-سرخک-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/داده-های-faa-نشان-می-دهد-که-با-رسیدن-پهپادهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هک-اطلاعات-گذرنامه-شاهزاده-هری-بیل-گیتس-و-سایر-رهبران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خطرات-هوش-مصنوعی-قبل-از-استقرار-فناوری-نیاز-به-بررسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/محمد-نوازی-سرمربی-داماش-گیلان-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوئیس-میگل-تاریخ-ششم-را-در-estadio-gnp-seguros-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قوانین-موسیقی-کانتری-به-عنوان-گواهینامه-های-برتر-riaa-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-مردیث-باکستر-در-نشست-family-ties-در-nbc100-غایب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-مشکل-فیلم-هایی-مانند-naza-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملاقات-مجدد-تیموتی-شالامه-با-لوکا-گوادانینو-برای-داستان-کارآگاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/op-ed-آیا-یک-دسته-جدید-گرمی-می-تواند-به-گروه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-کانتری-راک-rabble-rousers-treaty-oak-revival-به-یک-رهبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
