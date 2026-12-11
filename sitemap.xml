@@ -666,6 +666,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانلود-قمار-ivf-هوش-مصنوعی-و-طرح-ضد-قاچاق-انویدیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-موشک-فوق-سنگین-در-راه-فلوریدا-لاکهید-برای-آزمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عقب-نشینی-مایکروسافت-پس-از-سال-ها-انتقاد-جست-وجوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تداوم-صدرنشینی-خاتون-بم-پرسپولیس-با-پیروزی-سه-گله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/la-gradiva-پیشتاز-نامزدهای-جوایز-لومیر-فرانسه-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-کشتن-کاسترو-آل-پاچینو-در-یک-تریلر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آنا-ویلکن-مدیر-سابق-اسپاتیفای-و-سونی-در-میان-سه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پائولو-سورنتینو-با-اقتباس-از-سریال-حق-همه-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پائولو-سورنتینو-کارگردان-پاپ-جوان-با-حق-همه-حق-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-پائولو-سورنتینو-به-تلویزیون-با-سریال-های-نتفلیکس-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
