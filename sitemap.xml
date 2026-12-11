@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دولت-لبنان-تسلیم-فشار-حزب-الله-برای-توقف-پرونده-قاچاق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آغاز-به-کار-دولت-آیزنکوت-مقابله-با-تهدیدهای-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایران-تردد-کشتی-هایی-را-که-به-بنادر-اسرائیل-رفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خارجه-فرانسه-پاریس-و-پکن-بر-لزوم-مهار-انسانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مصدومیت-محمد-صلاح-پیش-از-دیدار-ترابزون-اسپور---فنرباغچه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ششمین-روز-جست-وجو-در-هند-دوربین-محل-حضور-ببر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گادی-آیزنکوت-نخست-وزیر-جدید-اسرائیل-کیست/</loc>
+    <loc>https://recart.ir/news/نبرد-۱۵۰-میلیون-پوندی-آیا-رویارویی-فیوری-و-جاشوا-آغازگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روزهای-سخت-هندزفری-های-اقتصادی-کاربران-به-محصولات-پریمیوم-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/openai-برای-تیم-ipo-خود-استخدام-می-کند-دستمزد-325000/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -861,6 +861,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برای-اولین-بار-پس-از-13-سال-اتحاد-دوباره-بازیگران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/werwulf-رابرت-اگرز-اولین-واکنش-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جاستین-تیمبرلیک-جزئیات-جدایی-بریتنی-اسپیرز-را-می-گوید-اعتراف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-مستند-و-کنسرت-تور-پشت-صحنه-آریانا-گرانده-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
