@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مسمومیت-با-مونوکسید-کربن-در-ایران-۹۸-کشته-و-بیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/علیرضا-دبیر-امیررضا-معصومی-را-حذف-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -156,6 +161,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقف-فروش-مجدد-بلیط-d-c-هنوز-برای-اول-ژانویه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مزاحم-امروز-که-به-کریگ-ملوین-هجوم-آورد-و-او/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بحران-دارو-در-ایران-انتقال-محموله-از-هند-با-هواپیمای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمبود-گاز-و-تخلیه-اجباری-خوابگاه-ها-وقتی-دانشجویان-هزینه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گسترش-اعتراضات-دانشجویان-به-تعطیلی-دانشگاه-ها-و-تخلیه-اجباری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/google-s-synthid-detector-اکنون-در-حال-بررسی-فراداده-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-پس-از-شروع-موفقیت-آمیز-anthropic-به-اوایل-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/openai-می-گوید-که-gpt-6-3-astra-اکنون-به-صورت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/openai-gpt-6-3-astra-را-با-درک-صوتی-و-تصویری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
