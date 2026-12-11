@@ -196,6 +196,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بخش-آنلاین-gta-6-هنوز-آماده-نیست-انتشار-احتمالی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/8-سال-پیش-الکساندریا-اوکاسیو-کورتز-به-عنوان-یک-بارمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سریال-زندان-بلافاصله-در-نتفلیکس-موفق-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قاضی-درخواست-خطر-مضاعف-لوئیجی-مانگیونه-را-رد-کرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/gta-vi-heists-بازی-سال-در-جوایز-بازی-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/grand-theft-auto-vi-با-پیروزی-در-بازی-سال-رکورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازی-injustice-3-از-dc-برای-سال-2027-با-مبارزان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدونا-مگامیکس-35-دقیقه-ای-اعترافات-ii-را-رها-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیدی-گاگا-نقش-the-witcher-4-را-در-جوایز-بازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-the-office-برای-اولین-بار-پس-از-13-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
