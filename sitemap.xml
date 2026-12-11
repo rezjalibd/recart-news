@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وقتی-شوروی-پول-نوشابه-های-پپسی-را-با-زیردریایی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شلبی-سوپر-اسنیک-۲۰۲۷-رونمایی-شد-موستانگ-سرکش-با-موتور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دانشگاه-استرالیایی-فونتی-طراحی-کرد-که-جلوی-خزش-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازطراحی-بزرگ-android-auto-در-حال-شروع-به-کار-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پانچ-بچه-میمون-ماکاک-ژاپنی-و-ستاره-شبکه-های-اجتماعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,22 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-در-شرف-ایجاد-نابرابری-درآمدی-است-که-قبلا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فردا-سراسر-کشور-تعطیل-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-سرپناه-تا-استقلال-بررسی-تطبیقی-خانه-های-امن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/25-سالگی-آلبوم-rock-steady-گروه-no-doubt-رتبه-بندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/6-آلبوم-جدیدی-که-اکنون-باید-به-آنها-گوش-دهید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-حال-حاضر-یک-مستند-درباره-موج-آبی-2026-وجود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آهنگ-gta-vi-the-weeknd-و-justice-my-only-vice/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-bfi-و-یونیورسال-نسل-بعدی-پروجکشنیست-های-فیلم-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-لومیر-اولین-فیلم-بریک-آتش-la-gradiva-نامزدهای-برتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پائولو-سورنتینو-با-اقتباس-از-سریال-حق-همه-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پائولو-سورنتینو-کارگردان-پاپ-جوان-با-حق-همه-حق-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-پائولو-سورنتینو-به-تلویزیون-با-سریال-های-نتفلیکس-بر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سهراب-بختیاری-زاده-قهرمانی-پایان-فصل-مهم-است-نه-نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هلند-از-یک-فیلم-سوئدی-نتفلیکس-لذت-می-برد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
