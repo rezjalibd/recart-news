@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-گورهای-۶۳۰۰-ساله-کودکان-در-تپه-تاریخی-چشمه-علی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فاطمه-تدریسی-زندانی-سیاسی-به-زندان-کچویی-کرج-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حسین-طائب-ساختار-بسیج-در-پی-درخواست-مجتبی-خامنه-ای/</loc>
+    <loc>https://recart.ir/news/۴۷-سال-با-لبنان-و-فلسطین-و-دیگر-هیچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تشکیل-دولت-اقلیت-در-اسرائیل-آیزنکوت-با-۵۸-رای-موافق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-گلایه-از-وضعیت-باشگاه-غیبت-دو-روزه-محمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -856,6 +856,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میلو-ونتیمیلیا-هیدن-پانتییر-را-پس-از-مرگ-تکان-دهنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-گارفیلد-جلف-با-صدای-lamorne-morris-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/grand-theft-auto-vi-با-پیروزی-در-بازی-سال-رکورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-injustice-3-از-dc-برای-سال-2027-با-مبارزان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
