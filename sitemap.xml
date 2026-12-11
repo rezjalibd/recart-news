@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمیدرضا-غریبی-فعال-مدنی-اهل-ساوه-بازداشت-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-قله-گاز-و-برق-نیست-ناتوانی-جمهوری-اسلامی-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیزنکوت-نخست-وزیر-اسرائیل-شد-و-وعده-داد-با-تهدیدهای/</loc>
+    <loc>https://recart.ir/news/انفجار-خودرو-در-مرکز-شهر-کی-یف-دست-کم-چهار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مومیایی-ها-در-سال-۲۰۲۶-چه-رازهایی-را-برای-علم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشست-چهارساعته-پوتین-از-حمله-خرس-ها-تا-تهدید-غرب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-تودی-تعلیق-گفت-وگوهای-بودجه-اتحادیه-اروپا-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسرائیل-شامپاین-رقص-و-فشفشه-در-تل-آویو-به-مناسبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -666,6 +666,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-موشک-فوق-سنگین-در-راه-فلوریدا-لاکهید-برای-آزمایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-boox-palma-3-یک-دستگاه-خواندن-هوشمند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نحوه-مسدود-کردن-شخصی-در-tiktok/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ذره-ای-فراموش-شده-شاید-علت-وجود-ما-را-توضیح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیفون-۲۰-پرو-مکس-احتمالا-در-دو-مدل-متفاوت-عرضه/</loc>
+    <loc>https://recart.ir/news/تداوم-صدرنشینی-خاتون-بم-پرسپولیس-با-پیروزی-سه-گله-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازگشت-پائولو-سورنتینو-به-تلویزیون-با-سریال-های-نتفلیکس-بر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هلند-از-یک-فیلم-سوئدی-نتفلیکس-لذت-می-برد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
