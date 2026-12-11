@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشنواره-خواجه-عطا-بازخوانی-سنت-های-دریایی-و-زندگی-ساحل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گروسی-مذاکرات-درباره-خروج-مواد-هسته-ای-از-ایران-متوقف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدارس-و-دانشگاه-های-۹-استان-ایران-تا-پایان-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدارس-دانشگاه-ها-و-خوابگاه-های-دانشجویی-تهران-تا-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رامایانا-فیلم-پرفروش-205-میلیون-دلاری-هند-خدمات-اجاره-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولیویا-رودریگو-با-به-نظر-می-رسد-بسیار-غمگین-سلطنت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جان-مایر-مرگ-پدرش-را-در-99-سالگی-اعلام-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-ویدیویی-استراتژی-توسعه-پست-مالون-با-حضور-کابوی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
