@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-می-گوید-پوتین-از-تشدید-جنگ-دست-خواهد-کشید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیزنکوت-ران-پروسور-را-به-عنوان-سفیر-جدید-اسرائیل-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرزمین-های-فرادریایی-و-انتخابات-فرانسه-خداحافظی-ماکرون-تلاش-ملانشون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-نیرا-نامزد-اسپانیا-برای-هدایت-سازمان-جهانی-بهداشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
