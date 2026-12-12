@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تفتیش-تخت-و-زندگی-دختران-مجردی-که-در-مطب-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیشنهاد-۳۰۰-میلیون-دلاری-آمریکا-برای-ارسال-دارو-به-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بحران-سوخت-در-آستانه-زمستان-تعطیلی-دوباره-سراسر-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پزشکیان-خطاب-به-ترامپ-و-بسنت-کلید-برق-دست-خودم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-هرمان-میلر-40-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روز-بد-مدیرعامل-انویدیا-در-کنگره-نمایندگان-آمریکا-از-توضیحات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واتس-اپ-از-استیکرهای-صوتی-رونمایی-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-پرچم-دار-gpt-6-3-astra-با-درک-بومی-صوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/50-تخفیف-کدهای-تبلیغاتی-پیشبند-آبی-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکروسافت-می-گوید-پس-از-درخواست-توسعه-دهنده-بازی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مورگان-استنلی-می-گوید-برای-شعله-ور-کردن-مجدد-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/vmware-اکنون-برای-دسترسی-به-مقالات-پشتیبانی-به-ورودهای-تأیید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مریلند-وضعیت-اضطراری-اعلام-کرد-زیرا-حملات-سایبری-بر-وب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-هک-که-هر-کاربر-google-tasks-باید-بداند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
