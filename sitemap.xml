@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-مجرمان-سایبری-ایمیل-های-اسپم-را-از-آدرس-ایمیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محققان-حملات-سایبری-هوش-مصنوعی-را-با-بازی-های-ویدیویی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرتفع-ترین-رشته-کوه-جنوبگان-زمانی-بخشی-از-تگزاس-امروزی/</loc>
+    <loc>https://recart.ir/news/رونالدو-گل-شماره-۹۸۹-را-هم-به-ثمر-رساند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیروزی-چهار-گله-پرسپولیس-مقابل-تیم-ملی-زیر-۲۳-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
