@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چه-کارت-گرافیکی-میان-رده-در-نظر-گرفته-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-سکوت-نگران-کننده-در-فاصله-یک-روز-نوری-وویجر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیفون-شما-می-تواند-با-carplay-کار-کند-تا-مکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-ویژگی-nothing-phone-که-باید-بعد-از-به-روزرسانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رضایت-بخش-ترین-خودروهای-جهان-مشخص-شدند/</loc>
+    <loc>https://recart.ir/news/زنوزی-نمی-خواهم-در-فوتبال-ایران-مالک-باشم-تراکتور-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوهر-ما-را-به-ابتدای-پایان-بازمی-گرداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-موسیقی-boston-calling-دوباره-به-تعویق-افتاد-وعده-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
