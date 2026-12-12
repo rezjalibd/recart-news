@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آخرین-فرصت-وینیسیوس-آزمون-دوباره-ستاره-برزیلی-در-برنابئو-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انفجار-در-کارخانه-مواد-منفجره-در-صربستان-۷-کشته-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مصاحبه-اختصاصی-یورونیوز-با-شرکت-کم-نام-پهپادهای-اوکراینی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایران-و-غزه-دو-پرونده-گشوده-ترامپ-آیزنکوت-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-آیزنکوت-را-به-کاخ-سفید-دعوت-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-پوتین-با-آتش-بس-در-اوکراین-برای-تعطیلات-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرد-زمان-خود-امانوئل-مار-لا-گرادیوا-ساخته-مارین-آتلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جوایز-لومیر-فرانسه-نامزدهای-اصلی-la-gradiva-و-de-gaulle/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-dog-stars-فیلمنامه-ای-که-ریدلی-اسکات-و-مارک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-جزییات-yo-la-tengo-بهار-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
