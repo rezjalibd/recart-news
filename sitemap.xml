@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اکسیوس-از-رد-پیشنهاد-دارویی-آمریکا-توسط-سپاه-خبر-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اداره-وضعیت-اضطراری-صربستان-شمار-زخمی-های-انفجار-در-بلگراد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حسابرسی-دریافته-است-که-دو-سوم-از-مراکز-داده-پیشنهادی/</loc>
+    <loc>https://recart.ir/news/سنای-آمریکا-با-تصویب-لایحه-بودجه-مانع-تعطیلی-دولت-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترور-۱۸-صدور-حکم-بازداشت-سه-نئونازی-در-آلمان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کنگره-آمریکا-بدون-تصویب-بودجه-اضافی-برای-جنگ-با-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,6 +482,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-لندرور-دیفندر-کلاسیک-با-موتور-۷۰۰-اسب-بخاری-گران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یکی-از-بنیانگذاران-آنتروپیک-از-طریق-حساب-های-ترامپ-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازار-بدهی-ترمز-تجارت-هوش-مصنوعی-را-به-هم-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خلبان-الهام-گرفته-از-cable-guy-در-hulu-حرکت-نمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آرشیو-فیلم-چین-روی-بازیابی-هوش-مصنوعی-شرط-بندی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هیاهوی-زیادی-درباره-سالاد-خرچنگ-بتنی-فرانکل-برداشت-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چارلی-کاکس-می-گوید-دردویل-بالقوه-در-بازسازی-مرا-نگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
