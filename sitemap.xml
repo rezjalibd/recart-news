@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-وزارت-بهداشت-۲۵-درصد-ایرانیان-دست-کم-یک-اختلال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-ایران-در-حملات-سایبری-مشارکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پارسا-محمودی-کولبر-۱۵-ساله-بر-اثر-سرمازدگی-جان-باخت/</loc>
+    <loc>https://recart.ir/news/کاخ-سفید-تمدید-آتش-بس-تجاری-با-چین-و-مسیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاکستان-در-پی-تقویت-روابط-امنیتی-با-بریتانیا-و-گسترش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیروزی-ونس-قطعی-نیست-تردید-برخی-جمهوری-خواهان-درباره-شانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لجر-به-کاربران-taproot-می-گوید-که-وجوه-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-ابزار-و-سرویس-محبوبی-که-در-سال-2026-پشتیبانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-تنظیمات-می-تواند-به-جلوگیری-از-جاسوسی-تلویزیون-هوشمند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-هدفون-بلوتوث-خود-را-به-نینتندو-سوییچ-متصل-کنیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/امتیاز-دوره-برنهام-به-میامی-می-رود-تا-در-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-لپ-تاپ-ویندوز-شما-دارای-صفحه-مشکل-است-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمرین-آفلاین-آزمون-های-حقوقی-در-پارسی-آکادمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-سوال-هوش-مصنوعی-واقعا-چقدر-انرژی-مصرف-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-روز-آیفون-و-آیپد-21-آذر-1405/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایسلا-فیشر-یک-شهرت-شگفت-انگیز-برای-یک-ستاره-هالیوود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تعطیلی-دولت-با-رای-سنا-جلوگیری-شد-اما-انگیزه-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتنی-اسپیرز-یک-رودخانه-بر-فراز-فیلم-جاستین-تیمبرلیک-گریه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
