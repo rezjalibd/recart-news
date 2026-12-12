@@ -446,6 +446,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/باکس-آفیس-صفر-پس-از-میلاد-تولد-مسیح-با-6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باکس-آفیس-zero-a-d-با-6-28-میلیون-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتفلیکس-با-قراردادی-حداکثر-۴-میلیارد-دلاری-حق-پخش-جام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-صورت-های-مالی-و-گزارش-حسابرس-درآمدهای-نصر-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
