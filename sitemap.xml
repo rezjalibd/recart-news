@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پاکستان-در-پی-تقویت-روابط-امنیتی-با-بریتانیا-و-گسترش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیروزی-ونس-قطعی-نیست-تردید-برخی-جمهوری-خواهان-درباره-شانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شکایت-اتحادیه-باشگاه-های-اروپا-از-یوفا-آیا-قوانین-رقابتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-قانون-داروهای-حیاتی-را-تصویب-کرد-کمبود-داروهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انجماد-تومور-به-جای-جراحی-نتایج-امیدوارکننده-روش-جدید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوشی-مرموز-شیائومی-با-دو-تراشه-ی-قدرتمند-در-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-امنیت-ملی-تا-رفاه-اجتماعی-غول-های-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/discord-در-حال-حذف-electron-برای-یک-مشتری-جدید-مبتنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ars-به-دنبال-استخدام-یک-خبرنگار-ارشد-هوش-مصنوعی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کارت-microsd-express-برای-switch-2-ارزان-ترین-کارتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
