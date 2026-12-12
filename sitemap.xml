@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-کمک-نظامی-به-سوریه-می-تواند-به-مقابله-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تعطیلات-زمستانی-در-قزاقستان-پنج-مقصد-برای-سفر-در-فصل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپانیا-دوباره-در-کانون-بحث-مهاجرت-اتحادیه-اروپا-رکوردشکنی-ورود/</loc>
+    <loc>https://recart.ir/news/اولویت-های-نسل-زد-چگونه-تغییر-کرده-و-چه-عواملی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-41-سالگی-به-یک-شهر-ساحلی-اروپایی-نقل-مکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اروپا-در-رقابت-های-کوانتومی-دست-بالا-را-دارد-حالا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/50-تخفیف-کدهای-تبلیغاتی-پیشبند-آبی-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-هک-که-هر-کاربر-google-tasks-باید-بداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپیس-ایکس-در-حال-ساخت-یک-دیوار-64-فوتی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
