@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترکیه-حملات-اسرائیل-علیه-غیرنظامیان-در-جنوب-سوریه-را-محکوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-بیش-از-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اکسیوس-سپاه-پیشنهاد-آمریکا-برای-ارسال-دارو-و-بنزین-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انفجار-ابرنفتکش-در-تنگه-هرمز-سپاه-پاسداران-حامل-۲-میلیون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -526,6 +526,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گام-تازه-برای-ریال-دیجیتال-تغییر-بزرگ-در-پرداخت-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واریز-سود-سهام-عدالت-متوفیان-به-مرحله-اجرا-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-21-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-لپ-تاپ-ویندوز-شما-دارای-صفحه-مشکل-است-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تمرین-آفلاین-آزمون-های-حقوقی-در-پارسی-آکادمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جایگزینی-برای-dram-حافظه-دوبعدی-جدید-چین-می-تواند-مصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فشرده-سازی-چشمگیر-qwen4-مدل-alibaba-حالا-با-فقط-۳/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واتس-اپ-در-حال-راه-اندازی-ابزار-هشدار-کلاهبرداری-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
