@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مصاحبه-اختصاصی-یورونیوز-با-شرکت-کم-نام-پهپادهای-اوکراینی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجار-در-کارخانه-مواد-منفجره-در-صربستان-شماری-کشته-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-پوتین-با-آتش-بس-در-اوکراین-برای-تعطیلات-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-ارتش-آمریکا-به-یک-قایق-مظنون-به-قاچاق-مواد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انیمیشن-بالا-در-دنیای-واقعی-پرواز-۸-ساعته-یک-خانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چالش-ترید-بیتراکس-فشار-مهلت-زمانی-ندارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشخصات-سهند-اتوماتیک-پارس-خودرو-تفاوت-تیپ-های-e-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-جدید-openai-با-مفهوم-زمان-آشنا-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۸۵-هزار-دانش-آموز-در-دو-ماه-از-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینترنت-کانال-ها-و-گروه-های-شاد-رایگان-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
