@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مارکا-نزدیکان-وینیسیوس-او-را-به-جدایی-از-رئال-مادرید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هانسی-فلیک-درباره-احتمال-قهرمانی-بارسلونا-هنوز-راه-درازی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشاگران-نتفلیکس-به-شدت-از-سریال-های-مربوط-به-قتل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آل-لئونگ-بازیگر-نقش-هنچمن-در-فیلم-های-die-hard/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
