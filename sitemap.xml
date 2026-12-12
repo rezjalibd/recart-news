@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دستور-تعطیلی-از-بالا-دو-شب-مقاومت-دانشجویان-در-خوابگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-در-حملات-سایبری-به-کشورهای-غربی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/درگیری-در-کوی-دانشگاه-تهران-اعتراض-ها-به-تخلیۀ-خوابگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غرور-ملی-محصول-موفقیت-یا-تسکینی-برای-ناکامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-پسر-کریستیانو-خواهرزاده-رونالدو-هم-به-تیم-ملی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پوجدمون-آزاد-در-بارسلون-وقتی-که-جنبش-استقلال-طلب-کاتالونیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فینال-فصل-سوم-پرسی-جکسون-هرا-از-مینگ-نا-ون-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-درباره-نوشتن-آهنگ-های-تئاتر-موزیکال-برای-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
