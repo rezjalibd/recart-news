@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وال-استریت-ژورنال-ترامپ-توافق-هسته-ای-با-ریاض-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیراندازی-در-یک-مرکز-اسلامی-در-شهر-میلواکی-آمریکا-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چهار-نفر-از-جمله-یک-ژنرال-ارتش-در-انفجار-خودرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-در-مراسمی-در-کاخ-سفید-ملانیا-ترامپ-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
