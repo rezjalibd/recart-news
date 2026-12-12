@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-در-حملات-سایبری-به-کشورهای-غربی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-به-نقش-جمهوری-اسلامی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برکناری-بی-بی-پس-از-۱۷-سال-زمامداری-واکنش-شهروندان/</loc>
+    <loc>https://recart.ir/news/آنتونی-جاشوا-با-شکست-تایسون-فیوری-برای-سومین-بار-قهرمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویدئو-دود-و-خانه-های-آسیب-دیده-پس-از-انفجار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -231,7 +241,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ویدئو-دود-و-خانه-های-آسیب-دیده-پس-از-انفجار/</loc>
+    <loc>https://recart.ir/news/ویدئو-دود-و-خانه-های-آسیب-دیده-پس-از-انفجار-2b1390/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پس-از-توافق-با-مارتینز-لوپتگی-از-تیم-ملی-قطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روی-کار-آمدن-آیزنکوت-سیاست-اسرائیل-در-قبال-ایران-احتمالا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیزنکوت-از-آغاز-فصلی-جدید-برای-اسرائیل-خبر-داد-رهبران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رقیب-۱۰-میلیارد-دلاری-اوپن-ای-آی-دستیار-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشخصات-اطلس-پلاس-اتوماتیک-سایپا-موتور-۹۱-اسب-بخاری-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کد-تبلیغاتی-انبار-ورزشکاران-در-دسامبر-2026-ذخیره-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-booking-com-20-تخفیف-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
