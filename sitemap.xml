@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کامبیز-اقبالی-به-دلیل-نقض-تحریم-های-آمریکا-به-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-محمدصالح-محمدی-از-معترضان-دی-ماه-به-۱۰-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/احضار-و-تهدید-شماری-از-معترضان-دی-ماه-۱۴۰۴-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عضو-مجلس-خبرگان-مسئولان-باید-با-بی-حجابی-فساد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۱-آذر-۱۴۰۵-۱۲-دسامبر-۲۰۲۶---نیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-صنایع-و-معادن-مجلس-گرانی-خودرو-هیچ-ارتباطی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -487,6 +492,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مسابقه-آنلاین-گل-یا-پوچ-شاه-گلد-از-میلی-طلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انویدیا-پس-از-سقوط-سهامش-سهام-اضافی-را-به-استخدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-هدایای-گجت-فیل-سفید-زیر-50-دلار-که-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فضانورد-نامه-های-دیگران-به-آرتور-سی-کلارک-برای-دیجیتالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدایا-برای-دوستداران-کتاب-2026-کتابخوان-های-الکترونیکی-لوازم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حفاری-بدون-مته-آیا-ذوب-سنگ-ها-با-لیزر-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سند-جرایم-سایبری-ابلاغ-شد-بیمه-امنیت-فضای-مجازی-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-جدید-openai-با-مفهوم-زمان-آشنا-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
