@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جدیدترین-پروژه-یکی-از-بنیانگذاران-zoox-یک-ربات-تحویل-دهنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پایان-درآمد-اشتراکی-آهنگ-های-هوش-مصنوعی-در-یوتیوب-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اگر-در-ماه-گذشته-از-هر-یک-از-این-وب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-گوکش-در-ژنو-جاوگیر-سینداروف-قهرمان-شطرنج-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/7-چیزی-که-از-مستند-خاطرات-آفتاب-ابدی-ساخت-تور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/امیلی-در-پاریس-آخرین-فصل-خود-را-جشن-می-گیرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-weeknd-xaviersobased-و-تمام-آهنگ-هایی-که-این-هفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
