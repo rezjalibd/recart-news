@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-گزارش-آکسیوس-درباره-پیشنهاد-آمریکا-برای-ارسال-دارو-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجید-سعیدی-عکاس-خبری-در-اعتراض-به-ادامه-بازداشت-اعتصاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتراضات-دانشجویان-به-تعطیلی-دانشگاه-ها-و-تخلیه-اجباری-خوابگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تداوم-بازداشت-و-بی-خبری-از-دلال-نعیمی-شهروند-بهایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیکسا-معرفی-شد-هدف-گذاری-برای-استخدام-۲۵-هزار-متخصص/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چین-از-ماجرای-جنسن-هوانگ-چه-نتیجه-ای-گرفت-سوالاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدیرعامل-سابق-فولکس-واگن-ارزش-برخی-خودروهای-برقی-چینی-ممکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قابلیت-نمایشگر-حریم-خصوصی-احتمالا-به-آیفون-۲۱-می-آید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
