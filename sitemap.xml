@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-لیسبون-تا-رم-اعتراض-ها-به-بحران-مسکن-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واردات-خودرو-به-مناطق-آزاد-تا-اطلاع-ثانوی-ممنوع-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فست-فودهای-زنجیره-ای-تعطیلات-روی-نوستالژی-شرط-بندی-می/</loc>
+    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <loc>https://recart.ir/news/آیا-باید-پنل-های-خورشیدی-قابل-حمل-را-یک-شبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نصر-کشور-ملاک-تعیین-حق-رأی-شرکت-ها-را-تغییر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرماندار-ایالت-مریلند-در-پی-افزایش-حملات-سایبری-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
