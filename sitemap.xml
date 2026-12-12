@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هزینه-تعویض-باتری-مک-بوک-پرو-بدون-گارانتی-چقدر-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نمایشگر-و-داک-در-یک-دستگاه-مانیتور-حرفه-ای-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لجر-به-کاربران-taproot-می-گوید-که-وجوه-خود-را/</loc>
+    <loc>https://recart.ir/news/هانسی-فلیک-درباره-احتمال-قهرمانی-بارسلونا-هنوز-راه-درازی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسکات-پترسون-حضور-در-فیلم-gilmore-girls-doc-برای-hbo/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارول-جی-رویا-به-حقیقت-می-پیوندد-از-رقصنده-کور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
