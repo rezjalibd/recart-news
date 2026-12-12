@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-ایران-در-حملات-سایبری-مشارکت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجار-مرگبار-در-کارخانه-تولید-مهمات-در-صربستان-۱۱-کشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پارسا-محمودی-کولبر-۱۵-ساله-بر-اثر-سرمازدگی-جان-باخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فدراسیون-فوتبال-مراجعه-باشگاه-ها-به-دادگاه-های-عمومی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۱-آذر-۱۴۰۵-۱۲-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نتفلیکس-با-قراردادی-حداکثر-۴-میلیارد-دلاری-حق-پخش-جام/</loc>
+    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <loc>https://recart.ir/news/امتیاز-دوره-برنهام-به-میامی-می-رود-تا-در-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هزاران-سند-داخلی-سامسونگ-در-یک-حمله-سایبری-جدید-فاش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسکات-پترسون-حضور-در-فیلم-gilmore-girls-doc-برای-hbo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بریتنی-اسپیرز-یک-رودخانه-بر-فراز-فیلم-جاستین-تیمبرلیک-گریه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلوم-پیوندهای-خانوادگی-مردیث-باکستر-nbc100-را-از-دست-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
