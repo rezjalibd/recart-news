@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیزنکوت-ران-پروسور-را-به-عنوان-سفیر-جدید-اسرائیل-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استقبال-از-رفتن-نتانیاهو-تردید-درباره-آیزنکوت-روزنامه-های-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آبراه-کلودیو-در-رم-کارگاه-مرمت-برای-نخستین-بار-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-لیسبون-تا-رم-اعتراض-ها-به-بحران-مسکن-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-خودروها-را-هم-گران-تر-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مسابقه-آنلاین-گل-یا-پوچ-شاه-گلد-از-میلی-طلا/</loc>
+    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <loc>https://recart.ir/news/محققان-حملات-سایبری-هوش-مصنوعی-را-با-بازی-های-ویدیویی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-برنامه-مخفی-glowbar-disco-googlebook-را-پیدا-و-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هفت-کار-حیرت-انگیز-که-زنبورها-با-مغز-کوچک-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیفون-شما-دارای-یک-ژیروسکوپ-داخلی-است---در-اینجا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اگر-اشتراک-های-youtube-شما-در-فید-شما-نشان-داده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگرانی-بخش-خصوصی-از-رقابت-با-صاحبان-زیرساخت-اپراتورهای-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایش-مزاحم-امروز-که-با-کریگ-ملوین-روبرو-شد-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کجا-می-توان-ufc-335-را-استریم-کرد-اولیویرا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیروزی-چهار-گله-پرسپولیس-مقابل-تیم-ملی-زیر-۲۳-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-پسر-کریستیانو-خواهرزاده-رونالدو-هم-به-تیم-ملی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پوجدمون-آزاد-در-بارسلون-وقتی-که-جنبش-استقلال-طلب-کاتالونیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
