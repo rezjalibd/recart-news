@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-هفت-کشته-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همه-هزینه-های-ایران-در-سوریه-را-پس-می-گیریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/احضار-مریم-حقیقت-شاعر-ایرانی-به-دادگاه-برای-اجرای-حکم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-بسنت-به-بحران-سلامت-در-ایران-اکسیوس-سپاه-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجار-ابرنفتکش-در-تنگه-هرمز-سپاه-پاسداران-حامل-۲-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متری-پنج-میلیارد-تومان-قیمت-پیشنهادی-هتل-فرشته-تهران-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +526,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واریز-سود-سهام-عدالت-متوفیان-به-مرحله-اجرا-رسید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هم-بنیان-گذار-آنتروپیک-۲۰-میلیون-سهم-این-شرکت-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ورود-بی-سروصدای-فیدلیتی-xb1-به-بازار-فاصله-۵-۴/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-بودجه-تارا-۳-۹-میلیاردی-چه-خودرویی-می-توان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-موهایم-را-رنگ-می-کردم-تا-بتوانم-در-محل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -576,31 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فست-فودهای-زنجیره-ای-تعطیلات-روی-نوستالژی-شرط-بندی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-زیر-حماقت-سالادگیت-خرچنگ-درسی-از-آداب-و-رسوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-از-کار-افتاده-ام-و-خانواده-ثروتمندم-از-کمک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-با-قراردادی-حداکثر-۴-میلیارد-دلاری-حق-پخش-جام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-صورت-های-مالی-و-گزارش-حسابرس-درآمدهای-نصر-تهران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-روز-آیفون-و-آیپد-21-آذر-1405/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هزاران-سند-داخلی-سامسونگ-در-یک-حمله-سایبری-جدید-فاش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راهی-برای-افزایش-بازدهی-تولید-دانشمندان-چینی-کانال-های-پنهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فونت-sans-ai-معرفی-شد-خوانا-برای-انسان-و-بی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشخصات-سهند-s-پارس-خودرو-نسخه-پایه-با-موتور-۹۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سیستم-عامل-متن-باز-reactos-راهی-برای-اجرای-برنامه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-چالش-ریویان-تسلا-fsd-را-امتحان-کردم-من-تسلا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هکرهای-نخبه-نحوه-استفاده-از-مدل-های-ai-منتشر-نشده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-گلکسی-s26-fe-محافظه-کاری-بیش-ازحد-در-بازاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنگ-ایران-می-تواند-نظم-جهانی-انرژی-جدید-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-سرپناه-تا-استقلال-بررسی-تطبیقی-خانه-های-امن-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-نتایج-فوتبال-امروز-در-ورزش-سه-کدام-تیم-برنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ملانی-لینسکی-جنگ-تیم-جلیقه-زرد-در-آهنگ-کارائوکه-کلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوون-ساوا-ریکو-ناستی-به-بنزین-از-کارگردان-slc-punk/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
