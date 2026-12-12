@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جواد-نکونام-در-گفتگو-با-آ-اس-وضعیت-ایران-خوب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-کشی-در-کرمانشاه-سمیرا-جلکاره-به-دست-دامادش-کشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تهدید-آیزنکوت-توسط-عضو-مجلس-مسیر-نتانیاهو-را-برود-هزینه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وعده-وزیر-علوم-فردا-مجوز-حضور-دانشجویان-کارشناسی-در-خوابگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زمان-بازگشت-به-fortnite-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خطرات-امنیتی-هوش-مصنوعی-پنجره-بسته-شدن-خطر-ایجاد-کرده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نسخه-جدید-وب-اپلیکیشن-شاتل-موبایل-من-عرضه-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رقیب-۱۰-میلیارد-دلاری-اوپن-ای-آی-دستیار-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشخصات-اطلس-پلاس-اتوماتیک-سایپا-موتور-۹۱-اسب-بخاری-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پردازنده-core-ultra-9-4970k-bfc-اینتل-در-گیک-بنچ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
