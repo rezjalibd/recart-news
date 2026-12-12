@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استقلال-۲-۰-شمس-آذر-تیم-سهراب-با-یک-بازی-کمتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-گاز-در-ایران-تعطیلی-مدارس-و-بازگشت-بخاری-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نهادهای-حقوق-بشری-خواستار-رای-مثبت-به-قطعنامه-حقوق-بشر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-توانایی-ایران-برای-اعمال-فشار-از-طریق-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-استفاده-از-تلیفون-برای-دیجیتالی-کردن-نگاتیوهای-قدیمی-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوهر-ما-را-به-ابتدای-پایان-بازمی-گرداند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جشنواره-موسیقی-boston-calling-دوباره-به-تعویق-افتاد-وعده-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الکس-گیبنی-کارگردان-ماسک-درباره-تلاش-ایلان-برای-انکار-اینکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فینال-فصل-سوم-پرسی-جکسون-هرا-از-مینگ-نا-ون-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-درباره-نوشتن-آهنگ-های-تئاتر-موزیکال-برای-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-هاربر-در-مورد-اتحاد-مجدد-با-کریستن-بل-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
