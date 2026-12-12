@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/منابع-عربی-آمریکا-برای-اجرای-طرح-ابتکار-حاکمیت-لبنان-آماده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-بیش-از-۱۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترکیه-حملات-اسرائیل-علیه-غیرنظامیان-در-جنوب-سوریه-را-محکوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پلیس-میلواکی-جامعه-مسلمانان-هدف-تیراندازی-در-یک-مرکز-اسلامی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-ادعای-چین-درباره-گسترش-روابط-نظامی-دو-کشور-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یهودیان-سوریه-برای-نخستین-بار-پس-از-یک-دهه-جشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ko-amp-شرکت-teenage-engineering-تقریبا-یک-ناک-اوت-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-لپ-تاپ-ویندوز-شما-دارای-صفحه-مشکل-است-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جایگزینی-برای-dram-حافظه-دوبعدی-جدید-چین-می-تواند-مصرف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-مستندهای-موسیقی-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/7-چیزی-که-از-مستند-خاطرات-آفتاب-ابدی-ساخت-تور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملانی-لینسکی-جنگ-تیم-جلیقه-زرد-در-آهنگ-کارائوکه-کلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
