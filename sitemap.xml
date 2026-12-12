@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجید-سعیدی-عکاس-خبری-در-اعتراض-به-ادامه-بازداشت-اعتصاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معین-هرگلی-قربانی-تیراندازی-بسیج-و-محروم-از-خاکسپاری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دو-نماینده-مجلس-از-تلاش-ایران-برای-ساخت-سلاح-هسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کامبیز-اقبالی-به-دلیل-نقض-تحریم-های-آمریکا-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تداوم-بازداشت-و-بی-خبری-از-دلال-نعیمی-شهروند-بهایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مولوی-عبدالحمید-بخش-بزرگی-از-مردم-با-اعدام-ها-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دستور-ویژه-دادستان-زابل-برای-شناسایی-و-برخورد-با-مرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احضار-و-تهدید-شماری-از-معترضان-دی-ماه-۱۴۰۴-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معاون-بانک-مرکزی-برنامه-توسعه-ریال-دیجیتال-در-حال-اجراست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۱-آذر-۱۴۰۵-۱۲-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پس-از-ماه-ها-گرانی-سرسام-آور-قیمت-تراشه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/premier-inn-gumtree-و-jet2-از-جمله-شرکت-هایی-هستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اینترنت-گروه-ها-و-کانال-ها-برای-همه-کاربران-اپراتورها/</loc>
+    <loc>https://recart.ir/news/پیروزی-چهار-گله-پرسپولیس-مقابل-تیم-ملی-زیر-۲۳-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الکس-گیبنی-کارگردان-ماسک-درباره-تلاش-ایلان-برای-انکار-اینکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فینال-فصل-سوم-پرسی-جکسون-هرا-از-مینگ-نا-ون-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
