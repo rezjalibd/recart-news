@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-صادرات-نفت-ایران-به-چین-عملا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تظاهرات-در-شهرهای-آلمان-اعتراضات-سراسری-علیه-حزب-راست-گرای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شکایت-تراکتور-از-ناظر-مسابقه-داور-و-فجرسپاسی-به-دلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سخنگوی-کمیسیون-انرژی-مجلس-دانشگاه-ها-برای-ادامه-فعالیت-صنایع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روستای-قلعه-بالا-در-فهرست-بهترین-روستاهای-گردشگری-جهان/</loc>
+    <loc>https://recart.ir/news/ترامپ-در-پایان-نشست-گروه-۲۰-میزبان-ضیافت-شامی-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمریکا-کمک-نظامی-به-سوریه-می-تواند-به-مقابله-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-سعی-کردم-خرید-کریسمس-خود-را-در-costco-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/zero-a-d-the-birth-of-christ-افتتاحیه-نزدیک-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-ساینا-تا-ری-را-قیمت-کارخانه-۶-خودروی-داخلی/</loc>
+    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <loc>https://recart.ir/news/رضایت-بخش-ترین-خودروهای-جهان-مشخص-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مشخصات-سهند-s-پارس-خودرو-نسخه-پایه-با-موتور-۹۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/7-هدیه-عالی-برای-هر-کاربر-آیفون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
