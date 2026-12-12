@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مارسکا-همه-جزئیات-کوچک-به-ضرر-منچسترسیتی-رقم-می-خورند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آناتومی---کنفرانس-وانزه-راه-حل-نهایی-هیتلر-برای-یازده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انفجار-مهیب-در-کارخانه-تولید-مواد-منفجره-در-صربستان-صدها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاسخ-مدیر-minimax-به-طرح-محدودکننده-آمریکا-مدل-های-متن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/brooklyn-s-pioneer-works-می-گوید-از-میزبانی-مهمانی-palantir/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nothing-headphone-1-pro-در-مقابل-apple-airpods-max-2/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هزینه-تعویض-باتری-مک-بوک-پرو-بدون-گارانتی-چقدر-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حیوانات-ممکن-است-درکی-از-سوگواری-نداشته-باشند-نتیجه-مطالعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-شده-است-که-openai-شاهد-کاهش-شدید-درآمد-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعداد-جدید-آب-و-برق-openai-تصویر-بزرگ-را-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
