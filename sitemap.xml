@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بسنت-می-گوید-حکومت-ایران-نیروهای-نیابتی-را-بر-برق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بسنت-حکومت-ایران-نیروهای-نیابتی-را-بر-برق-و-موشک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دو-نماینده-مجلس-از-تلاش-ایران-برای-ساخت-سلاح-هسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاساژ-علاءالدین-از-فهرست-ساختمان-های-بحرانی-خارج-شد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیفون-شما-می-تواند-با-carplay-کار-کند-تا-مکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تحقیق-جدید-مصرف-غذاهای-فوق-فرآوری-شده-می-تواند-سرعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رضایت-بخش-ترین-خودروهای-جهان-مشخص-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/skylight-buddy-ابزاری-مناسب-برای-کودکان-است-که-کارهای-روزمره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
