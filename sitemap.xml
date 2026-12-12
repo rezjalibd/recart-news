@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-جوانان-اروپایی-می-خواهند-کسب-وکار-خود-را-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-امنیتی-سفارت-های-آمریکا-در-خاورمیانه-درباره-حملات-حوثی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-توطئه-حمله-به-کنیسه-ها-تا-جاسوسی-از-دیپلمات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-اسباب-بازی-آنلاین-برای-کریسمس-اتحادیه-اروپا-به-والدین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تماشا-کنید-نصب-ios-27-روی-گوشی-لوسیا-در-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-گوشی-امروز-۲۱-آذر-میان-رده-محبوب-سامسونگ-گران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیش-بینی-اقلیم-شناسان-۲۰۲۷-به-احتمال-قوی-گرم-ترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داده-های-faa-نشان-می-دهد-که-با-رسیدن-پهپادهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-پهپادهای-تحویلی-ایالات-متحده-شکایات-صوتی-بی-سابقه-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-کار-گوکش-در-ژنو-جاوگیر-سینداروف-قهرمان-شطرنج-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/guns-n-roses-سه-تلاش-برای-افتتاح-کنسرت-استادیوم-ملبورن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدام-آهنگ-رتبه-اول-را-در-جدول-پایان-سال-billboard/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/15-هنرمند-بیلبوردی-که-به-عنوان-ستارگان-رسانه-های-اجتماعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
