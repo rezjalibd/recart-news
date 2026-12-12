@@ -41,6 +41,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهروند-ایرانی-آمریکایی-با-اتهام-فروش-میلیون-ها-دلار-گیفت-کارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیرعامل-دیوار-تغییر-ملاک-حق-رای-در-انتخابات-نصر-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,17 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنگ-ایران-چگونه-بازار-جهانی-تسلیحات-را-تغییر-داد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مسن-ترین-فرد-در-جهان-در-سن-۱۱۷-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/اسپانیا-استقبال-ایستاده-از-پوجدمون-در-بازگشت-به-پارلمان-کاتالونیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چری-با-شاسی-بلند-لوکس-۴۷۳-اسب-بخاری-وارد-بازار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-جوانان-اروپایی-می-خواهند-کسب-وکار-خود-را-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-امنیتی-سفارت-های-آمریکا-در-خاورمیانه-درباره-حملات-حوثی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/6-ابزار-فنی-که-می-تواند-به-محافظت-از-بسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-های-طرفداران-هوش-مصنوعی-هیچ-یک-از-جذابیت-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلایندگی-دیتاسنتر-ایلان-ماسک-آن-قدر-زیاد-است-که-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
