@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بسنت-حکومت-ایران-نیروهای-نیابتی-را-بر-برق-و-موشک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتانیاهو-از-آیزنکوت-خواست-فورا-به-جمهوری-اسلامی-حمله-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاساژ-علاءالدین-از-فهرست-ساختمان-های-بحرانی-خارج-شد-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کامبیز-اقبالی-به-دلیل-نقض-تحریم-های-آمریکا-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -431,6 +431,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ما-بدهکار-هستیم-و-بچه-هایمان-این-را-می-دانند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-شوهرم-هر-هفته-به-نوبت-عصرها-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمل-آب-با-بمب-های-هدایت-شونده-ایده-ای-عجیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اقتصاد-آمریکا-کجا-ایستاده-نرخ-پایین-بیکاری-همراه-با-تورم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-بانک-مرکزی-برنامه-توسعه-ریال-دیجیتال-در-حال-اجراست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویندوز-دارای-یک-حالت-خدا-مخفی-است-که-می-توانید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/boys-در-مورد-وسواس-های-فنی-خود-و-سرمایه-گذاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/یاسر-آسانی-به-زودی-با-استقلال-تمدید-می-کنم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پانچ-ماکاکی-ویروسی-ژاپنی-به-عنوان-میمون-کوچولوی-شاد-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جشنواره-موسیقی-boston-calling-دوباره-به-تعویق-افتاد-وعده-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-کریسمس-اسپانیایی-در-نتفلیکس-از-پشت-بام-می-گذرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
