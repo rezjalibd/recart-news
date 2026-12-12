@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-گاز-در-ایران-تعطیلی-مدارس-و-بازگشت-بخاری-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مشاور-فرمانده-سپاه-در-آستانه-سالگرد-اعتراضات-دی-ماه-معترضان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رضا-محمدحسینی-از-زندان-قزلحصار-برای-پایان-دادن-به-سرکوب/</loc>
+    <loc>https://recart.ir/news/ژان-لوک-ملانشون-برای-ماکرون-در-تور-عذرخواهی-هایش-آرزوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۲-۵-سال-پس-از-شروع-ساخت-عربستان-سعودی-نخستین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-میلواکی-جامعه-مسلمانان-هدف-تیراندازی-در-یک-مرکز-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-واقع-چه-چیزی-در-اسکنر-بدنه-امنیتی-فرودگاه-tsa/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خنک-کننده-ای-که-از-خود-گوشی-برق-می-گیرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-آسمان-شب-تاریک-است-روایتی-از-پارادوکس-اولبرس-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چطور-حساب-از-دست-رفته-ی-تلگرام-خود-را-برگردانیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ko-amp-شرکت-teenage-engineering-تقریبا-یک-ناک-اوت-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انیمیشن-بالا-در-دنیای-واقعی-پرواز-۸-ساعته-یک-خانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چالش-ترید-بیتراکس-فشار-مهلت-زمانی-ندارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشخصات-سهند-اتوماتیک-پارس-خودرو-تفاوت-تیپ-های-e-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وریفای-و-احراز-هویت-در-کلاد-claude-چگونه-انجام-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-کریسمس-اسپانیایی-در-نتفلیکس-از-پشت-بام-می-گذرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-لگوئیزامو-و-جعفر-جکسون-طاقت-فرساترین-چالش-های-اودیسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعضای-آکادمی-برای-اولین-رای-اسکار-سال-رای-می-گیرند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیس-ویلنوو-انتخاب-های-جسورانه-تلماسه-۳-از-پیر-شدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/7-چیزی-که-از-مستند-خاطرات-آفتاب-ابدی-ساخت-تور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
