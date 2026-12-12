@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استقبال-از-رفتن-نتانیاهو-تردید-درباره-آیزنکوت-روزنامه-های-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لهستان-فروش-شبانه-مشروبات-الکلی-و-تبلیغات-آن-را-ممنوع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -252,6 +257,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسپانیا-استقبال-ایستاده-از-پوجدمون-در-بازگشت-به-پارلمان-کاتالونیا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گریه-خبرنگار-آلمانی-برای-صنعت-خودروسازی-آلمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آبراه-کلودیو-در-رم-کارگاه-مرمت-برای-نخستین-بار-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتونی-جاشوا-با-شکست-تایسون-فیوری-قهرمان-سنگین-وزن-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعضای-دولت-جدید-اسرائیل-با-ریشه-های-عربی-از-مراکش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-میانبر-سفارشی-سیری-را-برای-آرامش-خاطر-هنگام-رانندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خرید-airpods-به-عنوان-هدیه-کریسمس-در-اینجا-نحوه-انتخاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5000-خودرو-قلاب-همراه-مکانیک-در-کمپین-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-واقع-چه-چیزی-در-اسکنر-بدنه-امنیتی-فرودگاه-tsa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
