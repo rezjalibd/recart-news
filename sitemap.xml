@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محکومیت-محمدصالح-محمدی-از-معترضان-دی-ماه-به-۱۰-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-در-آستانه-زمستان-بحران-گاز-برق-و-سوخت-معادن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-رئیس-جمهور-یزدی-تا-معاون-تهرانی-وزیر-خارجه-ایرانی/</loc>
+    <loc>https://recart.ir/news/انفجار-در-کارخانه-مواد-منفجره-در-صربستان-شماری-کشته-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محبوب-ترین-مقاصد-گردشگری-جهان-در-سال-۲۰۲۶-کدام-بودند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-صنایع-و-معادن-مجلس-گرانی-خودرو-هیچ-ارتباطی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -487,6 +487,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میلی-با-بازی-گل-یا-پوچ-به-کاربران-طلا-جایزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-21-آذر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-هدایا-برای-کودکان-در-تمام-سنین-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تخفیف-های-تلفن-همچنان-می-توانید-در-تلفن-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشخصات-سهند-اتوماتیک-پارس-خودرو-تفاوت-تیپ-های-e-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وریفای-و-احراز-هویت-در-کلاد-claude-چگونه-انجام-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جایگزینی-برای-dram-حافظه-دوبعدی-جدید-چین-می-تواند-مصرف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فشرده-سازی-چشمگیر-qwen4-مدل-alibaba-حالا-با-فقط-۳/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینترنت-کانال-ها-و-گروه-های-شاد-رایگان-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-بیل-گیتس-با-پیشرفت-هوش-مصنوعی-حملات-سایبری-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دستور-ترامپ-به-نهادهای-دولتی-برای-دفاع-سایبری-از-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انجماد-تومور-به-جای-جراحی-نتایج-امیدوارکننده-روش-جدید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوشی-مرموز-شیائومی-با-دو-تراشه-ی-قدرتمند-در-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
