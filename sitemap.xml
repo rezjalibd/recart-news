@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهدید-جمهوری-اسلامی-به-ترور-ممکن-است-بولتون-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/میرشاد-ماجدی-امسال-نه-بازسازی-استادیوم-آزادی-سال-آینده-تمام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کوهستان-های-ایران-در-نبود-حفاظت-قانونی-با-معدن-کاوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-اماکن-ورزشی-برای-چهارمین-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ملانی-لینسکی-جنگ-تیم-جلیقه-زرد-در-آهنگ-کارائوکه-کلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دوون-ساوا-ریکو-ناستی-به-بنزین-از-کارگردان-slc-punk/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-weeknd-xaviersobased-و-تمام-آهنگ-هایی-که-این-هفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/slayyyter-2027-اینجاست-که-از-کجا-می-توان-بلیط-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
