@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زن-کشی-در-کرمانشاه-سمیرا-جلکاره-به-دست-دامادش-کشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اگه-دیگه-برنگشتیم-چی-دانشجویان-با-بیم-از-آینده-خوابگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجید-سعیدی-عکاس-زندانی-پس-از-بیش-از-۹۰-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وعده-وزیر-علوم-فردا-مجوز-حضور-دانشجویان-کارشناسی-در-خوابگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سخنگوی-وزارت-آموزش-و-پرورش-ابتلای-۹۴هزار-دانش-آموز-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حراست-کوی-دانشگاه-دانشجویان-معترض-به-تعطیلی-خوابگاه-ها-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/متری-پنج-میلیارد-تومان-قیمت-پیشنهادی-هتل-فرشته-تهران-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنگ-اقتصادی-ترامپ-علیه-ایران-تهران-توان-ادامه-رویارویی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -516,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-موهایم-را-رنگ-می-کردم-تا-بتوانم-در-محل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خودرو-لوکس-بدون-نیاز-به-راننده-تنسور-روبوکار-وارد-بازار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-را-همه-می-بینند-حرفه-ای-ها-عمق-بازار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-ساینا-تا-ری-را-قیمت-کارخانه-۶-خودروی-داخلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نسخه-جدید-وب-اپلیکیشن-شاتل-موبایل-من-عرضه-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پردازنده-core-ultra-9-4970k-bfc-اینتل-در-گیک-بنچ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقص-امنیتی-اطلاعات-گذرنامه-سم-آلتمن-بیل-گیتس-و-رهبران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
