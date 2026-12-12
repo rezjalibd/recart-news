@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیشنهاد-۳۰۰-میلیون-دلاری-آمریکا-برای-ارسال-دارو-به-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنگ-ایران-چگونه-بازار-جهانی-تسلیحات-را-تغییر-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-تعطیلی-دوباره-سراسری-و-اعتراض-دانشجویان/</loc>
+    <loc>https://recart.ir/news/پیروزی-ونس-قطعی-نیست-تردید-برخی-جمهوری-خواهان-درباره-شانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیزنکوت-پس-از-دیدار-با-نتانیاهو-دشمنان-بدانند-در-اسرائیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اولویت-های-نسل-زد-چگونه-تغییر-کرده-و-چه-عواملی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -462,6 +462,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-castlery-600-دلار-تخفیف-برای-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارزان-ترین-و-گران-ترین-roombas-irobot-را-آزمایش-کردم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پل-دیتریش-استراتژیست-برتر-نحوه-محافظت-از-سبد-سهام-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
