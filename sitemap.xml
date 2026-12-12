@@ -431,6 +431,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/mrbeast-به-تازگی-یک-کانال-غذایی-راه-اندازی-کرده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمبود-هارد-یک-دلیل-مهم-دارد-که-ممکن-است-انتظارش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/میلی-با-بازی-گل-یا-پوچ-به-کاربران-طلا-جایزه/</loc>
+    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <loc>https://recart.ir/news/بیش-از-200-آکادمیک-و-رهبر-صنعت-محدودیت-های-تحقیقات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بالاخره-ایران-تو-یک-لیستی-دوم-شد-تک-تاک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-ادغام-اسپیس-ایکس-و-تسلا-از-هم-پاشید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-به-طور-اتفاقی-حباب-هایی-ساختند-که-حتی-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-اینجا-نحوه-تماشای-ufc-335-oliveira-vs-lopes-live/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-تصویر-همیشگی-پسر-خوب-زک-وودز-هنگام-نوشتن-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-لومیر-فرانسه-نامزدهای-اصلی-la-gradiva-و-de-gaulle/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینجا-جایی-است-که-wwe-wrestlepalooza-2026-را-بصورت-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خلبان-الهام-گرفته-از-cable-guy-در-hulu-حرکت-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
