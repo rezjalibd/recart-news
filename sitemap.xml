@@ -46,6 +46,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دو-روایت-از-ملک-پرحاشیه-سازمان-نظام-صنفی-رایانه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همه-هزینه-های-ایران-در-سوریه-را-پس-می-گیریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -86,6 +91,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهران-از-فردا-تا-مرز-هشدار-آلوده-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجید-سعیدی-عکاس-خبری-در-اعتراض-به-ادامه-بازداشت-اعتصاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -97,6 +107,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دو-نماینده-مجلس-از-تلاش-ایران-برای-ساخت-سلاح-هسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاساژ-علاءالدین-از-فهرست-ساختمان-های-بحرانی-خارج-شد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -127,6 +142,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-به-نقش-جمهوری-اسلامی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حق-عضویت-فریلنسرها-نزدیک-به-یک-پنجم-درآمد-نصر-تهران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاینه-فنی-خودروهای-برقی-تعیین-تکلیف-شد-آغاز-آزمون-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -196,31 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تهدید-جمهوری-اسلامی-به-ترور-ممکن-است-بولتون-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میرشاد-ماجدی-امسال-نه-بازسازی-استادیوم-آزادی-سال-آینده-تمام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مسمومیت-با-مونوکسید-کربن-در-ایران-۹۸-کشته-و-بیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علیرضا-دبیر-امیررضا-معصومی-را-حذف-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شورای-هماهنگی-فرهنگیان-از-جان-باختن-یک-کولبر-۱۵-ساله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مقام-پیشین-پنتاگون-با-تاکید-بر-مسلح-کردن-مردم-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -266,6 +266,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برای-فروش-برنامه-فضایی-سفارشی-آماده-پرتاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مصاحبه-اختصاصی-یورونیوز-با-شرکت-کم-نام-پهپادهای-اوکراینی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -277,6 +282,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-در-پی-موج-حملات-سایبری-دستور-تقویت-امنیت-شبکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روسیه-می-خواهد-معادن-زغال-سنگ-قطب-شمال-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -317,6 +327,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انفجار-مهیب-در-کارخانه-تولید-مواد-منفجره-در-صربستان-صدها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پاسخ-مدیر-minimax-به-طرح-محدودکننده-آمریکا-مدل-های-متن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,137 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آتلانتیک-طرح-اقدام-نظامی-آمریکا-در-کوبا-در-انتظار-تایید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ژاپن-کاس-پلیرها-شخصیت-های-نمادین-را-در-کامیک-کان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شش-کشوری-که-مردم-آنها-بیشترین-رضایت-را-از-زندگی/</loc>
+    <loc>https://recart.ir/news/گام-تازه-برای-ریال-دیجیتال-تغییر-بزرگ-در-پرداخت-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/انفجار-ابرنفتکش-در-تنگه-هرمز-سپاه-پاسداران-حامل-۲-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متری-پنج-میلیارد-تومان-قیمت-پیشنهادی-هتل-فرشته-تهران-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنگ-اقتصادی-ترامپ-علیه-ایران-تهران-توان-ادامه-رویارویی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-جنگ-ایران-ممکن-است-نظم-جدیدی-در-بازار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقتصاد-آمریکا-کجا-ایستاده-نرخ-پایین-بیکاری-همراه-با-تورم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-بانک-مرکزی-برنامه-توسعه-ریال-دیجیتال-در-حال-اجراست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۲۱-آذر-۱۴۰۵-۱۲-دسامبر-۲۰۲۶---نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-صنایع-و-معادن-مجلس-گرانی-خودرو-هیچ-ارتباطی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنگره-آمریکا-بدون-تصویب-بودجه-اضافی-برای-جنگ-با-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تنگ-تر-شدن-حلقه-تحریم-ها-جمهوری-اسلامی-به-دنبال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزارت-خارجه-آمریکا-تبلیغات-حکومت-بر-معیشت-ایرانیان-اولویت-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیوه-استیو-جابز-میلیاردها-یورو-برای-اقدام-اقلیمی-هزینه-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولویت-های-نسل-زد-چگونه-تغییر-کرده-و-چه-عواملی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیوه-استیو-جابز-میلیاردها-یورو-برای-اقدام-اقلیمی-هزینه-می-95b3e5/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۲۱-آذر-۱۴۰۵-۱۲-دسامبر-۲۰۲۶---بامدادی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سنای-آمریکا-با-تصویب-بودجه-موقت-از-تعطیلی-دولت-جلوگیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساعاتی-پیش-از-پایان-مهلت-سنای-آمریکا-با-تصویب-بودجه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احتمال-افشای-اطلاعات-گذرنامه-شاهزاده-هری-مگان-و-میلیون-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۲۰-آذر-۱۴۰۵-۱۱-دسامبر-۲۰۲۶---شامگاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-تخم-مرغ-۷۵۰-هزار-تا-برنج-۶-میلیون-تومانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-طلا-در-سال-۲۰۲۷-آیا-می-توان-به-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-بدون-درآمد-نفتی-با-دشوارترین-بودجه-چند-دهه-اخیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عوارض-خروج-از-کشور-در-بودجه-سال-جدید-۶۷درصد-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گام-تازه-برای-ریال-دیجیتال-تغییر-بزرگ-در-پرداخت-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -551,7 +441,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/متری-پنج-میلیارد-تومان-قیمت-پیشنهادی-هتل-فرشته-تهران-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-موهایم-را-رنگ-می-کردم-تا-بتوانم-در-محل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنگ-اقتصادی-ترامپ-علیه-ایران-تهران-توان-ادامه-رویارویی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-جنگ-ایران-ممکن-است-نظم-جدیدی-در-بازار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,6 +496,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقتصاد-آمریکا-کجا-ایستاده-نرخ-پایین-بیکاری-همراه-با-تورم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاون-بانک-مرکزی-برنامه-توسعه-ریال-دیجیتال-در-حال-اجراست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۱-آذر-۱۴۰۵-۱۲-دسامبر-۲۰۲۶---نیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مسابقه-آنلاین-گل-یا-پوچ-شاه-گلد-از-میلی-طلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -601,27 +521,82 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
+    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-21-آذر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اروپا-در-رقابت-های-کوانتومی-دست-بالا-را-دارد-حالا/</loc>
+    <loc>https://recart.ir/news/فست-فودهای-زنجیره-ای-تعطیلات-روی-نوستالژی-شرط-بندی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارشناسان-درباره-خطر-پهپادهای-مجهز-به-هوش-مصنوعی-روسیه-برای/</loc>
+    <loc>https://recart.ir/news/در-زیر-حماقت-سالادگیت-خرچنگ-درسی-از-آداب-و-رسوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانشگاه-استرالیایی-فونتی-طراحی-کرد-که-جلوی-خزش-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/من-از-کار-افتاده-ام-و-خانواده-ثروتمندم-از-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <loc>https://recart.ir/news/نتفلیکس-با-قراردادی-حداکثر-۴-میلیارد-دلاری-حق-پخش-جام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-صورت-های-مالی-و-گزارش-حسابرس-درآمدهای-نصر-تهران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-را-همه-می-بینند-حرفه-ای-ها-عمق-بازار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-ساینا-تا-ری-را-قیمت-کارخانه-۶-خودروی-داخلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عضو-کمیسیون-صنایع-و-معادن-مجلس-گرانی-خودرو-هیچ-ارتباطی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-لندرور-دیفندر-کلاسیک-با-موتور-۷۰۰-اسب-بخاری-گران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنگره-آمریکا-بدون-تصویب-بودجه-اضافی-برای-جنگ-با-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایران-خودرو-افزایش-قیمت-محصولات-هم-هزینه-تولید-را-جبران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تنگ-تر-شدن-حلقه-تحریم-ها-جمهوری-اسلامی-به-دنبال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-خارجه-آمریکا-تبلیغات-حکومت-بر-معیشت-ایرانیان-اولویت-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیزبین-افزونه-زوبین-برای-خرید-ارزان-تر-از-هر-فروشگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیوه-استیو-جابز-میلیاردها-یورو-برای-اقدام-اقلیمی-هزینه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,82 +766,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
+    <loc>https://recart.ir/news/فضانورد-نامه-های-دیگران-به-آرتور-سی-کلارک-برای-دیجیتالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پیروزی-چهار-گله-پرسپولیس-مقابل-تیم-ملی-زیر-۲۳-سال/</loc>
+    <loc>https://recart.ir/news/بهترین-هدایا-برای-دوستداران-کتاب-2026-کتابخوان-های-الکترونیکی-لوازم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پس-از-پسر-کریستیانو-خواهرزاده-رونالدو-هم-به-تیم-ملی/</loc>
+    <loc>https://recart.ir/news/انیمیشن-بالا-در-دنیای-واقعی-پرواز-۸-ساعته-یک-خانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پوجدمون-آزاد-در-بارسلون-وقتی-که-جنبش-استقلال-طلب-کاتالونیا/</loc>
+    <loc>https://recart.ir/news/چالش-ترید-بیتراکس-فشار-مهلت-زمانی-ندارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-کار-گوکش-در-ژنو-جاوگیر-سینداروف-قهرمان-شطرنج-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوگو-لوریس-کاپیتان-تیم-ملی-فرانسه-از-فوتبال-خداحافظی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محمد-نوازی-سرمربی-داماش-گیلان-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاج-قهرمانی-شطرنج-جهان-بر-سر-نابغه-۲۱-ساله-ازبکستانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فلیک-سرمربی-بارسلونا-گام-به-گام-پیش-می-رویم-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاناوارو-تا-جام-ملت-های-آسیا-سرمربی-تیم-ملی-ازبکستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همچون-فصل-قبل-بانک-شهر-با-پیروزی-بر-استقلال-قهرمانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-سرپناه-تا-استقلال-بررسی-تطبیقی-خانه-های-امن-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-نتایج-فوتبال-امروز-در-ورزش-سه-کدام-تیم-برنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیئت-نظارت-متا-پس-از-اینکه-سازنده-فیلم-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-دو-جام-جهانی-فوتبال-آینده-را-در-ایالات-متحده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هر-فیلمی-که-امسال-نامزد-جایزه-گلدن-گلوب-شده-است/</loc>
+    <loc>https://recart.ir/news/مشخصات-سهند-اتوماتیک-پارس-خودرو-تفاوت-تیپ-های-e-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,12 +806,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آخرین-نتایج-فوتبال-امروز-در-ورزش-سه-کدام-تیم-برنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روبن-اوستلوند-در-کلیپ-kiss-cam-coldplay-کلیشه-های-جنسیتی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-زمان-خود-امانوئل-مار-لا-گرادیوا-ساخته-مارین-آتلان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیروزی-چهار-گله-پرسپولیس-مقابل-تیم-ملی-زیر-۲۳-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پس-از-پسر-کریستیانو-خواهرزاده-رونالدو-هم-به-تیم-ملی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پوجدمون-آزاد-در-بارسلون-وقتی-که-جنبش-استقلال-طلب-کاتالونیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -977,6 +922,61 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعضای-آکادمی-برای-اولین-رای-اسکار-سال-رای-می-گیرند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دنیس-ویلنوو-انتخاب-های-جسورانه-تلماسه-۳-از-پیر-شدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/7-چیزی-که-از-مستند-خاطرات-آفتاب-ابدی-ساخت-تور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ملانی-لینسکی-جنگ-تیم-جلیقه-زرد-در-آهنگ-کارائوکه-کلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دوون-ساوا-ریکو-ناستی-به-بنزین-از-کارگردان-slc-punk/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-dog-stars-فیلمنامه-ای-که-ریدلی-اسکات-و-مارک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تور-جزییات-yo-la-tengo-بهار-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الکس-گیبنی-کارگردان-ماسک-درباره-تلاش-ایلان-برای-انکار-اینکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فینال-فصل-سوم-پرسی-جکسون-هرا-از-مینگ-نا-ون-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جسی-آیزنبرگ-درباره-نوشتن-آهنگ-های-تئاتر-موزیکال-برای-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-هاربر-در-مورد-اتحاد-مجدد-با-کریستن-بل-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/25-بهترین-هدیه-برای-شوهر-شوهر-به-گفته-همسر-شوهرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
