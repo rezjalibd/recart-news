@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سنای-آمریکا-با-تصویب-بودجه-موقت-از-تعطیلی-دولت-جلوگیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ساعاتی-پیش-از-پایان-مهلت-سنای-آمریکا-با-تصویب-بودجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-گفته-یک-کارشناس-آداب-معاشرت-4-چیزی-که-هرگز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارک-زاکربرگ-و-پریسیلا-چان-در-انتظار-فرزند-چهارم-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
