@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-پیشین-پنتاگون-با-تاکید-بر-مسلح-کردن-مردم-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ژان-لوک-ملانشون-برای-ماکرون-در-تور-عذرخواهی-هایش-آرزوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شش-کشوری-که-مردم-آنها-بیشترین-رضایت-را-از-زندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۲-۵-سال-پس-از-شروع-ساخت-عربستان-سعودی-نخستین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/4-ویژگی-جدید-googlebook-در-به-روزرسانی-نرم-افزار-دسامبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/5000-خودرو-قلاب-همراه-مکانیک-در-کمپین-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-واقع-چه-چیزی-در-اسکنر-بدنه-امنیتی-فرودگاه-tsa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خرید-محصول-بدون-خروج-از-یوتیوب-قابلیت-جدید-گوگل-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فضانورد-نامه-های-دیگران-به-آرتور-سی-کلارک-برای-دیجیتالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-هدایا-برای-دوستداران-کتاب-2026-کتابخوان-های-الکترونیکی-لوازم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
