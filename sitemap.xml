@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجتبی-خامنه-ای-در-یک-پیام-مکتوب-حاضر-به-قبول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قتل-یک-زن-جوان-با-ضربات-چاقو-به-دست-همسرش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محکومیت-محمدصالح-محمدی-از-معترضان-دی-ماه-به-۱۰-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-در-آستانه-زمستان-بحران-گاز-برق-و-سوخت-معادن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/3-جایگزین-بلندگوی-هوشمند-خانگی-اگر-آمازون-فنجان-چای-شما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-مجرمان-سایبری-ایمیل-های-اسپم-را-از-آدرس-ایمیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تماشا-کنید-کانسپت-حیرت-انگیز-آیفون-۲۰-پرو-مکس-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رونالدو-گل-شماره-۹۸۹-را-هم-به-ثمر-رساند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بریتنی-اسپیرز-ظاهرا-به-نظرات-مستند-cry-me-a-river/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمز-کامرون-پس-از-امضای-قرارداد-اسکای-دانس-خون-بد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لامورن-موریس-در-صداپیشگی-نام-های-گلدن-گلوب-گارفیلد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آخرین-نتایج-فوتبال-امروز-در-ورزش-سه-کدام-تیم-برنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روبن-اوستلوند-در-کلیپ-kiss-cam-coldplay-کلیشه-های-جنسیتی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرد-زمان-خود-امانوئل-مار-لا-گرادیوا-ساخته-مارین-آتلان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-دستور-شریعتمداری-شکایت-استقلال-از-مدیران-پیشین-در-پرونده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
