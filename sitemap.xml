@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-در-آستانه-زمستان-بحران-گاز-برق-و-سوخت-معادن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دستور-تعطیلی-از-بالا-دو-شب-مقاومت-دانشجویان-در-خوابگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-رئیس-جمهور-یزدی-تا-معاون-تهرانی-وزیر-خارجه-ایرانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درگیری-در-کوی-دانشگاه-تهران-اعتراض-ها-به-تخلیۀ-خوابگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -491,6 +491,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فست-فودهای-زنجیره-ای-تعطیلات-روی-نوستالژی-شرط-بندی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-زیر-حماقت-سالادگیت-خرچنگ-درسی-از-آداب-و-رسوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-از-کار-افتاده-ام-و-خانواده-ثروتمندم-از-کمک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نتفلیکس-با-قراردادی-حداکثر-۴-میلیارد-دلاری-حق-پخش-جام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قدیمی-ترین-بار-در-هر-ایالت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جدیدترین-هدفون-های-ممتاز-سامسونگ-از-قبل-با-42-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/resident-evil-requiem-برای-اولین-بار-برای-چند-ساعت-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-پیشین-گوگل-چین-می-گوید-شیفتگی-به-دو-ابرقدرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واتس-اپ-در-حال-راه-اندازی-ابزار-هشدار-کلاهبرداری-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فروش-پتوی-دنج-زمین-نوازش-25-درصد-صرفه-جویی-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیستم-عامل-متن-باز-reactos-راهی-برای-اجرای-برنامه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-چالش-ریویان-تسلا-fsd-را-امتحان-کردم-من-تسلا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هکرهای-نخبه-نحوه-استفاده-از-مدل-های-ai-منتشر-نشده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -762,31 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوشی-مرموز-شیائومی-با-دو-تراشه-ی-قدرتمند-در-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-امنیت-ملی-تا-رفاه-اجتماعی-غول-های-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-هرمان-میلر-40-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روز-بد-مدیرعامل-انویدیا-در-کنگره-نمایندگان-آمریکا-از-توضیحات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واتس-اپ-از-استیکرهای-صوتی-رونمایی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدل-پرچم-دار-gpt-6-3-astra-با-درک-بومی-صوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
