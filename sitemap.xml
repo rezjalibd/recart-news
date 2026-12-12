@@ -446,6 +446,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فقط-وحشتناک-مشتریان-از-حادثه-سایبری-که-آنها-را-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-از-آنجایی-که-صورت-حساب-های-پزشکی-آمریکایی-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قاب-عکس-الکسا-اکنون-یک-هدیه-عالی-است-که-تقریبا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اروپا-در-رقابت-های-کوانتومی-دست-بالا-را-دارد-حالا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داریو-آمودی-مدیرعامل-آنتروپیک-شخص-سال-مجله-تایم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/منصوری-لامبورگینی-تمراريو-را-وحشی-تر-کرد-فیبرکربن-فراوان-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بسیج-پهپادها-فیل-ها-و-نیروهای-ویژه-پلیس-برای-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راست-دست-هستید-یا-چپ-دست-پژوهشگران-می-گویند-شاید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
