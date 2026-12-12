@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجسمه-های-رسمی-تنها-در-خانه-برای-تعطیلات-در-میان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سخنرانی-فرانسیسکو-پدرو-بالسمائو-در-جشنواره-tribeca-lisboa-برای-ترویج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آل-لئونگ-بازیگر-نقش-هنچمن-در-فیلم-های-die-hard/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایسلا-فیشر-یک-شهرت-شگفت-انگیز-برای-یک-ستاره-هالیوود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
