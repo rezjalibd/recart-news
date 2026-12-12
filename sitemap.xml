@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پارسا-محمودی-کولبر-۱۵-ساله-بر-اثر-سرمازدگی-جان-باخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فدراسیون-فوتبال-مراجعه-باشگاه-ها-به-دادگاه-های-عمومی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اکسیوس-از-رد-پیشنهاد-دارویی-آمریکا-توسط-سپاه-خبر-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ورود-صداوسیما-به-برنامه-دولت-برای-کاهش-مصرف-انرژی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-رد-درخواست-اقامت-توسط-دادگاه-محدودیت-مالکیت-تلویزیون-توسط/</loc>
+    <loc>https://recart.ir/news/پاکستان-به-آمریکا-۲۵-گروه-شبه-نظامی-در-خاک-افغانستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بودجه-اتحادیه-اروپا-فشار-کنگره-آمریکا-بر-اتحادیه-اروپا-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کناره-گیری-کلینگ-بایل-از-ریاست-حزب-سوسیال--دموکرات-آلمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قابلیت-نمایشگر-حریم-خصوصی-احتمالا-به-آیفون-۲۱-می-آید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نگرانی-از-شکستن-رمزنگاری-دیجیتال-آمریکا-صادرات-فناوری-کوانتومی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدهای-کوپن-دوربین-و-کدهای-تبلیغاتی-adorama-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-سرآشپز-خانه-برای-دسامبر-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
