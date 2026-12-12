@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-دولت-جدید-اسرائیل-را-برای-آغاز-روابطی-نو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پاکستان-به-آمریکا-۲۵-گروه-شبه-نظامی-در-خاک-افغانستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-از-آغاز-فصلی-جدید-برای-اسرائیل-خبر-داد-رهبران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بودجه-اتحادیه-اروپا-فشار-کنگره-آمریکا-بر-اتحادیه-اروپا-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
