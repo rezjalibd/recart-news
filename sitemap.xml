@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روستای-قلعه-بالا-در-فهرست-بهترین-روستاهای-گردشگری-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سنتکام-از-تغییر-مسیر-۱۷۰-کشتی-در-محاصره-دریایی-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادغام-nexstar-و-tegna-همچنان-به-حالت-تعلیق-در-می/</loc>
+    <loc>https://recart.ir/news/آنتونی-جاشوا-با-شکست-تایسون-فیوری-قهرمان-سنگین-وزن-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-بانک-ها-نظامیان-و-ورزشکاران-روسیه-را-تحریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-دهه-پس-از-پایان-جنگ-بوسنی-هنوز-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-جدید-openai-با-مفهوم-زمان-آشنا-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۸۵-هزار-دانش-آموز-در-دو-ماه-از-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جدیدترین-پروژه-یکی-از-بنیانگذاران-zoox-یک-ربات-تحویل-دهنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-درآمد-اشتراکی-آهنگ-های-هوش-مصنوعی-در-یوتیوب-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
