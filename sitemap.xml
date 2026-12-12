@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-محقق-گذرنامه-سام-آلتمن-را-به-صورت-آنلاین-فاش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/brooklyn-s-pioneer-works-می-گوید-از-میزبانی-مهمانی-palantir/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حیوانات-ممکن-است-درکی-از-سوگواری-نداشته-باشند-نتیجه-مطالعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هانسی-فلیک-درباره-احتمال-قهرمانی-بارسلونا-هنوز-راه-درازی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سخنرانی-فرانسیسکو-پدرو-بالسمائو-در-جشنواره-tribeca-lisboa-برای-ترویج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایسلا-فیشر-یک-شهرت-شگفت-انگیز-برای-یک-ستاره-هالیوود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکات-پترسون-حضور-در-فیلم-gilmore-girls-doc-برای-hbo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
