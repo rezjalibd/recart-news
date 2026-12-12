@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجار-مرگبار-در-کارخانه-تولید-مهمات-در-صربستان-۱۱-کشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-خزانه-داری-آمریکا-صادرات-نفت-ایران-به-چین-عملا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -62,6 +67,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استقلال-۲-۰-شمس-آذر-تیم-سهراب-با-یک-بازی-کمتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هشدار-جانشین-پلیس-راهور-تخلفات-در-معابر-کشور-به-صورت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فدراسیون-فوتبال-مراجعه-باشگاه-ها-به-دادگاه-های-عمومی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکسیوس-از-رد-پیشنهاد-دارویی-آمریکا-توسط-سپاه-خبر-داد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اداره-وضعیت-اضطراری-صربستان-شمار-زخمی-های-انفجار-در-بلگراد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-برنامه-ها-برای-ردیابی-خواندن-و-کشف-کتاب-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/5-ویژگی-nothing-phone-که-باید-بعد-از-به-روزرسانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رضایت-بخش-ترین-خودروهای-جهان-مشخص-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فونت-sans-ai-معرفی-شد-خوانا-برای-انسان-و-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشخصات-سهند-s-پارس-خودرو-نسخه-پایه-با-موتور-۹۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارول-جی-رویا-به-حقیقت-می-پیوندد-از-رقصنده-کور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلوم-پیوندهای-خانوادگی-مردیث-باکستر-nbc100-را-از-دست-داد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-روز-بد-کامرون-دیاز-علامت-خود-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
