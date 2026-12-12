@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-پنل-های-خورشیدی-باید-زیر-نور-مستقیم-خورشید-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-ادغام-اسپیس-ایکس-و-تسلا-از-هم-پاشید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/openai-رونمایی-از-نخستین-سخت-افزار-هوش-مصنوعی-خود-را/</loc>
+    <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/the-dog-stars-فیلمنامه-ای-که-ریدلی-اسکات-و-مارک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-جزییات-yo-la-tengo-بهار-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
