@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پا-جای-پای-پدر-پیام-مکتوب-مجتبی-خامنه-ای-حاضر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خودداری-مجتبی-خامنه-ای-از-اعلام-مرجعیت-یک-گام-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجید-سعیدی-عکاس-خبری-در-اعتراض-به-ادامه-بازداشت-اعتصاب/</loc>
+    <loc>https://recart.ir/news/از-شکست-در-کنست-تا-سودای-بازگشت-نتانیاهو-چه-برنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انفجار-مهیب-در-کارخانه-تولید-مواد-منفجره-در-صربستان-صدها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-کمبود-گاز-در-سه-استان-شمالی-نفت-سفید-توزیع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معنی-ti-در-کارت-گرافیک-nvidia/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خودرو-لوکس-بدون-نیاز-به-راننده-تنسور-روبوکار-وارد-بازار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-ارزان-ترین-کالابرگ-آغاز-شد-ارائه-کالاهای-اساسی-ارزان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
