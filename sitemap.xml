@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حسین-صمصامی-نماینده-مجلس-در-حال-ساخت-سلاح-هسته-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استقلال-۲-۰-شمس-آذر-تیم-سهراب-با-یک-بازی-کمتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سه-شهروند-لهستانی-پس-از-بازداشت-در-کرمان-به-زندان/</loc>
+    <loc>https://recart.ir/news/مسن-ترین-فرد-در-جهان-در-سن-۱۱۷-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وال-استریت-ژورنال-ترامپ-توافق-هسته-ای-با-ریاض-را/</loc>
+    <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تنگ-تر-شدن-حلقه-تحریم-ها-جمهوری-اسلامی-به-دنبال/</loc>
+    <loc>https://recart.ir/news/6-ابزار-فنی-که-می-تواند-به-محافظت-از-بسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/امید-تازه-اینتل-برای-رقابت-با-tsmc-پیشرفت-در-رفع/</loc>
+    <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
+    <loc>https://recart.ir/news/کارگردان-برد-برد-در-مورد-ری-گان-هوش-مصنوعی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دوون-ساوا-ریکو-ناستی-به-بنزین-از-کارگردان-slc-punk/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-dog-stars-فیلمنامه-ای-که-ریدلی-اسکات-و-مارک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
