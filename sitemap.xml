@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیراندازی-در-یک-مرکز-اسلامی-در-شهر-میلواکی-آمریکا-دو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آتلانتیک-طرح-اقدام-نظامی-آمریکا-در-کوبا-در-انتظار-تایید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دونالد-ترامپ-در-مراسمی-در-کاخ-سفید-ملانیا-ترامپ-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دهن-کجی-بزرگ-ترین-خودروساز-چین-به-لندروور-شاسی-بلند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
