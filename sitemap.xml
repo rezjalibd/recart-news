@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مشاور-فرمانده-سپاه-در-آستانه-سالگرد-اعتراضات-دی-ماه-معترضان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-هفت-کشته-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/احضار-مریم-حقیقت-شاعر-ایرانی-به-دادگاه-برای-اجرای-حکم/</loc>
+    <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-بیش-از-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اکسیوس-سپاه-پیشنهاد-آمریکا-برای-ارسال-دارو-و-بنزین-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیش-از-۱۵۰-فعال-خواستار-روشن-شدن-ابعاد-کشته-شدن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-سوال-هوش-مصنوعی-واقعا-چقدر-انرژی-مصرف-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قیمت-روز-آیفون-و-آیپد-21-آذر-1405/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واتس-اپ-در-حال-راه-اندازی-ابزار-هشدار-کلاهبرداری-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروش-پتوی-دنج-زمین-نوازش-25-درصد-صرفه-جویی-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
