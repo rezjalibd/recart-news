@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برای-باتری-های-لیتیوم-یون-چقدر-سرد-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/8-گوشی-نمادین-دهه-90-و-00-که-هر-هزاره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-باید-پنل-های-خورشیدی-قابل-حمل-را-یک-شبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مارکا-نزدیکان-وینیسیوس-او-را-به-جدایی-از-رئال-مادرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نویسنده-شما-لیاقت-یکدیگر-را-دارید-می-گوید-rom-com-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آرابلا-استانتون-بازیگر-هری-پاتر-می-گوید-اما-واتسون-هنوز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تریسی-ماراندر-قهرمان-ناخوانده-نیروانا-که-از-جلد-بلیچ-عکاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -856,7 +866,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آرابلا-استانتون-بازیگر-هری-پاتر-می-گوید-اما-واتسون-هنوز/</loc>
+    <loc>https://recart.ir/news/آرابلا-استانتون-بازیگر-هری-پاتر-می-گوید-اما-واتسون-هنوز-b15a9e/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-زندگی-دیگران-داستانی-درباره-استازی-آلمان-شرقی-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-موسیقی-boston-calling-وقفه-را-تمدید-کرد-بازگشت-چشمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنسرت-azealia-banks-به-دلیل-خشم-نسبت-به-اظهارات-نژادپرستانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
