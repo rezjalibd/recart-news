@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ردپای-سپاه-پاسداران-در-پرونده-تهدید-نخست-وزیر-عراق-بغداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-انفجار-سه-نفتکش-نهادهای-دریایی-روایت-سپاه-را-تایید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهروند-ایرانی-آمریکایی-ساکن-لس-آنجلس-به-جرم-ارسال-گیفت-کارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برخورد-بدون-تعارف-با-مال-ها-گاز-۲-مجتمع-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چشم-انداز-قیمت-طلا-در-سال-۲۰۲۷-گران-تر-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ده-میلیارد-یورو-برای-فتح-ماه-اروپا-خود-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/zero-a-d-the-birth-of-christ-افتتاحیه-نزدیک-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینجا-جایی-است-که-می-توان-مسابقه-بوکس-سبک-سنگین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نشست-کمیته-بین-المللی-المپیک-احتمال-حذف-کشتی-فرنگی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مارکا-نزدیکان-وینیسیوس-او-را-به-جدایی-از-رئال-مادرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمی-نیوتن-درگذشت-شرکت-کننده-بازمانده-گواتمالا-45-ساله-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ufc-کارت-های-اصلی-را-یک-ساعت-زودتر-از-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
