@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-انجمن-کادر-درمان-برای-حقوق-بشر-درباره-وضعیت-فاطمه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-شش-شهروند-از-جمله-دو-کودک-در-خوزستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مقام-وزارت-بهداشت-۲۵-درصد-ایرانیان-دست-کم-یک-اختلال/</loc>
+    <loc>https://recart.ir/news/ازبکستان-با-حمایت-بانک-جهانی-سامانه-گرمایش-را-نوسازی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/میراث-شکارگاه-های-اشرافی-ریشه-نژادهای-امروزی-سگ-ها-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-تولید-در-ایران-صنعت-۱۵۸-هزار-شاغل-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -492,6 +492,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-شوهرم-هیچ-وقت-برای-هم-هدیه-نمیخریم-این/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-کولرگازی-زانتی-راهنمای-خرید-و-مقایسه-بهترین-مدل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساخت-کپسولی-که-می-تواند-تجزیه-الکل-در-بدن-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-یک-صخره-ی-جنجالیستی-است-چرا-این-ویدیوی-وایکینگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-چالش-حق-رأی-شرکت-ها-تا-رویای-تبدیل-شدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سیاره-های-مرده-ممکن-است-زنده-به-نظر-بیایند-اما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فینال-دومین-دوره-هکتون-هوش-مصنوعی-اسنپ-برگزار-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزارت-علوم-کلاس-ها-آنلاین-می-مانند-خوابگاه-ها-برحسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فناوری-ابری-در-حسابداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توسعه-دهنده-ای-با-gpt-6-3-astra-در-۱۲-ساعت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلسکوپی-که-نباید-وجود-می-داشت-آیا-گالیله-ابزاری-فراتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-ممنوعیت-تا-گیشه-میلیون-دلاری-انقلاب-سینمایی-عربستان-سعودی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -846,6 +846,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/dune-vs-avengers-مبارزه-ای-برای-روح-فیلم-های-پرفروش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یل-رفع-توقیف-شد-پخش-سریال-از-سر-گرفته-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-حالی-که-تیلور-سویفت-37-ساله-می-شود-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/میک-جگر-در-نقش-مادر-دعوای-مری-با-طرح-snl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-در-طرح-گفتگوی-deadpan-snl-اعلام-کرد-ترامپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-راننده-تاکسی-را-برای-تک-گویی-snl-مجسم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
