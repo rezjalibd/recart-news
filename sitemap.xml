@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دانشگاه-های-ایران-ممکن-است-به-دلیل-بحران-انرژی-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اردوگاه-حزب-دموکرات-کردستان-ایران-پس-از-سفر-عراقچی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تظاهرات-در-شهرهای-آلمان-اعتراضات-سراسری-علیه-حزب-راست-گرای/</loc>
+    <loc>https://recart.ir/news/تیم-مصری-ـآلمانی-پس-از-نزدیک-به-۱۹۰-سال-آرامگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-مطمئن-هستم-پوتین-مانع-تشدید-جنگ-اوکراین-خواهد-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-مجری-برنامه-snl-به-ترامپ-حمله-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-cold-open-دوباره-عزیز-انصاری-و-کالین-جوست-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۲-آذر-۱۴۰۵-۱۳-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,6 +482,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۸۶-درصد-کاربران-ازکی-پوشش-های-بالاتر-از-پوشش-پایه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تعرفه-واردات-خودرو-چقدر-باید-باشد-از-شکاف-قیمت-تارا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مزایا-و-معایب-استفاده-از-رم-ddr4-نسبت-به-ddr5/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شاهکار-مهندسی-دوره-سلجوقی-صندوقچه-قفل-دار-۸۰۰-ساله-ایرانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساخت-کپسولی-که-می-تواند-تجزیه-الکل-در-بدن-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باگ-درایور-مدیاتک-امکان-اتصال-به-روترهای-وای-فای-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افت-شدید-درآمد-openai-فروش-محصولات-سازمانی-به-۴۲-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنتونی-آلبانیز-به-رهبران-کسب-و-کار-هوش-مصنوعی-می/</loc>
+    <loc>https://recart.ir/news/از-ممنوعیت-تا-گیشه-میلیون-دلاری-انقلاب-سینمایی-عربستان-سعودی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آپدیت-جدید-فیت-بیت-ایر-پایش-ضربان-قلب-حتی-هنگام/</loc>
+    <loc>https://recart.ir/news/اتحاد-در-رئال-مادرید-مورینیو-چگونه-به-صدای-مشترک-کهکشانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رابرت-دنیرو-راننده-تاکسی-را-برای-اسکچ-روش-بازیگری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-در-مونولوگ-افتتاحیه-با-کد-snl-با-کد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شوخی-رابرت-دنیرو-در-مورد-بازیگر-متد-شناخته-شده-بودن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
