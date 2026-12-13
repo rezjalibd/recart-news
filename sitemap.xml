@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واژگونی-اتوبوس-فلیکس-بوس-در-آلمان-دو-نفر-کشته-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سرقت-در-رم-۱۸-کشیش-بدون-لباس-روحانیت-ماندند-واتیکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-در-پایان-نشست-گروه-۲۰-میزبان-ضیافت-شامی-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتراضات-گسترده-در-رم-و-برلین-علیه-دولت-ایتالیا-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-پاک-کردن-حافظه-پنهان-مرورگر-و-کوکی-ها-فقط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-من-داغ-ترین-دوربین-های-سال-را-برمی-گردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-4-روز-را-در-روستایی-لوئیزیانا-گذراندم-تا-ببینم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمار-openai-نشان-داد-هر-درخواست-در-chatgpt-فقط-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
