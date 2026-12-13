@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مهری-طالبی-دارستانی-مقام-سابق-ستاد-امر-به-معروف-بازداشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سجاد-مرادپور-شهروند-اهل-آبدانان-توسط-نیروهای-امنیتی-در-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شهروند-ایرانی-آمریکایی-ساکن-لس-آنجلس-به-جرم-ارسال-گیفت-کارت/</loc>
+    <loc>https://recart.ir/news/فایننشال-تایمز-گفت-وگوهای-هوش-مصنوعی-آمریکا-و-چین-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدارها-و-خوش-بینی-های-سازمان-ملل-درمورد-افغانستان-خطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرطان-روده-و-لوزالمعده-امید-تازه-در-درمان-به-روایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-کاهش-تاثیر-مراکز-داده-نامه-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حتی-آپدیت-اضطراری-ویندوز-۱۱-هم-باگ-فرکانس-پردازنده-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شبی-که-ملوانان-وسط-اقیانوس-صدای-ویولون-شندیدند-داستان-اولین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نماد-کوچک-n-در-دستگاه-android-شما-به-چه-معناست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آنتروپیک-هوش-مصنوعی-احتمالا-تا-سال-۲۰۲۸-در-بیشتر-کارهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گلکسی-زد-فولد-۹-و-۹-اولترا-احتمالا-با-بدنه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-هدیه-زمانی-محدود-که-می-توانید-با-خرید-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-آیفون-های-فروخته-شده-در-ایالات-متحده-دیگر-درگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
