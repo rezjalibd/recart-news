@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اگر-برنامه-هواشناسی-سامسونگ-مکان-اشتباهی-را-نشان-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قفل-icloud-activation-lock-اپل-چیست-و-آیا-می-توان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هزینه-تعویض-باتری-سامسونگ-گلکسی-اس-25-بدون-گارانتی-چقدر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنفلوانزا-در-ایران-۴-برابر-آستانه-هشدار-یک-سوم-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
