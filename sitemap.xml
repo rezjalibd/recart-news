@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اوکراین-حملات-روسیه-بیمارستانی-در-زاپوریژیا-و-یک-سایت-صنعتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایمز-اسراییل-گادی-آیزنکوت-هفته-آینده-در-آمریکا-با-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیم-مصری-ـآلمانی-پس-از-نزدیک-به-۱۹۰-سال-آرامگاه-0068b5/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-مطمئن-هستم-پوتین-مانع-تشدید-جنگ-اوکراین-خواهد-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرد-شش-میلیون-دلاری-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریستال-پالاس-۲-۱-منچستریونایتد-دبل-ماتتا-یونایتد-را-در-منطقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنی-پاتس-ستاره-شلدون-جوان-انتقاد-خود-از-پایان-نمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لی-میجرز-درگذشت-مرد-شش-میلیون-دلاری-و-مرد-پاییزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-zero-a-d-the-birth-of-christ-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میک-جگر-بروس-اسپرینگستین-مایکل-استیپ-پتی-اسمیت-تری-آناستاسیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
