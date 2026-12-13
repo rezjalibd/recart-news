@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزارت-علوم-پس-از-اعتراضات-دانشجویان-آموزش-مجازی-ادامه-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکیان-در-سایه-تهدید-به-استیضاح-خود-برای-دفاع-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/snl-cold-open-نان-تست-جشن-کریسمس-پیت-هگزت-خرد/</loc>
+    <loc>https://recart.ir/news/امید-در-درمان-سرطان-روده-و-لوزالمعده-نظر-رئیس-انکولوژی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انفجار-در-کارخانه-مواد-منفجره-در-صربستان-۷-کشته-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برای-فروش-برنامه-فضایی-سفارشی-آماده-پرتاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
