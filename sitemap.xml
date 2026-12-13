@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تظاهرات-موافقان-و-مخالفان-دولت-جدید-اسرائیل-تل-آویو-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تظاهرات-موافق-و-مخالف-دولت-جدید-اسرائیل-تل-آویو-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -366,6 +371,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جدال-بر-سر-شرط-بندی-ورزشی-بازارهای-پیش-بینی-زیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/میراث-شکارگاه-های-اشرافی-ریشه-نژادهای-امروزی-سگ-ها-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/snl-cold-open-دوباره-عزیز-انصاری-و-کالین-جوست-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-cold-open-می-بیند-که-کش-پاتل-عزیز-انصاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مقام-پیشین-پنتاگون-با-تاکید-بر-مسلح-کردن-مردم-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
