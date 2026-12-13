@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شمع-های-حنوکا-در-دوحه-روشن-شد-درباره-جامعه-یهودیان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-شکست-در-کنست-تا-سودای-بازگشت-نتانیاهو-چه-برنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -311,6 +316,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رابرت-دنیرو-مجری-برنامه-snl-به-ترامپ-حمله-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/snl-cold-open-دوباره-عزیز-انصاری-و-کالین-جوست-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ویدئو-دود-و-خانه-های-آسیب-دیده-پس-از-انفجار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-دولت-جدید-اسرائیل-را-برای-آغاز-روابطی-نو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاکستان-به-آمریکا-۲۵-گروه-شبه-نظامی-در-خاک-افغانستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رابرت-دنیرو-در-طرح-گفتگوی-deadpan-snl-اعلام-کرد-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رابرت-دنیرو-راننده-تاکسی-را-برای-تک-گویی-snl-مجسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-دنیرو-راننده-تاکسی-را-برای-اسکچ-روش-بازیگری-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کنسرت-azealia-banks-پس-از-اظهارنظرهای-نژادپرستانه-درباره-مردی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمز-کامرون-پس-از-امضای-قرارداد-اسکای-دنس-مقاله-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پخش-زنده-ufc-335-نحوه-تماشای-آنلاین-oliveira-vs-lopes/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
