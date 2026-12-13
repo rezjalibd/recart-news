@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-نهاد-حقوق-بشری-از-محرومیت-درمانی-و-برخوردهای-خشن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زن-کشی-در-کرمانشاه-و-اراک-پلیس-یک-مظنون-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجید-سعیدی-عکاس-زندانی-پس-از-بیش-از-۹۰-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-گزارش-آکسیوس-درباره-پیشنهاد-آمریکا-برای-ارسال-دارو-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/8-گوشی-نمادین-دهه-90-و-00-که-هر-هزاره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/4-نکته-که-قبل-از-خرید-پهپاد-باید-بدانید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-باید-پنل-های-خورشیدی-قابل-حمل-را-یک-شبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارشناسان-امنیتی-سابق-openai-و-anthropic-به-قانونگذاران-روی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
