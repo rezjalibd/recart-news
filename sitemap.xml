@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سه-روز-عزای-عمومی-در-صربستان-انفجار-در-کارخانه-تولید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فایننشال-تایمز-جمهوری-اسلامی-حملات-به-کشتی-ها-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانۀ-مواد-منفجرۀ-صربستان-هفت-کشته-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادعای-ساخت-سلاح-هسته-ای-در-ایران-و-تأیید-مشارکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیمی-نیوتن-بازیکن-سابق-بازمانده-در-45-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازندگان-jellowjackets-از-آهنگ-تم-برای-نمادسازی-کورس-تصادف-ناتالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لامورن-موریس-در-صداپیشگی-نام-های-گلدن-گلوب-گارفیلد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-مزاحم-امروز-که-با-کریگ-ملوین-روبرو-شد-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
