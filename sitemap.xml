@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صربستان-دامپزشکان-داوطلب-از-سگ-های-نجات-یافته-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صربستان-یک-روز-بعد-از-انفجارهایی-با-۱۳-کشته-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ببر-گریزان-پس-از-جست-وجوی-۸-روزه-در-جنوب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -232,6 +242,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشفی-طبیعی-با-قابلیت-مهار-اشتها-آیا-جایگزین-تازه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانسه-و-چین-مشترکا-خواستار-حفظ-کنترل-انسان-بر-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/snl-cold-open-دوباره-عزیز-انصاری-و-کالین-جوست-را/</loc>
+    <loc>https://recart.ir/news/چگونه-با-کد-هدیه-شانس-دریافت-تسهیلات-ویپاد-را-بیشتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/snl-cold-open-می-بیند-که-کش-پاتل-عزیز-انصاری/</loc>
+    <loc>https://recart.ir/news/مقایسه-سقف-برداشت-ریالی-از-پلتفرم-های-طلا-وقتی-نقدشوندگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجری-سابق-تاپ-گیر-خودروسازان-چینی-پنج-سال-از-اروپایی/</loc>
+    <loc>https://recart.ir/news/دبیر-شورای-عالی-مناطق-آزاد-واردات-خودرو-به-دلیل-فشار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرداخت-اعتباری-خدمات-نصب-و-تعمیر-در-محل-دیجی-کالا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,22 +601,52 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاهش-وابستگی-به-آمریکا-اروپا-۱۰-میلیارد-یورو-برای-اعزام/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-کوهنوردان-را-در-بیابان-سرگردان-می-کند-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چشم-انداز-قیمت-طلا-در-سال-۲۰۲۷-گران-تر-می/</loc>
+    <loc>https://recart.ir/news/boox-s-picco-تاج-کوچک-کتابخوان-الکترونیکی-را-می-گیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ده-میلیارد-یورو-برای-فتح-ماه-اروپا-خود-را-برای/</loc>
+    <loc>https://recart.ir/news/محققان-دریافتند-که-بازی-های-ویدیویی-مانند-تتریس-می-توانند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سایپا-چقدر-می-ارزد-پشت-پرده-اختلاف-۲۴۲-همتی-و/</loc>
+    <loc>https://recart.ir/news/آیا-چوب-می-تواند-جایگزین-آلومینیوم-در-ساخت-ماهواره-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-مرد-عنکبوتی-با-کمک-مدل-gpt-6-3-astra-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-نشست-خبری-ائتلاف-نصر-فردا-تاکید-شد-نصر-باید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هم-بنیان-گذار-گوگل-brain-ایمنی-هوش-مصنوعی-به-دستاویزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایگل-برقی-و-هیبریدی-چه-تفاوتی-دارند-از-برد-۳۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتروپیک-هوش-مصنوعی-احتمالا-تا-سال-۲۰۲۸-در-بیشتر-کارهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گلکسی-زد-فولد-۹-و-۹-اولترا-احتمالا-با-بدنه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -737,56 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مازراتی-تریدنته-با-موتور-v8-و-درهای-بال-مرغابی-رونمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنترل-عینک-هوشمند-با-حرکت-انگشت-رقیب-جدید-متا-ری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وقت-گذراندن-با-کودکان-حتی-بدون-نسبت-خانوادگی-می-تواند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زوبین-بازطراحی-شد-هرآنچه-برای-یک-خرید-آگاهانه-نیاز-دارید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-nano-banana-3-گوگل-را-امتحان-کردم---و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باگ-درایور-مدیاتک-امکان-اتصال-به-روترهای-وای-فای-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افت-شدید-درآمد-openai-فروش-محصولات-سازمانی-به-۴۲-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخت-کپسولی-که-می-تواند-تجزیه-الکل-در-بدن-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیچ-دانشگاهی-از-نظر-امنیت-سایبری-وضعیت-مطلوبی-ندارد-وضعیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ربات-کوچکی-که-اسباب-بازی-ها-و-وسایل-پراکنده-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوچک-ترین-درخت-کریسمس-جهان-فقط-از-۵۶-اتم-ساخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
