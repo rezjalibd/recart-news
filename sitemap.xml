@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپانیا-۱-۳-ایتالیا-جام-جهانی-زیر-۱۷-سال-در-دستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فایننشال-تایمز-گفت-وگوهای-هوش-مصنوعی-آمریکا-و-چین-پیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدارها-و-خوش-بینی-های-سازمان-ملل-درمورد-افغانستان-خطر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-سابق-اتاق-بازرگانی-سرمایه-گذاری-خارجی-در-۴۰-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -487,6 +487,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پرداخت-اعتباری-خدمات-نصب-و-تعمیر-در-محل-دیجی-کالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روز-رستاخیز-و-تلماسه-3-به-صورت-ترکیبی-1-میلیارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۸۶-درصد-کاربران-ازکی-پوشش-های-بالاتر-از-پوشش-پایه/</loc>
+    <loc>https://recart.ir/news/دلایلی-که-چرا-نباید-از-نرم-افزار-به-روز-رسانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-چوب-می-تواند-جایگزین-آلومینیوم-در-ساخت-ماهواره-ها/</loc>
+    <loc>https://recart.ir/news/هوفنهایم-۳-۱-بایرن-مونیخ-نخستین-شکست-فصل-مدافع-عنوان-قهرمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماس-تلفنی-دراماتیک-در-درام-کریسمس-سوئدی-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-درام-با-۲۰-قسمت-که-اکنون-به-طور-کامل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
