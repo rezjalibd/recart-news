@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معمای-پرونده-مرجعیت-مجتبی-خامنه-ای-در-جامعه-مدرسین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجلس-شورای-اسلامی-به-استیضاح-احمد-میدری-وزیر-کار-رای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعتراض-به-دولت-آیزنکوت-در-تل-آویو-به-درگیری-کشید/</loc>
+    <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسراییل-بدون-تردید-به-دشمنانمان-حمله-خواهیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشمندان-اسپانیایی-مقاومت-به-شیمی-درمانی-را-در-سرطان-استخوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/امید-در-درمان-سرطان-روده-و-لوزالمعده-نظر-رئیس-انکولوژی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حوثی-ها-دست-کم-۵۵-نفر-در-حمله-عربستان-به/</loc>
+    <loc>https://recart.ir/news/اکسون-موبیل-برای-کاهش-وابستگی-عرضه-گاز-به-خاورمیانه-سرمایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -457,6 +462,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پرداخت-اعتباری-خدمات-نصب-و-تعمیر-در-محل-دیجی-کالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/zero-a-d-۱۴-میلیون-دلار-برای-اولین-باکس-آفیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دیگر-به-دست-الماس-نمی-رسد-بیشتر-معامله-گران-خرده/</loc>
+    <loc>https://recart.ir/news/هزینه-تعویض-باتری-سامسونگ-گلکسی-اس-25-بدون-گارانتی-چقدر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-بی-بی-سی-ناامید-برای-شفافیت-در-مورد-بودجه/</loc>
+    <loc>https://recart.ir/news/آنفلوانزا-در-ایران-۴-برابر-آستانه-هشدار-یک-سوم-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-5-تنظیمات-دوربین-سامسونگ-را-تغییر-دهید-تا-عکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-نقد-ایجاد-انحصار-برای-یک-پیام-رسان-آموزش-مجازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-آبان-ابزار-تبدیل-متن-به-ویدیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
