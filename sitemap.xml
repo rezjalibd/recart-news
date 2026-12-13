@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-دفاع-عربستان-برای-کاهش-تنش-با-ایران-با-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسپانیا-۱-۳-ایتالیا-جام-جهانی-زیر-۱۷-سال-در-دستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -307,6 +312,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشفی-طبیعی-با-قابلیت-مهار-اشتها-آیا-جایگزین-تازه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهری-که-دولت-آمریکا-کدپستی-اش-را-باطل-کرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تظاهرات-گسترده-علیه-دولت-جدید-اسرائیل-نتانیاهو-تازه-شروع-کرده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جهانگرد-استرالیایی-پس-از-۱۲-سال-سفر-بدون-هواپیما-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-سابق-اتاق-بازرگانی-سرمایه-گذاری-خارجی-در-۴۰-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پالمر-لاکی-می-گوید-oculus-manor-را-می-فروشد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایلان-ماسک-سال-ها-از-وارن-بافت-می-خواست-سرمایه/</loc>
+    <loc>https://recart.ir/news/لباس-dc-آرام-که-به-باز-شدن-megaspeed-کمک-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-gpu-شما-سر-و-صدا-می-کند-و-زمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/boox-s-picco-تاج-کوچک-کتابخوان-الکترونیکی-را-می-گیرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محققان-دریافتند-که-بازی-های-ویدیویی-مانند-تتریس-می-توانند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هوفنهایم-۳-۱-بایرن-مونیخ-نخستین-شکست-فصل-مدافع-عنوان-قهرمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستینا-ریچی-می-گوید-بازیگری-رابرت-پتینسون-برای-جیمز-باند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-دوستی-تا-انتقام-در-تریلر-جدید-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماس-تلفنی-دراماتیک-در-درام-کریسمس-سوئدی-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
