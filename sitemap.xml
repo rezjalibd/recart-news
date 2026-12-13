@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-امور-خارجه-جدید-اسرائیل-رنج-مردم-غزه-فاجعه-انسانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اوکراین-حملات-روسیه-بیمارستانی-در-زاپوریژیا-و-یک-سایت-صنعتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیم-مصری-ـآلمانی-پس-از-نزدیک-به-۱۹۰-سال-آرامگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-مصری-ـآلمانی-پس-از-نزدیک-به-۱۹۰-سال-آرامگاه-0068b5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -856,6 +856,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یکی-از-اعضای-خدمه-برادوی-کتاب-مورمون-در-اثر-حمله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادای-احترام-لی-میجرز-ویلیام-شتنر-راب-لو-بروس-کمپبل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دین-کاسترونوو-می-میرد-درامر-سفر-که-با-آزی-آزبورن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-جسی-آیزنبرگ-به-بهترین-افتتاحیه-محدود-سال-2026-تعظیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
