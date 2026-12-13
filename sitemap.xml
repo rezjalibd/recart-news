@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-آمازون-قطع-است-یا-فقط-شبکه-شماست-در-اینجا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترکیب-گوشی-و-تبلت-آنر-ایکس-۱۰-نوت-با-نمایشگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-برنامه-هواشناسی-سامسونگ-مکان-اشتباهی-را-نشان-می-دهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیفون-در-آستانه-بازطراحی-کامل-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هزینه-تعویض-باتری-سامسونگ-گلکسی-اس-25-بدون-گارانتی-چقدر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مرد-شش-میلیون-دلاری-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیندسی-واگنر-از-زن-بیونیک-با-حضور-در-فیلم-مرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنسرت-azealia-banks-nyc-پس-از-واکنش-شدید-به-اظهارات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لی-میجرز-ستاره-مرد-شش-میلیون-دلاری-در-۸۷-سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میک-جگر-گیرتس-بروس-اسپرینگستین-از-بالکن-در-نمایش-ستاره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لی-میجرز-درگذشت-مرد-شش-میلیون-دلاری-و-مرد-پاییزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
