@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-محدودیت-فروش-پوشاک-خارجی-از-فروشگاه-های-اینترنتی-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-آمار-حوادث-برای-شناورها-در-آب-های-خلیج-فارس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پس-از-حواشی-دیدار-با-فجر-در-شیراز-محمدرضا-زنوزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شکایت-تراکتور-از-ناظر-مسابقه-داور-و-فجرسپاسی-به-دلیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجتبی-خامنه-ای-به-دلیل-اشکالاتی-حاضر-به-پذیرش-مرجعیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجتبی-خامنه-ای-به-دلیل-اشکالاتی-حاضر-به-پذیرش-مقام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -861,6 +861,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سریال-درام-با-۲۰-قسمت-که-اکنون-به-طور-کامل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/slayyyter-اولین-snl-را-با-brand-new-chanel-و-crank/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمی-نیوتن-بازیکن-سابق-بازمانده-در-45-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازندگان-jellowjackets-از-آهنگ-تم-برای-نمادسازی-کورس-تصادف-ناتالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
