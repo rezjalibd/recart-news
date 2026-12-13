@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گاز-مراکز-خرید-ایران-مال-و-پالادیوم-در-تهران-قطع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-قتل-آشپز-چینی-جرقه-اعتراض-های-سراسری-را-زد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خودداری-مجتبی-خامنه-ای-از-اعلام-مرجعیت-یک-گام-به/</loc>
+    <loc>https://recart.ir/news/از-جنگ-ایران-تا-غیبت-بن-سلمان-و-زلنسکی-نشست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شمع-های-حنوکا-در-دوحه-روشن-شد-درباره-جامعه-یهودیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-مجری-برنامه-snl-به-ترامپ-حمله-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اشتباه-رایج-پر-کردن-فضای-ذخیره-سازی-آیفون-و-نحوه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پارک-هوشمند-با-یک-لمس-تکنولوژی-جدید-خودروهای-چینی-اکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نماد-قطره-آب-کوچک-در-گوشی-سامسونگ-گلکسی-شما-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بررسی-یخچال-ضروری-روکو-آیا-مدل-جدید-ارزشش-را-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنها-یک-انجمن-threads-را-برای-طرفداران-سیاه-عصر-طلایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محققان-با-قرار-دادن-بازی-بر-سر-راه-ایجنت-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
