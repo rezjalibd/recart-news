@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پاداش-۱۲-هزار-پوندی-برای-ستاره-ایران-سومی-حسین-وفایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزارت-علوم-پس-از-اعتراضات-دانشجویان-آموزش-مجازی-ادامه-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-دیوار-تغییر-ملاک-حق-رای-در-انتخابات-نصر-تهران/</loc>
+    <loc>https://recart.ir/news/هشدارها-و-خوش-بینی-های-سازمان-ملل-درمورد-افغانستان-خطر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترکیه-حملات-اسرائیل-علیه-غیرنظامیان-در-جنوب-سوریه-را-محکوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-بیش-از-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزارت-علوم-کلاس-ها-آنلاین-می-مانند-خوابگاه-ها-برحسب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فناوری-ابری-در-حسابداری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چه-کارت-گرافیکی-میان-رده-در-نظر-گرفته-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-سکوت-نگران-کننده-در-فاصله-یک-روز-نوری-وویجر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
