@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ال-نینو-می-تواند-باعث-شیوع-بیماری-شود-آیا-نظارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بررسی-یخچال-ضروری-روکو-آیا-مدل-جدید-ارزشش-را-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تلسکوپی-که-نباید-وجود-می-داشت-آیا-گالیله-ابزاری-فراتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آشنایی-با-مدرن-ترین-روش-های-رینوپلاستی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
