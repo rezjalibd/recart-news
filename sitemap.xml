@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-انتقاد-از-جنگ-با-ایران-تا-هشدار-درباره-انقلاب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-نهاد-حقوق-بشری-از-محرومیت-درمانی-و-برخوردهای-خشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگه-دیگه-برنگشتیم-چی-دانشجویان-با-بیم-از-آینده-خوابگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجید-سعیدی-عکاس-زندانی-پس-از-بیش-از-۹۰-روز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدام-پردازنده-گرافیکی-nvidia-به-xbox-series-x-نزدیکتر-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برای-باتری-های-لیتیوم-یون-چقدر-سرد-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پشت-پرده-محدودسازی-هوش-مصنوعی-چه-کسانی-از-مدل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-نقطه-ضعف-سرطان-پروستات-آهن-چگونه-سلول-های-سرطانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
