@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سانفرانسیسکو-میزبان-مسابقه-ای-شبیه-به-جنسن-هوانگ-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برای-کنترل-بهتر-نشانگر-این-تنظیمات-دسترسی-را-در-مک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چالش-تازه-تسلا-در-اروپا-نگرانی-های-ایمنی-پیش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مارکا-نزدیکان-وینیسیوس-او-را-به-جدایی-از-رئال-مادرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریسی-ماراندر-دوست-دختر-کرت-کوبین-که-عکس-روی-جلد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آرابلا-استانتون-بازیگر-هری-پاتر-می-گوید-اما-واتسون-هنوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برنده-کن-ماجراجویی-رویایی-در-صدر-جشنواره-جزیره-هاینان-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آل-لئونگ-می-میرد-سلاح-مرگبار-و-شرور-سخت-بمیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشاگران-نتفلیکس-به-شدت-از-سریال-های-مربوط-به-قتل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
