@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آپدیت-جدید-فیت-بیت-ایر-پایش-ضربان-قلب-حتی-هنگام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگترین-مشکلات-استفاده-از-تلویزیون-های-oled-به-عنوان-مانیتور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نمره-آمادگی-اپل-واچ-خود-را-اشتباه-نخوانید-در-اینجا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مارکا-نزدیکان-وینیسیوس-او-را-به-جدایی-از-رئال-مادرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایشگاه-کتاب-تهران-دی-ماه-برگزار-نمی-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خانواده-جان-بنت-رمزی-به-سریال-های-نتفلیکس-واکنش-نشان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کجا-می-توان-ufc-335-را-استریم-کرد-اولیویرا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-قتل-جان-بنت-رمزی-در-مورد-تمایل-به-صحبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
