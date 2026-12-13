@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-شش-شهروند-از-جمله-دو-کودک-در-خوزستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پس-از-کناره-گیری-زنوزی-مظفری-زاده-هم-از-مدیرعاملی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تحصیلات-و-تخصص-در-ایران-دیگر-تضمینی-برای-تامین-معیشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عضو-کمیسیون-امنیت-ملی-مجلس-ایران-در-حملات-سایبری-مشارکت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجار-مرگبار-در-کارخانه-تولید-مهمات-در-صربستان-۱۱-کشته/</loc>
+    <loc>https://recart.ir/news/آیزنکوت-تحقیق-و-تفحص-درباره-هفتم-اکتبر-را-فردا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجری-سابق-تاپ-گیر-خودروسازان-چینی-پنج-سال-از-اروپایی/</loc>
+    <loc>https://recart.ir/news/بحران-تولید-در-ایران-صنعت-۱۵۸-هزار-شاغل-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -487,6 +492,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الفت-نسب-۸۷-درصد-سفرهای-تاکسی-های-اینترنتی-ارزان-تر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قیمت-کولرگازی-زانتی-راهنمای-خرید-و-مقایسه-بهترین-مدل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سایپا-چقدر-می-ارزد-پشت-پرده-اختلاف-۲۴۲-همتی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جزئیات-واردات-موبایل-مناطق-آزاد-اعلام-شد-آغاز-تخصیص-سهمیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
