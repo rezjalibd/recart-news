@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آناتومی--بوی-تعفن-بزرگ-روزی-که-بوی-فاضلاب-لندن-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوان-عالی-کشور-احکام-اعدام-سه-بازداشتی-اعتراضات-۱۴۰۱-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پزشکیان-در-سایه-تهدید-به-استیضاح-خود-برای-دفاع-از/</loc>
+    <loc>https://recart.ir/news/آرتتا-پس-از-شکستن-طلسم-ناکامی-بازیکنان-آرسنال-مسئولیت-پذیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جدال-بر-سر-شرط-بندی-ورزشی-بازارهای-پیش-بینی-زیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تظاهرات-موافق-و-مخالف-دولت-جدید-اسرائیل-تل-آویو-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تفاوت-بین-بدافزار-جاسوس-افزار-و-باج-افزار-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوشی-متفاوت-دوجی-با-نمایشگر-عریض-و-دوربین-۲۰۰-مگاپیکسلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-برنامه-ها-برای-پیدا-کردن-دوستان-جدید-در-حال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چراغ-نارنجی-چشمک-زن-در-پورت-اترنت-شما-به-چه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-به-تعداد-دوربین-های-امنیتی-که-معمولا-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کابوس-۱۶-ساعته-زیر-دریا-روزی-که-۲۵۰۰-مسافر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
