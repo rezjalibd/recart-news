@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خارجه-اسرائیل-با-حماس-حزب-الله-و-ایران-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-دفاع-عربستان-برای-کاهش-تنش-با-ایران-با-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تظاهرات-موافق-و-مخالف-دولت-جدید-اسرائیل-تل-آویو-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میراث-شکارگاه-های-اشرافی-ریشه-نژادهای-امروزی-سگ-ها-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بزرگترین-درخواست-کاربران-کلود-ایمنی-هوش-مصنوعی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/4-تنظیمات-android-auto-که-می-تواند-بر-تجربه-شما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-مردان-برای-جنگیدن-با-یکدیگر-تکامل-یافته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پناه-بردن-به-پوچی-چرا-مغز-ما-عاشق-ویدیوهای-بی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/6-روش-غیرمنتظره-شرکت-ها-و-سازمان-ها-برای-جمع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرار-خودکار-خودروها-از-آتش-تکنولوژی-جدید-هیوندای-و-کیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرعت-یک-apple-tv-نسبت-به-سخت-افزار-داخلی-تلویزیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سگا-از-بازیکنان-می-خواهد-که-در-سال-2027-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
