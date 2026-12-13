@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سال-آینده-اپل-می-تواند-عینک-های-هوشمند-و-بسیاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-آمازون-قطع-است-یا-فقط-شبکه-شماست-در-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-gps-carplay-شما-مکان-اشتباه-را-نشان-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-سال-ها-وقت-گذاشت-و-گفت-که-مک-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
