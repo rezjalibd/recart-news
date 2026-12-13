@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کارزار-علیه-کوچک-زاده-اعتراض-به-مقایسه-موتورسواری-زنان-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-انجمن-کادر-درمان-برای-حقوق-بشر-درباره-وضعیت-فاطمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-کرونا-تا-جنگ-و-بحران-انرژی-مقام-آموزش-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۳۵-زن-زندانی-سیاسی-در-اوین-در-اعتراض-به-تشدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/3-روش-جالب-برای-استفاده-از-میانبرها-برای-apple-carplay/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-تجربه-کاربری-آیفون-از-سال-2007-تا-به-امروز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقص-امنیتی-والت-های-لجر-گسترده-تر-از-حد-تصور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محققان-سابق-openai-و-آنتروپیک-برای-مهار-غول-های-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-کروم-شخصی-تر-از-همیشه-جمنای-مهارت-های-موردنیاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرهنگستان-به-جای-پرامپت-بگویید-دستوره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پروژه-متن-باز-idroid-اجرای-مستقیم-ios-27-روی-گوشی/</loc>
+    <loc>https://recart.ir/news/یک-آغوش-یک-سریال-توقیف-شده-و-بهای-سانسور-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/میک-جگر-نقش-مادر-مریم-باکره-را-بازی-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میک-جگر-در-نقش-مادر-دعوای-مری-با-طرح-snl/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
