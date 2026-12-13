@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-از-برخورد-پنج-نفتکش-به-مین-در-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پوچتینو-کلین-شیت-یونایتد-نیاز-به-برد-دارد-چیز-دیگری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-امور-خارجه-جدید-اسرائیل-رنج-مردم-غزه-فاجعه-انسانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-از-حضور-مجازی-پوتین-در-نشست-سران-گروه-۲۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابطه-انسان-و-گربه-پژوهشگران-مشابهت-های-شگفت-انگیز-هورمونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-مصری-ـآلمانی-پس-از-نزدیک-به-۱۹۰-سال-آرامگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برنامه-های-غذایی-مفیدی-که-احتمالا-هرگز-نمی-دانستید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هنگام-استفاده-از-پروژکتور-قابل-حمل-در-سینمای-خانگی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/4-روش-برای-بهبود-کیفیت-صدا-در-apple-tv-4k/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرسدس-amg-c53-برقی-با-۶۷۱-اسب-بخار-و-تعویض/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
