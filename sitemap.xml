@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ریویراى-ایتالیا-زیر-سایه-آلودگی-مواد-شیمیایی-ماندگار-آبی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مسیر-پیاده-رویی-در-اروپا-بر-پایه-گزارش-آل-تریلز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمع-های-حنوکا-در-دوحه-روشن-شد-درباره-جامعه-یهودیان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -316,6 +326,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-روزرسانی-آخر-هفته-snl-به-بنیامین-نتانیاهو-نخست-وزیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-دنیرو-مجری-برنامه-snl-به-ترامپ-حمله-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-در-پی-موج-حملات-سایبری-دستور-تقویت-امنیت-شبکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسیه-می-خواهد-معادن-زغال-سنگ-قطب-شمال-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتونی-جاشوا-با-شکست-تایسون-فیوری-برای-سومین-بار-قهرمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویدئو-دود-و-خانه-های-آسیب-دیده-پس-از-انفجار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کالین-جوست-با-شوخی-درباره-اسباب-بازی-های-جنسی-کودکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میک-جگر-نقش-مادر-مریم-باکره-را-بازی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/میک-جگر-در-نقش-مادر-دعوای-مری-با-طرح-snl/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آل-لئونگ-بازیگر-و-رزمی-کار-سخت-بمیر-سلاح-مرگبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دزدی-از-خانه-گیتاریست-the-killers-s-dave-keuning-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رزی-اودانل-پس-از-برنامه-ایرلندی-به-ایالات-متحده-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
