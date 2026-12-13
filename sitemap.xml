@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۶۰۰-نفر-در-زندان-های-ایران-که-به-دلیل-کمتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آناتومی--بوی-تعفن-بزرگ-روزی-که-بوی-فاضلاب-لندن-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاداش-۱۲-هزار-پوندی-برای-ستاره-ایران-سومی-حسین-وفایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزارت-علوم-پس-از-اعتراضات-دانشجویان-آموزش-مجازی-ادامه-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -431,6 +431,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-با-گرینچ-ازدواج-کردم-من-هنوز-دارم-یک-درخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پالمر-لاکی-می-گوید-oculus-manor-را-می-فروشد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نظارت-بر-دارایی-های-دیجیتال-تقسیم-شد-اداره-توکن-های/</loc>
+    <loc>https://recart.ir/news/ترنس-تائو-می-گوید-بشریت-دیگر-مرکز-جهان-فکری-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-یک-آزمایش-متخصصان-86-درصد-مواقع-با-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چراغ-نارنجی-چشمک-زن-در-پورت-اترنت-شما-به-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
