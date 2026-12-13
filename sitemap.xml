@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسرائیل-با-حماس-حزب-الله-و-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجارستان-بابانوئل-های-نیمه-برهنه-در-سرمای-بوداپست-برای-امور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-شهاب-سنگی-۲۰۲۶-بارش-شهابی-ج-مینیدها-در-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-سابق-اتاق-بازرگانی-سرمایه-گذاری-خارجی-در-۴۰-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترجیح-می-دهم-با-پدر-و-مادرم-تعطیلات-را-بگذرانم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-بیش-از-20-سال-است-که-در-نیوانگلند-زندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-فکر-می-کردم-پدر-خوب-بودن-به-معنای-ارائه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-در-57-سالگی-شغلم-را-از-دست-دادم-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-دنبال-شغل-یا-شریک-عاشقانه-هستید-این-جوانان-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روزهای-روحیه-مدرسه-دشمن-اصلی-من-بود-اینطوری-من-از/</loc>
+    <loc>https://recart.ir/news/ساخت-نوشیدنی-غیرالکلی-با-طعم-الکل-دستاورد-تازه-دانشمندان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-ابزار-هوش-مصنوعی-سریع-آمازون-به-سرعت-در-داخل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/techcrunch-mobility-شرط-استقلال-بزرگ-rivian-در-حال-شروع-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دین-کاسترونوو-می-میرد-درامر-سفر-که-با-آزی-آزبورن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-جسی-آیزنبرگ-به-بهترین-افتتاحیه-محدود-سال-2026-تعظیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-اسکار-دوم-اغلب-بهتر-از-اسکار-اول-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشست-کمیته-بین-المللی-المپیک-احتمال-حذف-کشتی-فرنگی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یل-رفع-توقیف-شد-پخش-سریال-از-سر-گرفته-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-تماشای-slayyyter-در-اجرای-brand-new-chanel-crank/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-میک-جاگر-با-لباس-زنانه-و-همسرش-رابرت-دنیرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
