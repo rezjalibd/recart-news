@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جهانگرد-استرالیایی-پس-از-۱۲-سال-سفر-بدون-هواپیما-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدارها-و-خوش-بینی-های-سازمان-ملل-درمورد-افغانستان-خطر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترکیه-حملات-اسرائیل-علیه-غیرنظامیان-در-جنوب-سوریه-را-محکوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تب-تخلیه-لنفاوی-در-رسانه-های-اجتماعی-این-روش-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جزئیات-واردات-موبایل-مناطق-آزاد-اعلام-شد-آغاز-تخصیص-سهمیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انفجار-ابرنفتکش-در-تنگه-هرمز-سپاه-پاسداران-حامل-۲-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واریز-سود-سهام-عدالت-متوفیان-به-مرحله-اجرا-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
