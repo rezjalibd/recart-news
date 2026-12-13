@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/معمای-پرونده-مرجعیت-مجتبی-خامنه-ای-در-جامعه-مدرسین-حوزه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معمای-پرونده-مرجعیت-مجتبی-خامنه-ای-در-جامعه-مدرسین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صدها-هزار-نفر-در-سراسر-آمریکا-در-اعتراض-به-قتل/</loc>
+    <loc>https://recart.ir/news/مجارستان-بابانوئل-های-نیمه-برهنه-در-سرمای-بوداپست-برای-امور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انفجار-مرگبار-در-کارخانه-مواد-منفجره-صربستان-سه-روز-عزای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اکسون-موبیل-برای-کاهش-وابستگی-عرضه-گاز-به-خاورمیانه-سرمایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -466,6 +466,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افتتاحیه-14-میلیون-دلاری-zero-a-d-the-birth-of/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/zero-a-d-۱۴-میلیون-دلار-برای-اولین-باکس-آفیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,11 +487,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یونیورسال-در-باکس-آفیس-داخلی-از-2-میلیارد-دلار-عبور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افتتاحیه-14-میلیون-دلاری-zero-a-d-the-birth-of/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
