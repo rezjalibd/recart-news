@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/داستان-مرجعیت-مجتبی-باب-وجوهات-باز-است-اما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استیضاح-وزیر-کار-در-سایه-گسترش-فقر-و-ناکامی-سیاست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سه-روز-عزای-عمومی-در-صربستان-انفجار-در-کارخانه-تولید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -171,6 +181,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهروند-ایرانی-آمریکایی-ساکن-لس-آنجلس-به-جرم-ارسال-گیفت-کارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برخورد-بدون-تعارف-با-مال-ها-گاز-۲-مجتمع-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بحران-گاز-در-ایران-تعطیلی-مدارس-و-بازگشت-بخاری-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشاور-فرمانده-سپاه-در-آستانه-سالگرد-اعتراضات-دی-ماه-معترضان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجارهای-مهیب-در-کارخانه-مواد-منفجره-صربستان-هفت-کشته-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دو-روایت-از-ملک-پرحاشیه-سازمان-نظام-صنفی-رایانه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-هنگام-تصمیم-های-مهم-با-اسب-خود-صحبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپلیکیشن-هوش-مصنوعی-grok-bot-برای-اپل-واچ-منتشر-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوپن-ای-آی-مدعی-حل-۱۲-مسئله-ریاضی-با-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سامسونگ-باتری-های-بزرگ-سیلیکون-کربن-را-وارد-گوشی-هایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-مجرمان-سایبری-ایمیل-های-اسپم-را-از-آدرس-ایمیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محققان-حملات-سایبری-هوش-مصنوعی-را-با-بازی-های-ویدیویی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-برنامه-مخفی-glowbar-disco-googlebook-را-پیدا-و-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مارکا-نزدیکان-وینیسیوس-او-را-به-جدایی-از-رئال-مادرید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خبر-بد-برای-پرسپولیس-و-تارتار-مصدومیت-اوستون-اورونوف-پنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاریخ-برگزاری-نمایشگاه-ایران-تلکام-۱۴۰۵-اعلام-شد-مهلت-ثبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کوئنتین-تارانتینو-می-گوید-یافتن-مردان-واقعی-در-هالیوود-امروز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریسی-ماراندر-دوست-دختر-کرت-کوبین-که-عکس-روی-جلد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
