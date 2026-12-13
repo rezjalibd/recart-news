@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-برخوردهای-انضباطی-در-دانشگاه-تهران-صدور-حکم-اخراج-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فایننشال-تایمز-آیزنکوت-ممکن-است-به-جای-جنگ-گسترده-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حسین-صمصامی-نماینده-مجلس-در-حال-ساخت-سلاح-هسته-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استقلال-۲-۰-شمس-آذر-تیم-سهراب-با-یک-بازی-کمتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پوچتینو-در-میانه-بحران-منچستریونایتد-فرصت-قدرت-نمایی-در-جدال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نشست-کمیته-بین-المللی-المپیک-احتمال-حذف-کشتی-فرنگی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانواده-جان-بنت-رمزی-به-سریال-های-نتفلیکس-واکنش-نشان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-و-اسلایتر-در-snl-اینجا-جایی-است-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
