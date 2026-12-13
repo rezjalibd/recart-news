@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الحدث-حوثی-ها-در-تامین-امنیت-ناوگان-سایه-جمهوری-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهری-طالبی-دارستانی-مقام-سابق-ستاد-امر-به-معروف-بازداشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/داستان-مرجعیت-مجتبی-باب-وجوهات-باز-است-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استیضاح-وزیر-کار-در-سایه-گسترش-فقر-و-ناکامی-سیاست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وقتی-نینتندو-سوییچ-شما-شارژ-نمی-شود-چه-باید-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سامسونگ-ضبط-تماس-های-واتساپ-و-تلگرام-را-به-one/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-به-راحتی-macbook-pro-خود-را-به-تنظیمات-کارخانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پارک-هوشمند-با-یک-لمس-تکنولوژی-جدید-خودروهای-چینی-اکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نماد-قطره-آب-کوچک-در-گوشی-سامسونگ-گلکسی-شما-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هوفنهایم-۳-۱-بایرن-مونیخ-نخستین-شکست-فصل-مدافع-عنوان-قهرمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لی-میجرز-ستاره-فیلم-های-مرد-شش-میلیون-دلاری-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-اسب-وحشی-نه-ماهیت-و-روح-راپا-نویی-یکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dune-vs-avengers-مبارزه-ای-برای-روح-فیلم-های-پرفروش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حالی-که-تیلور-سویفت-37-ساله-می-شود-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آدری-توتو-ستاره-املی-در-حال-نوشتن-انیمیشن-بلند-چشمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
