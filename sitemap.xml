@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایمز-اسراییل-گادی-آیزنکوت-هفته-آینده-در-آمریکا-با-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آرتتا-پس-از-شکستن-طلسم-ناکامی-بازیکنان-آرسنال-مسئولیت-پذیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تظاهرات-موافقان-و-مخالفان-دولت-جدید-اسرائیل-تل-آویو-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-سابق-اتاق-بازرگانی-سرمایه-گذاری-خارجی-در-۴۰-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زمانی-که-یک-کیس-ارزان-تر-نیز-به-خوبی-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/استیضاح-وزیر-کار-رای-نیاورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زرپی-با-جشنواره-یلدایی-کاربران-را-به-دریافت-فیزیکی-طلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
