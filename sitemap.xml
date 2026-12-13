@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سجاد-مرادپور-شهروند-اهل-آبدانان-توسط-نیروهای-امنیتی-در-تهران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شیوع-آنفلوآنزا-در-ایران-همچنان-حدود-۴-برابر-آستانه-هشدار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احتمال-برگزاری-دوباره-دربی-تهران-در-استادیوم-نقش-جهان-اصفهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معمای-پرونده-مرجعیت-مجتبی-خامنه-ای-در-جامعه-مدرسین-حوزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برخورد-بدون-تعارف-با-مال-ها-گاز-۲-مجتمع-تجاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-cold-open-نان-تست-جشن-کریسمس-پیت-هگزت-خرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-روز-عزای-عمومی-در-صربستان-انفجار-در-کارخانه-تولید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-جمهوری-اسلامی-حملات-به-کشتی-ها-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۲-آذر-۱۴۰۵-۱۳-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اکسون-موبیل-برای-کاهش-وابستگی-عرضه-گاز-به-خاورمیانه-سرمایه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدیر-عامل-لینکدین-سوال-بزرگ-مصاحبه-سال-2027-را-پیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خودروی-مقرون-به-صرفه-ev3-کیا-مدت-ها-قبل-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,12 +791,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/techcrunch-mobility-شرط-استقلال-بزرگ-rivian-در-حال-شروع-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/امپراتوری-که-نامش-از-کولوسئوم-حذف-شد-روایتی-تازه-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بروس-اسپرینگستین-میک-جگر-مایکل-استیپ-و-پتی-اسمیت-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دین-کاسترونوو-درامر-سفر-طولانی-مدت-در-62-سالگی-مرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/snl-رابرت-دنیرو-مجری-برنامه-تاک-شو-صحبت-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/no-last-calls-for-legends-خاکستر-لمی-کیلمیستر-در-بار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تاریخ-برگزاری-نمایشگاه-ایران-تلکام-۱۴۰۵-اعلام-شد-مهلت-ثبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/snl-به-استفان-دماریا-نجار-و-سرکارگر-50-ساله-نمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
