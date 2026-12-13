@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۲-آذر-۱۴۰۵-۱۳-دسامبر-۲۰۲۶---بامدادی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-کمبود-گاز-در-سه-استان-شمالی-نفت-سفید-توزیع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-موهایم-را-رنگ-می-کردم-تا-بتوانم-در-محل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنگ-اقتصادی-ترامپ-علیه-ایران-تهران-توان-ادامه-رویارویی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میک-جگر-در-نقش-مادر-دعوای-مری-با-طرح-snl/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-دنیرو-در-طرح-گفتگوی-deadpan-snl-اعلام-کرد-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رزی-اودانل-پس-از-برنامه-ایرلندی-به-ایالات-متحده-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنسرت-azealia-banks-پس-از-اظهارنظرهای-نژادپرستانه-درباره-مردی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
