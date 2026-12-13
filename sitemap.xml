@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرطان-روده-و-لوزالمعده-امید-تازه-در-درمان-به-روایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-شهاب-سنگی-۲۰۲۶-بارش-شهابی-ج-مینیدها-در-دسامبر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-خانواده-ای-مهاجر-از-افغانستان-تا-حلقه-امنیتی-اسرائیل/</loc>
+    <loc>https://recart.ir/news/بحران-انرژی-به-بازار-رسید-تعطیلی-اجباری-مغازه-ها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ورود-بی-سروصدای-فیدلیتی-xb1-به-بازار-فاصله-۵-۴/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/چت-جی-پی-تی-در-مرگ-دو-نوجوان-چه-نقشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فناوری-ابری-در-حسابداری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/توسعه-دهنده-ای-با-gpt-6-3-astra-در-۱۲-ساعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پایان-سکوت-نگران-کننده-در-فاصله-یک-روز-نوری-وویجر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیفون-شما-می-تواند-با-carplay-کار-کند-تا-مکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تحقیق-جدید-مصرف-غذاهای-فوق-فرآوری-شده-می-تواند-سرعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
