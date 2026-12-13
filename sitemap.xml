@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/jellyfin-برای-چه-مواردی-استفاده-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگترین-درخواست-کاربران-کلود-ایمنی-هوش-مصنوعی-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/6-روش-غیرمنتظره-شرکت-ها-و-سازمان-ها-برای-جمع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لی-میجرز-بازیگر-مجموعه-تلویزیونی-مرد-شش-میلیون-دلاری-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -806,6 +806,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/justice-موسیقی-بیشتری-برای-gta-vi-نسبت-به-مجموع-بقیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/techcrunch-mobility-شرط-استقلال-بزرگ-rivian-در-حال-شروع-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ژان-اسمارت-دنباله-سنگ-خانواده-را-جشن-عشق-بزرگ-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زمان-برگزاری-دربی-۱۰۸-اعلام-شد-سرگردانی-پرسپولیس-و-استقلال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/jingle-ball-2026-all-the-action-onstage-و-backstage/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میک-جگر-نقش-مادر-مریم-باکره-را-در-فیلم-سورپرایز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
