@@ -461,6 +461,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-استودیو-یونیورسال-که-در-باکس-آفیس-داخلی-2026-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یونیورسال-در-باکس-آفیس-داخلی-از-2-میلیارد-دلار-عبور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نرخ-سود-بین-بانکی-دوباره-افزایش-یافت/</loc>
+    <loc>https://recart.ir/news/در-اینجا-به-تعداد-دوربین-های-امنیتی-که-معمولا-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کابوس-۱۶-ساعته-زیر-دریا-روزی-که-۲۵۰۰-مسافر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقص-امنیتی-والت-های-لجر-گسترده-تر-از-حد-تصور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محققان-سابق-openai-و-آنتروپیک-برای-مهار-غول-های-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آرمان-صفایی-عضو-ائتلاف-نصر-پویا-نمی-گذارند-نصر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
