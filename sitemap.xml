@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-از-حضور-مجازی-پوتین-در-نشست-سران-گروه-۲۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابطه-انسان-و-گربه-پژوهشگران-مشابهت-های-شگفت-انگیز-هورمونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجری-سابق-تاپ-گیر-خودروسازان-چینی-پنج-سال-از-اروپایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گریه-خبرنگار-آلمانی-برای-صنعت-خودروسازی-آلمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
