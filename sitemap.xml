@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تظاهرات-مخالفان-دولت-جدید-اسرائیل-در-تل-آویو-به-درگیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-بارش-شهابی-۲۰۲۶-جمینیدها-در-دسامبر-به-خوبی-دیده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مصاحبه-اختصاصی-یورونیوز-با-شرکت-کم-نام-پهپادهای-اوکراینی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انفجار-در-کارخانه-مواد-منفجره-در-صربستان-شماری-کشته-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادای-احترام-snl-به-نجار-و-سرکارگر-50-ساله-استفان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میک-جگر-در-نقش-مادر-مشاجره-گر-مری-با-طرح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میک-جگر-به-رابرت-دنیرو-در-snl-برای-virgin-mary/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-روزرسانی-آخر-هفته-snl-ورود-مشروط-جنسن-هوانگ-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آرابلا-استانتون-بازیگر-هری-پاتر-می-گوید-اما-واتسون-هنوز-b15a9e/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجسمه-های-رسمی-تنها-در-خانه-برای-تعطیلات-در-میان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سخنرانی-فرانسیسکو-پدرو-بالسمائو-در-جشنواره-tribeca-lisboa-برای-ترویج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دومینیک-مک-لافلین-بازیگر-هری-پاتر-می-گوید-که-دنیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
