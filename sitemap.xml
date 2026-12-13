@@ -611,6 +611,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایده-ای-که-برنامه-نویسی-را-دگرگون-کرد-۲۲-آذر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آنتونی-آلبانیز-به-رهبران-کسب-و-کار-هوش-مصنوعی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سوئیچ-جابجایی-روی-gpu-شما-چه-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیش-از-200-آکادمیک-و-رهبر-صنعت-محدودیت-های-تحقیقات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
