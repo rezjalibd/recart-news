@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پزشکیان-در-سایه-تهدید-به-استیضاح-خود-برای-دفاع-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/داستان-مرجعیت-مجتبی-باب-وجوهات-باز-است-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/snl-cold-open-نان-تست-جشن-کریسمس-پیت-هگزت-خرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-گاز-در-ایران-تعطیلی-مدارس-و-بازگشت-بخاری-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-صریح-مسعود-نیلی-ایران-موجود-به-آخر-خط-رسیده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۲-آذر-۱۴۰۵-۱۳-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-ازکی-۸۶-درصد-کاربران-پوشش-های-مالی-بالاتر-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متری-پنج-میلیارد-تومان-قیمت-پیشنهادی-هتل-فرشته-تهران-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-موهایم-را-رنگ-می-کردم-تا-بتوانم-در-محل/</loc>
+    <loc>https://recart.ir/news/چت-جی-پی-تی-در-مرگ-دو-نوجوان-چه-نقشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -607,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شناسایی-تصاویر-ساخته-شده-با-هوش-مصنوعی-آسان-تر-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-به-spotify-wrapped-فکر-کرده-اید-با-کپی-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-می-توان-از-استفاده-از-فضای-ذخیره-سازی-زیاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/3-جایگزین-بلندگوی-هوشمند-خانگی-اگر-آمازون-فنجان-چای-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
