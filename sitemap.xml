@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نحوه-فعال-کردن-secure-boot-در-ویندوز-11/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نحوه-کاهش-تاثیر-مراکز-داده-نامه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ایگل-برقی-و-هیبریدی-چه-تفاوتی-دارند-از-برد-۳۰۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنتروپیک-هوش-مصنوعی-احتمالا-تا-سال-۲۰۲۸-در-بیشتر-کارهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
