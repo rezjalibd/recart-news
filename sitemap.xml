@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-شورای-اسلامی-به-استیضاح-احمد-میدری-وزیر-کار-رای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهری-طالبی-دارستانی-مقام-پیشین-ستاد-امر-به-معروف-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتراض-به-دولت-آیزنکوت-در-تل-آویو-به-درگیری-کشید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-انتقاد-از-جنگ-با-ایران-تا-هشدار-درباره-انقلاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -461,6 +461,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افتتاحیه-14-میلیون-دلاری-zero-a-d-the-birth-of/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نصب-و-تعمیر-لوازم-خانگی-با-پرداخت-اعتباری-در-دیجی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-سرمایه-گذاری-هستم-که-آنتروپیک-را-قبل-از-عرضه/</loc>
+    <loc>https://recart.ir/news/6-روش-غیرمنتظره-شرکت-ها-و-سازمان-ها-برای-جمع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرار-خودکار-خودروها-از-آتش-تکنولوژی-جدید-هیوندای-و-کیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-یک-صخره-ی-جنجالیستی-است-چرا-این-ویدیوی-وایکینگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-چالش-حق-رأی-شرکت-ها-تا-رویای-تبدیل-شدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیاره-های-مرده-ممکن-است-زنده-به-نظر-بیایند-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
