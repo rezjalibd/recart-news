@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ماجرای-شگفت-انگیز-تیمی-که-پس-از-مرگ-۱۹-بازیکنش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دختران-محروم-از-آموزش-پزشکی-رهبر-طالبان-خواستار-استخدام-پزشکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپانیا-استقبال-ایستاده-از-پوجدمون-در-بازگشت-به-پارلمان-کاتالونیا/</loc>
+    <loc>https://recart.ir/news/بحران-برق-ایران-واردات-به-سه-برابر-صادرات-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آژانس-های-املاک-gen-z-در-حال-سقوط-به-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-سرمایه-گذاری-هستم-که-آنتروپیک-را-قبل-از-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میک-جگر-نقش-مادر-مریم-باکره-را-در-فیلم-سورپرایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لی-میجرز-ستاره-مرد-شش-میلیون-دلاری-در-۸۷-سالگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-حالی-که-تیلور-سویفت-37-ساله-می-شود-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mick-jagger-dons-drag-in-shock-snl-cameo-در-نقش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کالین-جوست-با-شوخی-درباره-اسباب-بازی-های-جنسی-کودکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میک-جگر-نقش-مادر-مریم-باکره-را-بازی-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
