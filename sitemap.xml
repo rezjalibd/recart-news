@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دختران-محروم-از-آموزش-پزشکی-رهبر-طالبان-خواستار-استخدام-پزشکان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ازبکستان-با-حمایت-بانک-جهانی-سامانه-گرمایش-را-نوسازی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جدال-بر-سر-شرط-بندی-ورزشی-بازارهای-پیش-بینی-زیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بحران-تولید-در-ایران-صنعت-۱۵۸-هزار-شاغل-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -492,6 +492,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دولت-بلژیک-پس-از-پذیرش-استعفای-نخست-وزیر-توسط-پادشاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/طلاین-در-هفدهمین-نمایشگاه-بین-المللی-طلا-و-جواهر-حضور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واردات-خودرو-به-مناطق-آزاد-متوقف-شد-تکلیف-خودروهای-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زرپی-به-سامانه-ناظر-بانک-مرکزی-متصل-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قیمت-روز-انواع-خودرو-در-بازار-۲۲-آذر-۱۴۰۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-کابوی-برهنه-هر-روز-برای-میدان-تایمز-آماده-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-وسایل-نقلیه-در-آبان-۱۷۳-درصد-گران-تر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-روز-پرفروش-ترین-گوشی-های-بازار-ایران-22-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیگو-۸-هیبرید-فیس-لیفت-در-بازار-ایران-دیده-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ساخت-کپسولی-که-می-تواند-تجزیه-الکل-در-بدن-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-انرژی-اتمی-بریتانیا-هدف-حمله-سایبری-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محققان-سابق-openai-و-آنتروپیک-برای-مهار-غول-های-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آرمان-صفایی-عضو-ائتلاف-نصر-پویا-نمی-گذارند-نصر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پروژه-متن-باز-idroid-اجرای-مستقیم-ios-27-روی-گوشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-با-هوش-مصنوعی-جمینای-یک-مسئله-ریاضی-۲۰-ساله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سامسونگ-به-دنبال-افزایش-ظرفیت-باتری-گلکسی-زد-فولد-۹/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
