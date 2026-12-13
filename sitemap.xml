@@ -311,6 +311,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/snl-cold-open-می-بیند-که-کش-پاتل-عزیز-انصاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مقام-پیشین-پنتاگون-با-تاکید-بر-مسلح-کردن-مردم-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ویدئو-دود-و-خانه-های-آسیب-دیده-پس-از-انفجار-2b1390/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سنای-آمریکا-با-تصویب-لایحه-بودجه-مانع-تعطیلی-دولت-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شوخی-رابرت-دنیرو-در-مورد-بازیگر-متد-شناخته-شده-بودن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجری-snl-رابرت-دنیرو-راننده-تاکسی-را-در-مونولوگ-افتتاحیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/j-k-رولینگ-می-گوید-به-دلیل-موارد-خانوادگی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سالی-که-بیگانه-به-تاریخ-اسکار-تبدیل-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتنی-اسپیرز-ظاهرا-به-نظرات-مستند-cry-me-a-river/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمز-کامرون-پس-از-امضای-قرارداد-اسکای-دانس-خون-بد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
