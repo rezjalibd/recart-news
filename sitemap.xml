@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیوان-عالی-کشور-احکام-اعدام-سه-بازداشتی-اعتراضات-۱۴۰۱-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/الحدث-حوثی-ها-در-تامین-امنیت-ناوگان-سایه-جمهوری-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پزشکیان-در-سایه-تهدید-به-استیضاح-خود-برای-دفاع-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/داستان-مرجعیت-مجتبی-باب-وجوهات-باز-است-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بهترین-برنامه-ها-برای-پیدا-کردن-دوستان-جدید-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/jellyfin-برای-چه-مواردی-استفاده-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چیزهای-بیشتری-در-حیطه-وایکینگ-های-هوش-مصنوعی-وجود-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لی-میجرز-بازیگر-مجموعه-تلویزیونی-مرد-شش-میلیون-دلاری-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلبوم-های-مورد-علاقه-من-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دان-تولیور-با-nitrous-دومین-آلبوم-شماره-1-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جردن-فرستمن-و-گیتاریکادالفوئنته-در-مورد-بیرون-آمدن-به-عنوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمان-برگزاری-دربی-۱۰۸-اعلام-شد-سرگردانی-پرسپولیس-و-استقلال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
