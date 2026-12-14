@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زن-کشی-در-آذرشهر-قتل-زن-با-صحنه-سازی-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اطلاعات-سپاه-دو-نوجوان-و-چهار-شهروند-را-در-باغملک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/الحدث-حوثی-ها-در-تامین-امنیت-ناوگان-سایه-جمهوری-اسلامی/</loc>
+    <loc>https://recart.ir/news/تغییر-آرایش-نظامی-آمریکا-در-اروپا-در-پی-افزایش-نگرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -257,11 +262,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/توافق-هسته-ای-آمریکا-و-عربستان-در-هاله-ای-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییر-آرایش-نظامی-آمریکا-در-اروپا-در-پی-افزایش-نگرانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
