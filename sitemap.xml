@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسرائیل-رنج-مردم-غزه-فاجعه-انسانی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ازسرگیری-حملات-به-ایران-یا-عملیات-مخفی-ترامپ-و-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیزنکوت-تحقیق-و-تفحص-درباره-هفتم-اکتبر-را-فردا-در/</loc>
+    <loc>https://recart.ir/news/بودجه-۱۱۰-میلیارد-دلاری-دوبی-در-سایه-جنگ-با-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استیضاح-وزیر-کار-رای-نیاورد/</loc>
+    <loc>https://recart.ir/news/هرگز-این-10-کار-را-در-حالت-وای-فای-عمومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برخی-از-تلفن-های-اندرویدی-قدیمی-امتیازات-android-auto-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-فعال-کردن-secure-boot-در-ویندوز-11/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
