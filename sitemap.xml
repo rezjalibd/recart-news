@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اطلاعات-سپاه-دو-نوجوان-و-چهار-شهروند-را-در-باغملک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محسنی-اژه-ای-در-آستانه-دی-ماه-باید-مراقب-باشیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهری-طالبی-دارستانی-مقام-سابق-ستاد-امر-به-معروف-بازداشت/</loc>
+    <loc>https://recart.ir/news/استرالیا-در-نخستین-سالگرد-حمله-مرگبار-به-یهودیان-در-ساحل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دونزدی-فریسکو-کینگ-و-جشنواره-اسکی-الکترونیک-بهترین-گزینه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمین-لرزه-در-شمال-غربی-چین-دست-کم-۶۱-کشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وقتی-دشمن-نجات-دهنده-می-شود-کشف-قارچی-که-گیاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جان-ترنوس-مدیر-عامل-اپل-به-انتقادهای-بی-پایان-سیری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همان-سازوکاری-که-قلب-را-زنده-نگه-می-دارد-مانع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-مرز-میان-چت-متنی-و-صوتی-را-در-جمنای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
