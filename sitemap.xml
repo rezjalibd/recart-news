@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زمین-لرزه-در-شمال-غربی-چین-دست-کم-۶۱-کشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اختلال-گسترده-جهانی-اینستاگرام-واتس-اپ-و-فیسبوک-از-دسترس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-جنگ-ایران-تا-غیبت-بن-سلمان-و-زلنسکی-نشست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صربستان-دامپزشکان-داوطلب-از-سگ-های-نجات-یافته-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-میل-به-مادر-شدن-تا-انتخاب-زندگی-بدون-فرزند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بزرگسالان-ناکام-نوجوانان-قهرمان-نسل-جدید-فوتبال-ایتالیا-در-قطر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تراویس-بارکر-سامی-هاگار-جیسون-بونهام-و-دیگران-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخت-دنباله-سنگ-خانواده-به-پایان-رسید-عمیق-ترین-تجربه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
