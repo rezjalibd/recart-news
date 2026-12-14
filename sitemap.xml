@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حذف-واژه-فارسی-از-نام-دانشکده-۵مدیر-گروه-دانشگاه-تبریز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سگ-بدون-پوزه-بند-محکومیت-عمر-سی-به-جریمه-۱۰۰۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیامد-لات-بازی-علیرضا-دبیر-در-مسابقات-جهانی-رییس-فدراسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-فعالان-آکسفام-رهبران-جهان-را-پیش-از-نشست-جی۲۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -546,6 +546,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/versant-تجارت-رزرو-گلف-را-با-قرارداد-توپ-گلف-گسترش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/inside-the-first-ever-live-ویژه-قیمت-مناسب-است-لحظات-بزرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-بلک-فرایدی-لیپک-رشد-۳-۳-برابری-فروش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کدام-شرکت-های-هوش-مصنوعی-محور-بحث-های-پارلمانی-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/به-روزرسانی-ios-27-3-اپل-هوش-مصنوعی-سیری-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-چراغ-های-کریسمس-tru-tone-vintage-glow-led-های-مدرن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/g-m-و-فورد-مسابقه-می-دهند-تا-با-باتری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانشمندان-گونه-ای-عقرب-درخشان-را-در-خشک-ترین-بیابان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افشاگری-لاپورتا-بارسلونا-پیشنهاد-۲۵۰-میلیون-یورویی-پاری-سن-ژرمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-دوباره-با-کارلی-کلوس-و-بیشتر-o-g/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کایرنان-شیپکا-بریتنی-اوگریدی-اوون-تیله-کلوئه-تروست-و-موارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ویلا-فیتزجرالد-در-فیلم-بعدی-کارگردان-رودخانه-جاش-جولیانو-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-آهنگ-shygirl-lands/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سی-ان-ان-در-آستانه-سال-نوی-میلادی-در-حالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لورنزو-دی-بوناونتورا-تهیه-کننده-ترانسفورمرز-با-پارامونت-پیکچرز-قرارداد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مردگان-متحرک-شهر-مرده-برای-فصل-4-در-amc-بازنخواهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cbs-beyond-the-gates-بهترین-رتبه-بندی-تاریخ-را-کسب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولیویا-رودریگو-بیلی-آیلیش-و-چپل-روآن-به-نوح-کاهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایند-ناوارت-در-فیلم-اقتباسی-تظاهر-برای-پل-فیگ-لاینزگیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-دیجیتال-تارا-نشانه-های-خوشمزه-با-uta-انحصاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیت-بلانشت-پنه-لوپه-کروز-و-فرناندا-تورس-در-گفتگوها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درخواست-های-موسسه-فیلم-آمریکا-برای-کارگاه-فشرده-فیلمبرداری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنسرت-azealia-banks-در-نیویورک-پس-از-تیراد-نژادپرستانه-رپر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پروژه-مستند-جان-وین-چند-روز-پس-از-حذف-نام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ضربه-پنالتی-ممدانی-vs-نتفلیکس-بیش-از-امتیاز-استریمر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایند-ناوارت-در-فیلم-اقتباسی-تظاهر-برای-لاینزگیت-به-کارگردانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
