@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-در-دیدار-با-وزیر-دفاع-عربستان-شاید-با-حمله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازگشت-آکنه-در-میانسالی-عارضه-کمتر-شناخته-شده-در-دوران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرقت-در-رم-۱۸-کشیش-بدون-لباس-روحانیت-ماندند-واتیکان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لاتزیو-۲-۱-رم-فتح-دربی-دلاکاپیتاله-به-دست-شاگردان-گتوسو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیک-راینر-درباره-مرگ-والدین-راب-و-میشل-یک-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یولا-به-وارن-هاینز-کمک-می-کند-مربا-کریسمس-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همسر-گیتاریست-قاتلان-درباره-پریدن-از-پنجره-برای-فرار-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جری-روزلی-رهبر-گروه-موسیقی-راک-trailblazing-garage-در-سن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
