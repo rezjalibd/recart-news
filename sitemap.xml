@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-ماه-عسل-ملت-مبعوث-جمهوری-اسلامی-به-سراغ-کفن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اختلاف-بغداد-و-اربیل-بر-سر-نفت-و-مرزها-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وای-نت-اسرائیل-پس-از-حملات-جمهوری-اسلامی-نظام-هشدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تشدید-محدودیت-فروش-پوشاک-خارجی-از-فروشگاه-های-اینترنتی-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-آمار-حوادث-برای-شناورها-در-آب-های-خلیج-فارس/</loc>
+    <loc>https://recart.ir/news/اختلال-گسترده-جهانی-اینستاگرام-واتس-اپ-و-فیسبوک-از-دسترس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صربستان-دامپزشکان-داوطلب-از-سگ-های-نجات-یافته-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صربستان-یک-روز-بعد-از-انفجارهایی-با-۱۳-کشته-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سیستم-نظارتی-ایکس-باکس-به-اشتباه-گیمرهای-gta-6-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-طوفان-کامل-امنیت-سایبری-در-راه-است-و-رئیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-نمی-دانیم-مدل-های-هوش-مصنوعی-چگونه-کار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اختلال-در-شبکه-های-اجتماعی-متا-اینستاگرام-و-واتس-اپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اختلال-گسترده-مایکروسافت-آژور-سرویس-های-ابری-را-در-سراسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دامنه-web-سرانجام-معرفی-شد-شرایط-ثبت-چگونه-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اختلال-جهانی-اینستاگرام-و-واتساپ-مشکل-به-ایران-محدود-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تفاوت-بین-بدافزار-جاسوس-افزار-و-باج-افزار-چیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوشی-متفاوت-دوجی-با-نمایشگر-عریض-و-دوربین-۲۰۰-مگاپیکسلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-برنامه-ها-برای-پیدا-کردن-دوستان-جدید-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/jellyfin-برای-چه-مواردی-استفاده-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگترین-درخواست-کاربران-کلود-ایمنی-هوش-مصنوعی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-تنظیمات-android-auto-که-می-تواند-بر-تجربه-شما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-مردان-برای-جنگیدن-با-یکدیگر-تکامل-یافته-اند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
