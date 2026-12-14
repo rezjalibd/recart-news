@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازنشستگان-مخابرات-در-دست-کم-۱۶-استان-ایران-تجمع-اعتراضی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محمد-خاتمی-خواستار-بازنگری-در-سازوکارهای-ولایت-فقیه-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همسر-راسل-برند-ادعا-می-کند-که-او-دهانگو-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختلال-در-دسترسی-کاربران-به-اینستاگرام-واتس-اپ-و-فیسبوک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-برنامه-آیفون-آی-پاد-را-بازسازی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فقط-با-چند-کلیک-می-توانید-نشانگر-مک-بوک-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-مناسبت-۲۳-سالگی-شاتل-دو-پیشنهاد-ویژه-برای-کسب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آدریانو-گالیانی-مدیر-پیشین-میلان-به-ریاست-فدراسیون-فوتبال-ایتالیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تای-دیگز-رومر-ویلیس-و-جوی-لارنس-در-میان-بازیگران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تصادفی-بله-درست-است---روسای-کانزاس-سیتی-در-جشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیلی-آیلیش-اولیویا-رودریگو-چاپل-روان-حمایت-خود-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
