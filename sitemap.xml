@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وال-استریت-ژورنال-طرح-نافرجام-حمله-به-فیرفورد-از-مرحله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نازنین-شریفیان-مسیر-دختر-جسور-ایرانی-از-تهران-تا-شاباک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تشدید-برخوردهای-انضباطی-در-دانشگاه-تهران-صدور-حکم-اخراج-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-آیزنکوت-ممکن-است-به-جای-جنگ-گسترده-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دنیس-ویلنوو-مهم-ترین-تصمیم-را-که-برای-فیلم-باندش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جیک-راینر-درباره-مرگ-والدین-راب-و-میشل-یک-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازیگران-بدن-t-a-t-u-را-تأیید-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همسر-گیتاریست-قاتلان-درباره-پریدن-از-پنجره-برای-فرار-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
