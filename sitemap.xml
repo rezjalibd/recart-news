@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محسنی-اژه-ای-در-آستانه-دی-ماه-باید-مراقب-باشیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخست-وزیر-فرانسه-از-استیضاح-نجات-یافت-هر-دو-طرح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سجاد-مرادپور-شهروند-اهل-آبدانان-توسط-نیروهای-امنیتی-در-تهران/</loc>
+    <loc>https://recart.ir/news/کابوس-افغانستان-بدون-پزشک-زن-رنج-بیماران-و-فرسودگی-کادر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یورو-در-برابر-ارزهای-مهم-تضعیف-شد-گسترش-بحران-بدهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اختلال-گسترده-جهانی-اینستاگرام-واتس-اپ-و-فیسبوک-از-دسترس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمین-لرزه-شدید-۵-۸-ریشتری-در-استان-گانسو-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمک-معیشت-یک-ماه-دولت-به-بازنشستگان-به-اندازه-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -506,6 +506,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-یک-تجارت-میلیون-دلاری-ایجاد-کردم-که-از-9/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-یک-ev-چینی-سوار-شدم-که-در-آمریکا-نمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/3-روشی-که-سرمایه-گذاران-خرد-در-سال-2026-تغییر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-خرس-نادر-وال-استریت-بازده-سهام-منفی-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/امپراتوری-روم-چگونه-غذای-صدها-هزار-سرباز-را-در-مناطق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -581,26 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سود-سهام-عدالت-۱۴۰۵-چقدر-است-زمان-پرداخت-احتمالا-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رقابت-جدید-بنیاد-ایکس-۱۰-میلیون-دلار-جایزه-برای-کسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قیمت-ساعت-هوشمند-امروز-۲۳-آذر-بند-۸-پرو-شیائومی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کامپیوترهای-شخصی-در-دهه-80-در-مقایسه-با-امروز-چگونه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رصدخانه-جهانی-تازه-برای-هشدار-درباره-تهدیدهای-زیستی-مبتنی-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-ترنوس-مدیر-عامل-اپل-به-انتقادهای-بی-پایان-سیری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-مرز-میان-چت-متنی-و-صوتی-را-در-جمنای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویتالیک-بوترین-حتی-با-تهدید-هوش-مصنوعی-هم-اتریوم-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
