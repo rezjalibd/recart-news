@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تداوم-بی-خبری-از-شمیم-اتحادی-شهروند-بهایی-پس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-مدعی-انهدام-مرکز-هدایت-پهپادهای-آمریکا-در-کویت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تحصیلات-و-تخصص-در-ایران-دیگر-تضمینی-برای-تامین-معیشت/</loc>
+    <loc>https://recart.ir/news/هواداران-حزب-الله-در-ادامه-اعتراضات-خود-مقابل-بانک-مرکزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مقام-وزارت-بهداشت-مرگ-۸۰-تن-بر-اثر-آنفلوانزا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانشمندان-اسپانیایی-مقاومت-به-شیمی-درمانی-را-در-سرطان-استخوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینترمیلان-۳-۳-تورینو-فرار-نراتزوری-از-شکست-با-گل-دقیقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بی-پی-با-فروش-کسب-وکار-دریای-شمال-به-سریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپرا-وینفری-می-گوید-که-با-پایان-یافتن-برنامه-گفتگوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -556,6 +561,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اندی-برنهام-می-گوید-بی-بی-سی-با-مالیات-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سرویس-پخش-جریانی-کره-ای-واچا-به-دنبال-خرید-kinolights/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اولین-استودیو-یونیورسال-که-در-باکس-آفیس-داخلی-2026-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یونیورسال-در-باکس-آفیس-داخلی-از-2-میلیارد-دلار-عبور/</loc>
+    <loc>https://recart.ir/news/اخترشناسان-برای-نخستین-بار-فوران-عظیم-ستاره-ای-درحال-مرگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قفل-icloud-activation-lock-اپل-چیست-و-آیا-می-توان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلوتوث-واقعا-تا-کجا-می-تواند-برسد-پاسخ-واقعی-ممکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
