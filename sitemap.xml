@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قطعی-سرویس-های-مایکروسافت-صدها-پرواز-را-لغو-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-نمی-دانیم-درون-مدل-های-هوش-مصنوعی-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برندگان-مسابقه-عکاسی-حیات-وحش-کمدی-۲۰۲۶-نیکون-مشخص-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وقتی-نینتندو-سوییچ-شما-شارژ-نمی-شود-چه-باید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
