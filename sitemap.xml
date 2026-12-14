@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قمار-با-بقای-ما-سبزها-خواستار-کنترل-فوری-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قطعی-سرویس-های-مایکروسافت-صدها-پرواز-را-لغو-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -611,7 +616,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قمار-با-بقای-ما-سبزها-خواستار-کنترل-فوری-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/قمار-با-بقای-ما-سبزها-خواستار-کنترل-فوری-هوش-مصنوعی-57d38b/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پناه-بردن-به-پوچی-چرا-مغز-ما-عاشق-ویدیوهای-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برندگان-مسابقه-عکاسی-حیات-وحش-کمدی-۲۰۲۶-نیکون-مشخص-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
