@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازمهاجرت-چیست-طرح-جنجالی-اخراج-میلیون-ها-مهاجر-که-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بودجه-۱۱۰-میلیارد-دلاری-دوبی-در-سایه-جنگ-با-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-و-شوهرم-هیچ-وقت-برای-هم-هدیه-نمیخریم-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-تولید-در-ایران-صنعت-۱۵۸-هزار-شاغل-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
