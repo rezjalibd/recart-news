@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انفجارهای-پیاپی-در-کارخانه-مواد-منفجره-صربستان-عملیات-امدادرسانی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-گروه-شهید-کاوه-سپاه-را-به-دلیل-هک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استرالیا-در-نخستین-سالگرد-حمله-مرگبار-به-یهودیان-در-ساحل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روایت-ساکنان-شهر-باریچ-از-انفجار-مرگبار-کارخانه-مواد-منفجره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دونزدی-فریسکو-کینگ-و-جشنواره-اسکی-الکترونیک-بهترین-گزینه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کمک-معیشت-یک-ماه-دولت-به-بازنشستگان-به-اندازه-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -506,6 +506,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزارت-صمت-دیوار-و-شیپور-آگهی-های-غیرقانونی-فروش-زمین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-یک-تجارت-میلیون-دلاری-ایجاد-کردم-که-از-9/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اولین-هفته-سبز-بیت-کوین-پس-از-دو-ماه-سقوط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رصدخانه-جهانی-تازه-برای-هشدار-درباره-تهدیدهای-زیستی-مبتنی-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-یکی-از-زیباترین-خودروهای-چینی-امسال-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آموزش-وپرورش-اعلام-کرد-امتحانات-دی-ماه-مدارس-حضوری-برگزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همان-سازوکاری-که-قلب-را-زنده-نگه-می-دارد-مانع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
