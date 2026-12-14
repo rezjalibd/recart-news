@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اروپا-طبق-راهنمایی-سازمان-ملل-از-نظر-حقوقی-موظف-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غرامت-برده-داری-آیا-اروپا-طبق-رهنمودهای-سازمان-ملل-موظف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-سه-فرمانده-و-یک-واحد-سایبری-سپاه-پاسداران/</loc>
+    <loc>https://recart.ir/news/بانک-مرکزی-اروپا-اسکناس-های-جدید-یورو-با-طرح-رودها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -531,6 +536,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/inside-the-first-ever-live-ویژه-قیمت-مناسب-است-لحظات-بزرگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیر-عامل-می-گوید-که-شرکت-patreon-تا-به-امروز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,22 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزارت-صمت-دیوار-و-شیپور-آگهی-های-غیرقانونی-فروش-زمین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-یک-تجارت-میلیون-دلاری-ایجاد-کردم-که-از-9/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کدام-شرکت-های-هوش-مصنوعی-محور-بحث-های-پارلمانی-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنهام-فشار-برای-توافق-g20-در-زمینه-هوش-مصنوعی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خالق-multipail-برنامه-های-بزرگی-برای-سطل-ویروسی-خود-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لپ-تاپ-چینی-به-جعل-مشخصات-سخت-افزاری-متهم-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راز-سرعت-شگفت-انگیز-اسب-ها-شاید-در-ماده-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افشاگری-لاپورتا-بارسلونا-پیشنهاد-۲۵۰-میلیون-یورویی-پاری-سن-ژرمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیم-گافیگان-یکی-از-نویسندگان-است-و-در-کمدی-بیسبال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چلسی-سامی-به-عنوان-svp-global-communications-به-یونیورسال-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یونیورسال-چلسی-سامی-را-به-عنوان-معاون-ارشد-ارتباطات-استخدام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-بازیابی-نتفلیکس-هفت-نفر-را-به-بازیگران-اضافه-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجموعه-فیلم-های-کوتاه-ساندنس-2027-پدرخوانده-های-شوم-ترسناک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرد-بدن-نیکولای-کوستر-والداو-ماریا-باکالووا-تام-گلین-کارنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تای-دیگز-رومر-ویلیس-و-جوی-لارنس-در-میان-بازیگران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موزیکال-بابی-دارین-just-in-time-در-ماه-ژانویه-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلن-کامینگ-با-بیلبورد-برهنه-نیویورک-به-عنوان-شخصیت-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
