@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سگ-بدون-پوزه-بند-محکومیت-عمر-سی-به-جریمه-۱۰۰۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارزار-اعتراض-به-اظهارات-توهین-آمیز-مهدی-کوچک-زاده-علیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-هواشناسی-درباره-کاهش-شدید-دما-همزمان-با-بحران-گاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آمریکا-فعالان-آکسفام-رهبران-جهان-را-پیش-از-نشست-جی۲۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناظر-بازی-فجر-و-تراکتور-شعار-نژادپرستانه-داده-نشد-فحاشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کویت-حمله-پهپادی-جمهوری-اسلامی-را-نقض-حقوق-بین-الملل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-بحران-در-تنگه-هرمز-آتش-سوزی-چهار-نفتکش-مفقود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بانک-مرکزی-اروپا-اسکناس-های-جدید-یورو-با-طرح-رودها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت-4d5484/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدفون-beats-360-مقاوم-در-برابر-عرق-به-بهترین-قیمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,22 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کمک-سه-میلیون-تومانی-دولت-به-مردمی-که-برای-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارسکا-پیش-از-دیدار-با-بردفورد-فکر-کردن-به-پرونده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کدام-شرکت-های-هوش-مصنوعی-محور-بحث-های-پارلمانی-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنهام-اگر-تسخیر-دنیای-کار-توسط-هوش-مصنوعی-را-نادیده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-siri-recap-و-live-rewind-را-به-تاخیر-انداخته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/5-ویژگی-مخفی-تسلا-که-احتمالا-متوجه-وجود-آنها-نبودید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اقتصاد-شبیه-سازی-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/به-نظر-می-رسد-سیاره-های-زامبی-پناهگاهی-برای-زندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هنوز-لپ-تاپ-کند-خود-را-تعویض-نکنید---در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نویسندگان-می-گویند-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناشران-می-گویند-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افشاگری-لاپورتا-بارسلونا-پیشنهاد-۲۵۰-میلیون-یورویی-پاری-سن-ژرمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -806,7 +806,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیزنی-پلاس-به-زودی-ویدیوهای-tiktok-را-از-طرفداران-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دن-مک-درموت-از-amc-3-سریال-جدید-مردگان-متحرک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مردگان-متحرک-amc-سفارش-های-سریال-انیمه-می-دهد-اسپین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تروی-آیکمن-دوباره-با-جاش-پیات-مامور-سابقش-متحد-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نام-های-جهانی-چلسی-سامی-معاون-ارتباطات-جهانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/belle-frantz-در-حال-کار-با-reba-و-wynonna-ترکیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-ارباب-حلقه-ها-شکار-گلوم-کیت-وینسلت-آنیا-تیلور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-ارباب-حلقه-ها-شکار-گلوم-جیمی-دورنان-آراگورن-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیدی-گاگا-درباره-پیوستن-به-the-witcher-4-به-عنوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سریال-درام-سلسله-میلیاردر-پسر-خوش-شانس-در-آثاری-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-فیلم-های-کوتاه-ساندنس-2027-پدرخوانده-های-شوم-ترسناک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
