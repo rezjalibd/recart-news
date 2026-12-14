@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-با-۱۲-پله-سقوط-چهارمین-اقتصاد-فلاکت-زده-جهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اختلال-در-دسترسی-کاربران-به-اینستاگرام-واتس-اپ-و-فیسبوک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دامپزشکی-که-واکسن-را-به-زندگی-میلیون-ها-ایرانی-رساند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معاون-وزیر-علوم-تولیدات-علمی-ایران-در-پنج-سال-اخیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
