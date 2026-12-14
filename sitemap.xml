@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-به-مرکز-ارتباطات-هدایت-رادیویی-پهپادها-در-پایگاه-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-به-مرکز-ارتباطات-رادیویی-برای-هدایت-پهپادها-در-پایگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پس-از-حواشی-دیدار-با-فجر-در-شیراز-محمدرضا-زنوزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتل-کترهام-مادربزرگ-بریتانیایی-و-مسن-ترین-فرد-دنیا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -866,6 +866,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-وودی-هارلسون-دیدار-مجدد-cheers-را-در-جشن-زنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دنیس-ویلنوو-مهم-ترین-تصمیم-را-که-برای-فیلم-باندش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-اسب-وحشی-نه-ماهیت-و-روح-راپا-نویی-یکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-بدن-t-a-t-u-را-تأیید-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
