@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-ممکن-است-حملات-علیه-جمهوری-اسلامی-را-از-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتخابات-ریاست-جمهوری-۲۰۲۸-شماری-از-حامیان-مالی-بزرگ-جمهوریخواهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ماجرای-شگفت-انگیز-تیمی-که-پس-از-مرگ-۱۹-بازیکنش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دختران-محروم-از-آموزش-پزشکی-رهبر-طالبان-خواستار-استخدام-پزشکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
