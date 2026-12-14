@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-ترامپ-و-کیم-جونگ-اون-بار-دیگر-دیدار-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیشنهاد-ترامپ-به-دخترش-برای-نمایندگی-آمریکا-در-سازمان-ملل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آرسنال-۴-۱-بورنموث-توپچی-ها-پس-از-۶-مسابقه-بالاخره/</loc>
+    <loc>https://recart.ir/news/بی-پی-با-فروش-کسب-وکار-دریای-شمال-به-سریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نصب-و-تعمیر-لوازم-خانگی-با-پرداخت-اعتباری-در-دیجی/</loc>
+    <loc>https://recart.ir/news/یک-قدم-جدید-در-مسیر-بومی-سازی-وزارت-ارتباطات-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سپیدار-هوش-مصنوعی-در-حسابداری-چیست-وچگونه-به-کمک-کسب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بلوتوث-واقعا-تا-کجا-می-تواند-برسد-پاسخ-واقعی-ممکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-۱۵۰-برابری-آلودگی-پیامد-زیست-محیطی-سنگین-یک-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترنس-تائو-می-گوید-بشریت-دیگر-مرکز-جهان-فکری-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
