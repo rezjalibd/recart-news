@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-عراق-با-وجود-روی-آوردن-به-ترکیه-برای-تامین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-قرارداد-تا-تهدید-جمهوری-اسلامی-و-شبکه-کابل-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سامان-قربانی-پس-از-احضار-به-دادگاه-انقلاب-مهاباد-بازداشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرخش-دقیقه-نودی-در-انتخابات-نصر-تهران-حق-رأی-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -456,6 +456,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/antares-nuclear-در-کمتر-از-5-ماه-935-میلیون-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-ssd-512-گیگابایتی-در-سال-2016-در-مقایسه-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ابراز-رضایت-عباس-عراقچی-از-روابط-با-بورکینافاسو-نیجر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازار-فیلم-اروپایی-برلین-بازار-ip-کتاب-کوئر-پاویون-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صحبت-های-جیجی-پرز-در-افتتاحیه-تور-نوح-کاهان-من/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همه-سرنخ-هایی-که-جی-زی-درباره-عنوان-سوپر-باول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/10-تور-برتر-پاپ-پردرآمد-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/خانواده-جان-بنت-رمزی-می-گویند-که-درباره-سریال-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اندی-کوهن-و-اندرسون-کوپر-رسما-برای-دهمین-جشن-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/lgbtq-rom-com-go-love-go-پس-از-خرید-starboard-entertainment/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
