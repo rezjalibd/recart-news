@@ -236,6 +236,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازگشت-رزی-اودانل-به-ایالات-متحده-پس-از-اقدام-ایرلند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خانواده-های-مفقودان-کشتی-مروارید-دریا-از-ناکافی-بودن-اقدامات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,12 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-از-احتمال-آغاز-دوباره-حملات-تهاجمی-علیه-ایران/</loc>
+    <loc>https://recart.ir/news/صنعت-نفت-۱-۲-گل-گهر-بازگشت-رویایی-تیم-مهدی-رحمتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت-4d5484/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برآورد-قیمت-جدید-پارس-خودرو-پارس-نوا-به-حدود-۲/</loc>
+    <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-فوق-العاده-کوییک-rs-با-قیمت-جدید-و-تحویل/</loc>
+    <loc>https://recart.ir/news/رئیس-stack-overflow-اصرار-دارد-که-در-حال-مرگ-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,17 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-دادگاه-جرائم-سایبری-نه-فقط-پیامک-های-بانکی-مراقب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-بازی-های-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردانان-می-گویند-ما-می-دانیم-که-جنجال-کجا-خواهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-های-کیخوت-برنده-سه-جشنواره-کن-آلخاندرو-فادل-همچنین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hbo-max-سه-فیلم-تولید-شده-توسط-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
