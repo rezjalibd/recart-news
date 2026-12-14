@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مسعود-پزشکیان-چرا-باید-به-نفت-و-گاز-وابسته-باشیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سامان-قربانی-پس-از-احضار-به-دادگاه-انقلاب-مهاباد-بازداشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهری-طالبی-دارستانی-مقام-پیشین-ستاد-امر-به-معروف-به/</loc>
+    <loc>https://recart.ir/news/دانمارک-چراغ-های-شناور-و-گروه-های-ک-ر-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اصلا-برام-مهم-نیست-خشم-آلگری-از-معطلی-۱۶-دقیقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتخابات-ریاست-جمهوری-۲۰۲۸-شماری-از-حامیان-مالی-بزرگ-جمهوریخواهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسرائیل-رنج-مردم-غزه-فاجعه-انسانی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ازسرگیری-حملات-به-ایران-یا-عملیات-مخفی-ترامپ-و-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایکس-باکس-از-تعلیق-توهین-به-خاطر-دستاورد-gta-6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-از-بانک-خود-در-مورد-امنیت-پسا-کوانتومی-سوال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قمار-با-بقای-ما-سبزها-خواستار-کنترل-فوری-هوش-مصنوعی-57d38b/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساعت-هوشمند-ارزان-نوبیا-با-قابلیت-مکالمه-و-شارژدهی-هفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
