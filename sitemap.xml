@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نهاد-حقوق-بشری-طالبان-امامان-مساجد-و-نمایندگان-محلات-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نشست-ویژه-کمیسیون-ورزش-آذربایجان-شرقی-برای-تعیین-تکلیف-تراکتور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-خارجه-اسرائیل-با-حماس-حزب-الله-و-ایران-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-دفاع-عربستان-برای-کاهش-تنش-با-ایران-با-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آموزش-وپرورش-اعلام-کرد-امتحانات-دی-ماه-مدارس-حضوری-برگزار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همان-سازوکاری-که-قلب-را-زنده-نگه-می-دارد-مانع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-از-کلود-نتایج-بهتری-بگیریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/5-گوشی-اندرویدی-با-رم-بیشتر-از-سامسونگ-گلکسی-اس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
