@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-فجرسپاسی-به-رای-کمیته-انضباطی-اعتراض-می-کنیم-شعارها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-کارون-حمید-سواعدی-پناهجوی-ساکن-ترکیه-در-خطر-اخراج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اطلاعات-سپاه-دو-نوجوان-و-چهار-شهروند-را-در-باغملک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-ملی-فضای-مجازی-اگر-جایگزین-ایرانی-نداشتیم-سراغ-تجهیزات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دریاچه-کریستال-برای-فصل-دوم-در-طاووس-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/oklou-mike-و-بیشتر-این-هفته-pitchfork-لیست-پخش-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیون-وارویک-در-۸۶-سالگی-از-اجرا-بازنشسته-شد-پاهایم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرور-مجموعه-انتقام-جویان-روز-قیامت-کیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینجا-جایی-است-که-the-chosen-the-three-kings-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانم-green-apple-نگاهی-به-گذشته-در-یک-سال-برجسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشا-کنید-که-اسنوپ-داگ-کارت-طلایی-خود-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تامی-گولیهو-در-حال-ترک-استودیو-ام-جی-ام-آمازون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
