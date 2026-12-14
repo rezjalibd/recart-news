@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ssd-ها-معمولا-چقدر-عمر-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کودیاک-حمل-و-نقل-روزانه-بدون-راننده-را-در-تگزاس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مک-بوک-پروهای-غیرلمسی-احتمالا-به-خاطره-ها-می-پیوندند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دو-گوشی-جدید-سامسونگ-تأییدیه-گرفتند-یک-مدل-جان-سخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
