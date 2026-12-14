@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کویت-حمله-پهپادی-جمهوری-اسلامی-را-نقض-حقوق-بین-الملل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-با-۱۲-پله-سقوط-چهارمین-اقتصاد-فلاکت-زده-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دامپزشکی-که-واکسن-را-به-زندگی-میلیون-ها-ایرانی-رساند/</loc>
+    <loc>https://recart.ir/news/کار-را-یکسره-کنیم-ترامپ-می-گوید-آمریکا-ممکن-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وقتی-آتش-نشانان-بابانوئل-می-شوند-غافلگیری-کریسمسی-کودکان-مبتلا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چین-زلزله-مرگبار-در-استان-گانسو-ساختمان-ها-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزایش-شمار-کشته-های-انفجار-کارخانه-مهمات-در-صربستان-تدابیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-امور-خارجه-جدید-اسرائیل-رنج-مردم-غزه-فاجعه-انسانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوکراین-حملات-روسیه-بیمارستانی-در-زاپوریژیا-و-یک-سایت-صنعتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایمز-اسراییل-گادی-آیزنکوت-هفته-آینده-در-آمریکا-با-ترامپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آرتتا-پس-از-شکستن-طلسم-ناکامی-بازیکنان-آرسنال-مسئولیت-پذیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-اسرائیل-با-حماس-حزب-الله-و-ایران-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-دو-سال-انتظار-آپدیت-بزرگ-emui-16-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احیای-یک-اسطوره-نیسان-اسکای-لاین-جدید-با-قلب-۶/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-جای-هک-کردن-۱۰۴-دقیقه-مشغول-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آموزش-وپرورش-اعلام-کرد-امتحانات-دی-ماه-مدارس-حضوری-برگزار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هنگام-استفاده-از-پروژکتور-قابل-حمل-در-سینمای-خانگی-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-سال-2027-اپل-می-تواند-عینک-های-هوشمند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-از-کلود-نتایج-بهتری-بگیریم/</loc>
+    <loc>https://recart.ir/news/اروپا-این-هفته-از-دیونزدی-فریسکو-کینگ-تا-فستیوال-اسکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +891,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بل-پاولی-سریال-هری-پاتر-hbo-عشق-پنهانی-پتونیا-دورسلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جیک-راینر-دعوای-راب-و-میشل-رینر-با-برادرش-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ادای-احترام-لی-میجرز-ویلیام-شتنر-راب-لو-بروس-کمپبل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nitrus-از-don-toliver-دومین-آلبوم-شماره-یک-او-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عضو-خدمه-کتاب-مورمون-به-دنبال-اورژانس-پزشکی-در-تئاتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
