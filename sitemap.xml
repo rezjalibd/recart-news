@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-به-یک-کشتی-در-نزدیکی-عمان-دو-ملوان-هندی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-زندانی-سیاسی-پس-از-۳-سال-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پنج-مدیر-گروه-دانشگاه-تبریز-در-اعتراض-به-حذف-فارسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گلشن-فتحی-از-کوچک-زاده-برای-توهین-به-زنان-شکایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-حکم-اتحادیه-جهانی-کشتی-محرومیت-علیرضا-دبیر-به-اتهام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیروزی-آیزنکوت-معادلات-تهران-در-لبنان-را-برهم-می-زند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادعای-ارتش-درباره-برخورد-سه-نفتکش-با-مین-دریایی-در/</loc>
+    <loc>https://recart.ir/news/یورواستار-انحصار-مسیر-آمستردام-پاریس-را-با-راه-اندازی-رقیب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دانمارک-چراغ-های-شناور-و-گروه-های-ک-ر-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اصلا-برام-مهم-نیست-خشم-آلگری-از-معطلی-۱۶-دقیقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نویسندگان-می-گویند-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ناشران-می-گویند-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کرکس-های-هوش-مصنوعی-بقایای-شرکت-های-ورشکسته-را-می/</loc>
+    <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <loc>https://recart.ir/news/فرانکی-والی-در-بیمارستان-بستری-شد-انتظار-می-رود-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-اجراهای-تلویزیونی-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-موزیکال-بیوموزیکال-بابی-دارین-برادوی-در-زمانش-پایان-یافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ai-girlfriend-horror-love-experience-از-کارگردان-new-group-shimotsu/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-لرزه-پاداش-۲۰-هزار-یورویی-دستور-وزارت-ورزش-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
