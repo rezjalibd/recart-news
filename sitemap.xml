@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/vay-اتومبیل-های-خود-را-که-از-راه-دور-هدایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-هرگز-نباید-کامپیوتر-خود-را-در-حین-به-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موج-جدیدی-از-هک-های-مبتنی-بر-هوش-مصنوعی-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نگرانی-جدید-در-ایمنی-هوش-مصنوعی-claude-تغییرات-محقق-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشخصات-و-تصویر-منتسب-به-گجت-هوش-مصنوعی-openai-فاش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ثبت-نام-هست-آمار-تحویل-نیست-چند-خودرو-از-عرضه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
