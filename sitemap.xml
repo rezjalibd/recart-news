@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیوید-بویی-در-تولد-۸۰-سالگی-اش-با-جایزه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لندن-سرویس-امنیت-فدرال-روسیه-را-به-حمله-سایبری-دولتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چهاردهمین-روز-تنش-در-بیروت-حزب-الله-دولت-لبنان-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,17 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رابرت-دنیرو-در-برنامه-اس-ان-ال-ترامپ-دارد-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کار-را-یکسره-کنیم-ترامپ-می-گوید-آمریکا-ممکن-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-به-راحتی-موارد-واجد-شرایط-fsa-را-در-آمازون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تشکیل-هفت-کارگروه-برای-تدوین-نقشه-راه-فاوا-تا-سال/</loc>
+    <loc>https://recart.ir/news/first-love-جذاب-ترین-سینتی-است-که-در-مدت-طولانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنامه-فضایی-شوروی-در-آنجا-متولد-شد---اکنون-بخشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-nothing-ear-توجه-کیس-عالی-نرم-افزار-ناتمام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-دو-سرور-با-مشخصات-یکسان-سرعت-متفاوتی-دارند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,27 +791,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-کارمند-هوش-مصنوعی-شما-با-مشکل-مواجه-است-سعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمار-خیره-کننده-chatgpt-ثبت-۴۶-میلیارد-گفت-وگو-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطعی-مایکروسافت-بر-خدمات-ابری-یک-ماه-پس-از-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتصال-گلکسی-واچ-به-آیفون-با-اپلیکیشنی-رایگان-ممکن-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کامیلو-درباره-آیین-های-قهوه-خانواده-و-گردش-cafecito-con/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-داستان-بزرگ-موسیقی-لاتین-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پادکسترهای-caa-signs-pour-minds-drea-nicole-lex-p/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/unifrance-rendez-vous-in-paris-از-نسخه-دو-قسمتی-فیلم-افتتاحیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روزالیا-فیلم-کنسرت-لوکس-را-اعلام-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیل-بور-دو-شب-را-در-تئاتر-بیکن-نیویورک-تنظیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وینس-مک-ماهون-بنیانگذار-دبلیو-دبلیو-دبلیو-دبلیو-دبلیو-دبلیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/hbo-max-سه-فیلم-تولید-شده-توسط-هوش-مصنوعی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمرکز-برلین-efm-frontières-جدیدترین-ژانر-سینما-از-بیگانگان-ناکارآمد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریسی-ماراندر-قهرمان-گمنام-نیروانا-و-دوست-دختر-سابق-کرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمرکز-برلین-efm-frontières-جدیدترین-ژانر-سینما-از-بیگانگان-نابکار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فینال-لیگ-برتر-کشتی-آزاد-محرومیت-دوماهه-قاضی-و-رئیس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سن-سباستین-تیم-اجرایی-جدید-را-تایید-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-capturing-bigfoot-در-حال-اکران-در-بریتانیا-با-sky/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قزاقستان-۳۵-سال-استقلال-خود-را-با-جشن-اسب-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
