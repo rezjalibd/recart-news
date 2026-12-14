@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-به-مرکز-ارتباطات-رادیویی-برای-هدایت-پهپادها-در-پایگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-طرح-نافرجام-حمله-به-فیرفورد-از-مرحله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتل-کترهام-مادربزرگ-بریتانیایی-و-مسن-ترین-فرد-دنیا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشدید-برخوردهای-انضباطی-در-دانشگاه-تهران-صدور-حکم-اخراج-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
