@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محمد-خاتمی-خواستار-بازنگری-در-سازوکارهای-ولایت-فقیه-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-به-یک-کشتی-در-نزدیکی-عمان-دو-ملوان-هندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اختلال-در-دسترسی-کاربران-به-اینستاگرام-واتس-اپ-و-فیسبوک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقامت-دانشجویان-در-خوابگاه-بهشتی-مشروط-به-دریافت-مجوز-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-نظر-می-رسد-سیاره-های-زامبی-پناهگاهی-برای-زندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هنوز-لپ-تاپ-کند-خود-را-تعویض-نکنید---در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نویسندگان-می-گویند-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,17 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رصدخانه-جهانی-تازه-برای-هشدار-درباره-تهدیدهای-زیستی-مبتنی-بر-7208b1/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-سوء-استفاده-بود-پاریس-هیلتون-متهم-به-دروغ-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-نمی-توانیم-ترک-کنیم-سین-باندرا-به-25-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وینس-مک-ماهون-متهم-قاچاق-جنسی-در-سریال-های-مستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رویداد-ابتکاری-قانون-سرگرمی-2027-به-افتخار-وکیل-لوئیز-سی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اندرو-گلد-و-ران-میلر-پس-از-مرگ-به-تالار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-موزیکال-بیوموزیکال-بابی-دارین-برادوی-در-زمانش-پایان-یافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
