@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-مدعی-انهدام-مرکز-هدایت-پهپادهای-آمریکا-در-کویت-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ماموریت-مامور-سپاه-کامل-شد-تفرقه-انداخت-و-گفت-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دانشگاه-های-ایران-ممکن-است-به-دلیل-بحران-انرژی-تا/</loc>
+    <loc>https://recart.ir/news/پیشنهاد-ترامپ-به-دخترش-برای-نمایندگی-آمریکا-در-سازمان-ملل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یورپ-تودی-صربستان-پس-از-انفجار-مرگبار-کارخانه-تدابیر-امنیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمریکا-در-بحبوحه-جنگ-ها-میزبان-سران-گروه-۲۰-پوتین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موزه-اورسه-در-پاریس-چهلمین-سالگردش-را-با-جشن-دیسکوی/</loc>
+    <loc>https://recart.ir/news/درگذشت-لی-میجرز-مرد-شش-میلیون-دلاری-و-قهرمان-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نصب-و-تعمیر-لوازم-خانگی-با-پرداخت-اعتباری-در-دیجی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-همیشه-بسته-بندی-را-طوری-جمع-کرده-ام-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
