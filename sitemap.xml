@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چند-دقیقه-بالا-رفتن-از-پله-ها-در-روز-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-در-دیدار-با-وزیر-دفاع-عربستان-شاید-با-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واژگونی-اتوبوس-فلیکس-بوس-در-آلمان-دو-نفر-کشته-شدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرقت-در-رم-۱۸-کشیش-بدون-لباس-روحانیت-ماندند-واتیکان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ساعت-هوشمند-ارزان-نوبیا-با-قابلیت-مکالمه-و-شارژدهی-هفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرکت-های-هوش-مصنوعی-مرزی-در-حال-اجرای-یک-راکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-به-راحتی-macbook-pro-خود-را-به-تنظیمات-کارخانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لباس-dc-آرام-که-به-باز-شدن-megaspeed-کمک-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
