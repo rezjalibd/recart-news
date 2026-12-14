@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پرتغال-در-نوامبر-بیش-از-۷۵-برق-خود-را-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیش-از-۷۵-برق-پرتغال-در-ماه-نوامبر-از-منابع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-ترامپ-و-کیم-جونگ-اون-بار-دیگر-دیدار-می/</loc>
+    <loc>https://recart.ir/news/ابراز-رضایت-عباس-عراقچی-از-روابط-با-بورکینافاسو-نیجر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-فوق-العاده-کوییک-rs-با-قیمت-جدید-و-تحویل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رصدخانه-جهانی-تازه-برای-هشدار-درباره-تهدیدهای-زیستی-مبتنی-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -612,6 +612,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دستیار-هوش-مصنوعی-سازمان-بورس-به-زودی-عرضه-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فروش-وارداتی-ها-بدون-قرعه-کشی-خرید-خودرو-آسان-تر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/صدور-دستور-قضایی-برای-برکناری-مهدی-تاج-و-پنج-مدیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -921,6 +921,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/efm-برلین-می-گوید-که-فروش-رفته-است-برنامه-teases/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کامرون-دیاز-در-نتفلیکس-در-رتبه-اول-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تهیه-کننده-اسب-های-کند-رئیس-فیلم-بی-بی-سی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رویداد-ابتکاری-قانون-سرگرمی-2027-به-افتخار-وکیل-لوئیز-سی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تمرکز-برلین-efm-frontières-جدیدترین-ژانر-سینما-از-بیگانگان-ناکارآمد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمرکز-برلین-efm-frontières-جدیدترین-ژانر-سینما-از-بیگانگان-نابکار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سن-سباستین-تیم-اجرایی-جدید-را-تایید-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-capturing-bigfoot-در-حال-اکران-در-بریتانیا-با-sky/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
