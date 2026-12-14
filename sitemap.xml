@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-زندانی-سیاسی-پس-از-سه-سال-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تردید-در-روایت-ارتش-جمهوری-اسلامی-از-برخورد-۴-نفتکش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیامد-لات-بازی-علیرضا-دبیر-در-مسابقات-جهانی-رئیس-فدراسیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تداوم-بی-خبری-از-شمیم-اتحادی-شهروند-بهایی-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-در-29-سالگی-به-سرطان-سینه-مبتلا-شدم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بریتیش-پترولیوم-با-فروش-کسب-وکار-خود-در-دریای-شمال/</loc>
+    <loc>https://recart.ir/news/چالش-های-عمیق-پیش-روی-a-i-شرکت-های-مرکز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-ناجی-اتاق-های-خبر-است-یا-قاتل/</loc>
+    <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <loc>https://recart.ir/news/موزیکال-بابی-دارین-در-زمان-مقرر-در-ماه-ژانویه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/breakaway-caa-alum-piper-heitzler-را-به-عنوان-مدیر-ارشد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشاگران-شما-نباید-این-هیجان-انگیز-نتفلیکس-را-از-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-مدیر-قدرت-در-هر-فیلم-و-تلویزیون-فیلم-لندن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/thunderbirds-are-go-on-roblox-نمایش-تلویزیونی-نمادین-بریتانیا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
