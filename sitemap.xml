@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جنگ-و-محاصره-دریایی-تجارت-ایران-با-شرکای-عمده-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-عراق-با-وجود-روی-آوردن-به-ترکیه-برای-تامین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مسعود-پزشکیان-چرا-باید-به-نفت-و-گاز-وابسته-باشیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توضیح-مرکز-ملی-فضای-مجازی-درباره-حذف-ویندوز-و-محصولات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/skydive-openai-استفاده-از-رایانه-با-کنترل-صوتی-با-سرعت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-می-گوید-siri-recap-و-live-rewind-با-آخرین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-باید-از-فشار-دادن-دکمه-ریست-روتر-به-جای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ناسا-اول-کاوشگر-وویجر-۲-را-پرتاب-کرد-پس-چرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنترل-کامل-کامپیوتر-با-فرمان-صوتی-چت-جی-پی-تی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نفوذ-هوش-مصنوعی-به-قلب-وب-سایت-های-دولتی-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چقدر-می-توانید-انتظار-داشته-باشید-که-آی-پد-اپل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-ترنوس-مدیر-عامل-اپل-می-گوید-که-او-بارها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/deepseek-v4-1-flash-1214-به-عنوان-وزن-باز-تحت-مجوز-mit/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-نیسان-سنترا-شخصی-به-یاد-آورد-که-چگونه-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-برنامه-آیفون-آی-پاد-را-دوباره-ایجاد-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عمان-و-اردن-گزینه-های-احتمالی-تیم-ملی-فوتبال-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-فیلم-های-نادیده-گرفته-شده-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-طراح-تولید-اتاق-های-پشتی-با-استفاده-از-فضای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تام-بردی-از-تجربه-احساسی-فیلمبرداری-فیلم-تیم-فوتبال-میشیگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
