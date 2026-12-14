@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تغییر-آرایش-نظامی-آمریکا-در-اروپا-در-پی-افزایش-نگرانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-سه-فرمانده-و-یک-واحد-سایبری-سپاه-پاسداران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مقام-وزارت-بهداشت-۸۰-نفر-در-آذرماه-به-دلیل-آنفلوآنزا/</loc>
+    <loc>https://recart.ir/news/کمک-معیشت-یک-ماه-دولت-به-بازنشستگان-به-اندازه-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زمانی-که-یک-کیس-ارزان-تر-نیز-به-خوبی-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رقابت-بر-سر-توسعه-و-مهار-هوش-مصنوعی-به-دستور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-بازی-های-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-نمی-دانیم-مدل-های-هوش-مصنوعی-چگونه-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/تریسی-ماراندر-قهرمان-گمنام-نیروانا-و-دوست-دختر-سابق-کرت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -911,6 +911,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-کنسرت-تور-rosalía-lux-که-به-آمازون-موزیک-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-های-کیخوت-برنده-سه-جشنواره-کن-آلخاندرو-فادل-همچنین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/hbo-max-سه-فیلم-تولید-شده-توسط-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/باکس-آفیس-کره-مهیج-اسرارآمیز-انفجار-سفید-کرایون-شین-چان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/meta-mess-قطعی-ها-مانع-از-اینستاگرام-واتس-اپ-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-چین-کنسرت-کری-وانگ-پیش-از-اقتباس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
