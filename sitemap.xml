@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بورس-های-اروپایی-اندکی-رشد-کرد-نفت-از-کف-چهارماهه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سهام-اروپا-کمی-افزایش-یافت-نفت-از-کف-چهارماهه-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -462,6 +467,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سهمیه-جدید-واردات-فقط-برای-گوشی-های-زیر-۴۰۰-یورو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ادای-احترام-لی-میجرز-لیندسی-واگنر-از-زن-بیونیک-خوب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روز-رستاخیز-و-تلماسه-3-به-صورت-ترکیبی-1-میلیارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تأیید-پیش-بینی-۸۰-ساله-فیزیک-دانشمندان-برای-نخستین-بار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بحران-در-هاروارد-وقتی-هوش-مصنوعی-در-برابر-سخت-ترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایران-و-تاجیکستان-در-حوزه-ترانزیت-داده-هوش-مصنوعی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-باید-اسکن-کورکورانه-کدهای-qr-عمومی-را-متوقف-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/5-نقطه-ضعف-تغییر-از-گوگل-به-مایکروسافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترکیب-طراحی-نوستالژیک-و-موتور-کوارتز-ساعت-های-هیجان-انگیز/</loc>
+    <loc>https://recart.ir/news/صدای-ممنوع-بدن-محکوم-توصیف-محمد-فاضلی-از-تحلیل-تاریخی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یکی-از-اعضای-خدمه-برادوی-کتاب-مورمون-در-اثر-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادای-احترام-لی-میجرز-ویلیام-شتنر-راب-لو-بروس-کمپبل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
