@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روایت-ساکنان-شهر-باریچ-از-انفجار-مرگبار-کارخانه-مواد-منفجره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دونزدی-فریسکو-کینگ-و-جشنواره-اسکی-الکترونیک-بهترین-گزینه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دونالد-ترامپ-از-احتمال-آغاز-دوباره-حملات-تهاجمی-علیه-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سبزهای-فرانسه-از-ژان-لوک-ملانشون-چپ-گرای-رادیکال-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-زنوزی-و-مظفری-زاده-خداداد-عزیزی-هم-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۳-آذر-۱۴۰۵-۱۴-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-هفته-سبز-بیت-کوین-پس-از-دو-ماه-سقوط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-همیشه-بسته-بندی-را-طوری-جمع-کرده-ام-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-برق-ایران-واردات-به-سه-برابر-صادرات-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/درگذشت-لی-میجرز-ستاره-مجموعه-مرد-سه-میلیاردی-و-قهرمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-میل-به-مادر-شدن-تا-انتخاب-زندگی-بدون-فرزند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -881,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/meta-mess-قطعی-ها-مانع-از-اینستاگرام-واتس-اپ-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/باکس-آفیس-چین-کنسرت-کری-وانگ-پیش-از-اقتباس-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فرانکی-والی-ماه-ها-پس-از-لغو-تور-برای-تمرکز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کنسرت-azealia-banks-nyc-پس-از-واکنش-شدید-به-اظهارات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنی-پاتس-ستاره-شلدون-جوان-انتقاد-خود-از-پایان-نمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/a-caroling-they-go-a-guide-to-new-holiday-pop-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تراویس-بارکر-سامی-هاگار-جیسون-بونهام-و-دیگران-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
