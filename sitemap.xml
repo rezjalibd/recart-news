@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گلشن-فتحی-از-کوچک-زاده-برای-توهین-به-زنان-شکایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-پس-از-۴۳-ماه-حبس-از-زندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهاباد-بازداشت-آسو-محمدی-شهروند-کرد-توسط-نیروهای-وزارت-اطلاعات/</loc>
+    <loc>https://recart.ir/news/پایان-بلیت-های-کاغذی-مترو-پاریس-در-حمل-ونقل-صفحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اصلا-برام-مهم-نیست-خشم-آلگری-از-معطلی-۱۶-دقیقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیروهای-حزب-الله-خیابان-های-اطراف-بانک-مرکزی-و-وزارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ناشران-می-گویند-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لپ-تاپ-چینی-به-جعل-مشخصات-سخت-افزاری-متهم-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/راز-سرعت-شگفت-انگیز-اسب-ها-شاید-در-ماده-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,17 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آن-حساب-ویروسی-ضد-ترامپ-ai-slop-توسط-یک-فروشگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شارژر-دیواری-با-پاوربانک-داخلی-محصول-کاربردی-جدید-بلکین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-greatest-showman-the-musical-تا-سال-2028-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بادينتر-درامي-درباره-وكيلي-كه-مجازات-اعدام-را-در-فرانسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پس-لرزه-پاداش-۲۰-هزار-یورویی-دستور-وزارت-ورزش-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونمایی-از-husks-به-مقصد-برلین-توسط-کارگردان-harpoon-راب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-کنسرت-تور-rosalía-lux-که-به-آمازون-موزیک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
