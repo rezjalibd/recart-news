@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-وزارت-بهداشت-۸۰-نفر-در-آذرماه-به-دلیل-آنفلوآنزا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خیز-شهردار-کن-برای-فتح-کاخ-الیزه-لیسنار-مصمم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شهری-که-دولت-آمریکا-کدپستی-اش-را-باطل-کرد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بازمهاجرت-چیست-طرح-جنجالی-اخراج-میلیون-ها-مهاجر-که-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -437,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رقابت-جدید-بنیاد-ایکس-۱۰-میلیون-دلار-جایزه-برای-کسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قیمت-روز-انواع-خودرو-در-بازار-۲۲-آذر-۱۴۰۵/</loc>
+    <loc>https://recart.ir/news/اختلال-جهانی-اینستاگرام-و-واتساپ-مشکل-به-ایران-محدود-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-مردان-برای-جنگیدن-با-یکدیگر-تکامل-یافته-اند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پناه-بردن-به-پوچی-چرا-مغز-ما-عاشق-ویدیوهای-بی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
