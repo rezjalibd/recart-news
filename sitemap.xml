@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رفتار-دیوانه-وار-هجوم-انتقادها-به-استریم-زنده-اونجرز-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هواداران-حزب-الله-در-ادامه-اعتراضات-خود-مقابل-بانک-مرکزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسراییل-بدون-تردید-به-دشمنانمان-حمله-خواهیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بی-پی-با-فروش-کسب-وکار-دریای-شمال-به-سریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتشار-ویدئوی-بازجویی-بلاگر-معروف-در-پرونده-سرقت-طلا-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یونیورسال-اولین-استودیو-می-شود-که-در-باکس-آفیس-داخلی/</loc>
+    <loc>https://recart.ir/news/دامنه-اینترنتی-web-رونمایی-شد-شرایط-عرضه-چگونه-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اگر-برنامه-هواشناسی-سامسونگ-مکان-اشتباهی-را-نشان-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قفل-icloud-activation-lock-اپل-چیست-و-آیا-می-توان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
