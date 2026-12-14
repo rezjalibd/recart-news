@@ -426,6 +426,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پلی-استیشن-5-و-ps5-پرو-دوباره-در-انبار-موجود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-به-راحتی-موارد-واجد-شرایط-fsa-را-در-آمازون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پزشکان-ساعتی-500-دلار-دستمزد-می-گیرند-تا-از-خود/</loc>
+    <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <loc>https://recart.ir/news/g-m-و-فورد-مسابقه-می-دهند-تا-با-باتری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشمندان-گونه-ای-عقرب-درخشان-را-در-خشک-ترین-بیابان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-فایل-اجرایی-برای-ویندوز-لینوکس-و-مک-پروژه-هیجان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وقتی-دشمن-نجات-دهنده-می-شود-کشف-قارچی-که-گیاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-ترنوس-مدیر-عامل-اپل-به-انتقادهای-بی-پایان-سیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-غذا-و-دارو-تبلیغ-دارو-در-شبکه-های-اجتماعی/</loc>
+    <loc>https://recart.ir/news/آدریانو-گالیانی-مدیر-پیشین-میلان-به-ریاست-فدراسیون-فوتبال-ایتالیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-تور-رپ-پردرآمد-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لباس-تولید-مارتین-فریمن-one-trick-poné-مجموعه-های-کوتاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آر-اسکات-جمل-خالق-پیت-ریاست-هیئت-داوران-بزرگ-مسابقه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mrbeast-سرمایه-گذاری-جدیدی-را-برای-توسعه-سازندگان-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقدهای-وال-استریت-بازی-جام-جهانی-نتفلیکس-امتیاز-بزرگ-یا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-the-mean-one-2-jingle-all-the-slay-grinch/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پنه-لوپه-کروز-و-پدرو-پاسکال-درباره-تماشای-دعوت-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-voice-از-شرکت-کنندگان-در-نسخه-سلبریتی-رونمایی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-فدراسیون-فوتبال-به-درخواست-برکناری-مهدی-تاج-نهادی-مستقل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-تولد-37-سالگی-خود-را-با-یک-عکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/efm-برلین-می-گوید-که-فروش-رفته-است-برنامه-teases/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کامرون-دیاز-در-نتفلیکس-در-رتبه-اول-قرار-گرفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهیه-کننده-اسب-های-کند-رئیس-فیلم-بی-بی-سی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صدور-دستور-قضایی-برای-برکناری-مهدی-تاج-و-پنج-مدیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رویداد-ابتکاری-قانون-سرگرمی-2027-به-افتخار-وکیل-لوئیز-سی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
