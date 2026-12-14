@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ازسرگیری-حملات-به-ایران-یا-عملیات-مخفی-ترامپ-و-آیزنکوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سپاه-از-برخورد-پنج-نفتکش-به-مین-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-تحقیق-و-تفحص-درباره-هفتم-اکتبر-را-فردا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-از-حضور-مجازی-پوتین-در-نشست-سران-گروه-۲۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-ملل-در-گزارش-جدید-پتانسیل-a-i-را-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وقتی-چیزهای-زیادی-را-به-پورت-های-usb-خود-وصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-باید-اسکن-کورکورانه-کدهای-qr-عمومی-را-متوقف-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/5-نقطه-ضعف-تغییر-از-گوگل-به-مایکروسافت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نحوه-فعال-کردن-secure-boot-در-ویندوز-11/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-کاهش-تاثیر-مراکز-داده-نامه-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حتی-آپدیت-اضطراری-ویندوز-۱۱-هم-باگ-فرکانس-پردازنده-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شبی-که-ملوانان-وسط-اقیانوس-صدای-ویولون-شندیدند-داستان-اولین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
