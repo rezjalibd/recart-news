@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-از-تلاش-برای-دستیابی-به-توافق-نفتی-با-چین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محسن-رضایی-در-صورت-حمله-آمریکا-ترامپ-را-به-خاک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -331,6 +336,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/skydance-الکس-اوکولیار-رئیس-مشترک-ضدانحصار-موریسون-فورستر-و-مقام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همچنین-فصل-سوم-تریلر-جاسوسی-بریتانیا-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انفجارهای-پیاپی-در-کارخانه-مواد-منفجره-صربستان-عملیات-امدادرسانی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-گروه-شهید-کاوه-سپاه-را-به-دلیل-هک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/محسن-رضایی-وضعیت-اقتصاد-و-تورم-در-آمریکا-خوب-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت-4d5484/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنگ-آمازون-برای-متوقف-کردن-پیشنهادی-که-توسط-ممدانی-حمایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,17 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کامیون-ها-متوقف-اند-قسط-ها-سر-می-رسند-روایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کدام-شرکت-های-هوش-مصنوعی-محور-بحث-های-پارلمانی-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-برچسب-در-حال-تغییر-نحوه-خرید-آنلاین-شما-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-آن-مدها-با-کالیفرنیا-سازگار-هستند-ars-از-آزمایشگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/12-برداشت-از-مصاحبه-60-دقیقه-داریو-آمودی-مدیر-عامل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محصول-جدید-openai-کارکنان-بیشتری-دارد-که-از-خانه-کار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دن-هاتنلوچر-از-ریاست-کالج-محاسباتی-شوارتزمن-mit-کناره-گیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترول-ها-از-تعدیل-xbox-سوء-استفاده-می-کنند-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-لایحه-ایمنی-کودک-استفاده-از-رمزگذاری-را-برای-شرکت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکروسافت-در-حال-بررسی-قطعی-جدیدی-است-که-سرویس-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اگر-تلویزیون-oled-شما-به-طور-تصادفی-روشن-تر-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
