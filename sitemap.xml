@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیام-عربی-بقایی-دبیرکل-شورای-همکاری-خلیج-فارس-برای-منطقه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزارت-خارجه-عراق-حمله-سپاه-پاسداران-به-کویت-را-محکوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عضو-اتاق-ایران-می-گوید-بیش-از-۲۶-هزار-کامیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حکم-اعدام-۳-متهم-اعتراضات-۱۴۰۱-در-دیوان-عالی-کشور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کامیون-ها-متوقف-اند-قسط-ها-سر-می-رسند-روایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ابراز-رضایت-عباس-عراقچی-از-روابط-با-بورکینافاسو-نیجر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پزشکان-ساعتی-500-دلار-دستمزد-می-گیرند-تا-از-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برآورد-قیمت-جدید-پارس-خودرو-پارس-نوا-به-حدود-۲/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -926,6 +926,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تحسین-شده-i-became-we-برای-دریافت-تبلیغات-تجاری-خارج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/doomsday-island-در-حال-آمدن-به-fortnite-در-avengers-doomsday/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنده-داستان-های-ناگفته-ترایبکا-خداحافظ-مینه-سوتا-تهیه-کننده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پنه-لوپه-کروز-و-پدرو-پاسکال-درباره-تماشای-دعوت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/the-voice-از-شرکت-کنندگان-در-نسخه-سلبریتی-رونمایی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اندرو-گلد-و-ران-میلر-پس-از-مرگ-به-تالار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-موزیکال-بیوموزیکال-بابی-دارین-برادوی-در-زمانش-پایان-یافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ai-girlfriend-horror-love-experience-از-کارگردان-new-group-shimotsu/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونمایی-از-husks-به-مقصد-برلین-توسط-کارگردان-harpoon-راب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-کنسرت-تور-rosalía-lux-که-به-آمازون-موزیک-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
