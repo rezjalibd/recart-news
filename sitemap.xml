@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رابرت-دنیرو-در-برنامه-اس-ان-ال-ترامپ-دارد-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کار-را-یکسره-کنیم-ترامپ-می-گوید-آمریکا-ممکن-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پوچتینو-کلین-شیت-یونایتد-نیاز-به-برد-دارد-چیز-دیگری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-امور-خارجه-جدید-اسرائیل-رنج-مردم-غزه-فاجعه-انسانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
