@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-در-نشست-گروه-۲۰-ایران-هرگز-نمی-تواند-سلاح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فروشگاه-ایکیای-کرویدون-در-بریتانیا-میزبان-ماراتن-غیرمعمول-درون-سالن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یورو-در-برابر-ارزهای-اصلی-تضعیف-شد-بحران-بدهی-در/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۲۳-آذر-۱۴۰۵-۱۴-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -427,6 +432,56 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت-4d5484/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دامداران-گاو-مکزیکی-از-کالشی-برای-محافظت-در-برابر-کرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شوهرم-و-پسرمان-برای-کاراته-ثبت-نام-کردند-اکنون-تمام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-آمریکا-مردن-را-غیرقابل-تحمل-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یونایتد-در-جنگ-های-خطوط-هوایی-starlink-حضور-دارد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-تمام-20-منطقه-ایتالیا-بوده-ام-5-شهر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غول-صندوق-سرمایه-گذاری-آسیایی-dymon-در-حال-گسترش-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/درآمد-سالانه-یک-جوان-26-ساله-از-بازسازی-و-فروش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/4-سال-روی-قایق-بادبانی-کار-کردم-در-اینجا-6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/project-vellum-تلاش-متا-برای-آموزش-هوش-مصنوعی-بر-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بعد-از-60-سفر-دریایی-4-اتاق-وجود-دارد-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -546,62 +601,52 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کمک-معیشت-یک-ماه-دولت-به-بازنشستگان-به-اندازه-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینماهای-amc-رکورد-پیش-فروش-ترکیبی-100-میلیون-دلاری-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باکس-آفیس-dunesday-انتقام-جویان-روز-قیامت-و-تلماسه-3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بخاری-نفتی-از-هفت-تا-۳۰-میلیون-تومان-هزینه-قطع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درآمد-جهانی-استریمینگ-به-175-میلیارد-دلار-رسید-و-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجله-خبری-۲۳-آذر-۱۴۰۵-۱۴-دسامبر-۲۰۲۶---نیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امپراتوری-روم-چگونه-غذای-صدها-هزار-سرباز-را-در-مناطق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمک-هزینه-ماهانه-۳-میلیون-تومانی-دولت-برای-کارمندان-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گسترش-حملات-جمهوری-اسلامی-به-نفتکش-ها-روند-صعودی-صادرات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-امسال-از-فروش-مجدد-کفش-های-کتانی-بیش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-انتشار-عمومی-آنتروپیک-علاقه-به-سهام-ثانویه-openai/</loc>
+    <loc>https://recart.ir/news/کدام-شرکت-های-هوش-مصنوعی-محور-بحث-های-پارلمانی-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نماینده-جدید-جمینی-گوگل-muse-و-instinct-را-به-عهده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنهام-در-نشست-g20-در-میامی-برای-توافق-جهانی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-gemini-در-حال-تبدیل-شدن-به-یک-موزیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارا-برای-خنک-کردن-تراشه-های-هوش-مصنوعی-با-الماس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موج-جدیدی-از-هک-های-مبتنی-بر-هوش-مصنوعی-ده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عامل-رایگان-gemini-امروز-در-برنامه-gemini-شروع-به-کار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عامل-جدید-gemini-ai-گوگل-برتری-قاتلی-نسبت-به-muse/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انفجار-ترس-از-هک-هوش-مصنوعی-باعث-افزایش-رکورد-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -612,11 +657,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-هرگز-نباید-کامپیوتر-خود-را-در-حین-به-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-جدیدی-از-هک-های-مبتنی-بر-هوش-مصنوعی-ده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -751,46 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بین-۲۰-تا-۳۰-سال-سن-دارید-و-سردرگم-هستید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-ترنوس-عقب-ماندگی-اپل-در-رقابت-هوش-مصنوعی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دستیار-هوش-مصنوعی-سازمان-بورس-به-زودی-عرضه-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایکس-باکس-ممنوعیت-هایی-را-که-به-دلیل-دستاورد-غیرقانونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-فوت-مالک-چه-اتفاقی-برای-حساب-های-اشتراک-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاربران-claude-از-آنتروپیک-چه-می-خواهند-از-توسعه-ایمن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلتفرم-های-خرید-قسطی-ماهی-گیر-آب-گل-آلود-یا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگرانی-جدید-در-ایمنی-هوش-مصنوعی-claude-تغییرات-محقق-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افشاگری-لاپورتا-بارسلونا-پیشنهاد-۲۵۰-میلیون-یورویی-پاری-سن-ژرمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/belle-frantz-در-حال-کار-با-reba-و-wynonna-ترکیب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-ارباب-حلقه-ها-شکار-گلوم-کیت-وینسلت-آنیا-تیلور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-تریلر-ارباب-حلقه-ها-شکار-گلوم-در-آستانه-اکران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-ارباب-حلقه-ها-شکار-گلوم-جیمی-دورنان-آراگورن-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیدی-گاگا-درباره-پیوستن-به-the-witcher-4-به-عنوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/unifrance-rendez-vous-in-paris-از-نسخه-دو-قسمتی-فیلم-افتتاحیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روزالیا-فیلم-کنسرت-لوکس-را-اعلام-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیل-بور-دو-شب-را-در-تئاتر-بیکن-نیویورک-تنظیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وینس-مک-ماهون-بنیانگذار-دبلیو-دبلیو-دبلیو-دبلیو-دبلیو-دبلیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بزرگترین-داستان-های-تجاری-موسیقی-در-سال-2026-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موزیکال-بابی-دارین-در-زمان-مقرر-در-ماه-ژانویه-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
