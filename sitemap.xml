@@ -146,6 +146,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دامپزشکی-که-واکسن-را-به-زندگی-میلیون-ها-ایرانی-رساند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معاون-وزیر-علوم-تولیدات-علمی-ایران-در-پنج-سال-اخیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سفر-زمینی-یا-ریلی-از-قم-به-مشهد-کدام-مناسب/</loc>
+    <loc>https://recart.ir/news/خیز-شهردار-کن-برای-فتح-کاخ-الیزه-لیسنار-مصمم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهری-که-دولت-آمریکا-کدپستی-اش-را-باطل-کرد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرانسه-و-چین-مشترکا-خواستار-حفظ-کنترل-انسان-بر-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
