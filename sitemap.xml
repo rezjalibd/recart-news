@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-ارتش-درباره-برخورد-سه-نفتکش-با-مین-دریایی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهاباد-بازداشت-آسو-محمدی-شهروند-کرد-توسط-نیروهای-وزارت-اطلاعات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-انجمن-کادر-درمان-برای-حقوق-بشر-درباره-وضعیت-فاطمه/</loc>
+    <loc>https://recart.ir/news/رابرت-دنیرو-ترامپ-دارد-این-کشور-را-نابود-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زلزله-مرگبار-در-استان-گانسو-چین-ساختمان-ها-به-شدت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-گفت-وگوهای-هوش-مصنوعی-آمریکا-و-چین-پیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسرائیل-با-حماس-حزب-الله-و-ایران/</loc>
+    <loc>https://recart.ir/news/قرقیزستان-با-افتتاح-پیست-اسکی-چهار-فصل-گردشگری-کوهستان-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-تشدید-تنش-ها-در-تنگه-هرمز-می-تواند-روند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گاز-۳-ساختمان-وزارت-نفت-به-دلیل-مصرف-خارج-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افتتاحیه-14-میلیون-دلاری-zero-a-d-the-birth-of/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/zero-a-d-۱۴-میلیون-دلار-برای-اولین-باکس-آفیس/</loc>
+    <loc>https://recart.ir/news/گوگل-مرز-میان-چت-متنی-و-صوتی-را-در-جمنای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سال-آینده-اپل-می-تواند-عینک-های-هوشمند-و-بسیاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-آمازون-قطع-است-یا-فقط-شبکه-شماست-در-اینجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
