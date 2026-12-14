@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اقامت-دانشجویان-در-خوابگاه-بهشتی-مشروط-به-دریافت-مجوز-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-حکم-اتحادیه-جهانی-کشتی-محرومیت-علیرضا-دبیر-به-اتهام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیروزی-آیزنکوت-معادلات-تهران-در-لبنان-را-برهم-می-زند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-ارتش-درباره-برخورد-سه-نفتکش-با-مین-دریایی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همسر-راسل-برند-ادعای-توهین-آمیز-مبنی-بر-اینکه-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-قتل-آشپز-چینی-جرقه-اعتراض-های-سراسری-را-زد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مهری-طالبی-دارستانی-مقام-پیشین-ستاد-امر-به-معروف-به-6daa8d/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارزار-علیه-کوچک-زاده-اعتراض-به-مقایسه-موتورسواری-زنان-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیک-راینر-دعوای-راب-و-میشل-رینر-با-برادرش-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/باکس-آفیس-کره-مهیج-اسرارآمیز-انفجار-سفید-کرایون-شین-چان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عضو-خدمه-کتاب-مورمون-به-دنبال-اورژانس-پزشکی-در-تئاتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیندسی-واگنر-از-زن-بیونیک-با-حضور-در-فیلم-مرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
