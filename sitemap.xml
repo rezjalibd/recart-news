@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روشنایی-بیشتر-و-خستگی-کمتر-چشم-ارتقاء-احتمالی-نمایشگر-گلکسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-با-استفاده-از-گوشی-سامسونگ-گلکسی-مناطق-مرده-وای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-gpu-شما-سر-و-صدا-می-کند-و-زمانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دلایلی-که-چرا-نباید-از-نرم-افزار-به-روز-رسانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
