@@ -491,6 +491,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امپراتوری-روم-چگونه-غذای-صدها-هزار-سرباز-را-در-مناطق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمک-هزینه-ماهانه-۳-میلیون-تومانی-دولت-برای-کارمندان-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترجیح-می-دهم-با-پدر-و-مادرم-تعطیلات-را-بگذرانم/</loc>
+    <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-ناجی-اتاق-های-خبر-است-یا-قاتل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حذف-قولنامه-های-دستی-مشاوران-املاک-باید-پیش-نویس-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قمار-با-بقای-ما-سبزها-خواستار-کنترل-فوری-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطعی-سرویس-های-مایکروسافت-صدها-پرواز-را-لغو-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-آنتروپیک-نمی-دانیم-درون-مدل-های-هوش-مصنوعی-چه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
