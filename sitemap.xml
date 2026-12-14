@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزارت-خارجه-عراق-حمله-سپاه-پاسداران-به-کویت-را-محکوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکیان-چرا-باید-چندین-برابر-کشورهای-دیگر-گاز-مصرف-کنیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سنتکام-ادعای-سپاه-درباره-برخورد-پنج-نفتکش-با-مین-را/</loc>
+    <loc>https://recart.ir/news/حمله-روسیه-به-قطار-و-مراکز-درمانی-اوکراین-کی-یف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زلزله-مرگبار-در-استان-گانسو-چین-ساختمان-ها-به-شدت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیسبون-آتن-و-مادیرا-برندگان-اصلی-جوایز-سفر-جهانی-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,12 +606,47 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رصدخانه-جهانی-تازه-برای-هشدار-درباره-تهدیدهای-زیستی-مبتنی-بر-7208b1/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رقابت-بر-سر-توسعه-و-مهار-هوش-مصنوعی-به-دستور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-تاریخچه-مرور-را-در-حساب-آمازون-خود-پاک-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-شبیه-سازی-هوش-مصنوعی-از-پزشکان-و-پیشرفت-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میزیتو-از-نخستین-قابلیت-مبتنی-بر-هوش-مصنوعی-خود-رونمایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-روی-پله-برقی-خاموش-تلوتلو-می-خوریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بین-۲۰-تا-۳۰-سال-سن-دارید-و-سردرگم-هستید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-ترنوس-عقب-ماندگی-اپل-در-رقابت-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -756,41 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایکس-باکس-از-تعلیق-توهین-به-خاطر-دستاورد-gta-6/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-از-بانک-خود-در-مورد-امنیت-پسا-کوانتومی-سوال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازار-سایه-گسترده-ای-که-اکثر-مردم-نمی-توانند-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غول-فناوری-پلیس-axon-در-حال-آزمایش-ابزارهای-نظارتی-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتباردهی-در-نقطه-خرید-رویکرد-دیجی-پی-در-توسعه-اکوسیستم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نابغه-مشهور-ریاضی-با-هوش-مصنوعی-انسان-در-حوزه-فکری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختلال-جهانی-اینستاگرام-فیسبوک-و-واتس-اپ-برطرف-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/واکنش-فدراسیون-فوتبال-به-درخواست-برکناری-مهدی-تاج-نهادی-مستقل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -926,6 +926,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/the-voice-از-شرکت-کنندگان-در-نسخه-سلبریتی-رونمایی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-تولد-37-سالگی-خود-را-با-یک-عکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-کنسرت-تور-rosalía-lux-که-به-آمازون-موزیک-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-های-کیخوت-برنده-سه-جشنواره-کن-آلخاندرو-فادل-همچنین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
