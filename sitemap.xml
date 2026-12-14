@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ارتش-مدعی-برخورد-چهارمین-نفتکش-با-مین-در-تنگه-هرمز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-شورای-همکاری-خلیج-فارس-و-عربستان-به-حملات-جمهوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معمای-پرونده-مرجعیت-مجتبی-خامنه-ای-در-جامعه-مدرسین/</loc>
+    <loc>https://recart.ir/news/رهبران-جهان-در-نشست-گروه-۲۰-درباره-چه-موضوع-هایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سفر-از-بریتانیا-به-اروپا-در-۲۰۲۷-ارزان-ترین-مقصدها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-هشت-فرد-و-سه-نهاد-روسیه-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-در-دیدار-با-وزیر-دفاع-عربستان-شاید-با-حمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-آکنه-در-میانسالی-عارضه-کمتر-شناخته-شده-در-دوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-ممکن-است-حملات-علیه-جمهوری-اسلامی-را-از-سر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتخابات-ریاست-جمهوری-۲۰۲۸-شماری-از-حامیان-مالی-بزرگ-جمهوریخواهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -611,6 +611,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قطعی-مایکروسافت-بر-خدمات-ابری-یک-ماه-پس-از-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتصال-گلکسی-واچ-به-آیفون-با-اپلیکیشنی-رایگان-ممکن-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-ناجی-اتاق-های-خبر-است-یا-قاتل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اختلال-گسترده-مایکروسافت-آژور-سرویس-های-ابری-را-در-سراسر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دامنه-web-سرانجام-معرفی-شد-شرایط-ثبت-چگونه-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختلال-جهانی-اینستاگرام-و-واتساپ-مشکل-به-ایران-محدود-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
