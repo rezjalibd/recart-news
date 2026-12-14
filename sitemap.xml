@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شتاب-گرانی-در-بازار-ایران-قیمت-گوشت-ساعتی-و-بهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بریتیش-پترولیوم-با-فروش-کسب-وکار-خود-در-دریای-شمال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بورس-های-اروپایی-اندکی-رشد-کرد-نفت-از-کف-چهارماهه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پرداخت-اعتباری-خدمات-نصب-و-تعمیر-در-محل-دیجی-کالا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اندی-برنهام-می-گوید-بی-بی-سی-با-مالیات-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرویس-پخش-جریانی-کره-ای-واچا-به-دنبال-خرید-kinolights/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
