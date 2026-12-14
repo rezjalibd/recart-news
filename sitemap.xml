@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-فعالان-آکسفام-رهبران-جهان-را-پیش-از-نشست-جی۲۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ناظر-بازی-فجر-و-تراکتور-شعار-نژادپرستانه-داده-نشد-فحاشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کویت-حمله-پهپادی-جمهوری-اسلامی-را-نقض-حقوق-بین-الملل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازنشستگان-و-کارگران-شهرهای-مختلف-در-اعتراض-به-وضع-معیشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گاز-مراکز-خرید-ایران-مال-و-پالادیوم-در-تهران-قطع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشدید-آلودگی-هوای-تهران-طرح-برخورد-با-خودروهای-دودزا-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهام-اروپا-کمی-افزایش-یافت-نفت-از-کف-چهارماهه-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قرقیزستان-با-افتتاح-پیست-اسکی-چهار-فصل-گردشگری-کوهستان-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/zero-a-d-the-birth-of-christ-۱۴-میلیون-دلار/</loc>
+    <loc>https://recart.ir/news/گسترش-درخواست-ها-برای-کند-کردن-توسعه-هوش-مصنوعی-اوپن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترکیب-طراحی-نوستالژیک-و-موتور-کوارتز-ساعت-های-هیجان-انگیز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنامه-های-غذایی-مفیدی-که-احتمالا-هرگز-نمی-دانستید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
