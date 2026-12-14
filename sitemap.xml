@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تردید-در-روایت-ارتش-جمهوری-اسلامی-از-برخورد-۵-نفتکش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازنشستگان-مخابرات-در-دست-کم-۱۶-استان-ایران-تجمع-اعتراضی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/همسر-راسل-برند-ادعا-می-کند-که-او-دهانگو-او/</loc>
+    <loc>https://recart.ir/news/فروشگاه-ایکیای-کرویدون-در-بریتانیا-میزبان-ماراتن-غیرمعمول-درون-سالن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-می-گوید-تمایل-دارد-جنگ-های-ایران-و-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/یورو-در-برابر-ارزهای-اصلی-تضعیف-شد-بحران-بدهی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-جدید-اسرائیل-با-تشکیل-کمیسیون-مستقل-تحقیق-درباره-کشتار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گودزیلا-آماده-است-تا-از-لندن-و-فراتر-از-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افشاگری-لاپورتا-بارسلونا-پیشنهاد-۲۵۰-میلیون-یورویی-پاری-سن-ژرمن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آدریانو-گالیانی-مدیر-پیشین-میلان-به-ریاست-فدراسیون-فوتبال-ایتالیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +807,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-درام-سلسله-میلیاردر-پسر-خوش-شانس-در-آثاری-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموعه-فیلم-های-کوتاه-ساندنس-2027-پدرخوانده-های-شوم-ترسناک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موزیکال-بابی-دارین-در-زمان-مقرر-در-ماه-ژانویه-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/breakaway-caa-alum-piper-heitzler-را-به-عنوان-مدیر-ارشد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیوی-watchtime-mrbeast-کانال-tastebuds-را-راه-اندازی-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-برنده-جایزه-اسکار-و-برنده-جایزه-اسکار-اولین-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
