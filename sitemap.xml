@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخستین-سفر-وزیر-خارجه-ایران-به-لیبی-پس-از-سقوط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارتش-مدعی-برخورد-چهارمین-نفتکش-با-مین-در-تنگه-هرمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معمای-پرونده-مرجعیت-مجتبی-خامنه-ای-در-جامعه-مدرسین-حوزه/</loc>
+    <loc>https://recart.ir/news/تحریم-سه-مقام-و-یک-نهاد-سپاه-به-دلیل-حملات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یورو-در-برابر-ارزهای-اصلی-تضعیف-شد-بحران-بدهی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دولت-جدید-اسرائیل-با-تشکیل-کمیسیون-مستقل-تحقیق-درباره-کشتار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-نخستین-زن-وزیر-دارایی-تا-وزیر-حامی-مجازات-اعدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بانک-های-آمریکا-برای-جلوگیری-از-سقف-نرخ-بهره-کارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چند-دقیقه-بالا-رفتن-از-پله-ها-در-روز-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-در-دیدار-با-وزیر-دفاع-عربستان-شاید-با-حمله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فینال-لیگ-برتر-کشتی-آزاد-محرومیت-دوماهه-قاضی-و-رئیس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قزاقستان-۳۵-سال-استقلال-خود-را-با-جشن-اسب-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +906,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سن-سباستین-تیم-اجرایی-جدید-را-تایید-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلم-capturing-bigfoot-در-حال-اکران-در-بریتانیا-با-sky/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرفداران-angel-of-my-dreams-222-از-jade-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-وودی-هارلسون-دیدار-مجدد-cheers-را-در-جشن-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیس-ویلنوو-مهم-ترین-تصمیم-را-که-برای-فیلم-باندش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
