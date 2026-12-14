@@ -416,6 +416,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نصر-پویا-به-دنبال-رأی-اعضای-خاموش-آرمان-صفایی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-در-29-سالگی-به-سرطان-سینه-مبتلا-شدم-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-بازار-مسکن-در-سال-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/amc-theaters-در-dunesday-پیش-فروش-100-میلیون-دلاری-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سهمیه-جدید-ثبت-سفارش-موبایل-فعال-شد-شرط-ترخیص-۹۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شتاب-گرانی-در-بازار-ایران-قیمت-گوشت-ساعتی-و-بهای/</loc>
+    <loc>https://recart.ir/news/به-دلیل-نگرانی-از-هوش-مصنوعی-آژانس-به-عنوان-کلمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رقابت-بر-سر-توسعه-و-مهار-هوش-مصنوعی-به-دستور/</loc>
+    <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <loc>https://recart.ir/news/بزرگترین-داستان-های-تجاری-موسیقی-در-سال-2026-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قزاقستان-۳۵-سال-استقلال-خود-را-با-جشن-اسب-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشاگران-شما-نباید-این-هیجان-انگیز-نتفلیکس-را-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
