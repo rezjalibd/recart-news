@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پزشکیان-چرا-باید-چندین-برابر-کشورهای-دیگر-گاز-مصرف-کنیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تعطیلی-اجباری-مغازه-ها-در-ساعات-اوج-فروش-هزینه-بحران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۶۰۰-نفر-در-زندان-های-ایران-که-به-دلیل-کمتر/</loc>
+    <loc>https://recart.ir/news/رونق-غیرمنتظره-بازار-زیبایی-در-غزه-از-تزریق-بوتاکس-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-به-فرانسه-اجازه-داد-ممنوعیت-استفاده-کودکان-زیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-سه-فرمانده-سپاه-پاسداران-را-به-دلیل-حملات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/لیسبون-آتن-و-مادیرا-برندگان-اصلی-جوایز-سفر-جهانی-۲۰۲۶/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رفتار-دیوانه-وار-هجوم-انتقادها-به-استریم-زنده-اونجرز-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هواداران-حزب-الله-در-ادامه-اعتراضات-خود-مقابل-بانک-مرکزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مقام-وزارت-بهداشت-مرگ-۸۰-تن-بر-اثر-آنفلوانزا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واکنش-فدراسیون-فوتبال-به-درخواست-برکناری-مهدی-تاج-نهادی-مستقل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/صدور-دستور-قضایی-برای-برکناری-مهدی-تاج-و-پنج-مدیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -921,6 +926,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-تولد-37-سالگی-خود-را-با-یک-عکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/efm-برلین-می-گوید-که-فروش-رفته-است-برنامه-teases/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-های-کیخوت-برنده-سه-جشنواره-کن-آلخاندرو-فادل-همچنین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/hbo-max-سه-فیلم-تولید-شده-توسط-هوش-مصنوعی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تمرکز-برلین-efm-frontières-جدیدترین-ژانر-سینما-از-بیگانگان-ناکارآمد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
