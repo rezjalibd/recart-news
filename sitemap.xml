@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اختلال-در-دسترسی-کاربران-به-اینستاگرام-واتس-اپ-و-فیسبوک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اقامت-دانشجویان-در-خوابگاه-بهشتی-مشروط-به-دریافت-مجوز-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/همسر-راسل-برند-ادعای-توهین-آمیز-مبنی-بر-اینکه-او/</loc>
+    <loc>https://recart.ir/news/نشست-ویژه-کمیسیون-ورزش-آذربایجان-شرقی-برای-تعیین-تکلیف-تراکتور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-دفاع-عربستان-برای-کاهش-تنش-با-ایران-با-ترامپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسپانیا-۱-۳-ایتالیا-جام-جهانی-زیر-۱۷-سال-در-دستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همان-سازوکاری-که-قلب-را-زنده-نگه-می-دارد-مانع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-مرز-میان-چت-متنی-و-صوتی-را-در-جمنای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/5-گوشی-اندرویدی-با-رم-بیشتر-از-سامسونگ-گلکسی-اس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سال-آینده-اپل-می-تواند-عینک-های-هوشمند-و-بسیاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
