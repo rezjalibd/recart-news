@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مهاباد-بازداشت-آسو-محمدی-شهروند-کرد-توسط-نیروهای-وزارت-اطلاعات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیامد-لات-بازی-علیرضا-دبیر-در-مسابقات-جهانی-رئیس-فدراسیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تداوم-بی-خبری-از-شمیم-اتحادی-شهروند-بهایی-پس-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-شش-شهروند-از-جمله-دو-کودک-در-خوزستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-کناره-گیری-زنوزی-مظفری-زاده-هم-از-مدیرعاملی/</loc>
+    <loc>https://recart.ir/news/لیسبون-آتن-و-مادیرا-برندگان-اصلی-جوایز-سفر-جهانی-۲۰۲۶/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-خارجه-جدید-اسرائیل-با-حماس-حزب-الله-و-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجارستان-بابانوئل-های-نیمه-برهنه-در-سرمای-بوداپست-برای-امور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
