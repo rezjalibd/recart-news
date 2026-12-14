@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محسن-رضایی-از-آغاز-اقدامات-برای-شکستن-محاصره-گفت-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاوان-سنگین-جنجال-بازی-با-تراکتور-دو-امتیاز-از-فجرسپاسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنگ-و-محاصره-دریایی-تجارت-ایران-با-شرکای-عمده-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/توضیح-مرکز-ملی-فضای-مجازی-درباره-حذف-محصولات-آمریکایی-اگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکنش-شورای-همکاری-خلیج-فارس-و-عربستان-به-حملات-جمهوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مسعود-پزشکیان-چرا-باید-به-نفت-و-گاز-وابسته-باشیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-اژدهای-خود-را-تربیت-کنیم-2-تا-اوایل-تابستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/والت-دیزنی-هنوز-60-سال-پس-از-مرگش-این-5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گور-وربینسکی-برای-کارگردانی-ریبوت-the-saint-در-پارامونت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-دوباره-با-کارلی-کلوس-و-بیشتر-o-g/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
