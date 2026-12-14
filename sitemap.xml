@@ -411,12 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشدید-بحران-در-تنگه-هرمز-آتش-سوزی-چهار-نفتکش-مفقود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محسن-رضایی-وضعیت-اقتصاد-و-تورم-در-آمریکا-خوب-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تشدید-بحران-در-تنگه-هرمز-آتش-سوزی-چهار-نفتکش-مفقود/</loc>
+    <loc>https://recart.ir/news/تشدید-بحران-در-تنگه-هرمز-آتش-سوزی-چهار-نفتکش-مفقود-4107fb/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت-4d5484/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نگرانی-از-تهدید-کوانتومی-۳۰-میلیارد-دلار-بیت-کوین-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,22 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/versant-تجارت-رزرو-گلف-را-با-قرارداد-توپ-گلف-گسترش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/inside-the-first-ever-live-ویژه-قیمت-مناسب-است-لحظات-بزرگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کدام-شرکت-های-هوش-مصنوعی-محور-بحث-های-پارلمانی-شده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دو-مورد-از-سه-ماموریت-فضانورد-خصوصی-بعدی-ناسا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/برنهام-اگر-تسخیر-دنیای-کار-توسط-هوش-مصنوعی-را-نادیده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عمان-و-اردن-گزینه-های-احتمالی-تیم-ملی-فوتبال-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/والت-دیزنی-هنوز-60-سال-پس-از-مرگش-این-5/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینجا-جایی-است-که-می-توان-فینال-فصل-30-the/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اودیسه-فیلمنامه-کریستوفر-نولان-را-بخوانید-که-حماسه-جاودانه-هومر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گفتگوی-گریس-جوردانا-در-فیلمبرداری-la-bola-negra-در-35/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/how-to-train-your-dragon-2-تاریخ-اکران-2027-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیلور-سوئیفت-دوباره-با-کارلی-کلوس-و-بیشتر-o-g/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کایرنان-شیپکا-بریتنی-اوگریدی-اوون-تیله-کلوئه-تروست-و-موارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویلا-فیتزجرالد-در-فیلم-بعدی-کارگردان-رودخانه-جاش-جولیانو-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-آهنگ-shygirl-lands/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سی-ان-ان-در-آستانه-سال-نوی-میلادی-در-حالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لورنزو-دی-بوناونتورا-تهیه-کننده-ترانسفورمرز-با-پارامونت-پیکچرز-قرارداد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
