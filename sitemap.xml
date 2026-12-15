@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیرعامل-سازمان-تاکسیرانی-تهران-کرایه-تاکسی-در-تهران-۲۰-درصد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعتصاب-غذای-زندانیان-در-۶۷زندان-در-هفته-۱۵۱کارزار-سه-شنبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واکنش-شهروندان-به-کوچک-شمردن-مرگ-۸۰-بیمار-مبتلا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدارس-و-دانشگاه-های-کدام-استان-ها-تا-پایان-آذرماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-مطالعه-نشان-می-دهد-که-سیستم-های-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فقط-پنج-دقیقه-لمس-چمن-ممکن-است-استرس-شما-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تغییر-طراحی-دوربین-پرچمداران-سامسونگ-مشکل-قدیمی-همچنان-پابرجا-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-اپل-به-آیفون-های-ch-اضافه-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قالب-لجن-یک-لکه-بی-مغز-چه-چیزی-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انقلاب-تاکتیکی-در-مستطیل-سبز-چگونه-پست-های-سنتی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -852,6 +852,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راد-استوارت-در-کنسرت-فایده-اوکراین-با-تیتر-ستاره-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شهر-بهشت-تخته-می-شود-کمدی-کریسمس-نروژی-صحبت-کوچک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مارول-پیش-از-اکران-جهانی-انتقام-جویان-روز-قیامت-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حقوق-تلویزیون-محلی-لس-آنجلس-لیکرز-ممکن-است-برای-مناقصه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستوفر-ابوت-می-گوید-برای-ریبوت-دختران-از-من-خواسته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
