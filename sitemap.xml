@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-ساعت-تناسب-اندام-هیچ-فقط-55-دلار-است-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-عضویت-یک-ساله-می-توانید-یک-کارت-هدیه-45/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-3-هفته-را-در-شهر-رویاهایم-کالیفرنیا-گذراندم-این/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-با-amtrak-از-تمام-46-ایالتی-که-در-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-بار-دیگر-توسط-مجری-وگاس-در-مناقشه-علامت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سام-براون-و-داستین-توماسون-مدیران-استودیو-کهنه-کار-بنر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نسل-عیسی-از-فارست-فرانک-در-رتبه-اول-جدول-برترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قتل-جان-بنت-رمزی-نتفلیکس-در-رتبه-سوم-در-میان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دختر-جلی-رول-بیلی-آن-وضعیت-نادر-سلامتی-خود-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تحلیل-فهرست-های-کوتاه-اسکار-چرا-اودیسه-هنوز-آن-چیزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
