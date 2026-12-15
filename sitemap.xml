@@ -386,6 +386,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قرار-است-دونالد-ترامپ-در-شکایت-10-میلیارد-دلاری-بی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دونالد-ترامپ-در-شکایت-10-میلیارد-دلاری-بی-بی-سی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-که-g20-را-در-استراحتگاه-خود-نگه-داشته-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزارت-دادگستری-ترامپ-می-گوید-طاق-پیروزی-باید-ساخته-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الا-بارون-درباره-دیدار-ترامپ-و-شی-در-اجلاس-g20/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/lyria-4-گوگل-ساختار-یک-آهنگ-را-قبل-از-تولید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-هرگز-نباید-به-روز-رسانی-های-دستگاه-ios-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مقبره-واقعی-ساحورع-فرعون-مصر-باستان-پس-از-۲۰۰-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-عامل-خلاق-مفیدتر-در-google-flow/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استرلینگ-اندرسون-مدیر-اجرایی-سابق-تسلا-می-تواند-جانشین-مری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قطب-شمال-شاهد-سبز-شدن-و-بدتر-شدن-اسیدی-شدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرورگر-dia-در-حال-ورود-به-صفحه-نمایش-تقسیم-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گزارش-شده-است-که-nvidia-ارسال-تراشه-های-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-از-پیش-بینی-امتناع-می-ورزم---بیایید-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-مایکروسافت-هوش-مصنوعی-به-هکرها-قدرتی-در-سطح-دولت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فیفا-تیوی-بیفوما-را-از-همه-فعالیت-های-مرتبط-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لس-آنجلس-لیکرز-ریپ-منشور-گفتن-پرداخت-هزینه-حقوق-شبکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چارلی-دی-فیلم-جدید-کارگردانی-این-فقط-یک-داستان-عاشقانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-رقبای-اسکار-2026-از-وسواس-تا-دعوت-لس-آنجلس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاستین-تیمبرلیک-برای-اولین-بار-درباره-سقط-جنین-بریتنی-اسپیرز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الخاندرو-گونزالس-ایناریتو-کارگردان-حفار-درباره-چگونگی-تکامل-فیلمنامه-تغییر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلیت-طلایی-ونکا-برای-فصل-دوم-در-نتفلیکس-تمدید-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/isaac-brock-از-modest-mouse-تور-انفرادی-با-کوین-موربی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلیت-طلایی-ونکا-برای-فصل-دوم-در-نتفلیکس-تمدید-شد-a529bb/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بلیت-طلایی-ونکا-برای-فصل-دوم-در-نتفلیکس-تمدید-شد-2e6271/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
