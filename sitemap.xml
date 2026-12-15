@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قالب-لجن-یک-لکه-بی-مغز-چه-چیزی-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازگشت-به-دوران-هندزفری-های-سیمی-با-یک-محصول-بسیار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دو-مورد-از-سه-ماموریت-فضانورد-خصوصی-بعدی-ناسا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-ماه-پس-از-اعلام-code-red-مایکروسافت-دوباره-دچار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
