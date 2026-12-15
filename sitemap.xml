@@ -271,6 +271,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ارتشی-که-با-تانک-بادی-و-صدای-ضبط-شده-جنگید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-اصرار-دارد-که-هم-زلنسکی-و-هم-پوتین-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسیه-و-اوکراین-بزرگ-ترین-مبادله-اسرا-از-آغاز-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بادنوک-ادعا-می-کند-که-اظهار-نظر-برنهام-در-روسیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اپل-ارسال-مک-مینی-های-مونتاژ-شده-در-پردیس-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آواز-گنجشک-جاوه-از-قانون-زبان-های-انسانی-پیروی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آوازخوانی-مقابل-دوربین-آیفون-قابلیت-جدید-اپل-موزیک-معرفی-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نگران-هوش-مصنوعی-هستید-نباش-داریو-آمودی-از-اسب-حیوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-شرکت-ملی-گاز-درباره-افزایش-مصرف-با-ورود-موج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پالیزکمپانی-با-پشتوانه-ایرانیکارت-از-ثبت-شرکت-تا-تحصیل-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کبوترهای-سایبورگ-زیر-ذره-بین-دانشمندان-ادعای-جنجالی-استارتاپ-روسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هتریک-لئو-در-آمریکا-مسی-برای-سومین-سال-پیاپی-بهترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سفر-30-ساله-برد-برد-برای-آوردن-ری-گان-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راد-استوارت-در-کنسرت-سرفصل-ترانه-های-آزادی-برای-اوکراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dave-keuning-گیتاریست-killers-ویدئویی-از-حمله-مهاجمان-نقابدار-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
