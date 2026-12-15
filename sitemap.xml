@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رییس-جمهوری-موقت-ونزوئلا-از-عفو-هزار-متهم-سیاسی-خبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/توافق-مهاجرتی-کانادا-و-هند-آیا-دولت-کارنی-به-رغم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازگشت-رزی-اودانل-به-ایالات-متحده-پس-از-اقدام-ایرلند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خانواده-های-مفقودان-کشتی-مروارید-دریا-از-ناکافی-بودن-اقدامات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
