@@ -86,6 +86,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مامور-گشت-مرزی-متهم-به-قتل-در-قتل-الکس-پرتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعلام-نتایج-انتخابات-نصر-تهران-ائتلاف-نصر-پویا-پیروز-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قوه-قضاییه-از-تشکیل-پرونده-به-اتهام-بی-مبالاتی-منجر/</loc>
+    <loc>https://recart.ir/news/دیوان-کیفری-بین-المللی-از-اتحادیه-اروپا-خواست-در-برابر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برخورد-دو-هواپیما-در-فرودگاه-جان-اف-کندی-نیویورک-سه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پوتین-با-فرمانی-تازه-برداشت-پول-از-حساب-بانکی-شهروندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-به-رهبران-جهان-می-گوید-که-ایالات-متحده-بیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینها-بهترین-هدایا-برای-کارگران-چوب-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ارتشی-که-با-تانک-بادی-و-صدای-ضبط-شده-جنگید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-اصرار-دارد-که-هم-زلنسکی-و-هم-پوتین-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/می-توانید-اکنون-بخرید-بعدا-پرداخت-کنید-از-طریق-apple/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-با-مشکل-شلوغ-کاری-مواجه-شده-اند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-هرگز-نباید-نشانگر-لیزری-را-به-سمت-دوربین-گوشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاش-پاتل-می-تواند-از-دموکرات-ها-تشکر-کند-اگر-d68531/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدال-نقره-دوضرب-مسابقات-وزنه-برداری-قطرکاپ-برای-مهسا-بهشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ملکه-لطیفه-به-میزبانی-جوایز-موسیقی-آمریکا-2027-بازگشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازیگران-stillwater-رابرت-بیلی-جونیور-جیسون-وارنر-اسمیت-و-ترنس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاران-جوهر-با-صداقت-حیرت-انگیز-25-سالگی-کابهی-خوشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نبرد-برای-بازیابی-fin-syn-با-پیوستن-شرکت-های-دیگر-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوک-یان-مک-کلن-درباره-عدم-درک-داستان-فیلم-avengers/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/charli-xcx-با-ارسال-2-کلمه-ای-طرفداران-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dimension-20-از-dropout-فصل-بی-قهرمان-را-تنظیم-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ringconn-برند-health-tech-از-حلقه-هوشمند-الهام-گرفته-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لس-آنجلس-لیکرز-ریپ-منشور-گفتن-پرداخت-هزینه-حقوق-شبکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
