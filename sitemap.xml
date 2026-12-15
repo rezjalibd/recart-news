@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تجارت-ناچیز-سودای-اورانیوم-و-نفوذ-نظامی-ایران-در-میانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حکومت-ایران-زیر-فشار-اقتصادی-آمریکا-چطور-دوام-آورده-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جدال-بر-سر-وزن-آرای-شرکت-ها-تکلیف-حق-رأی/</loc>
+    <loc>https://recart.ir/news/نشست-گروه-۲۰-واکنش-تند-رهبران-اروپایی-به-اظهارات-پوتین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-در-آخرین-لحظه-از-گردهمایی-ترامپ-در-جی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سه-روز-عزای-عمومی-در-برزیل-برای-درگذشت-رائونی-رئیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -482,6 +482,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تولید-نفت-عربستان-بیش-از-یک-میلیون-بشکه-کاهش-یافت-4d5484/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-nvidia-را-بر-اساس-nvidia-تلفظ-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اثر-anthropic-تنها-چند-ماه-پس-از-جمع-آوری-3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انویدیا-ارسال-چند-مدل-تراشه-هوش-مصنوعی-به-چین-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-cloudflare-می-گوید-بانک-ها-هر-روز-با-y2k/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/2-دستیار-کاخ-سفید-در-کمک-به-ترامپ-برای-اطمینان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-کودیاک-جهشی-به-سمت-حمل-ونقل-تجاری-بدون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
