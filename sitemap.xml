@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-مدعی-توقیف-یک-شناور-بدون-سرنشین-آمریکا-در-تنگه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلمب-۶-باشگاه-ورزشی-زنان-در-یزد-به-دلیل-تخلفات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلمبیا-روابط-دیپلماتیک-خود-را-با-کوبا-و-نیکاراگوئه-قطع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-مهلت-کتائب-حزب-الله-گروه-مسلح-عراقی-مورد-حمایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-la-bola-negra-اثر-لوس-خاویس-در-۵-رشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لا-بولا-نگرا-از-لوس-خاویس-در-پنج-رشته-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاستین-تیمبرلیک-می-گوید-سقط-جنین-بریتنی-اسپیرز-تصمیمی-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-تراولتا-توسط-بنیاد-پرنسس-گریس-تجلیل-می-شود-اختصاصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-ادیسه-با-هفت-نام-بردن-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملکه-لطیفه-به-میزبانی-جوایز-موسیقی-آمریکا-2027-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-stillwater-رابرت-بیلی-جونیور-جیسون-وارنر-اسمیت-و-ترنس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاران-جوهر-با-صداقت-حیرت-انگیز-25-سالگی-کابهی-خوشی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
