@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امضای-توافق-مهاجرتی-کانادا-و-هند-آیا-دولت-کارنی-ورود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زنی-که-اخیرا-در-اراک-با-ضربات-چاقو-به-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشست-ترامپ-با-رهبران-قفقاز-و-آسیای-میانه-گامی-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممنوعیت-احتمالی-خودروهای-چینی-در-آمریکا-تا-سال-۲۰۴۲-پکن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
