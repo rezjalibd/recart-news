@@ -476,6 +476,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قیمت-گوشی-امروز-۲۴-آذر-جهش-شیائومی-۱۷-پرو-مکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اوراکل-به-خرس-های-هوش-مصنوعی-نگاه-می-کند-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنگ-آمازون-برای-متوقف-کردن-پیشنهادی-که-توسط-ممدانی-حمایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/clickhouse-500-میلیون-دلار-با-25-میلیارد-دلار-ارزش-گذاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
