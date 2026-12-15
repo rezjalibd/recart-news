@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۱۰-کشور-امن-در-برابر-تغییرات-اقلیمی-۹-مورد-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کایا-کالاس-راهی-اسرائیل-شد-اتحادیه-اروپا-به-دنبال-احیای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-در-نشست-گروه-۲۰-ایران-هرگز-نمی-تواند-سلاح/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فروشگاه-ایکیای-کرویدون-در-بریتانیا-میزبان-ماراتن-غیرمعمول-درون-سالن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -646,6 +646,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-تصویب-کرد-رمزارزهای-استخراج-شده-توسط-متخلفان-به-نفع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-به-روبات-ها-یاد-داد-که-فکر-کنند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/siri-ai-اپل-اکنون-روی-homepod-mini-2-قرار-دارد/</loc>
+    <loc>https://recart.ir/news/انقلاب-تاکتیکی-در-مستطیل-سبز-چگونه-پست-های-سنتی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریستوفر-ابوت-می-گوید-برای-ریبوت-دختران-از-من-خواسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرانکی-والی-پس-از-بستری-شدن-در-icu/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
