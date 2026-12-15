@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-تغییر-رویکرد-اسرائیل-تا-نفوذ-محسن-رضایی-رسانه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیم-ملی-تکواندو-ایران-نایب-قهرمان-جام-جهانی-در-بخش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آشر-و-کریس-براون-به-عنوان-پادشاهان-r-b-در/</loc>
+    <loc>https://recart.ir/news/آمریکا-ترامپ-در-پالم-بیچ-میزبان-رهبران-گروه-۲۰-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راهبرد-جدید-اروپا-برای-توسعه-هوش-مصنوعی-صنعتی-به-شیوه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نشست-گروه-۲۰-در-اقامتگاه-ترامپ-در-فلوریدا-با-حضور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برج-ایفل-انتصاب-مدیرعامل-جدید-پس-از-رسوایی-کنار-گذاشتن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آمریکا-و-هند-در-حاشیه-نشست-گروه-۲۰-توافق-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -506,6 +506,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-۵۰-تا-۶۰-درصدی-حقوق-در-سال-۱۴۰۶-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-nvidia-را-بر-اساس-nvidia-تلفظ-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-تلویزیون-های-100-و-98-اینچی-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/chipotle-سطوح-کباب-پز-نچسب-خود-را-پس-از-واکنش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مارول-پیش-از-اکران-انتقام-جویان-روز-قیامت-به-پاتریک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/foo-fighters-weezer-در-سی-و-پنجمین-کریسمس-تقریبا-آکوستیک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-sunshine-girls-میکرودرام-کاملا-عمومی-نتفلیکس-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرانکی-والی-پس-از-بستری-شدن-در-icu/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیون-وارویک-بازنشسته-می-شود-پاهایم-کمی-خسته-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-عکس-های-انتقام-جویان-روز-قیامت-رابرت-داونی-جونیور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
