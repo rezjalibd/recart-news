@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تشریح-نقش-نیروی-قدس-سپاه-در-شبکه-حملات-تروریستی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قوه-قضائیه-می-گوید-هیچ-یک-از-محکومان-اعتراضات-دی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تایید-حکم-زندان-خواهر-و-برادر-میلاد-سعیدیان-جو-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تجارت-ناچیز-سودای-اورانیوم-و-نفوذ-نظامی-ایران-در-میانه/</loc>
+    <loc>https://recart.ir/news/تقابل-واشنگتن-و-گوترش-در-واپسین-روزهای-دبیرکلی-سازمان-ملل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حکومت-ایران-زیر-فشار-اقتصادی-آمریکا-چطور-دوام-آورده-و/</loc>
+    <loc>https://recart.ir/news/تسلا-مجوز-رانندگی-کمکی-در-هر-۲۷-کشور-عضو-اتحادیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زینب-بنتهیله-اولین-سفیر-مراکش-در-اسرائیل-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آمریکا-ترامپ-در-پالم-بیچ-میزبان-رهبران-گروه-۲۰-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راهبرد-جدید-اروپا-برای-توسعه-هوش-مصنوعی-صنعتی-به-شیوه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آوارگان-زلزله-گانسو-در-چین-دمای-هوا-زیر-صفر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارکاولوس-شراب-پرتغالی-که-دل-رئیس-جمهوری-آمریکا-را-برد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجموعه-خانگی-اپل-اکنون-در-دسترس-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هاست-و-سرور-مجازی-ایران-یا-خارج-کدام-بهتر-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/5-روشی-که-مدیر-عامل-box-پیش-بینی-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/قطر-صحنه-را-برای-نسل-تازه-ستارگان-جوان-فوتبال-جهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -896,6 +896,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/10-بهترین-قسمت-تلویزیونی-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اریک-رابرتز-به-ستارگان-رسانه-های-اجتماعی-نینا-و-راندا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-صدای-اصلان-و-نگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/skydance-به-لطف-nfl-و-تغییر-روش-گزارش-نیلسن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
