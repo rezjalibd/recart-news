@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-هماهنگ-رسانه-های-بیت-و-سپاه-به-خاتمی-اتهام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/واکنش-شهروندان-به-سخنان-پزشکیان-درباره-مصرف-گاز-چرا-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-پس-از-۴۳-ماه-حبس-از-زندان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-زندانی-سیاسی-پس-از-سه-سال-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -516,6 +516,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-واردکنندگان-به-پزشکیان-بازار-خودرو-در-آستانه-جهش-قیمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-موقت-انویدیا-فقط-برای-۱۱-روز-کار-۲۰-میلیون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خرید-طلای-آب-شده-از-طلاین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسکناس-های-یورو-پس-از-دو-دهه-دگرگون-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,21 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-کامیون-بدون-راننده-را-تماشا-کنید-که-مسیر-تحویل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وام-گیرندگان-وام-دانشجویی-در-خدمات-عمومی-اکنون-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کوپن-های-sephora-دسامبر-2026-20-تخفیف-عطر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-جای-مترجمان-انسانی-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,46 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-ردپای-داده-های-ساختگی-را-در-۵۰۰-مقاله/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چت-با-هوش-مصنوعی-برای-تمرین-مکالمه-انگلیسی-جواب-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-هوش-مصنوعی-مایکروسافت-مدلی-که-در-برابر-خاموش-شدن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-جمهور-فنلاند-در-نشست-g20-درباره-احتمال-وقوع-فاجعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رونمایی-از-اپلیکیشن-موزیکدل-گامی-تازه-در-توسعه-خدمات-موسیقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واژه-سال-۲۰۲۶-دیکشنری-مریام-وبستر-انتخاب-شد-agency/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-deepseek-v4-1-flash-1214-با-قابلیت-کنترل-دسکتاپ-و-قیمت-رقابتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پشتیبانی-از-رمزنگاری-پساکوانتومی-به-ارتباط-کلاینت-تا-لبه-شبکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -751,42 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واژه-سال-انتخاب-شد-عاملیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-کلمبیا-15-تخفیف-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-google-workspace-14-تخفیف-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طراحی-در-دسترس-کدهای-تبلیغاتی-30-تخفیف-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-altra-running-10-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کد-تبلیغاتی-legalzoom-10-تخفیف-انحصاری-برای-تشکیلات-llc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرواز-شانزدهم-موشک-استارشیپ-یکشنبه-۲۹-آذر-انجام-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-با-معرفی-ایجنت-جمینای-به-جنگ-muse-متا-و/</loc>
+    <loc>https://recart.ir/news/خطر-محرومیت-شش-ماهه-بیفوما-سفر-مهاجم-پرسپولیس-به-دبی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشای-آهنگ-jc-chasez-در-حال-خواندن-آهنگ-تعطیلات-nsync/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارول-پیش-از-اکران-جهانی-انتقام-جویان-روز-قیامت-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
