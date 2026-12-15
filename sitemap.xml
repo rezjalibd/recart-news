@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کارزار-سه-شنبه-های-نه-به-اعدام-در-صد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مسلم-امامی-از-بازداشت-شدگان-اعتراضات-دی-ماه-به-۱۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-تغییر-رویکرد-اسرائیل-تا-نفوذ-محسن-رضایی-رسانه-های/</loc>
+    <loc>https://recart.ir/news/شنا-و-سونا-با-بلیط-هشت-یورویی-در-قلب-معماری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -252,6 +257,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-دیپلمات-ارشد-اروپا-به-اسرائیل-وزیر-خارجه-دولت-آیزنکوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-اصرار-دارد-که-هم-زلنسکی-و-هم-پوتین-باید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سقوط-بهمن-در-بلغارستان-جان-یک-دانشجوی-شرکت-کننده-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیونگ-یانگ-در-واکنش-به-فشارهای-واشنگتن-سئول-و-توکیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیانیه-تراکتور-علیه-کمیته-انضباطی-دیدار-با-ملوان-و-فجرسپاسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ساده-ترین-راه-برای-انتقال-نوار-وظیفه-android-auto-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پنج-پیش-بینی-فناوری-برای-سال-2026-کدام-به-حقیقت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حملات-سایبری-در-حال-افزایش-است-چگونه-خود-را-تطبیق/</loc>
+    <loc>https://recart.ir/news/هتریک-لئو-در-آمریکا-مسی-برای-سومین-سال-پیاپی-بهترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -797,6 +802,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-کانال-4-پیشنهاد-به-صراحت-را-رد-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارلی-رائه-جپسن-در-مراسم-جشن-سال-نوی-دیک-کلارک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میشل-موناگان-رهبری-یک-تیم-هاکی-دبیرستانی-را-به-دنبال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انیمه-پرفروش-chiikawa-the-movie-در-حال-رفتن-به-سینماهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-کارگردانان-ورایتی-به-کارگردانی-با-اولیویا-وایلد-دنیس-ویلنوو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-فصل-آخر-شهردار-کینگ-تاون-جرمی-رنر-به-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/harry-potter-flies-again-inside-the-hbo-s-biggest-gamble/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کیک-پالمر-میزبان-مراسم-جوایز-بازیگر-sag-aftra-در-نتفلیکس-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باشگاه-اجتماعی-بوئنا-ویستا-17-میلیون-دلار-سرمایه-برادوی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-آهنگ-های-بسیار-آنلاین-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیک-پالمر-میزبان-جوایز-بازیگر-sag-aftra-با-روی-صحنه-رفتن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-بهترین-قسمت-تلویزیونی-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطر-صحنه-را-برای-نسل-تازه-ستارگان-جوان-فوتبال-جهان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اریک-رابرتز-به-ستارگان-رسانه-های-اجتماعی-نینا-و-راندا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لئا-دراکر-بازیگر-برنده-سزار-و-افتخاری-unifrance-در-مورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فوزیه-توضیح-می-دهد-که-چگونه-غیر-اخلاقی-به-بیلبورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
