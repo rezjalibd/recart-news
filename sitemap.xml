@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زنی-که-اخیرا-در-اراک-با-ضربات-چاقو-به-دست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عربستان-سعودی-نخستین-کشور-عربی-خواهد-بود-که-جنگنده-اف-۳۵/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -361,6 +366,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-کمک-های-بلایای-طبیعی-به-مینه-سوتا-را-متوقف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رزی-اودانل-فاش-کرد-که-پس-از-مهاجرت-به-ایرلند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ممنوعیت-احتمالی-خودروهای-چینی-در-آمریکا-تا-سال-۲۰۴۲-پکن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-روسیه-به-قطار-و-مراکز-درمانی-اوکراین-کی-یف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونق-غیرمنتظره-بازار-زیبایی-در-غزه-از-تزریق-بوتاکس-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
