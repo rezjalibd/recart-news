@@ -31,6 +31,26 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-زندان-خواهر-و-برادر-میلاد-سعیدیان-جو-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرگ-۸۰-نفر-بر-اثر-آنفلوانزا-در-ایران-رد-پیشنهاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعتراض-کاسبان-مشهد-به-محدودیت-ساعت-کار-با-تهدید-فرماندار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بی-اطلاعی-از-وضعیت-شمیم-اتحادی-شهروند-بهائی-۲۷-روز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-گاز-در-ایران-خوابگاه-های-دانشجویی-تعطیل-حجره-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -201,22 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رضایی-شکستن-محاصره-دریایی-را-آغاز-کردیم-آمریکا-حمله-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رهبران-گروه-۲۰-خواستار-امنیت-کشتیرانی-ایران-غیرهسته-ای-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-فجرسپاسی-به-رای-کمیته-انضباطی-اعتراض-می-کنیم-شعارها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-کارون-حمید-سواعدی-پناهجوی-ساکن-ترکیه-در-خطر-اخراج/</loc>
+    <loc>https://recart.ir/news/سفر-دیپلمات-ارشد-اروپا-به-اسرائیل-وزیر-خارجه-دولت-آیزنکوت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برای-نخستین-بار-پس-از-توافق-ابراهیم-مراکش-سفیر-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اختلاف-در-اتحادیه-اروپا-بر-سر-ممنوعیت-سفر-گردشگران-روس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-شرکت-ملی-گاز-درباره-افزایش-مصرف-با-ورود-موج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پالیزکمپانی-با-پشتوانه-ایرانیکارت-از-ثبت-شرکت-تا-تحصیل-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کبوترهای-سایبورگ-زیر-ذره-بین-دانشمندان-ادعای-جنجالی-استارتاپ-روسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نحوه-برنامه-ریزی-پیامک-در-آیفون-و-اندروید-تا-دیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/insta360-s-toast-یک-قاب-عکس-رنگی-جیبی-e-ink/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/neuralwatt-می-گوید-که-می-تواند-ظرفیت-استنتاج-را-بدون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موفقیت-gta-6-بازی-های-قدیمی-راک-استار-را-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/توافق-در-فوتبال-اروپا-حداقل-دو-روز-استراحت-میان-مسابقات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -891,6 +891,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/jc-chasez-برای-اجرای-غافلگیرکننده-nsync-holiday-classic-در-فینال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-اقتباس-پانک-راک-گرتا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سم-پولارد-برای-ادای-احترام-در-جشنواره-فیلم-مستند-فول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
