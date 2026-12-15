@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مناظره-اقبالی-و-کولایی-زن-کشی-طرح-رسانه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مرجعیت-مجتبی-خامنه-ای-برای-چه-کسانی-اهمیت-دارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادسرای-اصفهان-برای-سومین-بار-قرار-بازداشت-امیرسالار-داودی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-تیرانداز-مسجد-میلواکی-به-یک-شبکه-اینترنتی-تبدیل-شد/</loc>
+    <loc>https://recart.ir/news/آوارگان-زلزله-گانسو-در-چین-دمای-هوا-زیر-صفر-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/الکس-اوکولیار-به-عنوان-رئیس-بخش-دعاوی-skydance-انتخاب-شد/</loc>
+    <loc>https://recart.ir/news/کارکاولوس-شراب-پرتغالی-که-دل-رئیس-جمهوری-آمریکا-را-برد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوکراین-حمله-هوایی-روسیه-به-خانه-ها-و-یک-مدرسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برج-ایفل-انتصاب-مدیرعامل-جدید-پس-از-رسوایی-کنار-گذاشتن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-ترامپ-میامی-را-به-مرکز-سیاست-جهان-تبدیل-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یورواستار-انحصار-مسیر-آمستردام-پاریس-را-با-راه-اندازی-رقیب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-بلیت-های-کاغذی-مترو-پاریس-در-حمل-ونقل-صفحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -641,6 +641,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-سایبری-گسترده-به-ناسا-و-وزارت-انرژی-آمریکا-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آماده-باش-۲۹-استان-برای-سنگین-ترین-بارش-برف-پنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برنهام-قصد-دارد-هوش-مصنوعی-را-در-خدمات-عمومی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چه-مشخصات-خوبی-برای-پاوربانک-در-نظر-گرفته-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطعی-401-k-principal-تقریبا-دو-هفته-به-طول-انجامیده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-درخشش-در-ترکیب-استقلال-اراک-آذرپیرا-برترین-آزادکار-لیگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/dma-s-به-عنوان-پربازیگرترین-هنرمند-در-triple-j-استرالیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیش-بینی-های-اسکار-از-طریق-پیش-بینی-فینبرگ-انتخاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کری-کون-ادعا-می-کند-که-بازیگران-زن-از-کارگردانان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
