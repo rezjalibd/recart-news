@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشتی-گازبر-قطر-در-تنگه-هرمز-آسیب-دید-سپاه-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چین-بازماندگان-زلزله-در-پناهگاه-های-اضطراری-برای-گرم-ماندن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چهارمین-دیدار-ترامپ-و-شی-جین-پینگ-چه-مسائلی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازماندگان-زلزله-چین-در-پناهگاه-های-اضطراری-به-سختی-گرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عربستان-سعودی-نخستین-کشور-عربی-خواهد-بود-که-جنگنده-اف-۳۵/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولریش-زیگموند-کیست-مردی-که-راست-افراطی-را-در-آلمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یوونتوس-۱-۲-مونزا-شکست-غیرمنتظره-بانوی-پیر-در-خانه-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-از-تلاش-برای-دستیابی-به-توافق-نفتی-با-چین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیلی-رقیب-جدید-شاسی-بلند-شیائومی-را-با-طراحی-اسپرت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسپیس-ایکس-فرمان-خروج-حدود-هزار-ماهواره-استارلینک-از-مدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمل-بار-بدون-نیاز-به-راننده-ناوگان-کامیون-های-خودران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دیون-وارویک-اسطوره-سول-در-۸۶سالگی-اعلام-بازنشستگی-کرد-پاهایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -876,12 +876,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/line-of-duty-با-فصل-7-به-پایان-می-رسد/</loc>
+    <loc>https://recart.ir/news/autentic-s-rescue-of-gedeon-با-کاتالوگ-موسیقی-440-هرتز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سم-پولارد-برای-ادای-احترام-در-جشنواره-فیلم-مستند-فول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/line-of-duty-با-فصل-7-به-پایان-می-رسد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-اولین-واکنش-ها-از-اولین-نمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیو-کیونینگ-the-killers-پس-از-پریدن-همسر-از-پنجره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جسی-آیزنبرگ-می-گوید-جولیان-مور-پس-از-خواندن-فیلمنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
