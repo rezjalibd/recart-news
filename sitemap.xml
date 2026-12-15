@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادگاه-عالی-هند-دستور-داد-گزارش-سقوط-مرگبار-هواپیمای-ایر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-معصومه-حیدری-خواهر-جواد-حیدری-از-کشته-شدگان-اعتراضات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-عراق-با-وجود-روی-آوردن-به-ترکیه-برای-تامین/</loc>
+    <loc>https://recart.ir/news/پوتین-نیم-ساعت-پس-از-سخنرانی-خود-ارتباطش-را-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احضار-همسر-خسرو-علیکردی-برای-جلوگیری-از-برگزاری-مراسم-سالگرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روسیه-و-اوکراین-بزرگ-ترین-مبادله-اسرا-از-آغاز-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پرتغال-بیش-از-۲-هزار-بازداشت-به-دلیل-اقامت-غیرقانونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آکنه-در-بزرگسالی-چگونه-درمان-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-به-یک-نفتکش-در-تنگه-هرمز-ترامپ-گاهی-برای/</loc>
+    <loc>https://recart.ir/news/اجلاس-گروه-بیست-در-میامی-بحران-های-جهانی-و-توافق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -536,6 +541,46 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-جوان-۲۷-ساله-نیویورکی-۱۳۰-هزار-دلار-از-۹/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-آزمایشگاه-هوش-مصنوعی-فیزیکی-می-گوید-که-عوامل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنچه-در-مورد-stara-capital-می-دانیم-راه-اندازی-جدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یادداشت-جدید-نشان-می-دهد-که-چه-کسی-مسئول-امور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازگشت-بزرگ-دلار-نشان-می-دهد-که-استثناگرایی-ایالات-متحده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یکی-از-مدیران-ارشد-وال-استریت-شاهد-افزایش-41-درصدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-یک-ستاره-کارآفرین-و-مادر-دوقلوهای-خانه-دارهای-واقعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شمارش-معکوس-نهایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-295-میلیون-دلار-به-دلیل-بوکس-کردن-یک-شرکت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -552,51 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/shine-fusion-بیش-از-300-میلیون-دلار-برای-مسیر-غیرمتعارف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-واردکنندگان-به-پزشکیان-بازار-خودرو-در-آستانه-جهش-قیمت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-موقت-انویدیا-فقط-برای-۱۱-روز-کار-۲۰-میلیون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-طلای-آب-شده-از-طلاین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکناس-های-یورو-پس-از-دو-دهه-دگرگون-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-۵۰-تا-۶۰-درصدی-حقوق-در-سال-۱۴۰۶-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-nvidia-را-بر-اساس-nvidia-تلفظ-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لنوو-صفحه-نمایش-۱۶۵-هرتز-را-وارد-مانیتورهای-اقتصادی-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوپن-ها-و-کدهای-تبلیغاتی-valvoline-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوپن-h-r-block-25-تخفیف-diy-tax-pro-assist/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -647,6 +647,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلود-اکنون-به-شما-امکان-می-دهد-ویجت-ها-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میم-ها-و-شگفتی-های-مرد-آهنی-اولین-واکنش-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-یک-مسابقه-4-اسبی-است-تا-عامل-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مهندس-openai-رویکرد-5-مرحله-ای-خود-را-برای-ساخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اشتباه-هوش-مصنوعی-که-مارک-کوبان-می-گوید-در-محل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/5-روشی-که-مدیر-عامل-box-پیش-بینی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیر-عامل-squarespace-برای-محور-بزرگ-هوش-مصنوعی-خود-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -756,37 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-ایستگاه-های-شارژ-اپل-3-در-1-بعد-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مطالعه-نشان-می-دهد-حتی-عوامل-هوش-مصنوعی-نیز-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-مدل-هوش-مصنوعی-گوگل-به-من-اجازه-دهید-سلفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توصیه-معاون-قوه-قضاییه-پیام-های-تبلیغاتی-به-حقوق-مردم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-ردپای-داده-های-ساختگی-را-در-۵۰۰-مقاله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چت-با-هوش-مصنوعی-برای-تمرین-مکالمه-انگلیسی-جواب-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-هوش-مصنوعی-مایکروسافت-مدلی-که-در-برابر-خاموش-شدن/</loc>
+    <loc>https://recart.ir/news/مارول-پیش-از-اکران-اونجرز-روز-قیامت-ادای-احترام-احساسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/dma-s-به-عنوان-پربازیگرترین-هنرمند-در-triple-j-استرالیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیک-گلفوس-درباره-روشن-شدن-تاریک-بیل-در-سیا-صحبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
