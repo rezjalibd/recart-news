@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شش-باشگاه-ورزشی-زنان-در-یزد-پلمب-شدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رضوانه-صادقی-زندانی-سیاسی-با-وجود-ساچمه-در-سرش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرجعیت-مجتبی-خامنه-ای-برای-چه-کسانی-اهمیت-دارد/</loc>
+    <loc>https://recart.ir/news/دیدار-ترامپ-و-شی-در-پایان-نشست-گروه-۲۰-آتش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -232,6 +237,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-دیپلمات-ارشد-اروپا-به-اسرائیل-وزیر-خارجه-دولت-آیزنکوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسلا-برای-عرضه-fsd-در-اروپا-چراغ-سبز-دریافت-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,17 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشتی-گازبر-قطر-در-تنگه-هرمز-آسیب-دید-سپاه-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چین-بازماندگان-زلزله-در-پناهگاه-های-اضطراری-برای-گرم-ماندن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-تحویل-30-دقیقه-ای-را-به-بیش-از-300/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدایا-برای-طرفداران-انیمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چشم-انداز-اقتصادی-اروپا-در-سال-۲۰۲۷-رشد-متوسط-با/</loc>
+    <loc>https://recart.ir/news/شکاف-هوش-نیروی-کار-مانع-از-استراتژی-هوش-مصنوعی-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/از-هتل-های-خالی-تا-بازگشت-مسافران-چشم-انداز-اقتصاد/</loc>
+    <loc>https://recart.ir/news/ماهواره-های-بسیار-موشک-های-کم-۶-ایده-برای-رفع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-باید-از-آخرالزمان-رباتیک-اجتناب-کرد-ظاهرا-با-ساخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بر-اساس-داده-های-جدید-چگونه-دانشمندان-واقعا-از-هوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -652,6 +672,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمادها-و-دکمه-های-موجود-در-نوار-ابزار-جیمیل-شما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-مشارکت-محتوای-هوش-مصنوعی-با-گوگل-را-تایید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,32 +791,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایده-های-هدیه-برای-دوستان-2026-فناوری-سلامتی-ملزومات-آشپزخانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلود-اکنون-به-شما-امکان-می-دهد-ویجت-ها-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میم-ها-و-شگفتی-های-مرد-آهنی-اولین-واکنش-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-یک-مسابقه-4-اسبی-است-تا-عامل-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مهندس-openai-رویکرد-5-مرحله-ای-خود-را-برای-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-به-کایران-کالکین-برای-کمپین-بازاریابی-تعطیلات-unhinged-ضربه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نویسنده-سیاه-پوست-آسیایی-درباره-تنش-های-جکی-لیانگ-ما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-فیلم-های-ترسناک-۲۰۲۶-رتبه-بندی-وسواس-رزیدنت-اویل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-اقتباس-پانک-راک-گرتا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نامزدهای-جوایز-گویا-la-bola-negra-با-20-ضربه-سر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-صدای-اصلان-و-نگاه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توافق-در-فوتبال-اروپا-حداقل-دو-روز-استراحت-میان-مسابقات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
