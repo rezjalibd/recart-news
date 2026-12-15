@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جمهوری-اسلامی-پس-از-رواج-زیورآلات-با-نشان-شیر-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همسر-خسرو-علیکردی-وکیل-جان-باخته-به-اداره-اطلاعات-مشهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ورود-خبرنگاران-ایسنا-به-خوابگاه-اعتراض-به-نقض-حریم-خصوصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رهبری-بدون-مرجعیت-چه-چیزی-در-حاکمیت-ایران-در-حال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +406,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/10-تور-کمدی-پردرآمد-سال/</loc>
+    <loc>https://recart.ir/news/آیا-دونالد-ترامپ-این-پرونده-وزارت-دادگستری-را-نوشته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/bluesky-یک-دکمه-ویرایش-دریافت-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کمربند-وان-آلن-برای-فضانوردان-خطرناک-است-اما-برخلاف-نظریات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/البته-انتقام-جویان-با-کای-سنات-به-گفتگو-نشستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جو-بلفیور-مدیر-سابق-مایکروسافت-با-یک-اپلیکیشن-جدید-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-ویژگی-حریم-خصوصی-اندروید-17-از-فعالیت-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدال-نقره-دوضرب-مسابقات-وزنه-برداری-قطرکاپ-برای-مهسا-بهشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تابلوی-joby-harold-و-tory-tunnell-از-safehouse-pictures-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جانی-دپ-برای-سریال-4-قسمتی-netflix-doc-اختصاصی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-ادیسه-با-هفت-نام-بردن-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/goose-با-کاورهای-جدید-متالیکا-و-دفت-پانک-در-goosemas/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/swat-exiles-فصل-2-در-starz/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کولمن-دومینگو-در-جشنواره-بین-المللی-فیلم-پالم-اسپرینگز-جایزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/s-w-a-t-exiles-برای-فصل-2-در-starz/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
