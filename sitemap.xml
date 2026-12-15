@@ -81,6 +81,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-نمایش-هری-پاتر-hbo-از-طرفداران-خود-می-خواهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشریح-نقش-نیروی-قدس-سپاه-در-شبکه-حملات-تروریستی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-هماهنگ-رسانه-های-بیت-و-سپاه-به-خاتمی-اتهام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سفیر-بریتانیا-ترامپ-را-بیشتر-پرنده-خشمگین-می-داند-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -321,6 +321,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هواپیماهای-لوکس-و-بسیار-مستحکم-ریاست-جمهوری-را-ببینید-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/24-ایالت-قبض-قدرت-غیرقانونی-مدیر-ترامپ-را-در-قمار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-که-g20-را-در-استراحتگاه-خود-نگه-داشته-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-یوروی-دیجیتال-سقف-نگهداری-پول-برای-اروپایی-ها-تعیین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,56 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاریخ-می-گوید-رشد-سهام-در-سال-جاری-افت-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فکر-می-کردم-می-توانم-کسب-وکار-مشاوره-ام-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ما-اراده-وارن-بافت-را-بررسی-کردیم-و-پسر-صرفه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-در-نهایت-سعی-کردم-برای-خانواده-5-نفره-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-پدرم-را-در-عرض-چند-هفته-از-دست-دادم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-ابله-وجود-دارد-که-می-تواند-پیش-بینی-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-حرفه-تدریس-خود-را-به-مدرسه-جهانی-برای-کودک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-شرکت-آمریکایی-را-رها-کردم-و-برای-مدرسه-شیرینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیلتون-ها-بیش-از-یک-قرن-است-که-سرفصل-اخبار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-فیدرهای-پرنده-هوشمند-kiwibit-تا-41-تخفیف-برای-کریسمس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -551,52 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اجلاس-گروه-بیست-در-میامی-بحران-های-جهانی-و-توافق/</loc>
+    <loc>https://recart.ir/news/لاوساک-می-گوید-چت-ربات-های-هوش-مصنوعی-به-خریداران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-جوان-۲۷-ساله-نیویورکی-۱۳۰-هزار-دلار-از-۹/</loc>
+    <loc>https://recart.ir/news/شام-g20-ترامپ-به-عنوان-یک-شب-ملاقات-برای-برخی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-آزمایشگاه-هوش-مصنوعی-فیزیکی-می-گوید-که-عوامل-می/</loc>
+    <loc>https://recart.ir/news/openai-اخبار-مربوط-به-تغییر-نام-تیم-rsi-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آنچه-در-مورد-stara-capital-می-دانیم-راه-اندازی-جدید/</loc>
+    <loc>https://recart.ir/news/چگونه-یک-منطقه-911-در-تگزاس-از-هوش-مصنوعی-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یادداشت-جدید-نشان-می-دهد-که-چه-کسی-مسئول-امور/</loc>
+    <loc>https://recart.ir/news/چرا-سهام-شرکت-های-آب-و-برق-در-مرحله-بعدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازگشت-بزرگ-دلار-نشان-می-دهد-که-استثناگرایی-ایالات-متحده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکی-از-مدیران-ارشد-وال-استریت-شاهد-افزایش-41-درصدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-یک-ستاره-کارآفرین-و-مادر-دوقلوهای-خانه-دارهای-واقعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شمارش-معکوس-نهایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متا-295-میلیون-دلار-به-دلیل-بوکس-کردن-یک-شرکت/</loc>
+    <loc>https://recart.ir/news/anthropic-می-گوید-97-درصد-از-پیام-ها-در-کانال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -761,36 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شرکت-science-در-حال-ساخت-یک-ایمپلنت-مغزی-زنده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساده-ترین-راه-برای-انتقال-نوار-وظیفه-android-auto-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پنج-پیش-بینی-فناوری-برای-سال-2026-کدام-به-حقیقت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ash-یک-بازوی-ربات-واقعی-را-از-یک-جتسون-8/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/apple-home-collection-در-تاریخ-16-دسامبر-در-دسترس-خواهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احتمال-تبدیل-به-یک-تهدید-شده-است---اما-من/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدال-نقره-دوضرب-مسابقات-وزنه-برداری-قطرکاپ-برای-مهسا-بهشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-one-piece-تا-jojo-s-bizarre-adventure-موزه-گسترده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کتاب-های-ویلیام-فرانکلین-میلر-ستاره-واشنگتن-جوان-فیلم-بعدی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوک-یان-مک-کلن-درباره-عدم-درک-داستان-فیلم-avengers/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بیلی-جوئل-برای-اجرای-کلاسیک-در-اجرای-نادر-به-صحنه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-نمی-توانیم-با-یکدیگر-خداحافظی-کنیم-کیسی-مک-کیستون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-قدم-برای-ستاره-شدن-در-سال-شکست-adéla/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-اورتیز-رهبری-و-تهیه-کننده-اجرایی-فیلم-مستقل-پاپو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
