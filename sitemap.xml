@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حزب-الله-در-برابر-دولت-لبنان-از-انسداد-جاده-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گرمای-هوا-و-باران-پیست-های-اسکی-ژاپن-و-کره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اورشلیم-آتش-نشانان-۵۳-نفر-را-از-برج-مسکونی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تلاش-امدادگران-برای-نجات-بیش-از-۵۰-معدنچی-گرفتار-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریسمس-بدون-جنگ-در-اوکراین-پوتین-با-پیشنهاد-آتش-بس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-دوران-سفرهای-تکراری-به-پایان-رسیده-است-پینترست-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واروشا-تفرجگاه-ساحلی-خاطره-انگیز-در-قبرس-سوژه-فیلم-مستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/خطر-محرومیت-شش-ماهه-بیفوما-سفر-مهاجم-پرسپولیس-به-دبی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مارول-در-اولین-اکران-جهانی-انتقام-جویان-روز-رستاخیز-ادای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تماشای-آهنگ-jc-chasez-در-حال-خواندن-آهنگ-تعطیلات-nsync/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
