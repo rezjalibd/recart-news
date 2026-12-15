@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نخست-وزیر-عراق-سه-تیپ-کتائب-حزب-الله-را-منحل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رهبران-اروپایی-در-جی۲۰-علیه-پوتین-کالاس-به-دنبال-تنش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -311,6 +316,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/24-ایالت-از-مدیر-ترامپ-برای-توقف-قمار-ورزشی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تسلا-تأییدیه-اولیه-را-برای-استقرار-رانندگی-کمکی-در-اتحادیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تسلا-برای-فروش-نرم-افزار-رانندگی-کمکی-خود-در-سراسر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زینب-بنتهیله-اولین-سفیر-مراکش-در-اسرائیل-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شماره-10-اظهارات-ترامپ-در-مورد-اوکراین-را-رد-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-یک-طرح-جدید-audiobooks-plus-را-با-30-ساعت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنگل-ها-بر-بستر-خشک-دریا-آسیای-میانه-چگونه-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کاش-پاتل-می-تواند-از-دموکرات-ها-تشکر-کند-اگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فناوری-علیه-رجیستری-چگونه-محدودیت-ها-یک-بازار-تازه-ساختند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کنترلر-nintendo-s-switch-2-pro-در-حال-حاضر-تخفیف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -631,7 +641,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاش-پاتل-می-تواند-از-دموکرات-ها-تشکر-کند-اگر/</loc>
+    <loc>https://recart.ir/news/کاش-پاتل-می-تواند-از-دموکرات-ها-تشکر-کند-اگر-d68531/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پاپ-لئو-خواستار-اقدام-جهانی-برای-جلوگیری-از-تشدید-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیرعامل-کلادفلر-هوش-مصنوعی-پیش-از-امن-ترکردن-اینترنت-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فیفا-تیوی-بیفوما-را-از-همه-فعالیت-های-مرتبط-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-پروژه-مخفی-سباستین-وانیچک-در-قرن-بیستم-یک-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانا-گوریر-در-فیلم-the-greatest-در-نقش-مادر-محمدعلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعتبار-مالیاتی-هالیوود-منعکس-کننده-اسکیزوفرنی-ترامپ-در-حمایت-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کیک-پالمر-میزبان-جوایز-بازیگر-2027-که-توسط-sag-aftra-ارائه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سینماتک-tiff-مجموعه-ای-از-ویلیام-گریوز-شارون-لاکهارت-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هری-پاتر-دوباره-پرواز-می-کند-درون-بزرگترین-قمار-hbo/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-کانال-4-پیشنهاد-به-صراحت-را-رد-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
