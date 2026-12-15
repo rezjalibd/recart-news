@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ژائو-کانسلو-سه-پاس-گل-داد-به-داور-کنایه-زد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/منچسترسیتی-۵-۰-برادفورد-سیتی-درخشش-چرکی-در-صعود-به-نیمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-محدودیت-های-هوش-مصنوعی-برای-محافظت-از-نابغه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همسر-دونالد-ترامپ-جونیور-یک-فرد-اجتماعی-مدل-و-تأثیرگذار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,12 +826,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چرا-صاف-کردن-حرکت-تلویزیون-شما-باعث-ایجاد-اثر-اپرا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برنامه-های-جانشینی-مدیرعامل-جنرال-موتورز-توسط-هوش-مصنوعی-استقلال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-جاستین-تیمبرلیک-سه-مورد-از-بزرگ-ترین-بحث-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جان-تراولتا-توسط-بنیاد-پرنسس-گریس-تجلیل-می-شود-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خلبان-زمین-فضایی-آلکساندرا-فوکس-و-رابرت-باکلی-را-بازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فهرست-نهایی-جوایز-بین-المللی-اسکار-لابولا-نگرا-اسپانیا-همچنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
