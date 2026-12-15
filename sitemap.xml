@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ورود-خبرنگاران-ایسنا-به-خوابگاه-اعتراض-به-نقض-حریم-خصوصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رهبری-بدون-مرجعیت-چه-چیزی-در-حاکمیت-ایران-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-هماهنگ-رسانه-های-بیت-و-سپاه-به-خاتمی-اتهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پنج-مدیر-گروه-دانشگاه-تبریز-در-اعتراض-به-حذف-فارسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گلشن-فتحی-از-کوچک-زاده-برای-توهین-به-زنان-شکایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-پس-از-۴۳-ماه-حبس-از-زندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مطالعه-نشان-می-دهد-حتی-عوامل-هوش-مصنوعی-نیز-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آخرین-مدل-هوش-مصنوعی-گوگل-به-من-اجازه-دهید-سلفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/توصیه-معاون-قوه-قضاییه-پیام-های-تبلیغاتی-به-حقوق-مردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-cloudflare-می-گوید-بانک-ها-هر-روز-با-y2k/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایشگر-۱۴۴-هرتزی-و-استاندارد-ضدآب-ip69-گوشی-های-قدرتمند/</loc>
+    <loc>https://recart.ir/news/دیون-وارویک-اسطوره-سول-در-۸۶سالگی-اعلام-بازنشستگی-کرد-پاهایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جد-مرکوریو-در-خط-وظیفه-بعد-از-فصل-7-تماس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریس-ایوانز-و-کریس-همسورث-امتیازات-ویژه-انتقام-جویان-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مارول-قبل-از-اکران-فیلم-avengers-doomsday-به-پاتریک-استوارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زندایا-نبرد-مداوم-بین-او-و-تام-هالند-را-فاش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
