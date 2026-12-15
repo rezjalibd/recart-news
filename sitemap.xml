@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-پایان-ضرب-الاجل-بغداد-کتائب-حزب-الله-از-تخلیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شش-باشگاه-ورزشی-زنان-در-یزد-پلمب-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مناظره-اقبالی-و-کولایی-زن-کشی-طرح-رسانه-ای/</loc>
+    <loc>https://recart.ir/news/دولت-لبنان-در-پانزدهمین-روز-اعتراضات-حزب-الله-کوتاه-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,12 +411,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چشیدن-طعم-مناطق-مختلف-اسپانیا-در-رستوران-های-دارای-گواهی/</loc>
+    <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <loc>https://recart.ir/news/ساخت-مدل-های-پایه-جدولی-مستحکم-و-سازگار-با-دامنه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازار-پرتاب-ماهواره-خراب-است---چگونه-می-توانیم-آن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-موقت-انویدیا-فقط-برای-۱۱-روز-کار-۲۰-میلیون/</loc>
+    <loc>https://recart.ir/news/گزارش-شده-است-که-nvidia-ارسال-تراشه-های-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خرید-طلای-آب-شده-از-طلاین/</loc>
+    <loc>https://recart.ir/news/من-از-پیش-بینی-امتناع-می-ورزم---بیایید-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-مایکروسافت-هوش-مصنوعی-به-هکرها-قدرتی-در-سطح-دولت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,22 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تقلبی-که-۱۶-ماه-لو-نرفت-ایجنت-هوش-مصنوعی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/cma-بریتانیا-به-واتس-اپ-دستور-می-دهد-تا-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قزاقستان-زادگاه-برنامه-فضایی-شوروی-بود-اما-اکنون-به-پیمان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آل-پاچینو-کارول-برنت-و-ساموئل-ال-جکسون-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/jc-chasez-برای-اجرای-غافلگیرکننده-nsync-holiday-classic-در-فینال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-اقتباس-پانک-راک-گرتا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
