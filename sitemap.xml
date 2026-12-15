@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/استعفای-دسته-جمعی-رئیس-و-تمام-ماموران-پلیس-شهری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارزار-سه-شنبه-های-نه-به-اعدام-در-صد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعتصاب-غذای-زندانیان-در-۶۷زندان-در-هفته-۱۵۱کارزار-سه-شنبه/</loc>
+    <loc>https://recart.ir/news/ایران-همچنان-برکنار-و-منزوی-ترکیه-قزاقستان-و-ازبکستان-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-جنگنده-های-اف-۳۵-به-زودی-به-ترکیه-تحویل-داده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -297,6 +307,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجری-سابق-تاپ-گیر-پس-از-رانندگی-با-شاسی-بلند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دفاع-آندره-آ-بوچلی-از-اجرای-در-gala-for-pres/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-که-g20-را-در-استراحتگاه-خود-نگه-داشته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/منابع-اسرائیلی-آیزنکوت-و-ترامپ-درباره-راهبرد-مقابله-با-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسیه-و-اوکراین-برای-تبادل-بیش-از-۳۴۰۰-اسیر-جنگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پوتین-نیم-ساعت-پس-از-سخنرانی-خود-ارتباطش-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احضار-همسر-خسرو-علیکردی-برای-جلوگیری-از-برگزاری-مراسم-سالگرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسیه-و-اوکراین-بزرگ-ترین-مبادله-اسرا-از-آغاز-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جو-بلفیور-مدیر-سابق-مایکروسافت-با-یک-اپلیکیشن-جدید-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-ویژگی-حریم-خصوصی-اندروید-17-از-فعالیت-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اپل-ارسال-مک-مینی-های-مونتاژ-شده-در-پردیس-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استرالیایی-ها-فریاد-می-زنند-که-کسی-بتواند-این-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نظرسنجی-guardian-essential-استرالیایی-ها-سال-2026-را-بدبینانه-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هتریک-لئو-در-آمریکا-مسی-برای-سومین-سال-پیاپی-بهترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/raye-فاش-می-کند-که-چگونه-بستن-رکورد-نامزدهای-گرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازیگر-طرح-خانواده-۲-و-تربیت-جنسی-ردا-الازوار-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اروپا-بیشتر-از-همیشه-فیلم-می-سازد-پس-همه-پرفروش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آل-پاچینو-ساموئل-ال-جکسون-و-کاترین-هان-از-جمله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-انتقام-جویان-برای-گوئینت-پالترو-و-دیگر-طرفداران-سردرگم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کایران-کالکین-در-آگهی-تعطیلات-نتفلیکس-در-نقش-مردی-تنها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راد-استوارت-در-کنسرت-سرفصل-ترانه-های-آزادی-برای-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
