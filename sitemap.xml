@@ -61,6 +61,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعلام-نتایج-انتخابات-نصر-تهران-ائتلاف-نصر-پویا-پیروز-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشریح-نقش-نیروی-قدس-سپاه-در-شبکه-حملات-تروریستی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-سازمان-تاکسیرانی-تهران-کرایه-تاکسی-در-تهران-۲۰-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رهبران-اروپایی-در-جی۲۰-علیه-پوتین-کالاس-به-دنبال-تنش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -311,6 +311,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تسلا-برای-فروش-نرم-افزار-رانندگی-کمکی-خود-در-سراسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-۵-سانتی-متر-برف-هزاران-نفر-را-در-خیابان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -356,6 +361,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/طرح-دعوای-10-میلیارد-دلاری-دونالد-ترامپ-برای-بی-بی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دفاع-آندره-آ-بوچلی-از-اجرای-در-gala-for-pres/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جنگل-ها-بر-بستر-خشک-دریا-آسیای-میانه-چگونه-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فراتر-از-سوشی-کشف-گردشگری-آشپزی-ژاپن-از-طریق-سه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینزاگی-در-رادار-یوونتوس-احتمال-جدایی-اسپالتی-در-پایان-فصل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یکی-از-مدیران-سابق-تسلا-می-تواند-جانشین-مری-بارا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-اینجا-نحوه-استفاده-از-mac-mini-قدیمی-خود-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-هرگز-نباید-نشانگر-لیزری-را-به-سمت-دوربین-گوشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاش-پاتل-می-تواند-از-دموکرات-ها-تشکر-کند-اگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-دوربین-امنیتی-داخلی-جدید-اپل-را-امتحان-کردم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-تریلر-جدید-magician-s-nephew-یک-اصلان-باشکوه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نحوه-استفاده-از-شماره-تلفن-فعلی-خود-با-دو-آیفون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-ارسال-مک-مینی-های-مونتاژ-شده-در-هیوستون-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/metlife-نقض-اطلاعات-پس-از-حمله-سایبری-نوامبر-را-تایید/</loc>
+    <loc>https://recart.ir/news/فیفا-تیوی-بیفوما-را-از-همه-فعالیت-های-مرتبط-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -807,6 +812,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-قدم-برای-ستاره-شدن-در-سال-شکست-adéla/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جان-اورتیز-رهبری-و-تهیه-کننده-اجرایی-فیلم-مستقل-پاپو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هدایای-لحظه-آخری-کریسمس-برای-بچه-ها-زیرا-یک-اسباب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سارا-پیجون-پل-آنتونی-کلی-و-بیشتر-در-مورد-اینکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تریلر-فصل-آخر-شهردار-کینگ-تاون-جرمی-رنر-به-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-تور-برتر-r-b-پر-درآمد-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/red-white-royal-wedding-تاریخ-انتشار-را-در-پرایم-ویدیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دان-تولیور-ماریا-کری-وام-و-بیشتر-نکات-برجسته-نمودارهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیون-وارویک-پس-از-66-سال-فعالیت-در-موسیقی-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-alabama-shakes-line-up-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
