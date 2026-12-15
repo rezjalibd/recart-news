@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادسرای-اصفهان-برای-سومین-بار-قرار-بازداشت-امیرسالار-داودی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رضایی-تلاش-برای-شکستن-محاصره-دریایی-آمریکا-آغاز-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/الکس-اوکولیار-به-عنوان-رئیس-بخش-دعاوی-skydance-انتخاب-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ufc-و-zuffa-boxing-اولین-مسابقات-را-در-قزاقستان-برگزار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-کرونا-و-خرید-۵-۹-میلیارد-یورو-ماسک-دیوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسنت-احیای-تولید-نفت-منطقه-محدودیت-ایران-در-گروگان-گرفتن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سه-روز-عزای-عمومی-در-برزیل-برای-درگذشت-رائونی-رئیس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ارزش-perplexity-با-مشارکت-nvidia-به-35-میلیارد-دلار-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسناد-دادگاه-جزئیات-برنامه-های-متا-برای-خرید-میلیون-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انویدیا-ارسال-چند-مدل-تراشه-هوش-مصنوعی-به-چین-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-شرکت-ملی-گاز-حمله-به-پارس-جنوبی-بزرگ-ترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حمل-بار-بدون-نیاز-به-راننده-ناوگان-کامیون-های-خودران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اینترنت-کوره-جدید-تفلون-chipotle-را-روشن-کرد-بسیاری-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/4-دلیل-که-چرا-کابل-hdmi-ممکن-است-همیشه-بهترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایالت-ها-برای-جلوگیری-از-قانونی-که-به-شرط-بندی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
