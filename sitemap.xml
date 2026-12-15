@@ -421,6 +421,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برای-او-خوب-است-مدیر-عامل-ro-می-گوید-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تب-هوش-مصنوعی-در-بورس-های-آسیایی-فروکش-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/shine-fusion-بیش-از-300-میلیون-دلار-برای-مسیر-غیرمتعارف/</loc>
+    <loc>https://recart.ir/news/ویکی-مدیا-می-گوید-هزینه-های-سخت-افزار-آن-سه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-تخفیف-ها-شرایط-جدید-ترخیص-و-تفکیک-تعرفه-گمرکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هاست-و-سرور-مجازی-ایران-یا-خارج-کدام-بهتر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/3-چیز-که-از-60-میلیون-تعامل-هوش-مصنوعی-آموختیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هتریک-لئو-در-آمریکا-مسی-برای-سومین-سال-پیاپی-بهترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-کتاب-های-موسیقی-2026-دیوید-بووی-آلیس-کوپر-جان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازیگر-severance-و-god-of-war-ólafur-darri-ólafsson-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-با-یک-ترقه-کریسمس-جدید-درباره-یک-مثلث-عشقی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
