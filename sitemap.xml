@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رضایی-تلاش-برای-شکستن-محاصره-دریایی-آمریکا-آغاز-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-ایران-در-آستانه-موج-تازه-ای-از-اعتراضات-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دو-بشکه-گازوییل-داشتند-مامور-شلیک-کرد-پدر-و-پسر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ufc-و-zuffa-boxing-اولین-مسابقات-را-در-قزاقستان-برگزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوبا-بعدی-است-جزیره-سیاه-پوش-شده-و-گرسنه-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیام-عربی-بقایی-دبیرکل-شورای-همکاری-خلیج-فارس-برای-منطقه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خداحافظی-با-تب-های-جداگانه-در-chatgpt-قابلیت-های-پیشرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آپدیت-ios-27-3-با-قابلیت-اپل-اینتلیجنس-برای-آیفون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیرعامل-cloudflare-می-گوید-بانک-ها-هر-روز-با-y2k/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تبلت-های-هواوی-حالا-نزدیک-به-۶۰۰-برنامه-ی-مخصوص/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/2-دستیار-کاخ-سفید-در-کمک-به-ترامپ-برای-اطمینان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/عمان-و-اردن-گزینه-های-احتمالی-تیم-ملی-فوتبال-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیک-گلفوس-درباره-روشن-شدن-تاریک-بیل-در-سیا-صحبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برادران-وارنر-هشدار-داد-که-شکایت-پیت-می-تواند-روند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تور-قاصدک-2027-الا-لنگلی-به-سرعت-فروخته-شد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
