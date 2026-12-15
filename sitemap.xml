@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رضوانه-صادقی-زندانی-سیاسی-با-وجود-ساچمه-در-سرش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشریح-نقش-نیروی-قدس-سپاه-در-شبکه-حملات-تروریستی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادسرای-اصفهان-برای-سومین-بار-قرار-بازداشت-امیرسالار-داودی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رییس-لالیگا-اینفانتینو-مراکش-را-برای-میزبانی-فینال-جام-جهانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -232,6 +232,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-دیپلمات-ارشد-اروپا-به-اسرائیل-وزیر-خارجه-دولت-آیزنکوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وزارت-دادگستری-ترامپ-می-گوید-طاق-پیروزی-باید-ساخته-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازماندگان-زلزله-چین-در-پناهگاه-های-اضطراری-به-سختی-گرم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واگذاری-تراکتور-به-استانداری-منتفی-شد-زنوزی-به-فعالیتش-ادامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشدار-سازمان-غذا-و-دارو-درباره-واکسن-قاچاق-گارداسیل-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-تریلر-جدید-magician-s-nephew-یک-اصلان-باشکوه-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,12 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-هدفون-های-بی-سیمی-که-الان-می-خرم-2026/</loc>
+    <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <loc>https://recart.ir/news/راد-استوارت-در-کنسرت-سرفصل-ترانه-های-آزادی-برای-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فیلم-اسکار-برزیل-دنیای-گوگو-به-چندین-منطقه-فروخته-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاران-جوهر-کارگردانی-بازگشت-را-با-یک-داستان-عاشقانه-شدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
