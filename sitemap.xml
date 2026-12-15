@@ -31,6 +31,26 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهدید-۶فعال-صنفی-معلمان-کردستان-به-پیگرد-در-صورت-برگزاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلمبیا-روابط-دیپلماتیک-خود-را-با-کوبا-و-نیکاراگوئه-قطع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-مهلت-کتائب-حزب-الله-گروه-مسلح-عراقی-مورد-حمایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قوه-قضاییه-در-بیش-از-۲۶۰۰-پرونده-خیزش-دی-حکم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قوه-قضاییه-محکومان-اعتراضات-دی-ماه-مشمول-عفو-یا-آزادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -201,22 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سگ-بدون-پوزه-بند-محکومیت-عمر-سی-به-جریمه-۱۰۰۰/</loc>
+    <loc>https://recart.ir/news/اروپا-در-فهرست-۲۰-هتل-جدید-لوکس-برتر-جهان-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کارزار-اعتراض-به-اظهارات-توهین-آمیز-مهدی-کوچک-زاده-علیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-هواشناسی-درباره-کاهش-شدید-دما-همزمان-با-بحران-گاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تردید-در-روایت-ارتش-جمهوری-اسلامی-از-برخورد-۵-نفتکش/</loc>
+    <loc>https://recart.ir/news/سقوط-بهمن-در-بلغارستان-جان-یک-دانشجوی-شرکت-کننده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-مرا-تهدیدی-برای-اقتصاد-جهانی-می-نامند-ماجرای-جنجال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رییس-جمهوری-موقت-ونزوئلا-از-عفو-هزار-متهم-سیاسی-خبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۶۰-درصدی-حقوق-مسابقه-دستمزدها-با-تورم-افسارگسیخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -536,6 +536,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/متا-295-میلیون-دلار-به-دلیل-بوکس-کردن-یک-شرکت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سندیکای-صنعت-برق-بدهی-دولت-بیش-از-۳۵۰-همت-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-litter-robot-تا-150-دلار-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-جای-مترجمان-انسانی-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/insta360-s-toast-یک-قاب-عکس-رنگی-جیبی-e-ink/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/neuralwatt-می-گوید-که-می-تواند-ظرفیت-استنتاج-را-بدون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موفقیت-gta-6-بازی-های-قدیمی-راک-استار-را-هم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدل-deepseek-v4-1-flash-1214-با-قابلیت-کنترل-دسکتاپ-و-قیمت-رقابتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پشتیبانی-از-رمزنگاری-پساکوانتومی-به-ارتباط-کلاینت-تا-لبه-شبکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکروسافت-پشتیبانی-از-بایوس-قدیمی-را-در-ویندوز-۱۱-حذف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/انتقاد-اورا-از-بازیکنان-فعلی-منچستریونایتد-حتی-اجازه-نداشتند-کفش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -877,6 +877,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-گویا-لابولا-نگرا-با-20-نامزدی-رکورددار-برتری-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نیک-گلفوس-درباره-روشن-شدن-تاریک-بیل-در-سیا-صحبت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوایز-انیمیشن-tenerife-s-quirino-quirino-industria-را-راه-اندازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
