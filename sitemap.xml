@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دو-بشکه-گازوییل-داشتند-مامور-شلیک-کرد-پدر-و-پسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تجارت-ناچیز-سودای-اورانیوم-و-نفوذ-نظامی-ایران-در-میانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پیام-عربی-بقایی-دبیرکل-شورای-همکاری-خلیج-فارس-برای-منطقه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/وزارت-خارجه-عراق-حمله-سپاه-پاسداران-به-کویت-را-محکوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -811,6 +811,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-ذهن-بی-تصویر-تا-دیدن-فیلم-در-سر-راز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/15-اقتباس-از-جین-آستن-که-نمی-توانید-از-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +837,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوایز-انیمیشن-tenerife-s-quirino-quirino-industria-را-راه-اندازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاهرخ-خان-از-تریلر-اکشن-پادشاه-رونمایی-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تور-قاصدک-2027-الا-لنگلی-به-سرعت-فروخته-شد-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ynw-melly-بسیار-راحت-شد-زیرا-دادستان-ها-پیشنهاد-مجازات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-بووی-برنده-جایزه-جهانی-limelight-افتتاحیه-سازمان-ملل-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیون-وارویک-ظاهرا-بازنشستگی-خود-را-اعلام-می-کند-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
