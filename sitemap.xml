@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قوه-قضاییه-از-تشکیل-پرونده-به-اتهام-بی-مبالاتی-منجر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ورود-خبرنگاران-ایسنا-به-خوابگاه-اعتراض-به-نقض-حریم-خصوصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پنج-مدیر-گروه-دانشگاه-تبریز-در-اعتراض-به-حذف-فارسی/</loc>
+    <loc>https://recart.ir/news/بازماندگان-زلزله-چین-در-پناهگاه-های-اضطراری-به-سختی-گرم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-از-تلاش-برای-دستیابی-به-توافق-نفتی-با-چین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محسن-رضایی-در-صورت-حمله-آمریکا-ترامپ-را-به-خاک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسپیس-ایکس-فرمان-خروج-حدود-هزار-ماهواره-استارلینک-از-مدار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-ایستگاه-های-شارژ-اپل-3-در-1-بعد-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خداحافظی-با-تب-های-جداگانه-در-chatgpt-قابلیت-های-پیشرفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دیون-وارویک-اسطوره-سول-در-۸۶سالگی-اعلام-بازنشستگی-کرد-پاهایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -881,12 +881,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جد-مرکوریو-در-خط-وظیفه-بعد-از-فصل-7-تماس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز/</loc>
+    <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز-db85e2/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جسی-آیزنبرگ-می-گوید-جولیان-مور-پس-از-خواندن-فیلمنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریس-ایوانز-و-کریس-همسورث-از-امتیازات-ویژه-خود-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
