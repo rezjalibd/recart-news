@@ -341,6 +341,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قانونگذاران-تگزاس-از-ترامپ-درخواست-کردند-که-رویکرد-سرعت-چرخش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شماره-10-اظهارات-ترامپ-در-مورد-اوکراین-را-رد-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-اصرار-دارد-که-هم-زلنسکی-و-هم-پوتین-باید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-در-مراسم-امضای-گروه-20-پس-از-اینکه-گفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-با-مشکل-شلوغ-کاری-مواجه-شده-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-از-lyria-4-به-نام-نانو-موز-موسیقی-رونمایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نیویورک-تایمز-وارد-مشارکت-محتوای-هوش-مصنوعی-با-گوگل-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدام-گوشی-های-اندرویدی-بیشتر-شبیه-موتورولا-سیگنیچر-27-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-مشخصات-cpu-آنقدر-که-فکر-می-کنید-مهم-نیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/bluesky-یک-دکمه-ویرایش-دریافت-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-دوربین-امنیتی-داخلی-جدید-اپل-را-امتحان-کردم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نئاندرتال-ها-در-آخرین-عصر-یخبندان-از-اخر-برای-ساختن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناسا-برای-نخستین-بار-باد-خورشیدی-را-به-صورت-سه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویکی-مدیا-می-گوید-هزینه-های-سخت-افزار-آن-سه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-تخفیف-ها-شرایط-جدید-ترخیص-و-تفکیک-تعرفه-گمرکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدال-نقره-دوضرب-مسابقات-وزنه-برداری-قطرکاپ-برای-مهسا-بهشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -821,6 +821,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تام-برک-و-جفرسون-هال-به-زندایا-در-فیلم-بعدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستندهای-جانی-دپ-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سوئیفت-guitarricadelafuente-و-جسی-آیزنبرگ-در-فهرست-کوتاه-آهنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سارا-پیجون-پل-آنتونی-کلی-و-بیشتر-در-مورد-اینکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تبدیل-شدن-به-chxrry-شاید-ما-بعدی-باشیم-بیلبورد-x/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,11 +862,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-2027-فاش-شد-ادیسه-با-هفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سارا-پیجون-پل-آنتونی-کلی-و-بیشتر-در-مورد-اینکه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/paramount-به-فیلم-های-digital-feature-locker-anywhere-می-پیوندد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-پروژه-مخفی-سباستین-وانیچک-در-قرن-بیستم-یک-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رائول-اسپارزا-در-مورد-معامله-دادگاه-برای-کیهان-در-بازگشتش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/directv-افزونه-های-کانال-ممتاز-جدیدی-را-برای-کمک-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
