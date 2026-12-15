@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-گاز-در-ایران-خوابگاه-های-دانشجویی-تعطیل-حجره-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حلقه-محاصره-هوایی-ایران-تنگ-تر-شد-توقف-پروازهای-ماهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قرار-بازداشت-امیرسالار-داودی-وکیل-دادگستری-برای-سومین-بار-تمدید/</loc>
+    <loc>https://recart.ir/news/چراغ-سبز-اتحادیه-اروپا-به-رانندگی-کمکی-تسلا-در-هر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نشست-گروه-۲۰-واکنش-تند-رهبران-اروپایی-به-اظهارات-پوتین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اجلاس-گروه-بیست-در-میامی-بحران-های-جهانی-و-توافق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -541,6 +541,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/من-به-3-زبان-صحبت-می-کنم-و-هویت-من/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/20-شهر-ایالات-متحده-که-خدمات-بهداشتی-در-آنها-مقرون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نگاهی-به-امکانات-و-زیرساخت-صرافی-نوداکسا-از-ابزارهای-مدیریت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متا-295-میلیون-دلار-به-دلیل-بوکس-کردن-یک-شرکت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سندیکای-صنعت-برق-بدهی-دولت-بیش-از-۳۵۰-همت-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-جای-مترجمان-انسانی-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-برنامه-ریزی-پیامک-در-آیفون-و-اندروید-تا-دیگر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-آموزش-حرکت-روبات-ها-و-اقتصاد-شبیه-سازی-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وقتی-خودرو-عضلانی-آمریکایی-پرواز-می-کند-پرش-حیرت-انگیز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/موفقیت-gta-6-بازی-های-قدیمی-راک-استار-را-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فوجی-فیلم-اخطار-می-دهد-زیرا-سیستم-افزاری-با-کد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/11-هدیه-عجیب-که-مطمئنا-عجیب-ترین-شخصی-را-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیم-کارت-از-تمام-مدل-های-آیفون-۲۰-پرو-مکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
