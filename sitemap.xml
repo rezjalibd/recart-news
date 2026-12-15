@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-یک-نوع-آزمایش-خون-را-تأیید-کرد-که-نشانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سفیر-بریتانیا-ترامپ-را-بیشتر-پرنده-خشمگین-می-داند-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -321,6 +326,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کمک-راننده-تسلا-در-اروپا-چراغ-سبز-دریافت-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/spotify-با-افزودنی-30-ساعته-و-کاتالوگ-گوش-دادن-نامحدود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قرار-است-دونالد-ترامپ-در-شکایت-10-میلیارد-دلاری-بی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دونالد-ترامپ-در-شکایت-10-میلیارد-دلاری-بی-بی-سی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-یوروی-دیجیتال-سقف-نگهداری-پول-برای-اروپایی-ها-تعیین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/liberty-5-pro-عالی-soundcore-با-پایین-ترین-سطح-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدایای-فناوری-تناسب-اندام-زیر-200-دلار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-پنج-ماشین-برتر-را-در-gta-6-پیدا-کنیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سبد-ارزاق-یا-کارت-خرید-چطور-برای-کارکنانی-با-نیازهای/</loc>
+    <loc>https://recart.ir/news/البته-انتقام-جویان-با-کای-سنات-به-گفتگو-نشستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-به-3-زبان-صحبت-می-کنم-و-هویت-من/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-در-حال-هوشمندتر-شدن-است---و-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/20-شهر-ایالات-متحده-که-خدمات-بهداشتی-در-آنها-مقرون/</loc>
+    <loc>https://recart.ir/news/مشکلات-هوش-مصنوعی-ویکی-پدیا-تقاضای-سخت-افزار-هزینه-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاکسی-های-بدون-راننده-بدون-مسافر-هم-هستند-آمار-تأمل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اپل-ارسال-مک-مینی-های-مونتاژ-شده-در-پردیس-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آواز-گنجشک-جاوه-از-قانون-زبان-های-انسانی-پیروی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آوازخوانی-مقابل-دوربین-آیفون-قابلیت-جدید-اپل-موزیک-معرفی-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نگران-هوش-مصنوعی-هستید-نباش-داریو-آمودی-از-اسب-حیوان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدال-نقره-دوضرب-مسابقات-وزنه-برداری-قطرکاپ-برای-مهسا-بهشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-2027-فاش-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-در-12-دسته-اعلام-شد-اودیسه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/s-w-a-t-exiles-برای-فصل-2-در-starz/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-تلویزیونی-قطعات-گمشده-بلوم-و-خشم-در-دست-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دانا-گوریر-در-فیلم-the-greatest-در-نقش-مادر-محمدعلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
