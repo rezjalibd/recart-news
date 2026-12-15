@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موتورولا-قصد-دارد-گوشی-های-تاشو-را-در-تاریخ-6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چهار-ویژگی-و-تغییرات-جدید-در-ios-27-4/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-سهام-شرکت-های-آب-و-برق-در-مرحله-بعدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/anthropic-می-گوید-97-درصد-از-پیام-ها-در-کانال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
