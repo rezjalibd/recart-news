@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیم-ملی-تکواندو-ایران-نایب-قهرمان-جام-جهانی-در-بخش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مناظره-اقبالی-و-کولایی-زن-کشی-طرح-رسانه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آشر-و-کریس-براون-به-عنوان-پادشاهان-r-b-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برادران-وارنر-از-دادگاه-عالی-کالیفرنیا-خواست-تا-تصمیم-پیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -641,6 +641,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/الماس-آزمایشگاهی-به-جنگ-گرمای-تراشه-ها-می-رود-پنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-یک-دوران-۱۸-ساله-رئیس-طراحی-بی-ام-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-مدیر-عامل-چینی-فرمول-جادویی-خود-را-برای-جذب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حمله-سایبری-گسترده-به-ناسا-و-وزارت-انرژی-آمریکا-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-اینجا-نحوه-تنظیم-شدت-ارتعاشات-اپل-واچ-آمده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوراکل-اعلام-کرد-که-بلافاصله-پردازنده-های-گرافیکی-متروکه-مایکروسافت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/5-مورد-از-رایج-ترین-مشکلات-اینترنت-starlink/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/با-درخشش-در-ترکیب-استقلال-اراک-آذرپیرا-برترین-آزادکار-لیگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-فلیک-به-بازیکنان-بارسلونا-ساراگوسا-با-حضور-مسی-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قبل-از-اینکه-زندایا-dune-را-بفرستد-حرکتی-را-انجام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیون-وارویک-پس-از-66-سال-بازنشستگی-از-اجرا-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیش-بینی-های-اسکار-از-طریق-پیش-بینی-فینبرگ-انتخاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
