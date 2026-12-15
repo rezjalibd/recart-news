@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجتبی-خامنه-ای-و-مرجعیت-آیا-ساختار-قدرت-در-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استعفای-دسته-جمعی-رئیس-و-تمام-ماموران-پلیس-شهری-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کرایه-تاکسی-های-تهران-۲۰-درصد-افزایش-یافت-شورا-خواستار/</loc>
+    <loc>https://recart.ir/news/سفیر-بریتانیا-ترامپ-را-بیشتر-پرنده-خشمگین-می-داند-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -381,6 +386,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دونالد-ترامپ-در-شکایت-10-میلیارد-دلاری-بی-بی-سی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-دعوای-10-میلیارد-دلاری-دونالد-ترامپ-برای-بی-بی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزارت-دادگستری-ترامپ-می-گوید-طاق-پیروزی-باید-ساخته-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تقابل-واشنگتن-و-گوترش-در-واپسین-روزهای-دبیرکلی-سازمان-ملل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تسلا-مجوز-رانندگی-کمکی-در-هر-۲۷-کشور-عضو-اتحادیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -492,6 +492,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فرانسه-متا-را-به-اتهام-نقض-قوانین-ضدانحصار-در-بازار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/15-1-میلیون-بیننده-در-یک-هفته-برای-فیلم-کریسمس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-روز-رستاخیز-می-تواند-رکورد-باکس-آفیس-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رئیس-بی-بی-سی-می-گوید-باید-در-مورد-نحوه/</loc>
+    <loc>https://recart.ir/news/استرلینگ-اندرسون-مدیر-اجرایی-سابق-تسلا-می-تواند-جانشین-مری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/افزایش-۶۰-درصدی-حقوق-مسابقه-دستمزدها-با-تورم-افسارگسیخته/</loc>
+    <loc>https://recart.ir/news/مدل-پیش-بینی-زبان-جدولی-nvidia-kumo-labs-یادگیری-درون-متنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-هوش-مصنوعی-موسیقی-lyria-4-را-با-کنترل-خلاقانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگران-باتجربه-به-هوش-مصنوعی-یاد-می-دهند-چگونه-کارخانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شکاف-هوش-نیروی-کار-مانع-از-استراتژی-هوش-مصنوعی-شما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماهواره-های-بسیار-موشک-های-کم-۶-ایده-برای-رفع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-باید-از-آخرالزمان-رباتیک-اجتناب-کرد-ظاهرا-با-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بر-اساس-داده-های-جدید-چگونه-دانشمندان-واقعا-از-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فیفا-تیوی-بیفوما-را-از-همه-فعالیت-های-مرتبط-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-فصل-آخر-شهردار-کینگ-تاون-جرمی-رنر-به-سمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/paramount-به-فیلم-های-digital-feature-locker-anywhere-می-پیوندد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-پروژه-مخفی-سباستین-وانیچک-در-قرن-بیستم-یک-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رائول-اسپارزا-در-مورد-معامله-دادگاه-برای-کیهان-در-بازگشتش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/directv-افزونه-های-کانال-ممتاز-جدیدی-را-برای-کمک-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,11 +892,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجموعه-تلویزیونی-قطعات-گمشده-بلوم-و-خشم-در-دست-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-پروژه-مخفی-سباستین-وانیچک-در-قرن-بیستم-یک-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بلیت-طلایی-ونکا-برای-فصل-دوم-در-نتفلیکس-تمدید-شد-2e6271/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nbcuniversal-از-نوآوری-های-تبلیغاتی-متمرکز-بر-رویدادهای-فاندو-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ووپی-گلدبرگ-می-گوید-که-کارمند-قانونی-پس-از-اخراج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ufos-undisclosed-a-vice-news-investigation-برای-مقابله-با-بحث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لس-آنجلس-لیکرز-چارتر-را-به-سرقت-در-اختلاف-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
