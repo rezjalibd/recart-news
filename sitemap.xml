@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-وجود-تورم-رسمی-۸۶-درصدی-دولت-پزشکیان-افزایش-۶۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادگاه-عالی-هند-دستور-داد-گزارش-سقوط-مرگبار-هواپیمای-ایر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنگ-و-محاصره-دریایی-تجارت-ایران-با-شرکای-عمده-را/</loc>
+    <loc>https://recart.ir/news/منابع-اسرائیلی-آیزنکوت-و-ترامپ-درباره-راهبرد-مقابله-با-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روسیه-و-اوکراین-برای-تبادل-بیش-از-۳۴۰۰-اسیر-جنگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قانون-ساخت-اروپا-و-بازار-خودرو-پارلمان-اروپا-در-پی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تنها-۱۰-کشور-جهان-در-برابر-تغییرات-اقلیمی-امن-اند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قطار-شبانه-جدید-هلند-را-به-دریاچه-کومو-و-میلان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/cma-بریتانیا-به-واتس-اپ-دستور-می-دهد-تا-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قزاقستان-زادگاه-برنامه-فضایی-شوروی-بود-اما-اکنون-به-پیمان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایده-های-هدیه-برای-دوستان-2026-فناوری-سلامتی-ملزومات-آشپزخانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تفاوت-ارسال-پس-کرایه-و-پرداخت-در-محل-راهنمای-محاسبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیلی-رقیب-جدید-شاسی-بلند-شیائومی-را-با-طراحی-اسپرت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مارول-پیش-از-اکران-اونجرز-روز-قیامت-ادای-احترام-احساسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فرانکی-والی-پس-از-بستری-شدن-اخیر-به-بخش-مراقبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جوایز-گویا-لابولا-نگرا-با-20-نامزدی-رکورددار-برتری-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-sunshine-girls-میکرودرام-کاملا-عمومی-نتفلیکس-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dma-s-به-عنوان-پربازیگرترین-هنرمند-در-triple-j-استرالیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
