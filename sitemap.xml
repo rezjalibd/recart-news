@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتصاب-غذای-زندانیان-در-۶۷زندان-در-هفته-۱۵۱کارزار-سه-شنبه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-تغییر-رویکرد-اسرائیل-تا-نفوذ-محسن-رضایی-رسانه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مراقبت-فوری-wbtv-مناقشه-پیت-را-به-دادگاه-عالی-کالیفرنیا/</loc>
+    <loc>https://recart.ir/news/کایا-کالاس-راهی-اسرائیل-شد-اتحادیه-اروپا-به-دنبال-احیای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اظهارات-پوتین-در-نشست-گروه-۲۰-با-انتقاد-تند-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فروشگاه-ایکیای-کرویدون-در-بریتانیا-میزبان-ماراتن-غیرمعمول-درون-سالن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-می-گوید-تمایل-دارد-جنگ-های-ایران-و-اوکراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-جدید-اسرائیل-با-تشکیل-کمیسیون-تحقیق-درباره-ناکامی-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدام-مشاغل-بیشترین-خطر-را-از-هوش-مصنوعی-دارند-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-سلطه-انسان-بر-جهان-ریاضیات-با-پیشرفت-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -637,6 +642,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-به-روبات-ها-یاد-داد-که-فکر-کنند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/siri-ai-اپل-اکنون-روی-homepod-mini-2-قرار-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بریتانیا-به-متا-دستور-می-دهد-تا-واتس-اپ-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلویزیون-مانیتور-و-تبلت-در-یک-دستگاه-نمایشگر-۳۲-اینچی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
