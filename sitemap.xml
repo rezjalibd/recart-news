@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محکومیت-آیت-اله-ماسپی-معلم-اهل-آبدانان-به-بازنشستگی-اجباری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیرعامل-سازمان-تاکسیرانی-تهران-کرایه-تاکسی-در-تهران-۲۰-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واکنش-شهروندان-به-کوچک-شمردن-مرگ-۸۰-بیمار-مبتلا-به/</loc>
+    <loc>https://recart.ir/news/اورشلیم-آتش-نشانان-۵۳-نفر-را-از-برج-مسکونی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-دوران-سفرهای-تکراری-به-پایان-رسیده-است-پینترست-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-برای-توافق-با-حکومت-ایران-یا-تغییر-رژیم-عجله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایکروسافت-پشتیبانی-از-بایوس-قدیمی-را-در-ویندوز-۱۱-حذف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-مطالعه-نشان-می-دهد-که-سیستم-های-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-با-معرفی-ایجنت-جمینای-به-جنگ-muse-متا-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوپن-ای-آی-از-skydive-برای-chatgpt-رونمایی-کرد-کنترل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
