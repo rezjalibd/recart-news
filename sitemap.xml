@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جمهوری-اسلامی-چگونه-ایران-را-از-متن-تحولات-منطقه-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-چند-شهروند-در-نهاوند-به-اتهام-تعرض-به-دفتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قوه-قضاییه-در-بیش-از-۲۶۰۰-پرونده-خیزش-دی-حکم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قوه-قضاییه-محکومان-اعتراضات-دی-ماه-مشمول-عفو-یا-آزادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -436,6 +436,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-وارن-بافت-واقعا-۹۹-درصد-ثروتش-را-به-خیریه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جدیدترین-تقویم-های-هوشمند-skylight-به-بهترین-قیمت-سال-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/15-1-میلیون-بیننده-در-یک-هفته-برای-فیلم-کریسمس/</loc>
+    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <loc>https://recart.ir/news/نوع-جدیدی-از-حمله-سایبری-عوامل-کدگذاری-را-هدف-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-چراغ-قوه-25-دلاری-ممکن-است-بهترین-جوراب-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چطور-با-ایجنت-های-هوش-مصنوعی-پروژه-های-پیچیده-بسازیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-lyria-4-گوگل-با-کنترل-های-بیشتر-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فناوری-علیه-رجیستری-چگونه-محدودیت-ها-یک-بازار-تازه-ساختند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنترلر-nintendo-s-switch-2-pro-در-حال-حاضر-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-gemini-4-به-دانشمندان-کمک-می-کند-تا-تحقیقات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-نوت-بوک-های-دیجیتال-و-لوازم-جانبی-برای-هدیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لا-بولا-نگرا-از-لوس-خاویس-در-پنج-رشته-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دختر-جلی-رول-بیلی-آن-وضعیت-نادر-سلامتی-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تحلیل-فهرست-های-کوتاه-اسکار-چرا-اودیسه-هنوز-آن-چیزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-ماکسی-فلپ-chanel-گرفته-تا-rodeo-balenciaga-آتوری-کیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شاون-هاتوسی-ستاره-the-pitt-به-الیزابت-ماس-در-سریال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سارا-پیجون-پل-آنتونی-کلی-و-بیشتر-در-مورد-اینکه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبدیل-شدن-به-chxrry-شاید-ما-بعدی-باشیم-بیلبورد-x/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تهیه-کننده-وانکا-بلیت-طلایی-یورکا-آی-پی-را-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/30-بهترین-هدایای-سفر-به-گفته-سردبیری-که-امسال-بیش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-های-hallmark-که-با-عناوین-تعطیلات-شروع-می-شوند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
