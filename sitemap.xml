@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قرار-بازداشت-موقت-ناهید-خداجو-فعال-کارگری-برای-یک-ماه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-درباره-تخریب-زاگرس-معدن-کاوی-منابع-آب-غرب-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مهری-طالبی-دارستانی-یک-روز-پس-از-بازداشت-آزاد-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محسن-رضایی-از-آغاز-اقدامات-برای-شکستن-محاصره-گفت-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -891,6 +891,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-اقتباس-پانک-راک-گرتا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزدهای-جوایز-گویا-la-bola-negra-با-20-ضربه-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-narnia-the-magician-s-nephew-صدای-اصلان-و-نگاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/skydance-به-لطف-nfl-و-تغییر-روش-گزارش-نیلسن-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/line-of-duty-با-فصل-7-به-پایان-می-رسد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جد-مرکوریو-در-خط-وظیفه-بعد-از-فصل-7-تماس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امیلی-در-پاریس-می-گوید-au-revoir-با-لیلی-کالینز-db85e2/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
