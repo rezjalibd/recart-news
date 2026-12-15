@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چشیدن-طعم-مناطق-مختلف-اسپانیا-در-رستوران-های-دارای-گواهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشتی-گازبر-قطر-در-تنگه-هرمز-آسیب-دید-سپاه-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عربستان-سعودی-نخستین-کشور-عربی-خواهد-بود-که-جنگنده-اف-۳۵/</loc>
+    <loc>https://recart.ir/news/وارن-بافت-میلیون-ها-دلار-برای-کارمندان-قدیمی-خود-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۴-آذر-۱۴۰۵-۱۵-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-کوپن-ها-و-کدهای-تبلیغاتی-کاسپر-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/40-مورد-از-بهترین-هدایای-سازمانی-برای-کارمندان-و-مشتریان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-جای-مترجمان-انسانی-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استارت-آپ-های-خصوصی-مانند-openai-سرمایه-گذاران-را-ثروتمند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چقدر-انرژی-لازم-است-تا-مرکز-داده-فضایی-ایلان-ماسک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ثبت-نام-آزمون-سمپاد-و-نمونه-دولتی-از-اواخر-بهمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-یک-دوران-۱۸-ساله-رئیس-طراحی-بی-ام-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-مدیر-عامل-چینی-فرمول-جادویی-خود-را-برای-جذب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-سایبری-گسترده-به-ناسا-و-وزارت-انرژی-آمریکا-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دیون-وارویک-اسطوره-سول-در-۸۶سالگی-اعلام-بازنشستگی-کرد-پاهایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانچایز-ترسناک-ترکیه-dabbe-پس-از-12-وقفه-با-هفتمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیو-کیونینگ-the-killers-ویدئویی-را-پس-از-پریدن-همسرش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-voice-تاج-برنده-فصل-30-خود-را-به-دست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
