@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حلقه-محاصره-هوایی-ایران-تنگ-تر-شد-توقف-پروازهای-ماهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قرار-بازداشت-موقت-ناهید-خداجو-فعال-کارگری-برای-یک-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهری-طالبی-دارستانی-یک-روز-پس-از-بازداشت-آزاد-شد/</loc>
+    <loc>https://recart.ir/news/مسئول-سیاست-خارجی-اتحادیه-اروپا-جمهوری-اسلامی-نباید-به-سلاح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-ترکیه-تعداد-زیادی-جنگنده-اف-۳۵-می-خواهد-و-پذیرفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشست-گروه-۲۰-واکنش-تند-رهبران-اروپایی-به-اظهارات-پوتین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تورهای-غذایی-دیدنی-های-جدید-چرا-گردشگری-خوراکی-در-۲۰۲۷/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قانون-ساخت-اروپا-و-بازار-خودرو-پارلمان-اروپا-در-پی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
