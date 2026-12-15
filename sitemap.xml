@@ -586,6 +586,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موزیکال-23-میلیون-دلاری-گالیله-برادوی-به-عنوان-ماژور-فلاپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هویت-هنرمندان-در-حال-تبدیل-شدن-به-یک-صنعت-چند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-شام-با-ایند-ناوارت-و-کری-بارکر-وسواس-صحبت/</loc>
+    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <loc>https://recart.ir/news/آیا-کسب-و-کار-شما-باید-از-deepseek-v4-1-flash-1214/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-هرگز-نباید-پاور-بانک-های-قدیمی-خود-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-هوش-مصنوعی-موسیقی-lyria-4-را-با-کنترل-خلاقانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگران-باتجربه-به-هوش-مصنوعی-یاد-می-دهند-چگونه-کارخانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لا-بولا-نگرا-از-لوس-خاویس-در-پنج-رشته-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خلبان-زمین-فضایی-آلکساندرا-فوکس-و-رابرت-باکلی-را-بازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-نهایی-جوایز-بین-المللی-اسکار-لابولا-نگرا-اسپانیا-همچنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/charli-xcx-در-فهرست-نهایی-اسکار-2027-قرار-گرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کارگردان-hulu-overkill-what-happened-todd-stermer-در-قسمت-شوک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-موزیکال-گالیله-در-برادوی-یک-ماه-پس-از-افتتاح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رتبه-بندی-skydance-finds-60-minutes-تا-حدی-به-دیدگاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -921,11 +951,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کاهش-رتبه-بندی-skydance-finds-60-minutes-تا-حدی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بچه-باشگاه-فیلمنامه-جردن-فرستمن-درباره-بزرگ-شدن-وقتی-مهمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کاران-جوهر-با-صداقت-حیرت-انگیز-25-سالگی-کابهی-خوشی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نبرد-برای-بازیابی-fin-syn-با-پیوستن-شرکت-های-دیگر-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دوآ-لیپا-تنها-چیزهایی-را-که-در-اولین-بازی-بیسبال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nannies-میلیون-دلاری-برای-فصل-دوم-در-freeform-hulu-تمدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیسیل-هولمز-یکی-از-بنیانگذاران-کازابلانکا-رکوردز-در-89-سالگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکار-2027-رواندا-فیلیپین-برای-اولین-بار-در-لیست-کوتاه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
