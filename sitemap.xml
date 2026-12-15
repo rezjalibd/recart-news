@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محکومیت-معصومه-حیدری-خواهر-جواد-حیدری-از-کشته-شدگان-اعتراضات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازداشت-و-آزادی-حامی-سرسخت-حجاب-اجباری-گاردین-نشانه-کاهش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تهدید-۶فعال-صنفی-معلمان-کردستان-به-پیگرد-در-صورت-برگزاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-عراق-با-وجود-روی-آوردن-به-ترکیه-برای-تامین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-قرارداد-تا-تهدید-جمهوری-اسلامی-و-شبکه-کابل-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حذف-واژه-فارسی-از-نام-دانشکده-۵مدیر-گروه-دانشگاه-تبریز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +651,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بررسی-پیش-نویس-سیاست-های-کلی-فضای-مجازی-در-مجمع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-سال-2026-سرگرمی-های-هوش-مصنوعی-به-نفع-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدیر-هوش-مصنوعی-مایکروسافت-مدلی-که-در-برابر-خاموش-شدن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-جمهور-فنلاند-در-نشست-g20-درباره-احتمال-وقوع-فاجعه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
