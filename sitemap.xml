@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-یک-هفته-غیبت-محمد-ربیعی-به-ذوب-آهن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-یوروی-دیجیتال-سقف-نگهداری-پول-برای-اروپایی-ها-تعیین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دستیار-هوش-مصنوعی-پوشیدنی-آمازون-در-حال-حاضر-30-درصد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هویت-هنرمندان-در-حال-تبدیل-شدن-به-یک-صنعت-چند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یکی-از-بهترین-راه-ها-برای-تماشای-تلویزیون-زنده-استفاده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-جدیدترین-شرکتی-است-که-jev-را-با-اولین-مدل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدل-پیش-بینی-زبان-جدولی-nvidia-kumo-labs-یادگیری-درون-متنی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فیلم-la-bola-negra-اثر-لوس-خاویس-در-۵-رشته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موزیکال-گالیله-پس-از-پنج-هفته-در-برادوی-به-پایان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جانی-دپ-مستند-چهار-قسمتی-نتفلیکس-را-دریافت-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-ادیسه-با-هفت-نام-بردن-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
