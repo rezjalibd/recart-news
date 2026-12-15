@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دفتر-محمد-خاتمی-او-از-اصل-ولایت-فقیه-دفاع-کرده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جمهوری-اسلامی-پس-از-رواج-زیورآلات-با-نشان-شیر-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ورود-خبرنگاران-ایسنا-به-خوابگاه-اعتراض-به-نقض-حریم-خصوصی/</loc>
+    <loc>https://recart.ir/news/ترامپ-خواستار-دیدار-مستقیم-پوتین-و-زلنسکی-برای-پایان-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقاد-تند-رهبران-اروپا-از-پوتین-در-نشست-گروه-۲۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -326,6 +336,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شماره-10-اظهارات-ترامپ-در-مورد-اوکراین-را-رد-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمک-راننده-تسلا-در-اروپا-چراغ-سبز-دریافت-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تسلا-برای-عرضه-fsd-در-اروپا-چراغ-سبز-دریافت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سخنرانی-دونالد-ترامپ-در-مراسم-امضای-گروه-20-پس-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجری-سابق-تاپ-گیر-پس-از-رانندگی-با-شاسی-بلند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-دونالد-ترامپ-این-پرونده-وزارت-دادگستری-را-نوشته-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
