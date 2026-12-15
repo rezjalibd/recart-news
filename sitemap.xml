@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دولت-ونزوئلا-بیش-از-۱۰۰۰-زندانی-سیاسی-را-عفو-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هند-و-آمریکا-بر-سر-دو-برابر-کردن-ارزش-مبادلات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برابری-جنسیتی-در-اتحادیه-اروپا-بچه-دار-شدن-همچنان-مانعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اروپا-طبق-راهنمایی-سازمان-ملل-از-نظر-حقوقی-موظف-به/</loc>
+    <loc>https://recart.ir/news/چشم-انداز-اقتصادی-اروپا-در-سال-۲۰۲۷-رشد-متوسط-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/غرامت-برده-داری-آیا-اروپا-طبق-رهنمودهای-سازمان-ملل-موظف/</loc>
+    <loc>https://recart.ir/news/از-هتل-های-خالی-تا-بازگشت-مسافران-چشم-انداز-اقتصاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/خبرنگاران-گروه-20-در-دورال-خشک-شدند-جایی-که-آب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-من-side-hustles-را-به-150000-دلار-در-سال/</loc>
+    <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-جای-مترجمان-انسانی-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوپن-ای-آی-از-skydive-برای-chatgpt-رونمایی-کرد-کنترل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-claude-حالا-می-تواند-برای-آیفون-و-اندروید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
