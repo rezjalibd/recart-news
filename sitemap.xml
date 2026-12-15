@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-چند-شهروند-در-نهاوند-به-اتهام-تعرض-به-دفتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سخنگوی-وزارت-امور-خارجه-آمریکا-شریان-های-مالی-باقی-مانده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دفتر-محمد-خاتمی-او-از-اصل-ولایت-فقیه-دفاع-کرده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -92,6 +102,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعلام-نتایج-انتخابات-نصر-تهران-ائتلاف-نصر-پویا-پیروز-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مامور-مهاجرت-به-قتل-در-قتل-الکس-پرتی-متهم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قوه-قضاییه-محکومان-اعتراضات-دی-ماه-مشمول-عفو-یا-آزادی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-در-جست-وجوی-گرما-مونوکسید-کربن-در-ایران-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیوع-گال-و-فروش-دارو-با-بهای-ده-برابری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرخش-دیپلماتیک-ایران-به-آفریقا-تهران-در-جست-وجوی-متحدان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -366,6 +366,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همسر-دونالد-ترامپ-جونیور-یک-فرد-اجتماعی-مدل-و-تأثیرگذار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-میزبان-رهبران-کشورهای-گروه-20-برای-شام-در-مارآ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تسلا-برای-فروش-نرم-افزارهای-کمکی-خود-در-سراسر-اتحادیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/24-ایالت-از-مدیر-ترامپ-برای-توقف-قمار-ورزشی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تسلا-تأییدیه-اولیه-را-برای-استقرار-رانندگی-کمکی-در-اتحادیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-یوروی-دیجیتال-سقف-نگهداری-پول-برای-اروپایی-ها-تعیین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -432,6 +432,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/babbel-14-زبان-را-در-درس-های-بایت-سایز-آموزش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/drake-اعلام-کرد-استریم-زنده-کریسمس-500-هزار-دلار-اهدا/</loc>
+    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <loc>https://recart.ir/news/آیا-یک-ربات-زیباتر-هوش-مصنوعی-فیزیکی-را-سریعتر-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یکی-از-مدیران-سابق-تسلا-می-تواند-جانشین-مری-بارا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مدال-نقره-دوضرب-مسابقات-وزنه-برداری-قطرکاپ-برای-مهسا-بهشتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-بهترین-آلبوم-کانتری-2026-staff-picks/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-استینگ-به-استاد-سلامتی-ca7riel-و-پاکو-آموروسو-تبدیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شریل-کرو-لایل-لاوت-کریس-آیزاک-برای-اولین-بار-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فهرست-نهایی-جوایز-بین-المللی-اسکار-لابولا-نگرا-اسپانیا-هنوز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شما-می-توانید-همه-چیز-را-ببینید-در-فهرست-کوتاه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاهش-رتبه-بندی-skydance-finds-60-minutes-تا-حدی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-2027-فاش-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-در-12-دسته-اعلام-شد-اودیسه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازگشت-ملکه-لطیفه-به-میزبانی-جوایز-موسیقی-آمریکا-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دعوای-آلانیس-موریست-که-مدیر-سابق-تور-می-گوید-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ویلیام-دسنا-و-تاکر-بلیس-در-حال-توسعه-درام-جنایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-قلب-نوجوان-تا-غول-پاپ-چگونه-بیلبورد-موفقیت-تعیین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-مبتنی-بر-ایمان-با-هوش-مصنوعی-در-ابتدا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
