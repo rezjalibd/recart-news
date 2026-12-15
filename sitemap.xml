@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شیوع-گال-و-فروش-دارو-با-بهای-ده-برابری-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرخش-دیپلماتیک-ایران-به-آفریقا-تهران-در-جست-وجوی-متحدان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قوه-قضاییه-از-تشکیل-پرونده-به-اتهام-بی-مبالاتی-منجر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محمد-خاتمی-خواستار-بازنگری-در-سازوکارهای-ولایت-فقیه-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-به-یک-کشتی-در-نزدیکی-عمان-دو-ملوان-هندی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نسیم-غلامی-سیمیاری-زندانی-سیاسی-پس-از-۳-سال-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -521,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/shine-fusion-بیش-از-300-میلیون-دلار-برای-مسیر-غیرمتعارف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-واردکنندگان-به-پزشکیان-بازار-خودرو-در-آستانه-جهش-قیمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/40-مورد-از-بهترین-هدایای-سازمانی-برای-کارمندان-و-مشتریان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کدهای-تخفیف-کلاسیک-واقعی-که-در-دسامبر-2026-آزمایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
