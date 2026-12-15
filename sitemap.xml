@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تسلا-مجوز-رانندگی-کمکی-در-هر-۲۷-کشور-اتحادیه-اروپا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چراغ-سبز-اتحادیه-اروپا-به-رانندگی-کمکی-تسلا-در-هر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اختلاف-در-اتحادیه-اروپا-بر-سر-ممنوعیت-سفر-گردشگران-روس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خداحافظی-گوترش-از-سازمان-ملل-متحد-با-قلبی-سنگین-دبیرکلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
