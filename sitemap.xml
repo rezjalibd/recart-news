@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بریتانیا-به-متا-دستور-می-دهد-تا-واتس-اپ-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلویزیون-مانیتور-و-تبلت-در-یک-دستگاه-نمایشگر-۳۲-اینچی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/surge-ai-فروش-خود-را-به-شرکت-های-چینی-کاهش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۰-عکس-منتخب-از-مسابقه-جهانی-عکاسی-سونی-منتشر-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مشکلات-قابلیت-اطمینان-ابر-مایکروسافت-با-قطع-11-ساعته-azure/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنولی-ها-بزرگ-ترین-نابغه-هایی-که-دنیا-را-فهمیدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
