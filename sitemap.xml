@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرگ-در-جست-وجوی-گرما-مونوکسید-کربن-در-ایران-هر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شیوع-گال-و-فروش-دارو-با-بهای-ده-برابری-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محمد-خاتمی-خواستار-بازنگری-در-سازوکارهای-ولایت-فقیه-شد/</loc>
+    <loc>https://recart.ir/news/بازداشت-پناهجویان-افغان-پس-از-رد-درخواست-پناهندگی-دانمارک-خواستار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زنی-که-اخیرا-در-اراک-با-ضربات-چاقو-به-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وارن-بافت-میلیون-ها-دلار-برای-کارمندان-قدیمی-خود-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خرید-آنلاین-بلیط-هواپیما-از-کارناوال-چطور-بهترین-قیمت-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/shine-fusion-بیش-از-300-میلیون-دلار-برای-مسیر-غیرمتعارف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-کدهای-تبلیغاتی-chewy-در-دسامبر-2026-تا-40-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/آیا-هوش-مصنوعی-می-تواند-جای-مترجمان-انسانی-را-بگیرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -647,6 +647,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روبات-چهارپای-ایتالیایی-با-پاهایی-که-به-چرخ-تبدیل-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-google-deepmind-از-شماره-10-می-خواهد-که-استفاده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-هدایا-برای-والدین-و-نوزادانشان-بطری-شوی-غذاهای-آماده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدیرعامل-کلادفلر-اینترنت-دو-سال-پرآشوب-را-پیش-رو-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-به-روبات-ها-یاد-داد-که-فکر-کنند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تولید-ویدیو-با-قیمت-بسیار-پایین-هوش-مصنوعی-kling-4/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الماس-آزمایشگاهی-به-جنگ-گرمای-تراشه-ها-می-رود-پنج/</loc>
+    <loc>https://recart.ir/news/انتقاد-اورا-از-بازیکنان-فعلی-منچستریونایتد-حتی-اجازه-نداشتند-کفش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -872,6 +877,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرد-عنکبوتی-دوستانه-محله-شما-در-حال-روشن-شدن-تاریکی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانچایز-ترسناک-ترکیه-dabbe-پس-از-12-سال-وقفه-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کارمند-سابق-آلانیس-موریست-انکار-می-کند-که-مواد-مخدر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-واکنش-های-انتقام-جویان-روز-رستاخیز-مارول-نمایشی-پر-b74dbb/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیو-کیونینگ-the-killers-ویدئویی-را-پس-از-پریدن-همسرش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
