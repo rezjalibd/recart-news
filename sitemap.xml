@@ -166,6 +166,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آشر-و-کریس-براون-به-عنوان-پادشاهان-r-b-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مراقبت-فوری-wbtv-مناقشه-پیت-را-به-دادگاه-عالی-کالیفرنیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پزشکیان-چرا-باید-چندین-برابر-کشورهای-دیگر-گاز-مصرف-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تعطیلی-اجباری-مغازه-ها-در-ساعات-اوج-فروش-هزینه-بحران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
