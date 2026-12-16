@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سپاه-از-کشته-شدن-یک-نیروی-خود-در-خرم-آباد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-زودهنگام-کار-حسین-وفایی-در-مسابقات-آزاد-اسنوکر-اسکاتلند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کشتی-مروارید-دریا-با-نقص-فنی-و-اضافه-بار-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تاخیر-در-تامین-واکسن-به-افزایش-موارد-ابتلا-به-آنفلوآنزا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-کردن-درآمد-یوتیوب-در-ایران-مسیر-امن-از-ادسنس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/محاکمه-غیابی-و-صدور-احکام-حبس-برای-۱۴-معترض-زندانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,6 +836,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نمودار-آهنگ-های-لاتین-داغ-بیلبورد-bad-bunny-و-karol/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جنیفر-هادسون-در-حال-صحبت-با-پاپ-لئو-چهاردهم-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-بهترین-آهنگ-کانتری-2026-staff-picks/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/riize-جنبه-نرم-تر-خود-را-در-طول-کنسرت-خودمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
