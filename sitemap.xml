@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-تهدید-سایبری-تا-تیراندازی-به-کنسولگری-آمریکا-در-تورنتو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانادا-تیراندازی-های-تورنتو-نشانه-های-بارز-شیوه-های-عملیاتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پایان-اسکرول-شبانه-اینستاگرام-از-نیمه-شب-برای-نوجوانان-مسدود/</loc>
+    <loc>https://recart.ir/news/ترامپ-شی-جین-پینگ-خواهان-پایان-جنگ-ایران-است-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوآن-بائز-با-موزیسین-هایی-که-از-اعتراض-در-دوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/راست-افراطی-آلمان-در-حال-حرکت-برای-از-بین-بردن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شکایت-از-اوپن-ای-آی-همکاری-با-گوگل-استراتژی-متفاوت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تسلا-اقدامات-نظارتی-را-برای-آوردن-سرویس-روباتاکسی-به-کالیفرنیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-چندین-مورد-را-برای-سوئیچ-2-تست-کردم-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ناپولی-۴-۱-۱-۵-فیورنتینا-شب-تاریک-آلگری-در-جام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-رودریگو-فاش-کرد-که-تقریبا-250-آهنگ-برای-آلبومش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-رودریگو-نسخه-زنده-cathartic-از-دود-سیگار-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتفلیکس-گرین-لایت-اقتباسی-از-رمان-عاشقانه-آنا-هوانگ-عشق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شیلو-دختر-برد-پیت-و-آنجلینا-جولی-در-اولین-بیانیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برادران-وارنر-توسط-مایکل-کرایتون-استیت-به-خاطر-سود-er/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
