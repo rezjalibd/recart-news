@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گسترش-مسیر-ترامپ-در-شمال-ایران-تهدیدی-تازه-برای-موقعیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماهواره-ها-در-خدمت-ارتش-آلمان-در-پی-ایجاد-سامانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-منافع-سیاسی-تا-پیوندهای-تاریخی-چرا-مراکش-روابطش-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اسپانیا-صحنه-عظیم-و-دست-ساز-میلاد-مسیح-حاصل-۳۵/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مسیر-ترامپ-وارد-مرحله-تازه-ای-شد-توافق-شش-کشور/</loc>
+    <loc>https://recart.ir/news/پنج-نفر-در-کنیا-بر-اثر-خوردن-گوشت-اسب-آبی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/babbel-14-زبان-را-در-درس-های-بایت-سایز-آموزش/</loc>
+    <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تصمیم-گیری-در-کسری-از-ثانیه-گوگل-هوش-مصنوعی-gemini/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-برلین-برای-جشن-گاس-ون-سنت-با-خرس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جشنواره-بین-المللی-فیلم-روتردام-از-ترکیب-2027-با-حضور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گاس-ون-سنت-خرس-طلایی-افتخاری-برلیناله-را-دریافت-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جشنواره-بین-المللی-فیلم-روتردام-از-ترکیب-فیلم-های-سال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/filipiñana-و-agapito-اولین-فیلم-های-فیلیپینی-شدند-که-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-های-هدایای-تعطیلات-نایک-از-تی-های-بایگانی-space/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیبی-بریجرز-57-دقیقه-از-دموهای-گمشده-را-منتشر-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیک-پالمر-مجری-جوایز-بازیگر-sag-aftra/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
