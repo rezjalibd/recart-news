@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اروپا-تودی-سفر-مودی-به-بروکسل-برای-امضای-مادر-همه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-بار-دیگر-گفت-در-صورت-لزوم-به-مجموعه-زیرزمینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-روی-تک-تک-ورودی-های-کوه-کلنگ-انواع-دوربین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رهبران-اروپایی-در-جی۲۰-علیه-پوتین-کالاس-به-دنبال-تنش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-آیزنکوت-اجازه-دستیابی-جمهوری-اسلامی-به-سلاح-هسته-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۵-آذر-۱۴۰۵-۱۶-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -457,6 +457,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/scopely-بازیکنان-پوکر-حرفه-ای-سابق-را-به-عنوان-مدیران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-ابله-وجود-دارد-که-می-تواند-پیش-بینی-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پول-نقد-داشته-باشید-و-اقلام-ضروری-ذخیره-کنید-کانادا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرورش-غله-ای-۸هزار-ساله-با-سه-برابر-آهن-بیشتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیفون-۲۰-پرو-مکس-بدنه-ای-از-جنس-شیشه-تیتانیوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حاشیه-های-مدیرعامل-انویدیا-تمامی-ندارد-اعتراف-به-روابط-نامشروع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایرانسل-برنده-جایزه-روابط-عمومی-برتر-در-اعتمادسازی-هوشمند-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/allstate-سرانجام-اعتراف-کرد-که-قطعی-گسترده-فناوری-ناشی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fda-آزمایش-خون-اثبات-نشده-برای-سرطان-های-متعدد-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشخیص-آسان-تر-آفساید-قابلیت-ویژه-تلویزیون-های-جدید-سامسونگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-قاب-های-آیفون-از-پوسته-های-بسیار-نازک-گرفته/</loc>
+    <loc>https://recart.ir/news/دو-مستند-درباره-ایران-به-فهرست-اولیه-نامزدهای-اسکار-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بهترین-هدایای-لحظه-آخری-کریسمس-برای-هر-نوع-دوست-پسری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتهامات-سوء-استفاده-جنسی-از-کودکان-تیموتی-باسفیلد-مجددا-ثبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
