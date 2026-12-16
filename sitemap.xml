@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ردپای-سپاه-در-غرق-شدن-کشتی-مروارید-دریا-کشتی-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-اتفاق-ممکن-است-برای-هر-کسی-بیفتد-روایت-زنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تغییر-محل-دیدار-تراکتور-و-نساجی-پس-از-ممنوعیت-حضور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-دست-رفتن-بیش-از-۴۸-پهپاد-ریپر-آمریکا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تگزاس-ماهیچه-های-تراشه-کامپیوتر-خود-را-با-توسعه-tsmc/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عکس-های-ماه-پول-و-ذهن-های-پشت-سر-بزرگترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آخرین-شکایت-علیه-شرکت-های-هوش-مصنوعی-ادعا-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جنسن-هوانگ-مدیر-عامل-انویدیا-به-داشتن-روابط-بیشتر-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/5-لوازم-الکترونیکی-costco-با-تخفیف-های-عمیق-برای-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کارگردان-تبعیدی-روس-آندری-زویاگینتسف-شهروندی-مولداوی-را-دریافت-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پول-er-را-به-من-نشان-دهید-املاک-مایکل-کرایتون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قبل-از-اینکه-مکمل-دیگری-به-پشته-خود-اضافه-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/bts-در-تیزر-ویدیویی-کنسرت-جدید-fya-را-به-استادیوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایسا-بریونز-کریس-پرفتی-سوزانا-فلود-برای-بازی-در-گلوریا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/epstein-fallout-در-lacma-شرکای-موزه-از-تئاتر-new-steve/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-مک-کین-به-ادی-فالکو-در-درام-حقوقی-فاکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیم-doechii-در-مورد-شکایت-gotye-تقصیر-ما-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-استودیوی-جایگزین-تلویزیون-یونیورسال-توبی-گورمن-در-حال-خروج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-ممکن-است-زنده-بمانیم-تا-آلبوم-grimes-به-نام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ما-امسال-صدها-مورد-ارسالی-راهنمای-هدیه-دریافت-کردیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مورگان-اسپکتور-و-کری-کون-ستارگان-عصر-طلایی-در-مورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-من-هنوز-اینجا-هستم-سلتون-ملو-برای-کارگردانی-el/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ملکه-لطیفه-به-عنوان-مجری-جوایز-موسیقی-آمریکا-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
