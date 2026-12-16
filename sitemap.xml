@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۶-فعال-صنفی-معلمان-در-استان-کردستان-احضار-و-بازجویی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۲۵-آذر-روز-مادر-سالگرد-اقدام-برای-محافظت-از-جان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگاه-عالی-هند-دستور-داد-گزارش-سقوط-مرگبار-هواپیمای-ایر/</loc>
+    <loc>https://recart.ir/news/افشای-یادداشت-سفیر-بریتانیا-در-آمریکا-خصومت-شخصی-ترامپ-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رییس-لالیگا-اینفانتینو-مراکش-را-برای-میزبانی-فینال-جام-جهانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناباروری-مردان-می-تواند-نشانه-هشداردهنده-زودهنگام-دیگر-بیماری-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سیتا-قهرمان-رامایانا-فیلم-بلند-سینمایی-نیرجا-کارگردان-آریا-رام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-راکی-بازی-می-کنم-از-طریق-لنز-آنا-سوفیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-یک-فیلم-نیست-این-سرویس-فن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-انتقام-جویان-روز-قیامت-هر-آنچه-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
