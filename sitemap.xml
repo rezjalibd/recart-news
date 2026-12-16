@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۲۵-آذر-روز-مادر-سالگرد-اقدام-برای-محافظت-از-جان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخست-وزیر-عراق-دستور-انحلال-۳-تیپ-کتائب-حزب-الله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محکومیت-معصومه-حیدری-خواهر-جواد-حیدری-از-کشته-شدگان-اعتراضات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-و-آزادی-حامی-سرسخت-حجاب-اجباری-گاردین-نشانه-کاهش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۱۹-زن-مالک-مشترک-باشگاه-وستهم-را-به-تعرض-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نشست-گروه-۲۰-با-تاکید-بر-آزادی-کشتیرانی-در-تنگه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +447,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-دو-هفته-واکنش-شدید-رسانه-های-اجتماعی-باعث-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-به-نیویورکی-ها-می-گوید-در-صورت-تصویب-لایحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,22 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-سال-۱۴۰۴-تیپاکس-رشد-۱۲-درصدی-فرستندگان-و-سهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-هدایای-فیل-سفید-برای-حدود-25-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخت-مدل-های-پایه-جدولی-مستحکم-و-سازگار-با-دامنه/</loc>
+    <loc>https://recart.ir/news/شهرداری-تهران-پس-از-حمله-سایبری-دسترسی-به-خدمات-اینترنتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/14-بهترین-قاب-آیفون-18-پرو-مکس-طراحی-های-ممتاز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-به-طور-خصوصی-از-کنگره-خواست-تا-فروش-داده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تاکسی-های-بدون-راننده-بدون-مسافر-هم-هستند-آمار-تأمل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هزینه-های-سخت-افزار-ناشر-ویکی-پدیا-با-افزایش-قیمت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/muse-ai-اکنون-یک-برنامه-ویندوز-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لاوساک-می-گوید-چت-ربات-های-هوش-مصنوعی-به-خریداران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
