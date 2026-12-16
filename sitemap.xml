@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-احساس-می-کنم-زلنسکی-توافق-صلح-نمی-خواهد-اما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هواپیمایی-اتریش-نخستین-شرکت-اروپایی-با-پرواز-بدون-توقف-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اجلاس-گروه-۲۰-ایران-اوکراین-هوش-مصنوعی-و-تجارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بیانیه-پایانی-گروه-۲۰-تأکید-بر-آزادی-کشتیرانی-در-تنگه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واکسن-اچ-پی-وی-چیست/</loc>
+    <loc>https://recart.ir/news/اوپن-ای-آی-دستاورد-تازه-ای-در-چالش-ریاضی-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روزی-که-ترانزیستور-جهان-را-کوچک-کرد-۲۵-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیترویت-نمی-تواند-برای-همیشه-از-خودروهای-چینی-پنهان-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ژنو-ویپ-های-کوکائین-را-در-اختیار-افراد-معتاد-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-مهندسان-هوش-مصنوعی-را-مانند-گیاه-پرورش-می-دهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیفون-در-دست-سیم-کارت-در-اندروید-relio-تماس-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معرفی-ai-work/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایپ-۲۰۰-کلمه-در-دقیقه-با-آیفون-کیبورد-محبوب-ناین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-از-اطلاعات-خصوصی-خود-در-برابر-هکرها-محافظت-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
