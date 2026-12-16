@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مصطفی-تاج-زاده-در-زندان-اوین-ممنوع-الملاقات-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نشان-افتخار-رقابت-عکاسی-توکیو-به-کتاب-عکس-تالاب-هورالعظیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رضوانه-صادقی-زندانی-سیاسی-با-وجود-ساچمه-در-سرش-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتاق-دیجیتال-تهران-رونمایی-شد-خدمات-اتاق-بازرگانی-پایتخت-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-از-اطلاعات-خصوصی-خود-در-برابر-هکرها-محافظت-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-هکرها-عمیق-ترین-اسرار-شما-را-می-دزدند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فریب-جایزه-۳۲۰۰-دلاری-مستربیست-را-نخورید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هاست-وردپرس-هاست-پربازدید-یا-سرور-مجازی-کدام-در-اوج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اندی-برنهام-نخست-وزیر-بریتانیا-هشدار-داد-که-حملات-سایبری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کد-تبلیغاتی-hbo-max-50-تخفیف-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموع-کدهای-تبلیغاتی-بی-سیم-و-تخفیف-ها-50-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جشنواره-بین-المللی-فیلم-روتردام-از-ترکیب-فیلم-های-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جشنواره-فیلم-روتردام-از-مسابقات-کوتاه-ببر-بیگ-اسکرین-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعضای-sag-aftra-قرارداد-جدید-نتفلیکس-را-تصویب-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کیک-پالمر-مجری-جوایز-بازیگر-sag-aftra/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابرت-داونی-جونیور-ستاره-انتقام-جویان-روز-قیامت-هشدار-دوشنبه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستارگان-دون-قسمت-سوم-آنیا-تیلور-جوی-تیموتی-شالامه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
