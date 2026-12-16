@@ -81,6 +81,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ساعات-خاموشی-برق-خانگی-بیشتر-می-شود-معاون-وزیر-نیرو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حباب-اعتراض-حقوق-ترنس-ها-در-کنار-فرش-قرمز-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جریان-های-نزدیک-به-جمهوری-اسلامی-در-عراق-به-انحلال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فصل-سوم-سریال-جنایی-خام-به-زودی-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-سهیل-عربی-برای-اجرای-حکم-پنج-سال-حبس-تعزیری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مصطفی-تاج-زاده-در-زندان-اوین-ممنوع-الملاقات-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -441,6 +441,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-اینجا-هدایای-مورد-علاقه-ما-در-حال-فروش-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هکرهای-کره-شمالی-رکورد-7-4-میلیارد-دلار-ارز-دیجیتال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نوار-صوتی-هوشمند-اولترا-برتر-bose-در-حال-حاضر-42/</loc>
+    <loc>https://recart.ir/news/گوگل-با-پرداخت-1-میلیارد-دلار-موافقت-می-کند-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-خرید-اینترنتی-تا-رزرو-سفر-برنامه-بزرگ-اوپن-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تماشا-کنید-فوران-خیره-کننده-زبانه-ای-به-شکل-اژدها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جهان-به-سمت-خودروهای-۴۸-ولتی-می-رود-ایران-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,22 +791,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محدودیت-۷۰-سی-سی-موتورسواری-زنان-اصلاح-شد-از-هوندا/</loc>
+    <loc>https://recart.ir/news/ناظران-نامحسوس-راهکار-فدراسیون-فوتبال-برای-جلوگیری-از-فحاشی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تحول-در-آنتروپیک-با-۴۳-هزار-ایجنت-تعداد-عامل-های/</loc>
+    <loc>https://recart.ir/news/دولت-بریتانیا-مدل-بودجه-آینده-بی-بی-سی-را-تعیین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مازراتی-برای-بقا-دست-به-دامن-موتور-v8-و-چینی/</loc>
+    <loc>https://recart.ir/news/امینم-بیش-از-400-میلیون-واحد-دارای-گواهینامه-riaa-شامل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نحوه-پرداخت-از-محصول-ریمیکس-موسیقی-هوش-مصنوعی-spotify-چگونه/</loc>
+    <loc>https://recart.ir/news/doechii-s-label-tde-به-شکایت-gotye-پاسخ-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/غیرانتفاعی-آسیای-جنوبی-1497-بورسیه-اجرایی-موسیقی-و-بازوهای-روزنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چارلز-ریوکین-برای-دو-سال-دیگر-در-mpa-لابیست-برتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رایلی-گرین-به-عنوان-بازی-در-فضای-باز-سری-nhl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیزنی-شروع-به-پخش-می-کند-اولین-پخش-برای-spectacle/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دالی-پارتون-جایزه-پس-از-مرگ-را-به-افتخار-حمایت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اد-هلمز-میزبان-سریال-اصلی-جدید-برای-cnn-اختصاصی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فلج-انتخاب-بینندگان-غرق-در-گزینه-های-تلویزیونی-ممکن-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/nbcu-قصد-دارد-به-تبلیغ-کنندگان-کمک-کند-تا-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوید-کورنزوت-در-مورد-آقای-شدن-بی-ربط-مرور-درام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
