@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پایان-سال-۲۰۲۶-برای-هاوسن-مدافع-رئال-مادرید-تا-ژانویه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارگردان-تبعیدی-روس-آندری-زویاگینتسف-شهروندی-مولداوی-را-دریافت-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -836,12 +841,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نام-های-بلند-بلند-کوین-لیپسون-مدیر-ارشد-اجرایی/</loc>
+    <loc>https://recart.ir/news/برگزیدگان-جوایز-فیلم-پالم-اسپرینگز-ستاره-عشق-احتمالی-جئون-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/jimmy-kimmel-live-یک-سال-دیگر-در-abc-قفل-می/</loc>
+    <loc>https://recart.ir/news/jimmy-kimmel-live-در-یک-سال-دیگر-در-abc-قفل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نام-های-بلند-بلند-کوین-لیپسون-مدیر-ارشد-اجرایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمی-کیمل-بالاخره-با-دیزنی-قرارداد-جدیدی-امضا-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایسا-بریونز-کریس-پرفتی-سوزانا-فلود-و-تره-اسکات-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرزمین-کیکویو-برنده-جایزه-برجسته-مستند-بلند-و-تماشاگران-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
