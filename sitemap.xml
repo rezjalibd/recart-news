@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-محرومیت-زنان-تا-تغییر-ورزشگاه-بازی-تراکتور-و-نساجی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تهدید-به-خونریزی-در-عراق-نیابتی-های-سپاه-قدس-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زنی-که-شوهرش-را-کشته-بود-با-جا-زدن-خود/</loc>
+    <loc>https://recart.ir/news/آیا-کریسمس-و-سنت-های-مسیحی-اروپا-زیر-حمله-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دختر-چهار-ساله-اندونزیایی-و-رابطه-عجیبش-با-مار-پیتون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شش-کشور-با-امضای-توافق-نامه-مسیر-ترامپ-پروژه-مهم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریسمس-برای-همه-شاد-نیست-یکی-از-هر-۵-بزرگسال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خرید-قسطی-از-خودرو-و-مسکن-به-پوشاک-و-کفش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +531,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-یکتانت-از-بلک-فرایدی-۱۴۰۵-پیشتازی-کسب-وکارهای-مالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-پس-از-تسویه-حقوقی-چند-میلیارد-دلاری-خود-فاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/موشک-را-فراموش-کنید-شرط-بزرگ-بعدی-تسلا-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نوسازی-زیرساخت-های-سازمانی-برای-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مرکز-داده-بزرگ-متا-شروعی-دشوار-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,46 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/gen-z-در-مقابل-gen-alpha-چگونه-نوجوانان-و-بزرگسالان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سلین-دیون-یک-مستند-دیگر-را-در-آمازون-می-سازد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وکیل-لینکلن-تاریخ-اکران-را-برای-فصل-پنجم-و-پایانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/wga-east-فارغ-التحصیلان-آکادمی-showrunner-2026-را-نشان-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چیس-اینفینیتی-من-می-توانم-رویاهای-جدید-بنویسم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رودخانه-عرفانی-کلینت-ایستوود-اولین-نمایش-4k-ultra-hd-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-به-من-مقداری-سوگا-بده-شخصیت-تاراجی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-سینمای-rai-می-گوید-رستاخیز-مسیح-مل-گیبسون-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/judas-priest-تاریخ-های-تور-آمریکای-شمالی-2027-only-the/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ممکن-است-یک-کره-جدید-به-اورلاندو-بیاید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sphere-universal-resorts-eyeing-orlando-venue/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/downstate-جنجالی-برادوی-که-یک-ماه-در-اوایل-ژانویه-بسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/downstate-در-ماه-ژانویه-در-برادوی-بسته-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-sphere-به-orlando-می-آید-nbcuniversal-در-حال-توسعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sphere-entertainment-و-یونیورسال-اورلاندو-از-طرحی-برای-ساخت-مکانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/liminal-یک-فیلم-اتمسفریک-diy-است-که-به-سبک-چریکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میشل-هازاناویسیوس-استفاده-از-هوش-مصنوعی-در-ساخت-دست-سوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رازهای-ساحلی-با-بازی-الکس-جنینگز-و-جک-داونپورت-جنایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
