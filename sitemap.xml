@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شمار-روزنامه-نگاران-زندانی-در-ایران-طی-یک-سال-بیش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشدار-درباره-زوال-بافت-تاریخی-تهران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دفتر-محمد-خاتمی-او-از-اصل-ولایت-فقیه-دفاع-کرده/</loc>
+    <loc>https://recart.ir/news/اجلاس-گروه-۲۰-ایران-اوکراین-هوش-مصنوعی-و-تجارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واکسن-اچ-پی-وی-چیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افشای-یادداشت-سفیر-بریتانیا-در-آمریکا-خصومت-شخصی-ترامپ-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خرید-با-هوش-مصنوعی-مشکل-نامرتب-و-شاید-برای-تجارت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایالات-سوئ-a-i-شرکت-های-بیش-از-فعالیت-فوق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-از-اطلاعات-خصوصی-خود-در-برابر-هکرها-محافظت-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-هکرها-عمیق-ترین-اسرار-شما-را-می-دزدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
