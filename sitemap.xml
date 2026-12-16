@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادامه-اعتراضات-دانشجویی-به-تخلیه-خوابگاه-ها-تهدید-به-اخراج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دبیرکل-شورای-همکاری-خلیج-فارس-خواستار-اعتمادسازی-از-سوی-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرواز-اخراج-گروهی-از-مهاجران-ایرانی-از-آمریکا-در-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تایید-حکم-زندان-خواهر-و-برادر-میلاد-سعیدیان-جو-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-۸۰-نفر-بر-اثر-آنفلوانزا-در-ایران-رد-پیشنهاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتراض-کاسبان-مشهد-به-محدودیت-ساعت-کار-با-تهدید-فرماندار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سقوط-۵۰-درصدی-سهام-انویدیا-گزارش-های-جدید-از-روابط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلتر-بی-امضا-و-تعیین-تکلیف-شرعی-برای-گیمرها-جی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ما-اراده-وارن-بافت-را-بررسی-کردیم-و-پسر-صرفه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سهام-انویدیا-پس-از-اوج-با-گزارش-روابط-تازه-هوانگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اختلاف-نظر-قضات-درباره-جرم-بودن-دسترسی-پدر-به-اطلاعات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-سرعت-ssd-شما-ممکن-است-در-حین-انتقال-فایل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ال-جی-فناوری-بعدی-micro-rgb-تلویزیون-خود-را-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
