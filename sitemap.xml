@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زنی-که-شوهرش-را-کشته-بود-با-جا-زدن-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-گروهی-از-مهاجران-ایرانی-را-با-هدف-بازگرداندن-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هشدار-درباره-تخریب-زاگرس-معدن-کاوی-منابع-آب-غرب-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طراح-افسانه-ای-بنز-معماری-ب-ام-و-سری-۳/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -456,6 +456,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روزی-که-ترانزیستور-جهان-را-کوچک-کرد-۲۵-آذر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جف-دین-کهنه-کار-گوگل-به-دنبال-ارزش-گذاری-۲۲/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-حرفه-تدریس-خود-را-به-مدرسه-جهانی-برای-کودک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-شرکت-آمریکایی-را-رها-کردم-و-برای-مدرسه-شیرینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کیک-پالمر-مجری-جوایز-بازیگر-sag-aftra/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رابرت-داونی-جونیور-ستاره-انتقام-جویان-روز-قیامت-هشدار-دوشنبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-کامبک-حفار-وایلد-وود-تاریخ-انیمیشن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پارک-های-دیزنی-برای-تعطیلات-بهاری-اینجا-محل-اقامت-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
