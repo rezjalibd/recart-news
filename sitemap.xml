@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کریسمس-برای-همه-شاد-نیست-یک-نفر-از-هر-پنج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چگونه-سرماخوردگی-آنفلوانزا-و-کرونا-را-از-یکدیگر-تشخیص-دهیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روسیه-و-اوکراین-با-میانجی-گری-آمریکا-و-امارات-هزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بی-بی-سی-۱۹-زن-مالک-مشترک-باشگاه-وستهم-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جف-دین-کهنه-کار-گوگل-به-دنبال-ارزش-گذاری-۲۲/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هیلتون-ها-بیش-از-یک-قرن-است-که-سرفصل-اخبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پول-نقد-داشته-باشید-و-اقلام-ضروری-ذخیره-کنید-کانادا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کاوشگر-ناسا-ساختار-هلیوسفر-را-نشان-می-دهد-که-قبلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/می-توانید-اکنون-بخرید-بعدا-پرداخت-کنید-از-طریق-apple/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-با-مشکل-شلوغ-کاری-مواجه-شده-اند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
