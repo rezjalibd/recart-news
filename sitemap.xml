@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شناسایی-ده-ها-سیگنال-لرزه-ای-هفته-ها-پیش-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قیمت-لپ-تاپ-امروز-۲۵-آذر-رشد-سرسام-آور-لپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چطور-با-ایجنت-های-هوش-مصنوعی-پروژه-های-پیچیده-بسازیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-lyria-4-گوگل-با-کنترل-های-بیشتر-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
