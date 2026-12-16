@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محاکمه-غیابی-و-صدور-احکام-حبس-برای-۱۴-معترض-زندانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلیس-راهور-حجاب-ایمنی-قدرت-موتورسیکلت-سه-خط-قرمز-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سپاه-مدعی-توقیف-یک-شناور-بدون-سرنشین-آمریکا-در-تنگه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلمب-۶-باشگاه-ورزشی-زنان-در-یزد-به-دلیل-تخلفات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تامی-رابینسون-فعال-راست-افراطی-پس-از-آزار-و-اذیت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مطالعه-نشان-می-دهد-که-دیتاسنترهای-جدید-گازسوز-ایالات-متحده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/chatgpt-به-مردی-در-مبارزه-با-airbnb-کمک-کرد-اما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تامی-رابینسون-فعال-راست-افراطی-از-زندان-نجات-یافته-پس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,22 +786,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-مطالعه-نشان-می-دهد-که-دیتاسنترهای-گازی-جدید-ایالات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/من-به-کسی-خیانت-نکردم-میرا-موراتی-در-مورد-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تغذیه-کننده-پرندگان-هوشمند-برای-پرنده-حیاط-خلوت-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-۳۵۹-کیلومتری-برد-خودرو-در-پنج-دقیقه-فناوری-شارژ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
