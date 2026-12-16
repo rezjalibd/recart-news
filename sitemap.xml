@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تغییر-محل-دیدار-تراکتور-و-نساجی-پس-از-ممنوعیت-حضور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-دست-رفتن-بیش-از-۴۸-پهپاد-ریپر-آمریکا-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۶-فعال-صنفی-معلمان-در-استان-کردستان-احضار-و-بازجویی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۲۵-آذر-روز-مادر-سالگرد-اقدام-برای-محافظت-از-جان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-nvidia-a-i-چین-جدا-شوید-شرکت-ها-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-سیری-هوم-پاد-مینی-2-را-هوشمندتر-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-برای-استفاده-از-محتوای-نیویورک-تایمز-در-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روسای-نتفلیکس-کانادا-در-مورد-آنچه-بعد-از-جاش-هارتنت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ممکن-است-یک-کره-جدید-به-اورلاندو-بیاید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیدار-مرلین-مونرو-با-کوروساوا-آکیرا-در-رمان-اندو-تومویا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-فیلم-برلین-برای-جشن-گاس-ون-سنت-با-خرس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
