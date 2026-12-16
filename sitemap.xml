@@ -876,6 +876,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جاستین-کورزل-و-پنه-لوپه-مک-دونالد-تهیه-کننده-جایگزین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لاکس-پرت-ستاره-هری-پاتر-درباره-مسائل-پدر-دراکو-مالفوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقدهای-انتقام-جویان-روز-رستاخیز-این-چیزی-است-که-منتقدان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fuerza-regida-pisteando-con-la-regida-vol-4-اولین-آلبوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
