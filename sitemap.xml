@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نمی-خواهم-بخشی-از-این-ماجرا-باشم-افسر-نیروی-هوایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-محرومیت-زنان-تا-تغییر-ورزشگاه-بازی-تراکتور-و-نساجی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پشت-پرده-تخلیه-خوابگاه-ها-در-آستانه-دی-ماه-مدیریت/</loc>
+    <loc>https://recart.ir/news/هنر-سنگی-باستانی-آسیای-مرکزی-هزاران-حکاکی-که-هنوز-ثبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشف-رازهای-پنهان-باستان-شناسی-قطر-حک-شده-بر-ماسه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعلام-آمادگی-دوبارۀ-زلنسکی-برای-کناره-گیری-در-ازای-صلح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-روی-تک-تک-ورودی-های-کوه-کلنگ-انواع-دوربین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشار-اسناد-محرمانه-دوران-بوش-ادعای-نگهبانی-از-جسد-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنترل-اجاره-در-اروپا-چه-کسی-میزان-و-دفعات-افزایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/خرید-قسطی-از-خودرو-و-مسکن-به-پوشاک-و-کفش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +531,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/playdate-قیمت-30-دلاری-را-کاهش-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نوار-صوتی-هوشمند-اولترا-برتر-bose-در-حال-حاضر-42/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گزارش-یکتانت-از-بلک-فرایدی-۱۴۰۵-پیشتازی-کسب-وکارهای-مالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پابلو-توره-از-mrbeast-نصیحت-دریافت-کرد-و-آن-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-هفته-برای-صنعت-خودرو-هفته-بدی-بوده-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ادوبی-به-کاربران-فتوشاپ-و-لایت-روم-اجازه-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/روبات-های-تحویل-دهنده-avride-در-حال-تسلط-بر-جرسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-زهره-با-وجود-فاصله-بیشتر-از-خورشید-از-عطارد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپیک-گیمز-هوش-مصنوعی-می-تواند-یک-بازی-در-حد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ژنو-ویپ-های-کوکائین-را-در-اختیار-افراد-معتاد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مهندسان-هوش-مصنوعی-را-مانند-گیاه-پرورش-می-دهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-با-هوش-مصنوعی-مشکل-نامرتب-و-شاید-برای-تجارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایالات-سوئ-a-i-شرکت-های-بیش-از-فعالیت-فوق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شریل-کرو-امیلو-هریس-و-جیسون-ایزبل-از-فرماندار-تنسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/الین-مک-میلیون-شلدون-فیلم-ساز-کینگ-زغال-سنگ-برنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میک-جگر-ممکن-است-یک-تور-نادر-انفرادی-راه-اندازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/beyond-dunesday-the-war-for-imax-screens-heats-up-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-ایند-ناوارت-هالیوود-را-در-شش-ماه-تسخیر-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آندری-زویاگینتسف-برنده-جایزه-بزرگ-کن-در-متروگراف-نیویورک-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-پیگیری-سلین-دیون-برای-نمایش-در-پرایم-ویدیو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/gen-z-در-مقابل-gen-alpha-چگونه-نوجوانان-و-بزرگسالان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -942,41 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/judas-priest-تاریخ-های-تور-آمریکای-شمالی-2027-only-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-sphere-به-اورلاندو-می-آید-مکان-برگزاری-18000-صندلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-فیلمبرداری-تلماسه-قسمت-سوم-مجارستان-پس-از-افزایش-انگیزه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mae-estes-در-حال-رهبری-احیای-کشور-خود-در-دهه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/10-داستان-بزرگ-موسیقی-بریتانیا-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیبی-بریجرز-مخفیانه-یک-آلبوم-نمایشی-57-دقیقه-ای-آخر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/روسای-نتفلیکس-کانادا-در-مورد-آنچه-بعد-از-جاش-هارتنت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممکن-است-یک-کره-جدید-به-اورلاندو-بیاید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
