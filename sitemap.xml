@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-در-دیپلماسی-با-ایران-باز-است-اما-ترامپ-تمام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-احساس-می-کنم-زلنسکی-توافق-صلح-نمی-خواهد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-سرماخوردگی-آنفلوانزا-و-کرونا-را-از-یکدیگر-تشخیص-دهیم/</loc>
+    <loc>https://recart.ir/news/دفاع-طراح-مصوبه-مقابله-با-نفوذ-از-امنیتی-کردن-ارتباطات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تأمین-اجتماعی-ایتالیا-خواستار-دریافت-۷۰۰-میلیون-یورو-حق-بیمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/یک-بنیانگذار-چینی-در-کالیفرنیا-که-در-حال-خروج-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-افزایش-۶۰-درصدی-حقوق-را-تصویب-کرد-وزیر-کار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تامی-رابینسون-فعال-راست-افراطی-از-زندان-نجات-یافته-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/وکیل-او-chatgpt-است-چه-زمانی-می-تواند-مدارک-محرمانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اینترنت-ماهواره-ای-استارلینک-در-سوریه-فعال-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/افزایش-۳۵۹-کیلومتری-برد-خودرو-در-پنج-دقیقه-فناوری-شارژ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کپک-لجن-چه-چیزی-می-تواند-در-مورد-هوش-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-معاملات-لپ-تاپ-2026-5-برنده-که-خودم-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-بنیانگذار-اپلیکیشن-دوستیابی-که-افراط-گرایان-راست-می-خواهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
