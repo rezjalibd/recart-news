@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-سرماخوردگی-آنفلوانزا-و-کرونا-را-از-یکدیگر-تشخیص-دهیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بیانیه-پایانی-گروه-۲۰-تأکید-بر-آزادی-کشتیرانی-در-تنگه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسیه-و-اوکراین-با-میانجی-گری-آمریکا-و-امارات-هزار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دولت-لبنان-در-پانزدهمین-روز-اعتراضات-حزب-الله-کوتاه-نمی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیمی-دورنان-می-گوید-که-بدشکلی-بدن-برای-تمام-زندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برجسته-ترین-مرگ-های-هالیوود-در-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عشق-ممکن-فیلمنامه-درام-لی-چانگ-دونگ-را-بخوانید-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماریا-کری-دلیل-بله-گفتن-به-سوپر-باول-را-فاش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
