@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آژانس-دارویی-اتحادیه-اروپا-از-۲۰۲۷-بروشور-واکسن-ها-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریسمس-برای-همه-شاد-نیست-یک-نفر-از-هر-پنج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شنا-و-سونا-با-بلیط-هشت-یورویی-در-قلب-معماری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپا-صدر-فهرست-۲۰-هتل-لوکس-تازه-تاسیس-جهان-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رابرت-داونی-جونیور-ستاره-انتقام-جویان-روز-قیامت-هشدار-دوشنبه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ستارگان-دون-قسمت-سوم-آنیا-تیلور-جوی-تیموتی-شالامه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پارک-های-دیزنی-برای-تعطیلات-بهاری-اینجا-محل-اقامت-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امضا-الی-گولدینگ-بعد-از-17-سال-به-لیبل-جدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
