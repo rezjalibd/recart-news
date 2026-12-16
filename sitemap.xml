@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تصمیم-ناشنوای-دیگری-تمپر-ترپ-می-گوید-آلبانیز-از-آهنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متا-پس-از-حذف-instinct-واتس-اپ-muse-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-از-lyria-4-به-نام-نانو-موز-موسیقی-رونمایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-وارد-مشارکت-محتوای-هوش-مصنوعی-با-گوگل-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
