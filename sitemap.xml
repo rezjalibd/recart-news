@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کمیته-حفاظت-از-روزنامه-نگاران-شمار-روزنامه-نگاران-زندانی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۲۵چهره-فرهنگی-و-اجتماعی-کردستان-خواستار-محاکمه-عاملان-مرگ-اهورا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مامور-گشت-مرزی-متهم-به-قتل-در-قتل-الکس-پرتی/</loc>
+    <loc>https://recart.ir/news/عربستان-سعودی-سال-۲۰۳۰-میزبان-گروه-۲۰-خواهد-بود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استرالیا-دادن-آبجو-به-گوزن-های-شمالی-در-گرمای-تابستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سوئد-حمله-مرگبار-به-یک-مدرسه-را-به-عنوان-اقدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوان-کیفری-بین-المللی-از-اتحادیه-اروپا-خواست-در-برابر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برخورد-دو-هواپیما-در-فرودگاه-جان-اف-کندی-نیویورک-سه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سباستین-وانیچک-کارگردان-مردگان-شیطانی-می-سوزند-فیلم-بعدی-بیگانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هری-پاتر-و-سنگ-فیلسوف-برای-اولین-بار-به-زبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سیتا-قهرمان-رامایانا-فیلم-بلند-سینمایی-نیرجا-کارگردان-آریا-رام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-راکی-بازی-می-کنم-از-طریق-لنز-آنا-سوفیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
