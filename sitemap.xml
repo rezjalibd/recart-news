@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وزیر-کشور-پیشین-اسپانیا-به-بیش-از-۱۲-سال-زندان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جریان-های-نزدیک-به-جمهوری-اسلامی-در-عراق-به-انحلال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گزارش-شهروندان-از-تشدید-اختلال-اینترنت-در-شهرهای-مختلف-ایران/</loc>
+    <loc>https://recart.ir/news/چینی-ها-در-راه-فرمول-یک-byd-جیلی-یا-شیائومی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چک-لیست-پیشنهادی-دولت-کانادا-به-شهروندان-برای-اختلالات-دیجیتال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/electronic-arts-تحت-عنوان-new-company-savvy-entertainment-به-گروه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تسلا-با-تغییر-نام-سیستم-خودران-خود-مجوز-رانندگی-بدون/</loc>
+    <loc>https://recart.ir/news/دیجی-پی-به-اعضای-انجمن-فارغ-التحصیلان-دانشگاه-شریف-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قطر-بیشتر-واحدهای-سالم-گاز-طبیعی-مایع-را-از-سر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عربستان-سعودی-سال-۲۰۳۰-میزبان-گروه-۲۰-خواهد-بود/</loc>
+    <loc>https://recart.ir/news/سارا-باریلز-از-اهدای-یک-میلیون-دلاری-به-سازمان-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمایت-۲۰-میلیارد-دلاری-ترامپ-از-آرژانتین-بدون-اعلام-عمومی/</loc>
+    <loc>https://recart.ir/news/دانلود-تصاحب-ربات-اینترنت-و-معرفی-ai-work/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پنج-نفر-در-کنیا-بر-اثر-خوردن-گوشت-اسب-آبی/</loc>
+    <loc>https://recart.ir/news/ربات-ها-اینترنت-را-تسخیر-کرده-اند-داده-ها-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چهار-ایالت-آمریکا-برای-توقف-توسعه-هوش-مصنوعی-پیشرفته-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-بیش-از-۲۰۰-آسیب-پذیری-امنیتی-را-در-مک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محدودیت-۷۰-سی-سی-موتورسواری-زنان-اصلاح-شد-از-هوندا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تحول-در-آنتروپیک-با-۴۳-هزار-ایجنت-تعداد-عامل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مازراتی-برای-بقا-دست-به-دامن-موتور-v8-و-چینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -752,41 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیترویت-نمی-تواند-برای-همیشه-از-خودروهای-چینی-پنهان-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ژنو-ویپ-های-کوکائین-را-در-اختیار-افراد-معتاد-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مهندسان-هوش-مصنوعی-را-مانند-گیاه-پرورش-می-دهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خرید-با-هوش-مصنوعی-مشکل-نامرتب-و-شاید-برای-تجارت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایالات-سوئ-a-i-شرکت-های-بیش-از-فعالیت-فوق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-داده-بزرگ-متا-شروعی-دشوار-دارد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیریت-هوشمند-تماس-های-ناشناس-قابلیت-جدید-واتساپ-برای-کاربران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-آزمایش-خون-برای-غربالگری-هم-زمان-حدود-۱۰۰-نوع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
