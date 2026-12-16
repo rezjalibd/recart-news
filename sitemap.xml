@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتقال-همراه-با-ضرب-وشتم-مرتضی-پروین-از-اوین-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قالیباف-جنگ-با-آمریکا-بر-سر-بود-و-نبود-جمهوری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کمیته-حفاظت-از-روزنامه-نگاران-شمار-روزنامه-نگاران-زندانی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نخست-وزیر-ایتالیا-نقاشی-های-دخترش-را-به-رهبران-کره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -267,6 +267,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمایش-ترامپ-ی-جنجالی-هیأت-نظارت-فولکس-واگن-با-احداث/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-شرکت-ها-نباید-از-هوش-مصنوعی-برای-اخراج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تغییرات-اینستاگرام-برای-نوجوانان-در-آمریکا-استفاده-به-۲-ساعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/fremantle-نمایش-های-جیمی-الیور-را-به-هلند-استرالیا-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبادل-اسرا-بین-روسیه-و-اوکراین-ادامه-دارد-آزادی-۳/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-و-هند-توافق-تجاری-تاریخی-برای-بازار-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +427,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۱۱میلیارد-بار-نمایش-تبلیغات-یکتانت-در-بلک-فرایدی-۱۴۰۵-چگونه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -497,6 +502,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیجی-پی-به-اعضای-انجمن-فارغ-التحصیلان-دانشگاه-شریف-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/south-park-فصل-30-مجموعه-10-قسمت-برای-سال-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جری-کاردیناله-مغولی-که-رسانه-ها-را-خورد/</loc>
+    <loc>https://recart.ir/news/openai-فکر-می-کند-که-عوامل-هوش-مصنوعی-باید-ساده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-وجود-افت-قیمت-عمده-فروشی-خانوارهای-اتحادیه-اروپا-در/</loc>
+    <loc>https://recart.ir/news/معمای-اسب-های-آبی-ماداگاسکار-جانورانی-که-شنا-بلد-نیستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-عامل-جدید-هوش-مصنوعی-کلود-را-امتحان-کردم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-تصرف-اینترنت-تا-انقلاب-پزشکی-مدیرعامل-آنتروپیک-برای-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماجرای-شکستن-رمز-بیت-کوین-چیست-و-چه-چیزی-واقعا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,27 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نوسازی-زیرساخت-های-سازمانی-برای-هوش-مصنوعی/</loc>
+    <loc>https://recart.ir/news/سلین-دیون-در-مستند-دیگری-بازی-خواهد-کرد-این-بار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چهار-ایالت-از-غول-های-هوش-مصنوعی-ایالات-متحده-و/</loc>
+    <loc>https://recart.ir/news/south-park-به-نام-اصلی-بازگشت-مجموعه-های-2027-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متا-به-زودی-نوجوانان-را-به-دو-ساعت-پیمایش-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/skydive-chatgpt-یک-چشم-انداز-وحشی-از-آینده-کامپیوتر-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلفن-های-گلکسی-سامسونگ-می-توانند-تماس-های-شما-را/</loc>
+    <loc>https://recart.ir/news/السینور-فیلمنامه-ای-را-بخوانید-که-وقایع-نگاری-آخرین-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-جستجوی-کلاریسا-آری-و-چوکو-اسیری-برای-سرپرستی-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استیو-جونز-گیتاریست-sex-pistols-در-بیمارستان-بستری-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/doechii-s-label-tde-به-شکایت-gotye-پاسخ-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/stick-توسط-apple-tv-برای-فصل-3-تمدید-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
