@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-زمستان-سخت-دیگر-در-ایران-کسری-انرژی-یا-هرج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/احضار-سمیرا-صفا-همسر-خسرو-علیکردی-به-اداره-اطلاعات-مشهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مرگ-مشکوک-آرمان-بهرامی-سرباز-وظیفه-در-روانسر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مامور-مهاجرت-به-قتل-در-قتل-الکس-پرتی-متهم-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-نمایش-هری-پاتر-hbo-از-طرفداران-خود-می-خواهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشریح-نقش-نیروی-قدس-سپاه-در-شبکه-حملات-تروریستی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تلاش-برای-حفظ-منافع-اقتصادی-سفر-مدیران-رئال-مادرید-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پاسخ-مورینیو-به-انتقادها-در-رئال-مادرید-چرا-از-آرتتا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +877,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هری-پاتر-و-سنگ-فیلسوف-برای-اولین-بار-به-زبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-راکی-بازی-می-کنم-از-طریق-لنز-آنا-سوفیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-یک-فاجعه-فرماندار-موقت-کالیفرنیا-می-تواند-یک-نماینده-070af7/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقدهای-انتقام-جویان-روز-رستاخیز-این-چیزی-است-که-منتقدان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
