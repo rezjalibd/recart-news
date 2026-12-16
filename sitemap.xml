@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تهدید-به-خونریزی-در-عراق-نیابتی-های-سپاه-قدس-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دستور-انحلال-سه-تیپ-حشدالشعبی-وزارتخانه-های-دفاع-و-کشور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تغییر-محل-دیدار-تراکتور-و-نساجی-پس-از-ممنوعیت-حضور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آمریکا-گروهی-از-مهاجران-ایرانی-را-با-هدف-بازگرداندن-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۶-فعال-صنفی-معلمان-در-استان-کردستان-احضار-و-بازجویی/</loc>
+    <loc>https://recart.ir/news/قرار-است-برج-مخابراتی-بی-تی-لندن-به-عنوان-هتلی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریسمس-برای-همه-شاد-نیست-یکی-از-هر-۵-بزرگسال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پایان-اجلاس-گروه-۲۰-با-اختلاف-بر-سر-اوکراین-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -901,6 +901,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/the-sphere-به-اورلاندو-می-آید-مکان-برگزاری-18000-صندلی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مرکز-فیلمبرداری-تلماسه-قسمت-سوم-مجارستان-پس-از-افزایش-انگیزه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کیت-هرینگتون-می-گوید-برچسب-heartthrob-تحقیرآمیز-است-و-برخی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیبی-بریجرز-ده-ها-دموی-آخر-هفته-گمشده-را-منتشر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
