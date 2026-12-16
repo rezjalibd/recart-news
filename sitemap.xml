@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-های-سیاسی-و-نظامی-جمهوری-اسلامی-آمریکا-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تاخیر-در-تامین-واکسن-به-افزایش-موارد-آنفلوآنزا-در-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجتبی-خامنه-ای-و-مرجعیت-آیا-ساختار-قدرت-در-جمهوری/</loc>
+    <loc>https://recart.ir/news/خانوارهای-اتحادیه-اروپا-در-۲۰۲۷-با-قبوض-رکوردی-گاز-روبه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/زلنسکی-اگر-با-کناره-گیری-ام-جنگ-تمام-شود-می/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۲۵-آذر-۱۴۰۵-۱۶-دسامبر-۲۰۲۶---نیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-فروش-تعطیلات-mint-mobile-قبض-تلفن-خود-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/deepfake-و-ai-slop-از-جمله-اصطلاحات-جدیدی-هستند-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-مطالعه-نشان-می-دهد-که-دیتاسنترهای-گازی-جدید-ایالات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-به-کسی-خیانت-نکردم-میرا-موراتی-در-مورد-ساخت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-تغذیه-کننده-پرندگان-هوشمند-برای-پرنده-حیاط-خلوت-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزایش-۳۵۹-کیلومتری-برد-خودرو-در-پنج-دقیقه-فناوری-شارژ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اختلاف-نظر-قضات-درباره-جرم-بودن-دسترسی-پدر-به-اطلاعات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گالیله-معرفی-شد-تمام-مکالمه-های-چت-جی-پی-تی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازی-gta-6-برای-اولین-بار-تخفیف-خورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پرورش-غله-ای-۸هزار-ساله-با-سه-برابر-آهن-بیشتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیفون-۲۰-پرو-مکس-بدنه-ای-از-جنس-شیشه-تیتانیوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کیت-هرینگتون-می-گوید-برچسب-heartthrob-تحقیرآمیز-است-و-برخی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیبی-بریجرز-ده-ها-دموی-آخر-هفته-گمشده-را-منتشر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتصاب-رئیس-موسسه-فیلم-جدید-پایگاه-فیلمبرداری-تلماسه-مجارستان-192/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سباستین-وانیچک-کارگردان-مردگان-شیطانی-می-سوزند-فیلم-بعدی-بیگانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
