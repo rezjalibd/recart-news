@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/حمله-دوباره-قلعه-نویی-به-منتقدان-عده-ای-شرایط-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخست-وزیر-ایتالیا-نقاشی-های-دخترش-را-به-رهبران-کره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هواپیمایی-اتریش-نخستین-شرکت-اروپایی-با-پرواز-بدون-توقف-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اجلاس-گروه-۲۰-ایران-اوکراین-هوش-مصنوعی-و-تجارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دسترسی-عمومی-ممنوع-گوگل-از-هوش-مصنوعی-امنیتی-جمنای-تیتانیوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/openai-فکر-می-کند-که-عوامل-هوش-مصنوعی-باید-ساده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اپیک-گیمز-هوش-مصنوعی-می-تواند-یک-بازی-در-حد/</loc>
+    <loc>https://recart.ir/news/25-بهترین-آلبوم-رپ-سال-2026-انتخاب-کارکنان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میراندا-کازگرو-به-چارلی-و-مارتین-شین-در-کمدی-amc/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیش-از-avengers-doomsday-joopiter-فارل-روی-یادگاری-های-کمیک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریس-جانسینگ-پس-از-سال-ها-ارائه-اخبار-به-بینندگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/stick-برای-فصل-3-در-apple-tv-قبل-از-پایان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صنعت-موسیقی-بالاخره-سوالات-درستی-درباره-موسیقی-هوش-مصنوعی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-جستجوی-کلاریسا-آری-و-چوکو-اسیری-برای-سرپرستی-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
