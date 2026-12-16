@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۲۵چهره-فرهنگی-و-اجتماعی-کردستان-خواستار-محاکمه-عاملان-مرگ-اهورا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۳روز-پس-از-انصراف-مجتبی-خامنه-ای-جامعه-مدرسین-مرجعیتش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بحران-دفن-زباله-های-بیمارستانی-در-ایران-تهدید-منابع-آب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-زمستان-سخت-دیگر-در-ایران-کسری-انرژی-یا-هرج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مامور-گشت-مرزی-متهم-به-قتل-در-قتل-الکس-پرتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعلام-نتایج-انتخابات-نصر-تهران-ائتلاف-نصر-پویا-پیروز-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیموتی-باسفیلد-ناامید-پس-از-رد-اتهامات-سوء-استفاده-جنسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مامور-مهاجرت-به-قتل-در-قتل-الکس-پرتی-متهم-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیشنهاد-معاون-وزیر-ارتباطات-دریافت-پروانه-aisp-برای-فروش-محصولات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فعالیت-مدارس-و-ادارات-اول-دی-با-۲-ساعت-تاخیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ایکس-باکس-از-مایکروسافت-جدا-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-قابلیت-کنترل-کامپیوتر-با-هوش-مصنوعی-جمنای-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جادوی-گوگل-هوش-مصنوعی-lyria-4-زمزمه-های-شما-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپلیکیشن-ویندوز-ایجنت-هوش-مصنوعی-muse-متا-از-راه-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-در-صدها-مقاله-علمی-داده-جعلی-کشف-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قابلیت-کنترل-کامپیوتر-با-هوش-مصنوعی-جمینای-در-مک-رایگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
