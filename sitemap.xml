@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کسی-این-آتش-را-روشن-کرده-آمازونیا-همچنان-می-سوزد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-تمپست-ممکن-است-آخرین-جنگنده-ای-باشد-که-انسان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شهرداری-کرج-در-حال-برچیدن-سقف-فضای-باز-کافه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-ملل-روسیه-از-مدارس-برای-از-بین-بردن-هویت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-خواستار-دیدار-مستقیم-پوتین-و-زلنسکی-برای-پایان-جنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقاد-تند-رهبران-اروپا-از-پوتین-در-نشست-گروه-۲۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هفت-ماه-پس-از-تک-خوانی-زنان-رییس-موزه-هنرهای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دو-سال-بعد-از-جنجال-تعیین-جنسیت-در-المپیک-ثبت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +867,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقد-و-بررسی-give-me-some-sugah-taraji-p-henson/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیموتی-باسفیلد-پس-از-رد-ادعاهای-آلبوکرکی-da-بار-دیگر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتهامات-سوء-استفاده-جنسی-از-کودکان-تیموتی-باسفیلد-در-نیومکزیکو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-عینک-های-پرفروش-متا-به-علاوه-مورد-علاقه-اپرا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
