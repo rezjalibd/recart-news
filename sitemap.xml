@@ -216,7 +216,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پرداخت-کمک-هزینه-ماهانه-۳-میلیون-تومانی-به-بازنشستگان-تامین/</loc>
+    <loc>https://recart.ir/news/اتاق-دیجیتال-تهران-رونمایی-شد-خدمات-اتاق-بازرگانی-پایتخت-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ندچاتای-آگنونه-در-مولیز-جنوب-ایتالیا-آیین-های-انقلاب-زمستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حمله-پهپادی-به-جشن-محلی-در-کلمبیا-بیش-از-۵۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/غار-جشنواره-ای-فالکنبورخ-درون-بزرگ-ترین-بازار-کریسمس-زیرزمینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خشن-ترین-منتقد-املاک-و-مستغلات-می-خواهد-مشاغل-ملکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/grand-theft-auto-vi-در-ps5-برای-اولین-بار-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ترامپ-از-گفت-وگو-درباره-مهار-هوش-مصنوعی-استقبال-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -627,6 +627,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هاست-وردپرس-هاست-پربازدید-یا-سرور-مجازی-کدام-در-اوج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هم-بنیان-گذار-آنتروپیک-برای-۲۰۲۷-آماده-شوید-سرعت-تحولات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شبکه-اجتماعی-ایکس-آمار-بازدید-پست-ها-را-از-تایم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-therabody-15-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کد-کوپن-سخت-افزار-کوهستانی-با-تخفیف-15-درصدی-دسامبر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کد-کوپن-موتورولا-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قهرمان-موی-تای-لیام-هیتمن-هریسون-در-حال-گرفتن-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-آنچه-منتقدان-درباره-بازگشت-چندجهانی-مارول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتشار-هری-پاتر-hbo-شامل-نسخه-های-آمریکایی-و-انگلیسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دالی-آلدرتون-مجری-برنامه-غرور-و-تعصب-برای-نمایش-تجاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برجسته-ترین-مرگ-های-هالیوود-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چارلی-کاکس-در-مورد-اینکه-چرا-لغو-بازی-disney-daredevil/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امیلی-بلانت-به-کریستوفر-نولان-گفت-که-اجرای-اپنهایمر-او/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-یک-فاجعه-فرماندار-موقت-کالیفرنیا-می-تواند-یک-نماینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
