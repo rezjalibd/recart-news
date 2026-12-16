@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشتی-مروارید-دریا-با-نقص-فنی-و-اضافه-بار-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پاسخ-ای-اف-سی-به-تاج-هر-زمان-پروازها-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/محاکمه-غیابی-و-صدور-احکام-حبس-برای-۱۴-معترض-زندانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-راهور-حجاب-ایمنی-قدرت-موتورسیکلت-سه-خط-قرمز-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,6 +451,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واردات-خودرو-ممنوع-شد-تک-درایو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-پیکاپ-لوکس-یک-میلیون-دلاری-بدنه-ضد-گلوله-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/متا-ویژگی-های-ایمنی-نوجوانان-از-جمله-یادآوری-استراحت-۱۵/</loc>
+    <loc>https://recart.ir/news/سیری-هوشمند-در-اسپیکر-هوم-پاد-مینی-۲-فعال-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/امشب-سرتان-را-بالا-بگیرید-راهنمای-جامع-خواندن-آسمان-شب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صفر-تا-صد-سلامت-باتری-گوشی-تماشا-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/fervo-energy-وام-4-8-میلیارد-دلاری-doe-برای-توسعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/adobe-photoshop-اکنون-یک-سوئیچ-کشنده-هوش-مصنوعی-برای-کسانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رونق-مرکز-داده-آمریکا-مسیرهای-شغلی-را-برای-کارگران-خارج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پاری-سن-ژرمن-با-شکست-نماینده-آفریقا-قهرمان-جام-بین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/caa-29-را-به-نمایندگان-یا-مدیران-ارتقا-می-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیم-doechii-در-مورد-شکایت-gotye-تقصیر-ما-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سریال-greenlights-نتفلیکس-اقتباسی-از-کتاب-های-عشق-پیچ-خورده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فصل-3-مرد-زمینی-قبل-از-بازگشت-در-سال-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-استودیوی-ایکس-باکس-halo-pierre-hintze-خارج-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
