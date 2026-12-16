@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مقام-ارشد-حماس-دریافت-کمک-مالی-از-جمهوری-اسلامی-ادامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تقابل-ستاد-کل-نیروهای-مسلح-با-قالیباف-برای-حملات-فقط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ردپای-سپاه-در-غرق-شدن-کشتی-مروارید-دریا-کشتی-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دستور-انحلال-سه-تیپ-حشدالشعبی-وزارتخانه-های-دفاع-و-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییر-محل-دیدار-تراکتور-و-نساجی-پس-از-ممنوعیت-حضور/</loc>
+    <loc>https://recart.ir/news/لیورپول-۴-۲-بورنموث-دبل-مونیوز-قرمزها-را-به-نیمه-نهایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دادگاه-عالی-به-حکم-افترای-ژان-کارول-علیه-ترامپ-رسیدگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-هری-هملین-در-یک-ادغام-maga-گرفتار-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوگل-تیتانیوم-اولین-مدل-اختصاصی-سایبری-مرزی-خود-را-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تگزاس-ماهیچه-های-تراشه-کامپیوتر-خود-را-با-توسعه-tsmc/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-موافقت-کرده-است-که-یک-میلیارد-دلار-برای-حل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کارگردان-تبعیدی-روس-آندری-زویاگینتسف-شهروندی-مولداوی-را-دریافت-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیلبورد-شماره-1-اسپانیا-از-آبراهام-متئو-خوان-ماگان-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مایکل-مک-کین-برای-فصل-2027-2028-فیلم-درام-فاکس-کتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوم-در-واقع-پس-از-11-فصل-توسط-dropout-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جیمی-کیمل-تا-سال-2028-در-abc-تمدید-کرد-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/توبی-گورمن-رئیس-استودیوی-آلترناتیو-تلویزیون-یونیورسال-پس-از-هفت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/caa-29-را-به-نمایندگان-یا-مدیران-ارتقا-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-doechii-در-مورد-شکایت-gotye-تقصیر-ما-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
