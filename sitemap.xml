@@ -616,6 +616,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوگل-توانایی-gemini-را-برای-انجام-کارهای-تکراری-در-مک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-chatgpt-به-برنامه-ریزی-تیراندازی-در-مدرسه-کمک-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کدام-گوشی-های-اندرویدی-بیشتر-شبیه-موتورولا-سیگنیچر-27-هستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-مشخصات-cpu-آنقدر-که-فکر-می-کنید-مهم-نیست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
