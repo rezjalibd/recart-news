@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-سهیل-عربی-برای-اجرای-حکم-پنج-سال-حبس-تعزیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مصطفی-تاج-زاده-در-زندان-اوین-ممنوع-الملاقات-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رضوانه-صادقی-زندانی-سیاسی-با-وجود-ساچمه-در-سرش-از/</loc>
+    <loc>https://recart.ir/news/رقص-کان-کان-چرا-فرانسه-آن-را-میراث-فرهنگی-ناملموس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ممانعت-از-مشارکت-زنان-در-کارزار-واکسیناسیون-فلج-اطفال-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نه-بازی-می-کند-نه-خداحافظی-سرخیو-راموس-در-انتظار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تفاوت-نشانه-های-اولیه-آلزایمر-در-زنان-و-مردان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ژائو-کانسلو-سه-پاس-گل-داد-به-داور-کنایه-زد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/منچسترسیتی-۵-۰-برادفورد-سیتی-درخشش-چرکی-در-صعود-به-نیمه/</loc>
+    <loc>https://recart.ir/news/حمایت-۲۰-میلیارد-دلاری-ترامپ-از-آرژانتین-بدون-اعلام-عمومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جدیدترین-تقویم-های-هوشمند-skylight-به-بهترین-قیمت-سال-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معرفی-ai-work/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تایپ-۲۰۰-کلمه-در-دقیقه-با-آیفون-کیبورد-محبوب-ناین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-vimeo-40-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-سایبری-به-یکی-از-زیرمجموعه-های-شهرداری-تهران-دسترسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لی-سانگ-یوب-لئو-از-گروه-کی-پاپ-vixx-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گاس-ون-سنت-با-خرس-طلایی-برلین-تجلیل-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیدار-مرلین-مونرو-با-کوروساوا-آکیرا-در-رمان-اندو-تومویا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جشنواره-فیلم-برلین-برای-جشن-گاس-ون-سنت-با-خرس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جاستین-کورزل-و-پنه-لوپه-مک-دونالد-تهیه-کننده-جایگزین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لاکس-پرت-ستاره-هری-پاتر-درباره-مسائل-پدر-دراکو-مالفوی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-و-بررسی-give-me-some-sugah-taraji-p-henson/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/filipiñana-و-agapito-اولین-فیلم-های-فیلیپینی-شدند-که-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
