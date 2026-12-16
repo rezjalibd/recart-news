@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قیمت-لپ-تاپ-امروز-۲۵-آذر-رشد-سرسام-آور-لپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سامسونگ-شاید-پردازنده-اسنپدراگون-را-در-تمام-مدل-های-گلکسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-lyria-4-گوگل-با-کنترل-های-بیشتر-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-یک-ربات-زیباتر-هوش-مصنوعی-فیزیکی-را-سریعتر-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
