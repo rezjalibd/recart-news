@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تاخیر-در-تامین-واکسن-به-افزایش-موارد-آنفلوآنزا-در-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/۳۴۱-روزنامه-نگار-در-زندان-های-جهان-شمار-روزنامه-نگاران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-پس-از-استرداد-دادخواست-می-توان-مجددا-مطالبه-وجه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/استعفای-دسته-جمعی-رئیس-و-تمام-ماموران-پلیس-شهری-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارزار-سه-شنبه-های-نه-به-اعدام-در-صد-و/</loc>
+    <loc>https://recart.ir/news/خانوارهای-اتحادیه-اروپا-در-۲۰۲۷-حتی-با-کاهش-قیمت-عمده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سه-رایحه-که-در-کاهش-اشتها-موثرند/</loc>
+    <loc>https://recart.ir/news/پیشنهادی-تازه-در-آلمان-پس-از-مالیات-بر-شکر-نوبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مخالفت-فیفا-با-تحقیقات-مستقل-درباره-پروژه-چند-میلیارد-دلاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دستیار-هوش-مصنوعی-پوشیدنی-آمازون-در-حال-حاضر-30-درصد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-وارن-بافت-واقعا-۹۹-درصد-ثروتش-را-به-خیریه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کپک-لجن-چه-چیزی-می-تواند-در-مورد-هوش-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حاشیه-های-مدیرعامل-انویدیا-تمامی-ندارد-اعتراف-به-روابط-نامشروع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیبی-بریجرز-ده-ها-دموی-آخر-هفته-گمشده-را-منتشر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سریال-خانوادگی-با-26-قسمت-از-ناکجاآباد-در-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سباستین-وانیچک-کارگردان-مردگان-شیطانی-می-سوزند-فیلم-بعدی-بیگانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هری-پاتر-و-سنگ-فیلسوف-برای-اولین-بار-به-زبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
