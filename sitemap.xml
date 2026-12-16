@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازنگری-در-جایزه-صلح-فیفا-پس-از-جنجال-اهدا-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کانادا-جمهوری-اسلامی-در-حمله-به-کنسولگری-آمریکا-در-تورنتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سندنس-غزه-مستند-بیسان-اودا-داستان-سرا-به-کارگردانی-داگووف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دادگاه-عالی-به-درخواست-تجدیدنظر-دونالد-ترامپ-از-قضاوت-e/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ag-های-ایالتی-می-گویند-که-برای-مهار-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رسوایی-جنسن-هوانگ-آشکار-یک-جدول-زمانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متا-ویژگی-های-جدید-ایمنی-نوجوانان-را-پس-از-حل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-من-شروع-به-پیش-بینی-نیازهای-من/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/muse-با-عینک-متا-هوش-مصنوعی-وارد-ایالات-متحده-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-یک-میلیارد-دلار-تسویه-حساب-ftc-پرداخت-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کاهش-سرعت-نه-کاهش-بانک-آمریکا-برترین-سهام-چیپ-خود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-خودروهای-امروزی-عمدا-در-تصادف-مچاله-می-شوند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-به-مدارس-اجازه-می-دهد-بعد-از-تسویه-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پاری-سن-ژرمن-با-شکست-نماینده-آفریقا-قهرمان-جام-بین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ماریا-کری-تنها-رکورد-چارت-ترانه-های-استریمینگ-را-پس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مورگان-والن-در-حالی-که-روی-پله-نشسته-است-آهنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بیمهوت-فیلمنامه-ادای-احترام-تونی-گیلروی-به-موسیقی-فیلم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیکسار-پس-از-hoppers-toy-story-5-اختصاصی-به-عنوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمی-کیمل-قرارداد-abc-را-برای-یک-سال-تمدید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آدام-اسکات-برای-صداپیشگی-دروید-رچت-در-جنگ-ستارگان-starfighter/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجریان-نما-و-چارلز-بارکلی-پس-از-حفاری-زنان-تلخ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-و-آنجلینا-جولی-در-هیئت-مدیره-مستند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوکاس-فیلم-به-دعوی-سازنده-جنگ-ستارگان-آکولایت-رسیدگی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرش-علامت-کودک-باشگاهی-برآمد-saturn-risin9-انحصاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مردن-برای-عشق-با-بازی-ونسا-پارادی-پیش-از-اکران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
