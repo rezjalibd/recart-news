@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شایان-منشادی-شهروند-بهایی-در-کرمان-بازداشت-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتقال-همراه-با-ضرب-وشتم-مرتضی-پروین-از-اوین-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نشان-افتخار-رقابت-عکاسی-توکیو-به-کتاب-عکس-تالاب-هورالعظیم/</loc>
+    <loc>https://recart.ir/news/پارلمان-ایالت-زاکسن-آنهالت-آلمان-با-طرح-راست-افراطی-برای-خروج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -297,6 +302,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چک-لیست-پیشنهادی-دولت-کانادا-به-شهروندان-برای-اختلالات-دیجیتال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سندنس-غزه-مستند-بیسان-اودا-داستان-سرا-به-کارگردانی-داگووف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-احساس-می-کنم-زلنسکی-توافق-صلح-نمی-خواهد-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هواپیمایی-اتریش-نخستین-شرکت-اروپایی-با-پرواز-بدون-توقف-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-و-هند-توافق-تجاری-تاریخی-برای-بازار-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -506,6 +506,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/reservoir-investors-wesbild-richmond-hill-ناشر-indie-را-خصوصی-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پنج-نکته-ای-که-از-کتاب-سفید-بی-بی-سی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گروه-لابی-برتر-استودیو-قرارداد-چارلز-ریوکین-را-تمدید-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/south-park-فصل-30-مجموعه-10-قسمت-برای-سال-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -582,21 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/زمانی-که-برندها-باید-دو-بار-در-مورد-ارسال-خلاصه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بی-بی-سی-به-عنوان-بخشی-از-قرارداد-جدید-تامین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقدهای-انتقام-جویان-روز-قیامت-باعث-شد-تا-تحلیلگر-وال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جزئیات-بودجه-بی-بی-سی-پس-از-مذاکرات-شامبولیک-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,56 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تیلور-سویفت-لودویگ-گورانسون-و-دیگر-دونده-های-پیشرو-اسکار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نامزدهای-فیلم-جوایز-آرتیوس-مشخص-شدند-انجمن-بازیگران-همچنین-برگزیدگان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/uta-کمیک-استند-آپ-و-نویسنده-اولگا-کخ-را-امضا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نینا-گلد-لین-ناتج-نینا-جاکوبسون-در-میان-برندگان-جوایز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/jubilee-حق-امتیاز-پرچم-دار-surrounded-را-به-بخش-سرگرمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چارلز-ریوکین-برای-دو-سال-دیگر-لابی-گر-ارشد-هالیوود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/caa-با-راننده-مسابقات-ناسکار-مدل-تونی-برایدینگر-قرارداد-بست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میگل-برناردو-جایزه-ورایتی-جشنواره-بین-المللی-فیلم-پالم-اسپرینگز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-وایلد-و-لس-جاویس-موافق-هستند-که-دعوت-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولین-نمایش-هری-پاتر-hbo-معترضان-حقوق-ترنس-ها-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/25-بهترین-آلبوم-رپ-سال-2026-انتخاب-کارکنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -927,56 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاسخ-مدیران-doechii-به-شکایت-نمونه-اضطراب-او-فکر-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیر-صنعت-برایان-پنیکس-مدیریت-آنتلوپ-را-با-مشتریانی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/30-بهترین-مستند-جنایی-واقعی-2026-رتبه-بندی-شده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیوی-fangoria-sets-فیلم-گلچین-ترسناک-gorezone-vol-1-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dunesday-frenzy-avengers-doomsday-و-dune-3-طرفدارانی-دارند-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لینکلن-وکیل-تاریخ-انتشار-فصل-پنجم-و-آخر-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dunesday-frenzy-avengers-doomsday-و-dune-3-طرفدارانی-دارد-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاسخ-doechii-و-tde-به-شکایت-10-میلیون-دلاری-gotye/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/popcaan-s-chronixx-s-returns-bad-bunny-s-super-bowl/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-فریسکو-کینگ-کاریزما-بی-پایان-ساموئل-ال-جکسون-نمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریس-جانسینگ-پس-از-سال-ها-ارائه-اخبار-به-بینندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
