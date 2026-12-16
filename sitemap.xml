@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پرواز-اخراج-گروهی-از-مهاجران-ایرانی-از-آمریکا-در-راه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/غیر-منتظره-و-کم-سابقه-محرومیت-زنان-تبریزی-از-حضور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -156,6 +161,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پرداخت-کمک-هزینه-ماهانه-۳-میلیون-تومانی-به-بازنشستگان-تامین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرط-بندی-روی-ورزش-به-مناقشه-ای-حقوقی-در-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بی-اطلاعی-از-وضعیت-شمیم-اتحادی-شهروند-بهائی-۲۷-روز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بحران-گاز-در-ایران-خوابگاه-های-دانشجویی-تعطیل-حجره-های/</loc>
+    <loc>https://recart.ir/news/شهرداری-کرج-در-حال-برچیدن-سقف-فضای-باز-کافه-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقاد-تند-رهبران-اروپا-از-پوتین-در-نشست-گروه-۲۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-یک-نوع-آزمایش-خون-را-تأیید-کرد-که-نشانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دو-سال-بعد-از-جنجال-تعیین-جنسیت-در-المپیک-ثبت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمیته-های-حقوق-بشری-کمیته-بین-المللی-المپیک-منحل-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-عینک-های-پرفروش-متا-به-علاوه-مورد-علاقه-اپرا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جو-هنلی-برنده-the-voice-و-مربی-رایلی-گرین-برنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
