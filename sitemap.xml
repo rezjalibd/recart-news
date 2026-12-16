@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سفر-آفریقایی-عراقچی-تاکید-تهران-و-ائتلاف-کشورهای-ساحل-بر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/احضار-و-تهدید-خانواده-رها-بهلولی-پور-دانشجوی-جان-باخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۳۴۱-روزنامه-نگار-در-زندان-های-جهان-شمار-روزنامه-نگاران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شناسایی-تومورهای-سرطانی-با-یک-آزمایش-خون-آنچه-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -321,6 +321,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-هری-هملین-در-یک-ادغام-maga-گرفتار-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/key-teruya2-از-key-to-lit-در-شماره-1-هات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مطالعه-ای-جدید-چاقی-ممکن-است-خطر-شایع-ترین-نوع/</loc>
+    <loc>https://recart.ir/news/استلانتیس-۹-در-بورس-سقوط-کرد-پرداخت-به-تامین-کنندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -437,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-مهندسان-هوانوردی-با-توپ-های-غول-پیکر-به-سمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پنج-نکته-ای-که-از-کتاب-سفید-بی-بی-سی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گروه-لابی-برتر-استودیو-قرارداد-چارلز-ریوکین-را-تمدید-کرد/</loc>
+    <loc>https://recart.ir/news/گوگل-قصد-دارد-مدارس-را-وادار-کند-که-به-خلاصه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-آنفولانزای-مردانه-واقعا-وجود-دارد-مطالعه-روی-موش-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دبل-کریستیانو-رونالدو-برای-النصر-شمار-گل-های-دوران-حرفه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ناظران-نامحسوس-راهکار-فدراسیون-فوتبال-برای-جلوگیری-از-فحاشی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جوآن-بائز-می-گوید-دولت-ترامپ-بسیار-وحشی-تر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/خبر-خوب-برای-همسران-بازیگران-اکنون-اپلیکیشنی-برای-running-lines/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بگذارید-خرچنگ-بخورند-دایه-دیس-نیکی-هیلتون-حس-سخت-پوستی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-موزه-لوکاس-برای-برنامه-ریزی-دو-سینمای-خود-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اودیسه-مایکل-و-من-راکی-بازی-می-کنم-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/معترضان-حقوق-ترنس-ها-با-نمایش-جهانی-عظیم-هری-پاتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mpa-قرارداد-چارلز-ریوکین-را-برای-رهبری-انجمن-تجاری-تمدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرکز-فیلمبرداری-تلماسه-قسمت-سوم-مجارستان-با-تعهد-مشوق-مالیاتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گلدن-گلوب-مجموعه-هفته-افتتاحیه-رستوران-را-برای-اوایل-ژانویه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میراندا-کازگرو-برای-بازی-در-مقابل-چارلی-و-مارتین-شین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-تیلور-سویفت-گرفته-تا-امیلی-بلانت-این-برند-لباس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
