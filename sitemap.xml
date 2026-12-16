@@ -451,6 +451,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/fintech-vc-ribbit-capital-به-1-5-میلیارد-دلار-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مهاجرت-بیت-کوین-ها-به-آدرس-های-امن-تر-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/واریز-سود-سهام-عدالت-از-فردا-آغاز-می-شود/</loc>
+    <loc>https://recart.ir/news/تسلا-اقدامات-نظارتی-را-برای-آوردن-سرویس-روباتاکسی-به-کالیفرنیا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اکنون-می-توانید-با-عینک-هوشمند-هوش-مصنوعی-متا-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پایان-سال-۲۰۲۶-برای-هاوسن-مدافع-رئال-مادرید-تا-ژانویه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -841,6 +841,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گوینده-سابق-cnn-و-ms-اکنون-آنا-کابررا-به-kusa-tv/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سازندگان-کبرا-کای-برای-اقتباس-از-گریدی-هندریکس-نوولا-badasstronauts/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیزر-کنسرت-ویدئویی-جدید-bts-fya-را-به-استادیوم-metlife-بیاورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/برگزیدگان-جوایز-فیلم-پالم-اسپرینگز-ستاره-عشق-احتمالی-جئون-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -877,11 +892,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/قبل-از-اینکه-مکمل-دیگری-به-پشته-خود-اضافه-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bts-در-تیزر-ویدیویی-کنسرت-جدید-fya-را-به-استادیوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/توبی-گورمن-رئیس-استودیوی-جایگزین-تلویزیون-یونیورسال-در-سال-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گربه-دوجا-از-طرفداران-و-تیمش-در-پایان-تور-جهانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمی-کیمل-بالاخره-با-دیزنی-قرارداد-جدیدی-امضا-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
