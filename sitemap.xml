@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سامسونگ-شاید-پردازنده-اسنپدراگون-را-در-تمام-مدل-های-گلکسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنتروپیک-تکینگی-هوش-مصنوعی-آغاز-شده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کاوشگر-ناسا-ساختار-هلیوسفر-را-نشان-می-دهد-که-قبلا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-مایکروسافت-عامل-های-هوش-مصنوعی-به-زبانی-ارتباط-برقرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/می-توانید-اکنون-بخرید-بعدا-پرداخت-کنید-از-طریق-apple/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-ساراگوسا-۰-۳-بارسلونا-دبل-ژسوس-سه-پاس-گل-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ستارگان-دون-قسمت-سوم-آنیا-تیلور-جوی-تیموتی-شالامه-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/امضا-الی-گولدینگ-بعد-از-17-سال-به-لیبل-جدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عشق-ممکن-فیلمنامه-درام-لی-چانگ-دونگ-را-بخوانید-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
