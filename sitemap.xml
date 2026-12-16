@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واکسن-اچ-پی-وی-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افشای-یادداشت-سفیر-بریتانیا-در-آمریکا-خصومت-شخصی-ترامپ-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیدار-ترامپ-و-شی-در-پایان-نشست-گروه-۲۰-آتش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رییس-لالیگا-اینفانتینو-مراکش-را-برای-میزبانی-فینال-جام-جهانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/i-play-rocky-را-از-طریق-لنز-annasophia-robb-ببینید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سیتا-قهرمان-رامایانا-فیلم-بلند-سینمایی-نیرجا-کارگردان-آریا-رام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-انتقام-جویان-روز-رستاخیز-شرور-جدید-نقاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-یک-فیلم-نیست-این-سرویس-فن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
