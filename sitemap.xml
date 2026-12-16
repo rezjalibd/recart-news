@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کانادا-ایران-را-به-تیراندازی-در-کنیسه-های-تورنتو-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لیورپول-۴-۲-بورنموث-دبل-مونیوز-قرمزها-را-به-نیمه-نهایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راست-افراطی-آلمان-در-حال-حرکت-برای-از-بین-بردن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دادگاه-عالی-به-حکم-افترای-ژان-کارول-علیه-ترامپ-رسیدگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-من-شروع-به-پیش-بینی-نیازهای-من/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-تیتانیوم-اولین-مدل-اختصاصی-سایبری-مرزی-خود-را-راه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -656,7 +661,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-من-شروع-به-پیش-بینی-نیازهای-من/</loc>
+    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-من-شروع-به-پیش-بینی-نیازهای-من-a110eb/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-قصد-دارد-مدارس-را-وادار-کند-که-به-خلاصه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کارگردان-تبعیدی-روس-آندری-زویاگینتسف-شهروندی-مولداوی-را-دریافت-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نام-های-بلند-بلند-کوین-لیپسون-مدیر-ارشد-اجرایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/jimmy-kimmel-live-یک-سال-دیگر-در-abc-قفل-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرزمین-کیکویو-برنده-جایزه-برجسته-مستند-بلند-و-تماشاگران-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-sting-on-the-corner-بهترین-گروه-موسیقی-در-نیویورک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمی-کیمل-تا-سال-2028-در-abc-تمدید-کرد-اما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
