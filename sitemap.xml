@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تایید-حکم-اعدام-امید-جانمی-بازداشتی-اعتراضات-دی-ماه-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرنوشت-نامزد-راست-افراطی-فرانسه-در-هاله-ای-از-ابهام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فعالیت-رستوران-ها-و-سفره-خانه-های-تهران-در-فضای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزیر-کشور-پیشین-اسپانیا-به-بیش-از-۱۲-سال-زندان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بحران-دفن-زباله-های-بیمارستانی-در-ایران-تهدید-منابع-آب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-زمستان-سخت-دیگر-در-ایران-کسری-انرژی-یا-هرج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احضار-سمیرا-صفا-همسر-خسرو-علیکردی-به-اداره-اطلاعات-مشهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مرگ-مشکوک-آرمان-بهرامی-سرباز-وظیفه-در-روانسر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -416,6 +416,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همه-به-سمت-فضای-نظامی-می-چرخند---به-جز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شما-می-توانید-proton-vpn-plus-را-با-70-تخفیف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/واکنش-شهروندان-به-افزایش-۶۰-درصدی-حقوق-تا-تورم-مهار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-lectric-xp-lite3-مبتدی-اول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شریل-کرو-امیلو-هریس-و-جیسون-ایزبل-از-فرماندار-تنسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-تریلر-خون-آشام-مجله-ای-نشان-می-دهد-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/espn-درمان-دیزنی-را-برای-wwe-worlds-collide-ارائه-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-پرفروش-بازگشته-است---در-مجموعه-دیزنی-از-مجموعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چارلی-کاکس-می-گوید-کنسل-شدن-سریال-daredevil-born-again/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/sex-pistols-پس-از-انتقال-گیتاریست-استیو-جونز-به-بیمارستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -806,7 +831,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شریل-کرو-امیلو-هریس-و-جیسون-ایزبل-از-فرماندار-تنسی/</loc>
+    <loc>https://recart.ir/news/شریل-کرو-امیلو-هریس-و-جیسون-ایزبل-از-فرماندار-تنسی-036112/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بررسی-سیستم-صوتی-محیطی-trettitre-retro-یک-مرکز-فشرده-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/liminal-یک-فیلم-اتمسفریک-diy-است-که-به-سبک-چریکی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میشل-هازاناویسیوس-استفاده-از-هوش-مصنوعی-در-ساخت-دست-سوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رازهای-ساحلی-با-بازی-الکس-جنینگز-و-جک-داونپورت-جنایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کیت-هرینگتون-می-گوید-برچسب-heartthrob-تحقیرآمیز-است-و-برخی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
