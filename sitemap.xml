@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جریان-های-نزدیک-به-جمهوری-اسلامی-در-عراق-به-انحلال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نمی-خواهم-بخشی-از-این-ماجرا-باشم-افسر-نیروی-هوایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روزگار-سخت-فرزانه-قره-حسنلو-تشخیص-یک-توده-جدید-اجازه/</loc>
+    <loc>https://recart.ir/news/آیا-کریسمس-و-سنت-های-مسیحی-اروپا-هدف-حمله-اند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اروپا-تودی-سفر-مودی-به-بروکسل-برای-امضای-مادر-همه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-بار-دیگر-گفت-در-صورت-لزوم-به-مجموعه-زیرزمینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -901,6 +901,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/یک-حلقه-برای-ردیابی-همه-آنها-ringconn-حلقه-هوشمند-سلامتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شریل-کرو-امیلو-هریس-و-جیسون-ایزبل-از-فرماندار-تنسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رئیس-سینمای-rai-می-گوید-رستاخیز-مسیح-مل-گیبسون-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/judas-priest-تاریخ-های-تور-آمریکای-شمالی-2027-only-the/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
