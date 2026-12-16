@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-روی-تک-تک-ورودی-های-کوه-کلنگ-انواع-دوربین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتشار-اسناد-محرمانه-دوران-بوش-ادعای-نگهبانی-از-جسد-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-آیزنکوت-اجازه-دستیابی-جمهوری-اسلامی-به-سلاح-هسته-ای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-جمهور-آمریکا-جنگنده-های-اف-۳۵-به-زودی-به-ترکیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
