@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-یک-فاجعه-فرماندار-موقت-کالیفرنیا-می-تواند-یک-نماینده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقدهای-انتقام-جویان-روز-رستاخیز-این-چیزی-است-که-منتقدان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/fuerza-regida-pisteando-con-la-regida-vol-4-اولین-آلبوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-و-بررسی-انتقام-جویان-روز-رستاخیز-انتقام-جویان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لباس-پوشیدن-برای-روز-قیامت-مارول-با-آدیداس-ری-بن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیم-بالتز-مجموعه-کمدی-عقب-نشینی-را-با-لوک-ویلسون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
