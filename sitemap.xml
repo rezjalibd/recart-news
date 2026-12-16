@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-گروهی-از-مهاجران-ایرانی-را-با-هدف-بازگرداندن-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۶-فعال-صنفی-معلمان-در-استان-کردستان-احضار-و-بازجویی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-وجود-تورم-رسمی-۸۶-درصدی-دولت-پزشکیان-افزایش-۶۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلتفرم-اتاق-دیجیتال-تهران-برای-خدمات-رسانی-آنلاین-به-بازرگانان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/امیلی-بلانت-به-کریستوفر-نولان-گفت-که-اجرای-اپنهایمر-او/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/در-یک-فاجعه-فرماندار-موقت-کالیفرنیا-می-تواند-یک-نماینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مستند-جاستین-تیمبرلیک-سه-مورد-از-بزرگ-ترین-بحث-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فهرست-کوتاه-دست-آوردهای-اسکار-بازگشت-حفار-وایلد-وود-تاریخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
