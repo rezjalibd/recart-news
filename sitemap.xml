@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مدیریت-مصرف-گاز-پوششی-تازه-برای-تحمیل-پویش-جانفدا-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اوستون-ارونوف-نیم-فصل-را-از-دست-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیزنکوت-وعده-داد-با-اعتراضات-خشونت-آمیز-و-نژادپرستانه-ضد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رییس-اتاق-اصناف-تهران-از-تعطیلی-فضای-باز-رستوران-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترک-openai-و-نه-میلیارددلاری-به-زاکربرگ-موراتی-با-مدل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/گوگل-یک-میلیارد-دلار-پرداخت-می-کند-و-به-مدارس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-لپ-تاپ-گیمینگ-استوک-در-بازار-ایران-پاییز-۱۴۰۵/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/از-مرجان-ساتراپی-تا-دالی-پارتن-ستارگان-دنیای-هنر-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -812,6 +812,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/10-بهترین-آهنگ-کانتری-2026-staff-picks/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/riize-جنبه-نرم-تر-خود-را-در-طول-کنسرت-خودمانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آساکه-مستند-تور-مجلل-با-محوریت-نمایش-تمام-شده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/grupo-frontera-تور-triste-pero-bien-c-brón-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/give-me-some-sugah-on-netflix-درست-است-این-داستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مکستون-هال-فصل-3-با-بازی-هریت-هربیگ-متن-و-دامیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلمبیا-به-عنوان-کشور-افتخار-جشنواره-انیمیشن-annecy-2027-انتخاب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
