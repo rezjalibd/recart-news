@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مرگ-مشکوک-آرمان-بهرامی-سرباز-وظیفه-در-روانسر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گزارش-شهروندان-از-تشدید-اختلال-اینترنت-در-شهرهای-مختلف-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادامه-اعتراضات-دانشجویی-به-تخلیه-خوابگاه-ها-تهدید-به-اخراج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تشریح-نقش-نیروی-قدس-سپاه-در-شبکه-حملات-تروریستی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قوه-قضائیه-می-گوید-هیچ-یک-از-محکومان-اعتراضات-دی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تایید-حکم-زندان-خواهر-و-برادر-میلاد-سعیدیان-جو-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/غار-جشنواره-ای-فالکنبورخ-درون-بزرگ-ترین-بازار-کریسمس-زیرزمینی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سقوط-۵۰-درصدی-سهام-انویدیا-گزارش-های-جدید-از-روابط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -467,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-بنیانگذار-چینی-در-کالیفرنیا-که-در-حال-خروج-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تاریخ-می-گوید-رشد-سهام-در-سال-جاری-افت-30/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فکر-می-کردم-می-توانم-کسب-وکار-مشاوره-ام-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سهام-انویدیا-پس-از-اوج-با-گزارش-روابط-تازه-هوانگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-لپ-تاپ-استوک-بازار-از-مدل-های-اقتصادی-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیفون-بعدی-احتمالا-به-ماژول-دوربین-تیتانیومی-مجهز-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بنیانگذار-doordash-می-گوید-ذهن-کندو-سانفرانسیسکو-ممکن-است-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-chatgpt-به-برنامه-ریزی-تیراندازی-در-مدرسه-کمک-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کمک-۲۵-میلیون-دلاری-اپل-به-پروژه-ترامپ-زیر-ذره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-سرعت-ssd-شما-ممکن-است-در-حین-انتقال-فایل/</loc>
+    <loc>https://recart.ir/news/پاسخ-مورینیو-به-انتقادها-در-رئال-مادرید-چرا-از-آرتتا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -867,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لاکس-پرت-ستاره-هری-پاتر-درباره-مسائل-پدر-دراکو-مالفوی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/fuerza-regida-pisteando-con-la-regida-vol-4-اولین-آلبوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ناتان-لفتنانت-عضو-موسس-کامئو-در-۷۳-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیموتی-باسفیلد-پس-از-رد-ادعاهای-آلبوکرکی-da-بار-دیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
