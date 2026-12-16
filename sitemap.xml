@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کریسمس-برای-همه-شاد-نیست-یکی-از-هر-۵-بزرگسال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پایان-اجلاس-گروه-۲۰-با-اختلاف-بر-سر-اوکراین-ترامپ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وداع-با-فوندو-تغییرات-اقلیمی-چه-بلایی-سر-سینی-پنیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدرس-حوزه-علمیه-بازی-کردن-جی-تی-ای-جایز-نیست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-همچنان-برکنار-و-منزوی-ترکیه-قزاقستان-و-ازبکستان-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-جنگنده-های-اف-۳۵-به-زودی-به-ترکیه-تحویل-داده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-vimeo-40-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حمله-سایبری-به-یکی-از-زیرمجموعه-های-شهرداری-تهران-دسترسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تصمیم-گیری-در-کسری-از-ثانیه-گوگل-هوش-مصنوعی-gemini/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اندی-برنهام-نخست-وزیر-بریتانیا-هشدار-داد-که-حملات-سایبری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چهار-ویژگی-و-تغییرات-جدید-در-ios-27-4/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تبلت-جدید-لنوو-با-قلم-هوشمند-نمایشگر-4k-و-باتری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استفاده-از-رایانه-gemini-اکنون-در-مک-رایگان-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکنون-می-توانید-پست-های-bluesky-خود-را-ویرایش-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
