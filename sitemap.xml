@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-پس-از-استرداد-دادخواست-می-توان-مجددا-مطالبه-وجه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گواهینامه-موتورسیکلت-زنان-در-ایران-آیا-شرط-پوشش-متعارف-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تایید-حکم-زندان-زهرا-و-امید-سعیدیان-جو-خواهر-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بازداشت-سهیل-عربی-برای-اجرای-حکم-پنج-سال-حبس-تعزیری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مسلم-امامی-از-بازداشت-شدگان-اعتراضات-دی-ماه-به-۱۰/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-پایان-ضرب-الاجل-بغداد-کتائب-حزب-الله-از-تخلیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شش-باشگاه-ورزشی-زنان-در-یزد-پلمب-شدند/</loc>
+    <loc>https://recart.ir/news/۱۰-شرکت-هواپیمایی-برتر-جهان-در-سال-۲۰۲۶-معرفی-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سه-رایحه-که-در-کاهش-اشتها-موثرند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-اگر-لازم-باشد-به-کوه-کلنگ-حمله-می-کنم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -636,6 +636,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-بنیانگذار-اپلیکیشن-دوستیابی-که-افراط-گرایان-راست-می-خواهند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیفون-در-دست-سیم-کارت-در-اندروید-relio-تماس-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/معرفی-ai-work/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وانتا-16-درصد-از-کارکنان-خود-را-اخراج-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-سامسونگ-رایگان-می-ماند-تغییرات-تازه-در-نسخه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -886,6 +886,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سریال-خانوادگی-با-26-قسمت-از-ناکجاآباد-در-نتفلیکس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لی-سانگ-یوب-لئو-از-گروه-کی-پاپ-vixx-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هری-پاتر-و-سنگ-فیلسوف-برای-اولین-بار-به-زبان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جاستین-کورزل-و-پنه-لوپه-مک-دونالد-تهیه-کننده-جایگزین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
