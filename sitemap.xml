@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برگزاری-جشن-عروسی-در-محوطه-باستانی-استون-هنج-انگلستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حمله-موشکی-روسیه-به-کی-یف-دست-کم-هفت-کشته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-در-دیپلماسی-با-ایران-باز-است-اما-ترامپ-تمام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آژانس-دارویی-اتحادیه-اروپا-از-۲۰۲۷-بروشور-واکسن-ها-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریسمس-برای-همه-شاد-نیست-یک-نفر-از-هر-پنج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دفاع-طراح-مصوبه-مقابله-با-نفوذ-از-امنیتی-کردن-ارتباطات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -521,6 +521,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-درون-ظهور-cmo-کسری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرقت-ارزهای-دیجیتال-در-سال-۲۰۲۶-با-رشدی-عظیم-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بات-تلگرام-زوبین-راه-اندازی-شد-از-قیمت-روز-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سری-ردمی-نوت-۱۸-با-نخستین-مدل-پرو-مکس-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقتصاد-دیجیتال-تعبیری-محدود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نسخه-جدید-run-ویندوز-۱۱-از-راه-رسید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-اینترنت-جهانی-نباید-به-ابزاری-برای-تضعیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کانادا-از-شهروندانش-خواست-برای-اختلال-سایبری-پول-نقد-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-کریسمس-کمی-بخواب-یکی-از-بنیانگذاران-anthropic-در-مورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مبارزه-شرکت-های-هوش-مصنوعی-برای-حذف-شما-از-آیفون/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ال-جی-پیش-از-ces-2027-از-تلویزیون-۱۱۶-اینچی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/منصوری-لامبورگینی-تمراریو-را-به-هیولای-۱۱۰۰-اسب-بخاری-تبدیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -756,41 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ناشران-یک-طرح-تبلیغاتی-جدید-دارند-ما-می-توانیم-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-می-توان-خستگی-هوش-مصنوعی-را-در-سال-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-مدت-هاست-که-از-مهمانی-های-مجلل-در-تعطیلات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-عصر-جدیدی-را-آغاز-می-کند-پایان-درک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-بعد-از-35-سال-در-فناوری-از-لینکدین-اخراج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/deepfake-و-ai-slop-از-جمله-اصطلاحات-جدیدی-هستند-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-به-کسی-خیانت-نکردم-میرا-موراتی-در-مورد-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -867,6 +867,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وین-رونی-علیه-ستاره-های-منچستریونایتد-فرناندز-دردسر-است-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/صحنه-پس-از-ساخت-فیلم-avengers-doomsday-منحصر-به-infinity/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-سیستم-صوتی-محیطی-trettitre-retro-یک-مرکز-فشرده-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اعتیاد-به-رسانه-خشونت-پلیس-و-فساد-مجموعه-جشنواره-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قهرمان-موی-تای-لیام-هیتمن-هریسون-در-حال-گرفتن-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-آنچه-منتقدان-درباره-بازگشت-چندجهانی-مارول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
