@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قطر-بیشتر-واحدهای-سالم-گاز-طبیعی-مایع-را-از-سر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عربستان-سعودی-سال-۲۰۳۰-میزبان-گروه-۲۰-خواهد-بود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سوئد-حمله-مرگبار-به-یک-مدرسه-را-به-عنوان-اقدام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/غار-جشنواره-ای-فالکنبورخ-درون-بزرگ-ترین-بازار-کریسمس-زیرزمینی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -472,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/این-بخش-با-کمبود-نیروی-کار-روبه-روست-هزینه-آن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ساعت-های-جدید-کاسیو-با-طراحی-الهام-گرفته-از-مسابقات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/grand-theft-auto-vi-در-ps5-برای-اولین-بار-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/liberty-5-pro-عالی-soundcore-با-پایین-ترین-سطح-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دالی-آلدرتون-مجری-برنامه-غرور-و-تعصب-برای-نمایش-تجاری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاستین-کورزل-پنه-لوپه-مک-دونالد-در-پی-خروج-جورج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتصاب-رئیس-موسسه-فیلم-جدید-پایگاه-فیلمبرداری-تلماسه-مجارستان-192/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سباستین-وانیچک-کارگردان-مردگان-شیطانی-می-سوزند-فیلم-بعدی-بیگانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-یک-فاجعه-فرماندار-موقت-کالیفرنیا-می-تواند-یک-نماینده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-آنتونی-بوردین-تا-مایکل-جکسون-چگونه-زندگینامه-های-امسال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سوپردراگ-با-درامر-موسس-دان-کافی-جونیور-جدا-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/i-play-rocky-را-از-طریق-لنز-annasophia-robb-ببینید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
