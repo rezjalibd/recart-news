@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/قالیباف-جنگ-با-آمریکا-بر-سر-بود-و-نبود-جمهوری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محمدباقر-قالیباف-یهودی-ها-حضرت-موسی-را-خیلی-اذیت-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کمیته-حفاظت-از-روزنامه-نگاران-شمار-روزنامه-نگاران-زندانی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/۲۵چهره-فرهنگی-و-اجتماعی-کردستان-خواستار-محاکمه-عاملان-مرگ-اهورا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -426,6 +426,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هکرهای-کره-شمالی-رکورد-7-4-میلیارد-دلار-ارز-دیجیتال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ارزش-گذاری-ramp-تقریبا-در-شش-ماه-با-افزایش-3/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بات-تلگرام-زوبین-راه-اندازی-شد-از-قیمت-روز-تا/</loc>
+    <loc>https://recart.ir/news/پیشبرد-دفاع-سایبری-مرزی-با-gemini-titanium/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هنگامی-که-یک-نوار-گواهینامه-رانندگی-شما-را-اسکن-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-سیری-هوم-پاد-مینی-2-را-هوشمندتر-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کنترل-صدای-دسکتاپ-chatgpt-یک-نگاه-اجمالی-از-آینده-است/</loc>
+    <loc>https://recart.ir/news/رند-میلر-خالق-myst-از-سیان-بازنشسته-شد-استودیوی-بازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چارلی-کاکس-می-گوید-کنسل-شدن-سریال-daredevil-born-again/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/sex-pistols-پس-از-انتقال-گیتاریست-استیو-جونز-به-بیمارستان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
