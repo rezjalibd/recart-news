@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فایننشال-تایمز-بازرگان-متهم-به-کلاهبرداری-احتمالا-واسطه-قالیباف-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فایننشال-تایمز-یک-متهم-به-کلاهبرداری-و-واسطه-تهران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/به-بهانه-شب-وصال-مولانا-کژنمایی-ادبیات-فارسی-در-گفتار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیوان-عالی-حکم-اعدام-آرمان-معرفتی-از-معترضان-دی-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/روسیه-از-ابزارهای-anthropic-openai-و-meta-برای-استخدام-خارجی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عملکرد-ناامیدکننده-رنو-توئینگو-در-تست-تصادف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اسناد-نشان-می-دهد-که-متا-قصد-داشت-کتاب-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هنگامی-که-یک-نوار-گواهینامه-رانندگی-شما-را-اسکن-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صفحه-کلید-آلومینیومی-جدید-8bitdo-ادای-احترامی-براق-به-nintendo/</loc>
+    <loc>https://recart.ir/news/از-مرجان-ساتراپی-تا-دالی-پارتن-ستارگان-دنیای-هنر-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -802,6 +807,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ناظران-نامحسوس-راهکار-فدراسیون-فوتبال-برای-جلوگیری-از-فحاشی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/زندگی-پس-از-مرگ-با-آرچی-از-دیزنی-پلاس-12/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کیت-هرینگتون-می-گوید-تحقیرآمیز-است-که-مردان-را-قلب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/9-دستگاه-درمان-با-نور-قرمز-و-چرا-کار-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ساخت-مایکل-هرگز-آن-مردی-را-پیدا-نمی-کنی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/bruno-mars-olivia-dean-bad-bunny-و-بیشتر-power-the/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ستاره-کوچک-شدن-کریستا-میلر-با-uta-امضا-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/soledad-o-brien-productions-فهرستی-از-اسناد-کوتاه-را-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جاش-هارتنت-به-فیلم-هیجان-انگیز-جستجوگر-خرس-سیاه-پیوست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
