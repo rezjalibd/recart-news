@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/این-اتفاق-ممکن-است-برای-هر-کسی-بیفتد-روایت-زنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیم-زیر-۲۳-سال-ایران-در-بصره-به-مصاف-عراق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-دست-رفتن-بیش-از-۴۸-پهپاد-ریپر-آمریکا-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فرماندار-گرگان-در-واکنش-به-گزارش-ایران-اینترنشنال-درباره-کشتار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,6 +451,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مهاجرت-بیت-کوین-ها-به-آدرس-های-امن-تر-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/35-بهترین-هدیه-secret-santa-که-25-دلار-یا-کمتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پیشنهاد-1-5-میلیارد-دلاری-applovin-برای-خرید-criteo-نشان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-پاوربانک-جمع-و-جور-45-واتی-با-دو-کابل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -586,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/۱۱میلیارد-بار-نمایش-تبلیغات-یکتانت-در-بلک-فرایدی-۱۴۰۵-چگونه/</loc>
+    <loc>https://recart.ir/news/آخرین-شکایت-علیه-شرکت-های-هوش-مصنوعی-ادعا-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/s-p-500-به-شدت-به-سودهای-سال-2026-چسبیده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمانی-که-رهبران-جهان-برای-شرکت-در-g20-به-شهر/</loc>
+    <loc>https://recart.ir/news/صدای-طبل-هشدارهای-حمله-سایبری-بانکی-بلندتر-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مشاهده-نخستین-پاندای-غول-پیکر-کاملا-سفید-که-در-طبیعت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موضع-سخت-گوگل-در-مورد-جستجوی-هوش-مصنوعی-در-مدارس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/کارگردان-تبعیدی-روس-آندری-زویاگینتسف-شهروندی-مولداوی-را-دریافت-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +832,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلمنامه-فهرست-پری-لیست-سیاه-با-کارگردانی-جیمی-بابیت-انحصاری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ملکه-لطیفه-به-عنوان-مجری-جوایز-موسیقی-آمریکا-بازگشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خالق-دیجیتال-مدیسون-هامفری-با-wme-امضا-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
