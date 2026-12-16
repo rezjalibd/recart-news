@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-چند-عضو-خانواده-های-دادخواه-در-استان-فارس-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شایان-منشادی-شهروند-بهایی-در-کرمان-بازداشت-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مصطفی-تاج-زاده-در-زندان-اوین-ممنوع-الملاقات-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتاق-دیجیتال-تهران-رونمایی-شد-خدمات-اتاق-بازرگانی-پایتخت-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۵-آذر-۱۴۰۵-۱۶-دسامبر-۲۰۲۶---شامگاهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بغداد-حمله-به-۳-نفتکش-در-خلیج-فارس-را-تلاشی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-و-هند-توافق-تجاری-تاریخی-برای-بازار-دو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -427,6 +437,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/واریز-سود-سهام-عدالت-از-فردا-آغاز-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پس-از-زندگی-در-شهرهای-بزرگ-تمام-عمرم-به-مزرعه/</loc>
+    <loc>https://recart.ir/news/آنها-در-رونق-هوش-مصنوعی-بیکار-شدند-اما-آنها-همچنان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-حمله-ممدانی-به-شبکه-تحویل-آمازون-این-شرکت-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/زمانی-که-برندها-باید-دو-بار-در-مورد-ارسال-خلاصه/</loc>
+    <loc>https://recart.ir/news/10-هک-پشتیبان-گیری-که-هر-کاربر-مک-باید-بداند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,12 +791,37 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روبات-های-تحویل-دهنده-avride-در-حال-تسلط-بر-جرسی/</loc>
+    <loc>https://recart.ir/news/mpa-قرارداد-چارلز-ریوکین-را-برای-رهبری-انجمن-تجاری-تمدید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-زهره-با-وجود-فاصله-بیشتر-از-خورشید-از-عطارد/</loc>
+    <loc>https://recart.ir/news/مرکز-فیلمبرداری-تلماسه-قسمت-سوم-مجارستان-با-تعهد-مشوق-مالیاتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گلدن-گلوب-مجموعه-هفته-افتتاحیه-رستوران-را-برای-اوایل-ژانویه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میراندا-کازگرو-برای-بازی-در-مقابل-چارلی-و-مارتین-شین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-تیلور-سویفت-گرفته-تا-امیلی-بلانت-این-برند-لباس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/avantris-entertainment-از-نقش-حیاتی-در-مشترکین-youtube-پیشی-گرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیلور-سویفت-guitarricadelafuente-و-لودویگ-گورانسون-نامزدهای-جوایز-انجمن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -832,11 +867,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولیویا-وایلد-و-لس-جاویس-موافق-هستند-که-دعوت-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولین-نمایش-هری-پاتر-hbo-معترضان-حقوق-ترنس-ها-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/sex-pistols-کنسرت-های-خود-را-پس-از-اینکه-گیتاریست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/alamo-drafthouse-سی-امین-سالگرد-را-با-قیمت-بلیط-1997/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استودیوهای-fangoria-فیلم-گلچین-ترسناک-gorezone-جلد-۱-را-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بن-بارنز-برای-اولین-بار-در-برادوی-در-صدای-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-روزرسانی-عمده-درباره-فصل-های-جدید-از-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-فرانکنشتاین-بریدگی-دوباره-متولد-شده-ساخته-گیرمو-دل-تورو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاسخ-مدیران-doechii-به-شکایت-نمونه-اضطراب-او-فکر-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
