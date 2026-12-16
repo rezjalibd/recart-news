@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پاسخ-ای-اف-سی-به-تاج-هر-زمان-پروازها-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیریت-مصرف-گاز-پوششی-تازه-برای-تحمیل-پویش-جانفدا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیزنکوت-وعده-داد-با-اعتراضات-خشونت-آمیز-و-نژادپرستانه-ضد/</loc>
+    <loc>https://recart.ir/news/کانادا-جمهوری-اسلامی-در-حمله-به-کنسولگری-آمریکا-در-تورنتو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فراخوان-حزب-الله-برای-تجمع-در-مرکز-بیروت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مذاکرات-کنگره-آمریکا-بر-سر-محدود-کردن-عملیات-نظامی-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/electronic-arts-تحت-عنوان-new-company-savvy-entertainment-به-گروه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-کریسمس-و-سنت-های-مسیحی-اروپا-هدف-حمله-اند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ادغام-الکترونیک-آرتز-با-بازی-های-هوشمند-با-حمایت-عربستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نویدکیا-سرمربی-سپاهان-توان-جذب-بازیکن-۲۰۰-میلیاردی-را-نداریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -447,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-پیکاپ-لوکس-یک-میلیون-دلاری-بدنه-ضد-گلوله-دارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/این-ابزارهای-dewalt-در-حال-حاضر-با-کمترین-قیمت-خود/</loc>
+    <loc>https://recart.ir/news/سفت-افزار-تلویزیون-ال-جی-عملکردی-را-برای-بررسی-سایت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/10-هک-پشتیبان-گیری-که-هر-کاربر-مک-باید-بداند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پاری-سن-ژرمن-با-شکست-نماینده-آفریقا-قهرمان-جام-بین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -822,6 +822,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ملکه-لطیفه-به-عنوان-مجری-جوایز-موسیقی-آمریکا-بازگشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چرا-موزه-لوکاس-برای-برنامه-ریزی-دو-سینمای-خود-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اودیسه-مایکل-و-من-راکی-بازی-می-کنم-در-میان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
