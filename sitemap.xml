@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-بهانه-شب-وصال-مولانا-کژنمایی-ادبیات-فارسی-در-گفتار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوان-عالی-حکم-اعدام-آرمان-معرفتی-از-معترضان-دی-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جمهوری-اسلامی-پس-از-رواج-زیورآلات-با-نشان-شیر-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همسر-خسرو-علیکردی-وکیل-جان-باخته-به-اداره-اطلاعات-مشهد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -506,6 +506,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کسانی-که-وارن-بافت-در-وصیت-نامه-خود-از-خانواده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پابلو-توره-از-mrbeast-نصیحت-دریافت-کرد-و-آن-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-هفته-برای-صنعت-خودرو-هفته-بدی-بوده-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موشک-را-فراموش-کنید-شرط-بزرگ-بعدی-تسلا-در-حال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mrbeast-کنترل-کولوسئوم-در-رم-را-به-دست-گرفت-مورخان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-عمارت-عصر-طلایی-که-زمانی-متعلق-به-خانواده-کارتیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-خواهرم-340-000-دلار-در-1-سال-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بررسی-lectric-xp-lite3-مبتدی-اول/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -566,41 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گاو-نقدی-قیمت-یقه-های-هوشمند-halter-اکنون-5-3/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-دو-هفته-واکنش-شدید-رسانه-های-اجتماعی-باعث-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-به-نیویورکی-ها-می-گوید-در-صورت-تصویب-لایحه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/goodfire-یکی-از-حسابرسان-ایمنی-openai-200-میلیون-دلار-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کدهای-تبلیغاتی-zenni-که-در-دسامبر-2026-آزمایش-کردیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-پخش-کننده-های-رکورد-بالا-و-صفحه-های-گردان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-ساعت-تناسب-اندام-هیچ-فقط-55-دلار-است-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,41 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-بهترین-نوت-بوک-های-دیجیتال-را-امتحان-می-کنم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آرژانتین-و-ایالات-متحده-یک-توافق-رونق-فناوری-با-تمرکز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ناشران-یک-طرح-تبلیغاتی-جدید-دارند-ما-می-توانیم-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-می-توان-خستگی-هوش-مصنوعی-را-در-سال-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انویدیا-مدت-هاست-که-از-مهمانی-های-مجلل-در-تعطیلات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-عصر-جدیدی-را-آغاز-می-کند-پایان-درک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-بعد-از-35-سال-در-فناوری-از-لینکدین-اخراج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -752,41 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مدل-gpt-6-3-astra-ظاهرا-می-تواند-پسورد-گوشی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سه-خط-قرمز-پلیس-برای-موتورسواری-زنان-اعلام-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تولید-اولین-سخت-افزار-openai-احتمالا-به-سه-ماهه-دوم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هم-بنیان-گذار-آنتروپیک-از-تابستان-امسال-به-نقطه-آغاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رقیبی-برای-jev-انویدیا-از-اولین-مدل-تصمیم-گیری-متن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-لپ-تاپ-استوک-بازار-از-مدل-های-اقتصادی-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیفون-بعدی-احتمالا-به-ماژول-دوربین-تیتانیومی-مجهز-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بنیانگذار-doordash-می-گوید-ذهن-کندو-سانفرانسیسکو-ممکن-است-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
