@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نشان-افتخار-رقابت-عکاسی-توکیو-به-کتاب-عکس-تالاب-هورالعظیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کمیته-حفاظت-از-روزنامه-نگاران-شمار-روزنامه-نگاران-زندانی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پرداخت-کمک-هزینه-ماهانه-۳-میلیون-تومانی-به-بازنشستگان-تامین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شرط-بندی-روی-ورزش-به-مناقشه-ای-حقوقی-در-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تلسکوپ-فضایی-رومن-به-مقصد-نهایی-خود-در-نقطه-لاگرانژی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیشنهاد-معاون-وزیر-ارتباطات-دریافت-پروانه-aisp-برای-فروش-محصولات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جادوی-گوگل-هوش-مصنوعی-lyria-4-زمزمه-های-شما-را/</loc>
+    <loc>https://recart.ir/news/دراگان-اسکوچیچ-سرمربی-ژجیانگ-چین-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/i-play-rocky-را-از-طریق-لنز-annasophia-robb-ببینید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیتا-قهرمان-رامایانا-فیلم-بلند-سینمایی-نیرجا-کارگردان-آریا-رام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
