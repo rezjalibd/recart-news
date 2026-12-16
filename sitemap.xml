@@ -221,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-وجود-ترامپ-شوی-جنجالی-هیات-ناظران-فولکس-واگن-با/</loc>
+    <loc>https://recart.ir/news/درز-یادداشت-سفیر-بریتانیا-ترامپ-با-بن-بست-ایران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/درز-یادداشت-سفیر-بریتانیا-ترامپ-با-بن-بست-ایران-و/</loc>
+    <loc>https://recart.ir/news/خشم-مورینیو-علیه-یک-مدیر-برنامه-اگر-به-اندریک-آرامش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-وجود-ترامپ-شوی-جنجالی-هیات-ناظران-فولکس-واگن-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ممانعت-از-مشارکت-زنان-در-کارزار-واکسیناسیون-فلج-اطفال-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/حمله-پهپادی-به-دو-نفتکش-در-آب-های-سرزمینی-عراق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -422,6 +422,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارزش-گذاری-ramp-تقریبا-در-شش-ماه-با-افزایش-3/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تکنودلار-سرنوشت-دلار-آمریکا-بیش-ازپیش-به-رونق-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اوپن-ای-آی-دستاورد-تازه-ای-در-چالش-ریاضی-یک/</loc>
+    <loc>https://recart.ir/news/صفحه-کلید-آلومینیومی-جدید-8bitdo-ادای-احترامی-براق-به-nintendo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نایب-رئیس-مجلس-ممنوعیت-واردات-خودرو-به-مناطق-آزاد-را/</loc>
+    <loc>https://recart.ir/news/چگونه-کنترل-برنامه-هوشمند-ویندوز-11-را-خاموش-کنیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -691,6 +701,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سی-ان-ان-و-اپل-برای-قرار-دادن-مستند-قطبی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تمدید-فصل-3-امتیازات-استیک-اپل-تی-وی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -776,17 +791,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نسخه-جدید-run-ویندوز-۱۱-از-راه-رسید/</loc>
+    <loc>https://recart.ir/news/رایلی-گرین-به-عنوان-بازی-در-فضای-باز-سری-nhl/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/معاون-وزیر-ارتباطات-اینترنت-جهانی-نباید-به-ابزاری-برای-تضعیف/</loc>
+    <loc>https://recart.ir/news/دیزنی-شروع-به-پخش-می-کند-اولین-پخش-برای-spectacle/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کانادا-از-شهروندانش-خواست-برای-اختلال-سایبری-پول-نقد-و/</loc>
+    <loc>https://recart.ir/news/دالی-پارتون-جایزه-پس-از-مرگ-را-به-افتخار-حمایت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اد-هلمز-میزبان-سریال-اصلی-جدید-برای-cnn-اختصاصی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فلج-انتخاب-بینندگان-غرق-در-گزینه-های-تلویزیونی-ممکن-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nbcu-قصد-دارد-به-تبلیغ-کنندگان-کمک-کند-تا-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دیوید-کورنزوت-در-مورد-آقای-شدن-بی-ربط-مرور-درام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیناشه-به-سال-موفقیت-آمیز-خود-نگاه-می-کند-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نقدهای-منفی-انتقام-جویان-روز-رستاخیز-نگرانی-های-تحلیلگر-وال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -932,51 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/sex-pistols-پس-از-انتقال-گیتاریست-استیو-جونز-به-بیمارستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fandom-پیش-بینی-های-2027-را-برای-صنعت-سرگرمی-فرهنگ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-حلقه-برای-ردیابی-همه-آنها-ringconn-حلقه-هوشمند-سلامتی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شریل-کرو-امیلو-هریس-و-جیسون-ایزبل-از-فرماندار-تنسی-036112/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الین-مک-میلیون-شلدون-فیلم-ساز-کینگ-زغال-سنگ-برنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/میک-جگر-ممکن-است-یک-تور-نادر-انفرادی-راه-اندازی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/beyond-dunesday-the-war-for-imax-screens-heats-up-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-ایند-ناوارت-هالیوود-را-در-شش-ماه-تسخیر-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آندری-زویاگینتسف-برنده-جایزه-بزرگ-کن-در-متروگراف-نیویورک-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستند-پیگیری-سلین-دیون-برای-نمایش-در-پرایم-ویدیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
