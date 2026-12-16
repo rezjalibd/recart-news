@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پلیس-راهور-حجاب-ایمنی-قدرت-موتورسیکلت-سه-خط-قرمز-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیزنکوت-وعده-داد-با-اعتراضات-خشونت-آمیز-و-نژادپرستانه-ضد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رییس-اتاق-اصناف-تهران-از-تعطیلی-فضای-باز-رستوران-ها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شمار-روزنامه-نگاران-زندانی-در-ایران-طی-یک-سال-بیش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پلمب-۶-باشگاه-ورزشی-زنان-در-یزد-به-دلیل-تخلفات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جمهوری-اسلامی-چگونه-ایران-را-از-متن-تحولات-منطقه-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازداشت-چند-شهروند-در-نهاوند-به-اتهام-تعرض-به-دفتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سخنگوی-وزارت-امور-خارجه-آمریکا-شریان-های-مالی-باقی-مانده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -511,6 +511,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بات-تلگرام-زوبین-راه-اندازی-شد-از-قیمت-روز-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نایب-رئیس-مجلس-ممنوعیت-واردات-خودرو-به-مناطق-آزاد-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/scopely-بازیکنان-پوکر-حرفه-ای-سابق-را-به-عنوان-مدیران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موش-حفار-برهنه-می-تواند-مثل-قورباغه-از-طریق-پوست/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیفون-در-دست-سیم-کارت-در-اندروید-relio-تماس-ها/</loc>
+    <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-آنچه-منتقدان-درباره-بازگشت-چندجهانی-مارول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتشار-هری-پاتر-hbo-شامل-نسخه-های-آمریکایی-و-انگلیسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
