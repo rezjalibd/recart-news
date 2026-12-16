@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-منافع-سیاسی-تا-پیوندهای-تاریخی-چرا-مراکش-روابطش-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ندچاتای-آگنونه-در-مولیز-جنوب-ایتالیا-آیین-های-انقلاب-زمستانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مسیر-ترامپ-وارد-مرحله-تازه-ای-شد-توافق-شش-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوکراین-صحنه-های-احساسی-هنگام-بازگشت-۵۰۰-سرباز-از-اسارت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -886,6 +886,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعضای-sag-aftra-قرارداد-جدید-نتفلیکس-را-تصویب-کردند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اعتیاد-به-رسانه-خشونت-پلیس-و-فساد-مجموعه-جشنواره-فیلم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قهرمان-موی-تای-لیام-هیتمن-هریسون-در-حال-گرفتن-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ستارگان-دون-قسمت-سوم-آنیا-تیلور-جوی-تیموتی-شالامه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمی-دورنان-می-گوید-که-بدشکلی-بدن-برای-تمام-زندگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برجسته-ترین-مرگ-های-هالیوود-در-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
