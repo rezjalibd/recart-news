@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اوستون-ارونوف-نیم-فصل-را-از-دست-داد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-در-پی-به-کارگیری-شناورهای-بدون-سرنشین-در-محاصره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شمار-روزنامه-نگاران-زندانی-در-ایران-طی-یک-سال-بیش/</loc>
+    <loc>https://recart.ir/news/صربستان-امدادگران-خانه-های-ویران-شده-را-پس-از-انفجارهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/والدینی-که-برای-پوشش-شرایط-مرموز-می-جنگند-در-maha/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نویدکیا-سرمربی-سپاهان-توان-جذب-بازیکن-۲۰۰-میلیاردی-را-نداریم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -447,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/cyera-یک-استارت-آپ-امنیت-سایبری-با-تمرکز-بر-ایمنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شما-می-توانید-proton-vpn-plus-را-با-70-تخفیف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیجی-پی-به-اعضای-انجمن-فارغ-التحصیلان-دانشگاه-شریف-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,6 +816,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-نوجوانان-در-مورد-موسیقی-و-جایگاه-آنها-در-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آدام-اسکات-برای-صداپیشگی-دروید-رچت-در-جنگ-ستارگان-starfighter/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجریان-نما-و-چارلز-بارکلی-پس-از-حفاری-زنان-تلخ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-و-آنجلینا-جولی-در-هیئت-مدیره-مستند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کلمبیا-به-عنوان-کشور-افتخار-جشنواره-انیمیشن-annecy-2027-انتخاب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلویزیون-متصل-صندلی-ها-را-پر-می-کند-اما-آخرین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوزف-فاینس-دنی-دایر-و-سامر-اچ-هاول-به-جزیره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جودیت-لایت-به-سریال-بازیابی-در-نتفلیکس-می-پیوندد-اختصاصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
