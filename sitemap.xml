@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زلنسکی-اگر-با-کناره-گیری-ام-جنگ-تمام-شود-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سه-رایحه-که-در-کاهش-اشتها-موثرند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-دیپلمات-ارشد-اروپا-به-اسرائیل-وزیر-خارجه-دولت-آیزنکوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-رهبران-هر-عضو-g20-ملاقات-کنید-فقط-4-نفر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/fuerza-regida-pisteando-con-la-regida-vol-4-اولین-آلبوم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ناتان-لفتنانت-عضو-موسس-کامئو-در-۷۳-سالگی-درگذشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیموتی-باسفیلد-پس-از-رد-ادعاهای-آلبوکرکی-da-بار-دیگر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیم-بالتز-مجموعه-کمدی-عقب-نشینی-را-با-لوک-ویلسون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیلور-سوئیفت-بار-دیگر-توسط-مجری-وگاس-در-مناقشه-علامت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سام-براون-و-داستین-توماسون-مدیران-استودیو-کهنه-کار-بنر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
