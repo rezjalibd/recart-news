@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-اگر-لازم-باشد-به-کوه-کلنگ-حمله-می-کنم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تفاوت-نشانه-های-اولیه-آلزایمر-در-زنان-و-مردان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هفت-نکته-برای-یافتن-هر-مجموعه-در-gta-6-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-نکات-رانندگی-من-در-gta-6-از-دزدی-ماشین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جو-هنلی-برنده-the-voice-و-مربی-رایلی-گرین-برنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیموتی-باسفیلد-با-اتهامات-جدیدی-در-پرونده-سوء-استفاده-جنسی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-هدایای-لحظه-آخری-کریسمس-برای-هر-نوع-دوست-پسری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/غافلگیری-ها-و-غافلگیری-ها-در-فهرست-های-کوتاه-اسکار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برخی-از-تماشاگران-60-دقیقه-به-skydance-گفتند-که-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-فرد-آستر-ساخته-تام-هالند-فیلمبرداری-آن-را-تا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
