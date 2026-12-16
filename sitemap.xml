@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-دست-رفتن-بیش-از-۴۸-پهپاد-ریپر-آمریکا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرماندار-گرگان-در-واکنش-به-گزارش-ایران-اینترنشنال-درباره-کشتار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تاخیر-در-تامین-واکسن-به-افزایش-موارد-ابتلا-به-آنفلوآنزا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محاکمه-غیابی-و-صدور-احکام-حبس-برای-۱۴-معترض-زندانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۲۵-آذر-روز-مادر-سالگرد-اقدام-برای-محافظت-از-جان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-عراق-دستور-انحلال-۳-تیپ-کتائب-حزب-الله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بالا-گرفتن-واکنش-ها-به-درخواست-خاتمی-برای-اصلاح-قانون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سپاه-مدعی-توقیف-یک-شناور-بدون-سرنشین-آمریکا-در-تنگه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-وجود-افت-قیمت-عمده-فروشی-خانوارهای-اتحادیه-اروپا-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دفاع-طراح-مصوبه-مقابله-با-نفوذ-از-امنیتی-کردن-ارتباطات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدیرعامل-جاباما-می-خواهیم-بسته-بندی-گردشگری-ایران-را-متحول/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اپلیکیشن-های-آیفون-با-بیشترین-دانلود-در-۲۰۲۶-مقایسه-کشورهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -632,6 +632,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-سیری-هوم-پاد-مینی-2-را-هوشمندتر-اما/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کنترل-صدای-دسکتاپ-chatgpt-یک-نگاه-اجمالی-از-آینده-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-بهترین-نوت-بوک-های-دیجیتال-را-امتحان-می-کنم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آرژانتین-و-ایالات-متحده-یک-توافق-رونق-فناوری-با-تمرکز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/بارسلونا-در-کمین-هالند-لاپورتا-منتظر-حکم-پرونده-منچسترسیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -901,6 +901,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ممکن-است-یک-کره-جدید-به-اورلاندو-بیاید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sphere-universal-resorts-eyeing-orlando-venue/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/downstate-جنجالی-برادوی-که-یک-ماه-در-اوایل-ژانویه-بسته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/downstate-در-ماه-ژانویه-در-برادوی-بسته-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/the-sphere-به-orlando-می-آید-nbcuniversal-در-حال-توسعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/sphere-entertainment-و-یونیورسال-اورلاندو-از-طرحی-برای-ساخت-مکانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/liminal-یک-فیلم-اتمسفریک-diy-است-که-به-سبک-چریکی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جشنواره-فیلم-برلین-برای-جشن-گاس-ون-سنت-با-خرس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-بین-المللی-فیلم-روتردام-از-ترکیب-2027-با-حضور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گاس-ون-سنت-خرس-طلایی-افتخاری-برلیناله-را-دریافت-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-بین-المللی-فیلم-روتردام-از-ترکیب-فیلم-های-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جشنواره-فیلم-روتردام-از-مسابقات-کوتاه-ببر-بیگ-اسکرین-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعضای-sag-aftra-قرارداد-جدید-نتفلیکس-را-تصویب-کردند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اعتیاد-به-رسانه-خشونت-پلیس-و-فساد-مجموعه-جشنواره-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
