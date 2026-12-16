@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتراضات-دی-ماه-یک-معلم-هنگام-کمک-به-معترضان-مجروح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سفر-آفریقایی-عراقچی-تاکید-تهران-و-ائتلاف-کشورهای-ساحل-بر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,11 +221,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تاخیر-در-تامین-واکسن-به-افزایش-موارد-آنفلوآنزا-در-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شناسایی-تومورهای-سرطانی-با-یک-آزمایش-خون-آنچه-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -286,6 +286,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دیدگاه-گاردین-درباره-g20-ترامپ-یک-شبه-رویداد-به-جای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افسانه-های-دور-از-دسترس-قوانین-شریعت-در-لندن-نامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -317,6 +322,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چک-لیست-پیشنهادی-دولت-کانادا-به-شهروندان-برای-اختلالات-دیجیتال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راست-افراطی-آلمان-در-حال-حرکت-برای-از-بین-بردن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دادگاه-عالی-به-حکم-افترای-ژان-کارول-علیه-ترامپ-رسیدگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قرار-است-برج-مخابراتی-بی-تی-لندن-به-عنوان-هتلی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-گفته-پژوهشگران-چاقی-می-تواند-خطر-شایع-ترین-نوع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ممنوعیت-فعالیت-زنان-در-واکسیناسیون-فلج-اطفال-در-افغانستان-نگرانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/استلانتیس-۹-در-بورس-سقوط-کرد-پرداخت-به-تامین-کنندگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-کتابخوان-های-الکترونیکی-بهترین-هدایا-را-می-دهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,17 +591,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/south-park-آمریکا-را-به-آتش-کشید-و-به-عنوان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کارآموز-سابق-پادکست-h3-می-گوید-اتان-کلاین-350000-دلار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/املاک-مایکل-جکسون-پاریس-را-برای-تقاضای-600-میلیون-دلاری/</loc>
+    <loc>https://recart.ir/news/اسناد-نشان-می-دهد-که-متا-قصد-داشت-کتاب-ها/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/reservoir-investors-wesbild-richmond-hill-ناشر-indie-را-خصوصی-می/</loc>
+    <loc>https://recart.ir/news/من-چندین-مورد-را-برای-سوئیچ-2-تست-کردم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-می-توانید-با-عینک-هوشمند-هوش-مصنوعی-متا-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چگونه-کنترل-برنامه-هوشمند-ویندوز-11-را-خاموش-کنیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فتوشاپ-و-لایت-روم-به-شما-امکان-می-دهند-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمازون-echo-show-16-که-اکنون-ارسال-می-شود-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/دبل-کریستیانو-رونالدو-برای-النصر-شمار-گل-های-دوران-حرفه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,31 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ناظران-نامحسوس-راهکار-فدراسیون-فوتبال-برای-جلوگیری-از-فحاشی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تحلیلگر-وال-استریت-هشدار-می-دهد-انتقام-جویان-روز-قیامت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سریال-greenlights-نتفلیکس-اقتباسی-از-کتاب-های-عشق-پیچ-خورده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فصل-3-مرد-زمینی-قبل-از-بازگشت-در-سال-2027/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-استودیوی-ایکس-باکس-halo-pierre-hintze-خارج-می-شود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-آهنگ-های-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/doechii-s-label-tde-به-شکایت-gotye-پاسخ-می-دهد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/غیرانتفاعی-آسیای-جنوبی-1497-بورسیه-اجرایی-موسیقی-و-بازوهای-روزنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چارلز-ریوکین-برای-دو-سال-دیگر-در-mpa-لابیست-برتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انجمن-آهنگسازان-و-ترانه-سرا-نامزدهای-جوایز-scl-2027-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تناسخ-راک-اند-رول-از-نه-زندگی-کامل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معترضان-حقوق-ترنس-ها-با-نمایش-جهانی-عظیم-هری-پاتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
