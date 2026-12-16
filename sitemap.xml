@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وداع-با-فوندو-تغییرات-اقلیمی-چه-بلایی-سر-سینی-پنیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بافل-طالبانی-خواستار-شفاف-سازی-ترامپ-درباره-کردها-شد-بگویید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اقامت-در-لندن-در-سال-۲۰۲۷-هتل-های-جدید-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آژانس-دارویی-اتحادیه-اروپا-از-۲۰۲۷-بروشور-واکسن-ها-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -396,17 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سوریه-مجوز-فعالیت-اینترنت-ماهواره-ای-استارلینک-را-صادر-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گسترش-مسیر-ترامپ-با-پیوستن-سه-کشور-دیگر-ایران-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شنا-و-سونا-با-بلیط-هشت-یورویی-در-قلب-معماری/</loc>
+    <loc>https://recart.ir/news/مجله-خبری-۲۵-آذر-۱۴۰۵-۱۶-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-حرفه-تدریس-خود-را-به-مدرسه-جهانی-برای-کودک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/پول-نقد-داشته-باشید-و-اقلام-ضروری-ذخیره-کنید-کانادا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -617,6 +617,56 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شهرداری-تهران-پس-از-یک-حمله-سایبری-سامانه-ها-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اندی-برنهام-نخست-وزیر-بریتانیا-هشدار-داد-که-حملات-سایبری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کد-تبلیغاتی-hbo-max-50-تخفیف-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجموع-کدهای-تبلیغاتی-بی-سیم-و-تخفیف-ها-50-تخفیف/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کدهای-تبلیغاتی-therabody-15-تخفیف-در-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کد-کوپن-سخت-افزار-کوهستانی-با-تخفیف-15-درصدی-دسامبر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کد-کوپن-موتورولا-برای-دسامبر-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جادوی-گوگل-هوش-مصنوعی-lyria-4-زمزمه-های-شما-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپلیکیشن-ویندوز-ایجنت-هوش-مصنوعی-muse-متا-از-راه-رسید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-در-صدها-مقاله-علمی-داده-جعلی-کشف-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قابلیت-کنترل-کامپیوتر-با-هوش-مصنوعی-جمینای-در-مک-رایگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -741,56 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-skydive-openai-در-حال-حاضر-به-ما-نشان-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جان-ترنوس-می-گوید-که-قبل-از-پذیرش-سمت-مدیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انویدیا-جدیدترین-شرکتی-است-که-jev-را-با-اولین-مدل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-کسب-و-کار-شما-باید-از-deepseek-v4-1-flash-1214/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-هرگز-نباید-پاور-بانک-های-قدیمی-خود-را-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نیویورک-تایمز-به-قرارداد-مجوز-هوش-مصنوعی-با-گوگل-دست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معمای-اجرام-آدم-برفی-چرا-سیارک-های-دوتایی-در-منظومه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نوع-جدیدی-از-حمله-سایبری-عوامل-کدگذاری-را-هدف-قرار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-چراغ-قوه-25-دلاری-ممکن-است-بهترین-جوراب-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چطور-با-ایجنت-های-هوش-مصنوعی-پروژه-های-پیچیده-بسازیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-ساراگوسا-۰-۳-بارسلونا-دبل-ژسوس-سه-پاس-گل-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +837,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-قتل-جان-بنت-رمزی-که-باید-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیبی-بریجرز-57-دقیقه-از-دموهای-گمشده-را-منتشر-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجری-سابق-سی-ان-ان-که-قرار-ملاقات-داشت-گروگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فهرست-های-کوتاه-اسکار-کامبک-حفار-وایلد-وود-تاریخ-انیمیشن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
