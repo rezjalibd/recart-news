@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پشت-پرده-تخلیه-خوابگاه-ها-در-آستانه-دی-ماه-مدیریت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/زنی-که-شوهرش-را-کشته-بود-با-جا-زدن-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هشدار-درباره-تخریب-زاگرس-معدن-کاوی-منابع-آب-غرب-ایران/</loc>
+    <loc>https://recart.ir/news/کنترل-اجاره-در-اروپا-چه-کسی-میزان-و-دفعات-افزایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترامپ-آیزنکوت-مانند-نتانیاهو-اجازه-دستیابی-ایران-به-سلاح-هسته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-آیزنکوت-اجازه-دستیابی-جمهوری-اسلامی-به-سلاح-هسته-ای-3d4613/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
