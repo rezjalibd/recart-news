@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/غیر-منتظره-و-کم-سابقه-محرومیت-زنان-تبریزی-از-حضور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/روزگار-سخت-فرزانه-قره-حسنلو-تشخیص-یک-توده-جدید-اجازه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/حلقه-محاصره-هوایی-ایران-تنگ-تر-شد-توقف-پروازهای-ماهان/</loc>
+    <loc>https://recart.ir/news/در-کریسمس-آیین-ندچاتا-در-شهر-آنونه-مولیز-آیین-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفیر-بریتانیا-ترامپ-را-بیشتر-پرنده-خشمگین-می-داند-تا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-عراق-سه-تیپ-کتائب-حزب-الله-را-منحل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گالیله-معرفی-شد-تمام-مکالمه-های-چت-جی-پی-تی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازی-gta-6-برای-اولین-بار-تخفیف-خورد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرورش-غله-ای-۸هزار-ساله-با-سه-برابر-آهن-بیشتر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,12 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/14-بهترین-قاب-آیفون-18-پرو-مکس-طراحی-های-ممتاز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/openai-به-طور-خصوصی-از-کنگره-خواست-تا-فروش-داده/</loc>
+    <loc>https://recart.ir/news/کمیته-های-حقوق-بشری-کمیته-بین-المللی-المپیک-منحل-شدند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیموتی-باسفیلد-با-اتهامات-جدیدی-در-پرونده-سوء-استفاده-جنسی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-هدایای-لحظه-آخری-کریسمس-برای-هر-نوع-دوست-پسری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
