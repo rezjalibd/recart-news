@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-فشار-اقتصادی-توان-جمهوری-اسلامی-برای-سرکوب-مردم-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حمله-پهپادی-به-نفتکش-ها-در-آب-های-عراق-تشدید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقاد-واشینگتن-از-کمک-های-میلیارد-دلاری-تهران-به-حزب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جدال-مقام-های-سیاسی-و-نظامی-بر-سر-اختیارات-فرماندهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -202,21 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/احضار-و-تهدید-خانواده-رها-بهلولی-پور-دانشجوی-جان-باخته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سفر-آفریقایی-عراقچی-تاکید-تهران-و-کشورهای-ساحل-بر-مقابله/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-خبرچین-سابق-اف-بی-آی-و-واسطه-تهران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سفر-آفریقایی-عراقچی-تأکید-تهران-و-کشورهای-ساحل-بر-مقابله/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-خرید-تا-برنامه-ریزی-سفر-هوش-مصنوعی-میوس-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-محقق-اخراج-شده-openai-خواستار-توقف-چند-دهه-ای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آینده-هدست-اپل-ویژن-پرو-در-هاله-ای-از-ابهام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/صدای-طبل-هشدارهای-حمله-سایبری-بانکی-بلندتر-می-شود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-نهایت-می-توانید-از-یک-تم-تیره-برای-هر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خطرات-دسترسی-chatgpt-به-رایانه-شما/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
