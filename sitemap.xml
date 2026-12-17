@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-محور-گفتگوی-رهبران-آمریکا-و-چین-ترامپ-شی-جین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بودجه-دفاعی-آمریکا-برای-نخستین-بار-در-۶۵-سال-اخیر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ملانیا-ترامپ-یک-ضیافت-ناهار-گروه-20-را-در-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اتحادیه-اروپا-شرکت-ها-نباید-از-هوش-مصنوعی-برای-اخراج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/وزارت-دادگستری-در-یک-حمله-سایبری-مبتنی-بر-هوش-مصنوعی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اپلیکیشن-دوستیابی-با-هوش-مصنوعی-sitch-پس-از-جمع-آوری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اینترنت-ایران-اختلاف-بر-سر-سهم-فیلترینگ-نگرانی-مشترک-درباره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
