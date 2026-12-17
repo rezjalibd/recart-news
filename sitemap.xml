@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-ایران-و-آمریکا-دیپلماسی-را-کنار-گذاشته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تصاویر-مادرید-با-سنت-ب-لن-اسپانیایی-به-دست-استاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسیه-با-استفاده-از-ابزارهای-هوش-مصنوعی-سیلیکون-ولی-خارجی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیدگاه-گاردین-درباره-g20-ترامپ-یک-شبه-رویداد-به-جای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
