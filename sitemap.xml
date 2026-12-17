@@ -491,6 +491,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-بازار-بکر-تا-تورم-۸۰-درصدی-مسیر-تازه-اقتصاد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مدیرعامل-وال-گلد-پلتفرم-ها-فقط-بازار-نمی-سازند-رفتار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-هزینه-130-دلار-عضویت-اجرایی-costco-را-پرداخت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تجارت-ترامپ-در-این-سال-شکست-خورد-اینم-کارت-امتیاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لیونل-مسی-زندگی-همه-چیز-به-من-داد-هرگز-چنین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/علیرضا-قربانی-هر-زنی-باید-بتواند-بخواند-و-بنوازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-حس-خوب-بینندگان-نتفلیکس-را-تحت-تاثیر-قرار-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بازیگران-زن-ناشناس-بزدل-در-میان-ستارگان-تیرانداز-اروپایی-2027/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کرانچی-رول-فیلم-بعدی-ماکوتو-شینکای-را-به-عنوان-پنجره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/crunchyroll-عنوان-انیمه-بعدی-makoto-shinkai-را-فاش-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابین-ویلیامز-و-داستین-هافمن-به-بازیگر-کودک-هوک-گفتند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mirror-لیل-وین-و-برونو-مارس-1-میلیارد-بازدید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
