@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-پس-از-انفجار-مرگبار-کارخانه-مواد-منفجره-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +447,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-آمار-ایران-کوچک-شدن-۱۱-درصدی-اقتصاد-کشور-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اگر-autofac-بتواند-آن-را-خودکار-کند-لوله-های-کوچک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دادگاه-ورشکستگی-فروش-تجارت-چت-بات-character-ai-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-در-باکس-آفیس-خارج-از-کشور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-زیردریایی-جیمز-کامرون-از-عمق-۱۱-کیلومتری-برگشت-ولی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/احتیاط-این-حروف-می-تواند-برای-رانندگی-شما-خطرناک-باشد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نامه-وکیل-اندونگ-به-ای-اف-سی-برای-بررسی-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هیل-هارپر-به-عنوان-سریال-منظم-به-مصونیت-دیپلماتیک-شبکه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تیم-کاری-بارکر-با-caye-casas-در-میز-قهوه-بازسازی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/variety-برنامه-های-اضافی-را-برای-اجلاس-سرگرمی-2027-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کری-کون-ستاره-عصر-طلایی-به-سریال-اصلاحات-در-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ریبوت-rockford-files-شان-تیلور-اریک-رابرتز-دن-لوریا-کارمن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کتاب-where-s-waldo-به-سبک-تیلور-سویفت-در-همه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آهنگ-های-آخر-هفته-گمشده-را-فبی-بریجرز-reimagine-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
