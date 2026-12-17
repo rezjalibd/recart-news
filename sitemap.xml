@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/طرح-سربریدن-اعضای-خانواده-سلطنتی-و-برافراشتن-پرچم-اسلام-مرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سپاه-از-کشته-شدن-یک-نیروی-خود-در-خرم-آباد/</loc>
+    <loc>https://recart.ir/news/تشدید-فشار-بر-کتائب-حزب-الله-عراق-در-آستانه-رویارویی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شورای-امنیت-برای-یازدهمین-بار-در-انتخاب-جانشین-گوترش-ناکام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عقب-نشینی-فیفا-بازنگری-در-جایزه-صلح-پس-از-جنجال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کره-جنوبی-بابا-نوئل-و-رودلف-جشن-کریسمس-زیر-آب/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -391,27 +411,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رژیم-های-غذایی-ناسالم-با-نمک-زیاد-و-میوه-کم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریسمس-اروپا-سفید-می-شود-پیش-بینی-بارش-برف-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدام-کشورهای-اتحادیه-اروپا-بالاترین-ظرفیت-کلی-در-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-ایران-و-آمریکا-دیپلماسی-را-کنار-گذاشته-اند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-تیک-تاک-را-۱-۹۱-میلیارد-یورو-جریمه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اتحادیه-اروپا-تیک-تاک-را-۱-۹۱-میلیارد-یورو-جریمه-a2fe0d/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-pura-20-دلار-تخفیف-در-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فکر-می-کنم-پدرم-مورد-تجلیل-قرار-گیرد-پسر-کلارک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قانون-باید-هم-از-نوآوری-هوش-مصنوعی-و-هم-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مدل-های-باز-امسال-لحظه-ای-داشتند-در-اینجا-چیزی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-حمله-جاسوس-افزار-با-کلیک-صفر-می-تواند-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آینده-هدست-اپل-ویژن-پرو-در-هاله-ای-از-ابهام/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پیامک-قطع-گاز-ترفند-جدیدی-که-حساب-بانکی-را-خالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آنر-از-گوشی-پاور-۳-با-فلاش-led-دوگانه-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-مدل-های-صوتی-جمینای-لایو-۱-و-جمینای-لایو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لیونل-مسی-زندگی-همه-چیز-به-من-داد-هرگز-چنین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-رابرت-پتینسون-تاریکی-و-ابهام-درونی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اودیسه-دعوت-نامزدهای-برتر-جوایز-فیلم-حلقه-منتقدان-لندن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حیوانات-maroon-5-به-کلوپ-میلیاردها-بازدید-یوتیوب-وارد-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایکساراس-با-wise-music-استرالیا-قرارداد-جهانی-امضا-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شینکای-ماکوتو-فاش-می-کند-که-دنباله-برداری-suzume-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
