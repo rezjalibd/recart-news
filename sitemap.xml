@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اکسیوس-تاجر-هندی-متهم-به-کلاهبرداری-و-واسطه-تهران-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکسیوس-تاجر-هندی-تبار-مدعی-ارتباط-با-قالیباف-با-ونس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عفو-بین-الملل-ارتش-آمریکا-با-استقرار-برخی-از-نیروهایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چینی-ها-در-راه-فرمول-یک-byd-جیلی-یا-شیائومی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چک-لیست-پیشنهادی-دولت-کانادا-به-شهروندان-برای-اختلالات-دیجیتال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/املاک-مایکل-جکسون-درخواست-اعتماد-600-میلیون-دلاری-پاریس-جکسون/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/محققان-سابق-هوش-مصنوعی-مدعی-هستند-که-استانداردهای-ایمنی-خمیده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/muse-اکنون-می-تواند-ویدیوهای-طولانی-تری-ایجاد-و-ویرایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/روسیه-از-ابزارهای-anthropic-openai-و-meta-برای-استخدام-خارجی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/ناپولی-۴-۱-۱-۵-فیورنتینا-شب-تاریک-آلگری-در-جام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استیو-جونز-از-sex-pistols-لحظاتی-قبل-از-برنامه-برنامه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-استراحتگاه-صدای-چهاربعدی-در-کاستاریکا-تمام-ویژگی-های-نقطه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-مستقل-برنامه-نویسی-نخواهد-کرد-در-سالن-جدید-استیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/jimmy-kimmel-live-در-یک-سال-دیگر-در-abc-قفل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نام-های-بلند-بلند-کوین-لیپسون-مدیر-ارشد-اجرایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بیلبورد-شماره-1-اسپانیا-از-آبراهام-متئو-خوان-ماگان-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مایکل-مک-کین-برای-فصل-2027-2028-فیلم-درام-فاکس-کتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
