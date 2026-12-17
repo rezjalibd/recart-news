@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سازمان-ملل-قطعنامه-پیشنهادی-کانادا-درباره-نقض-حقوق-بشر-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجمع-عمومی-سازمان-ملل-قطعنامه-محکومیت-نقض-حقوق-بشر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حباب-اعتراض-حقوق-ترنس-ها-در-کنار-فرش-قرمز-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جریان-های-نزدیک-به-جمهوری-اسلامی-در-عراق-به-انحلال/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
