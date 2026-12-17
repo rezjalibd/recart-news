@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ویژن-پرو-اپل-برای-کارکنان-خرده-فروشی-خود-احساس-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/meta-s-muse-اکنون-می-تواند-تصویر-و-ویدیو-بسازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ترک-openai-و-نه-میلیارددلاری-به-زاکربرگ-موراتی-با-مدل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-یک-میلیارد-دلار-پرداخت-می-کند-و-به-مدارس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
