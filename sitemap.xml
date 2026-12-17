@@ -221,6 +221,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بنکسی-هنرمند-بریتانیایی-نقاشی-دیواری-تازه-خود-در-ولز-میهمانی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کوه-هایی-بر-دوش-روایت-های-انسانی-از-بحران-پناهجویان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ارتش-آلمان-سامانه-های-پدافندی-راین-متال-را-نپذیرفت-مشتری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حملات-متقابل-روسیه-و-اوکراین-ده-ها-کشته-و-زخمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سرقت-مسلحانه-از-بانک-در-لیسبون-دو-نفر-در-گاوصندوق/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشته-شدن-چند-نیروی-سازمان-ملل-بر-اثر-شلیک-اسرائیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقاد-عفو-بین-الملل-از-استقرار-نظامیان-آمریکا-در-هتل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آمریکا-هشدار-بهداشتی-درباره-کوبا-را-پس-از-شناسایی-چند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اروپای-امروز-زلنسکی-به-دنبال-حمایت-اتحادیه-اروپا-در-اوج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قانون-نظارت-بر-اطلاعات-خارجی-کنگره-آمریکا-اختیارات-برای-شنود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کانتور-فیتزجرالد-از-رابطه-با-هوارد-لوتنیک-دفاع-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قانون-باید-هم-از-نوآوری-هوش-مصنوعی-و-هم-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/موج-گرما-می-تواند-تولید-اسپرم-را-مختل-کند-هشدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -636,7 +646,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قانون-باید-هم-از-نوآوری-هوش-مصنوعی-و-هم-از/</loc>
+    <loc>https://recart.ir/news/قانون-باید-هم-از-نوآوری-هوش-مصنوعی-و-هم-از-38f1c5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نشانه-های-زمان-چگونه-ابزارهای-هوش-مصنوعی-پوسترهای-غذای-آماده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزونه-claude-به-اوت-لوک-آمد-هوش-مصنوعی-آنتروپیک-حالا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-خرید-تا-برنامه-ریزی-سفر-هوش-مصنوعی-میوس-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
