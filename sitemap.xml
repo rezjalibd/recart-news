@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فضولات-ارزشمند-پمپئی-سرنخ-هایی-از-رژیم-غذایی-مدیترانه-باستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رژیم-های-غذایی-ناسالم-با-نمک-زیاد-و-میوه-کم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریسمس-اروپا-سفید-می-شود-پیش-بینی-بارش-برف-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,16 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-وجود-ترامپ-شوی-جنجالی-هیات-ناظران-فولکس-واگن-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-ترامپ-ی-جنجالی-هیأت-نظارت-فولکس-واگن-با-احداث/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مینی-ون-لوکس-چینی-با-صندلی-های-چرخان-ماساژور-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,12 +601,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بهترین-حلقه-های-هوشمند-برای-هدیه-دادن/</loc>
+    <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <loc>https://recart.ir/news/هوش-مصنوعی-gpt-6-3-astra-اسناد-خردشده-جزیره-اپستین-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-muse-متا-به-قابلیت-تولید-و-ویرایش-ویدیو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جمینای-تیتانیوم-معرفی-شد-مدل-هوش-مصنوعی-گوگل-برای-امنیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سیری-هوشمند-در-اسپیکر-هوم-پاد-مینی-۲-فعال-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/امشب-سرتان-را-بالا-بگیرید-راهنمای-جامع-خواندن-آسمان-شب/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صفر-تا-صد-سلامت-باتری-گوشی-تماشا-کنید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الکسا-به-اپلیکیشن-amazon-photos-می-آید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
