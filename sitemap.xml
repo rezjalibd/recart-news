@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/میسترال-با-دو-مدل-جدید-تسلط-آشکار-هوش-مصنوعی-چین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نکاتی-از-شهادت-هاوارد-لوتنیک-در-سنا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رای-گیری-سنا-برای-لغو-وتوی-ترامپ-بر-لایحه-اپشتین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سامسونگ-در-آستانه-نمایشگاه-ces-از-برخی-از-لوازم-آشپزخانه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رای-گیری-سنا-در-مورد-لغو-وتوی-ترامپ-بر-لایحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,26 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وقتی-عوض-کردن-کانال-تلویزیون-نیازمند-بلندشدن-از-مبل-بود/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لینکدین-با-spotify-همکاری-می-کند-تا-بتوانید-کتاب-ها/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوتنیک-همه-را-مقصر-می-داند-که-چیپ-های-پیشرفته/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپلیکیشن-دوربین-halide-اکنون-در-گرفتن-عکس-سریعتر-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نامه-وکیل-اندونگ-به-ای-اف-سی-برای-بررسی-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متیو-مک-کانهی-در-نقش-ستاره-سریال-امور-دولتی-نتفلیکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/chad-powers-برای-فصل-سوم-و-آخر-توسط-hulu-تمدید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-چیزی-جورج-مایکل-تور-ایمان-را-به-چنین-سند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
