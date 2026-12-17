@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نشنال-اسرائیل-احتمالا-در-دوران-نخست-وزیری-آیزنکوت-حملات-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اکسیوس-تاجر-هندی-متهم-به-کلاهبرداری-و-واسطه-تهران-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چین-می-گوید-دونالد-ترامپ-و-شی-جین-پینگ-توافق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چینی-ها-در-راه-فرمول-یک-byd-جیلی-یا-شیائومی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
