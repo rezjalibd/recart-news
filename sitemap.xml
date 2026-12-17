@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/انتقال-امیرسالار-داودی-به-بند-عمومی-زندان-دستگرد-اصفهان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ادعای-پیگرد-قضایی-۱۸۵-آمریکایی-و-اسرائیلی-توسط-قوه-قضاییه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سفر-آفریقایی-عراقچی-تاکید-تهران-و-ائتلاف-کشورهای-ساحل-بر/</loc>
+    <loc>https://recart.ir/news/حمله-روسیه-به-زاپوریژیا-یک-کشته-و-۲۳-زخمی-برجا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازنگری-در-جایزه-صلح-فیفا-پس-از-جنجال-اهدا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کانادا-جمهوری-اسلامی-در-حمله-به-کنسولگری-آمریکا-در-تورنتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
