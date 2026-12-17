@@ -96,6 +96,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کنگره-بی-سر-و-صدا-فروش-خودروهای-چینی-از-ایالات/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تری-گاودی-گرگ-گاتفلد-ساعات-کاری-جدیدی-را-در-بازسازی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جامعه-جهانی-بهائی-بیش-از-۶۰۰-مورد-نقض-حقوق-بهائیان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پس-از-هالووین-استفاده-از-تزئینات-کریسمس-نیز-در-کافه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -571,6 +571,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهام-بهینه-پس-از-ورشکستگی-تلویزیون-پرداختی-و-اینترنت-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بی-بی-سی-می-گوید-توقف-غیرمنتظره-بودجه-سال-آینده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,7 +601,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/directv-کانال-های-خانواده-دوستانه-را-با-فقط-16-دلار/</loc>
+    <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لایحه-اپستین-پس-از-لغو-وتوی-ترامپ-در-رای-گیری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/google-finance-با-یک-برنامه-اختصاصی-ios-روی-آیفون-قرار/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/anthropic-ترجمه-زنده-و-کنترل-های-صوتی-بیشتری-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/راز-شفافیت-آب-و-شیشه-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یخچال-هوشمند-جدید-سامسونگ-مواد-غذایی-داخل-خود-را-شناسایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -761,36 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/pocket-می-گوید-که-600-هزار-دستگاه-را-در-حالی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/pool-ورود-به-سیستم-با-عکس-ها-را-معرفی-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/readwise-books-جایگزین-همه-کاره-خود-را-برای-kindle-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-کالیفرنیا-سارقان-محموله-را-متهم-به-سرقت-تراشه-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوتنیک-می-گوید-که-برای-آلیس-هوانگ-به-خاطر-رسوایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-تراشه-های-200-میلیون-دلاری-nvidia-را-در-تریلرهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نامه-وکیل-اندونگ-به-ای-اف-سی-برای-بررسی-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -817,6 +817,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/متیو-مک-کانهی-بازگشت-rom-com-را-برای-بازی-رئیس-جمهور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/vizio-با-rom-com-love-on-location-با-بازی-ونسا-مورگان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آیا-بوستا-ریمز-واقعا-آهنگ-مخفی-جی-دیلا-و-دی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
