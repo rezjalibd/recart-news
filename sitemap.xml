@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عراقچی-بخش-خصوصی-در-دور-زدن-تحریم-ها-به-شدت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/رصد-یک-افسر-سپاه-پاسداران-به-کشف-توطئه-ترور-خبرنگاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هراس-از-زمستان-در-ایران-و-خانه-هایی-که-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همزمان-با-بحران-انرژی-در-کشور-پزشکیان-بزرگ-ترین-پارک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,6 +451,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سهام-پس-از-ماه-ها-زیان-شدید-افزایش-یافت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-کیندل-ها-تا-41-درصد-تخفیف-دارند-و-قبل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اپل-و-میکرون-قراردادی-8-5-میلیارد-دلاری-برای-حافظه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,17 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قرارداد-جدید-جیمی-کیمل-در-اواخر-شب-از-مواجهه-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سهام-بهینه-پس-از-ورشکستگی-تلویزیون-پرداختی-و-اینترنت-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/پرچمدار-سرخ-پوش-مدل-ویژه-آنر-مجیک-۹-پرو-مکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مطالعه-جدید-کمتر-از-یک-درصد-بزرگسالان-جهان-روزانه-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/درخواست-ملاقات-با-کیمیش-مرد-نقاب-دار-از-دکل-زمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اولیویا-رودریگو-هیلاری-داف-raye-و-بیشتر-توپ-جینگل-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/استفان-کولبر-برای-ارائه-برنامه-جاذبه-های-کنار-جاده-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیلن-اوبراین-دوباره-با-ارسال-کمک-هلمر-سام-ریمی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/به-گفته-دواین-جانسون-جومانجی-جهان-باز-یک-فیلم-کریسمس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیلن-اوبراین-برای-به-روزرسانی-مدرن-فیلم-ترسناک-ventriloquist-dummy/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
