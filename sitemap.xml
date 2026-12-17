@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرقت-مسلحانه-از-بانک-در-لیسبون-دو-نفر-در-گاوصندوق/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حضور-نمایندگان-حزب-راست-افراطی-اجتماع-ملی-در-مراسم-بزرگداشت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تشدید-فشار-بر-کتائب-حزب-الله-عراق-در-آستانه-رویارویی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -401,12 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ترامپ-مصوبه-کنگره-برای-انتشار-اسناد-بیشتر-از-پرونده-اپستین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فضولات-ارزشمند-پمپئی-سرنخ-هایی-از-رژیم-غذایی-مدیترانه-باستان/</loc>
+    <loc>https://recart.ir/news/نیویورک-تایمز-جمهوری-اسلامی-با-واردات-شمش-طلا-تحریم-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -521,6 +526,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشورهای-عضو-esa-1-درصد-از-بودجه-مورد-نیاز-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-فولکس-واگن-پورشه-۹۱۱-خودش-را-می-ساخت-طرح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/stripe-می-گوید-که-می-خواهد-خریدار-اصلی-برای-بنیانگذاران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مینی-ون-لوکس-چینی-با-صندلی-های-چرخان-ماساژور-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موج-گرما-می-تواند-تولید-اسپرم-را-مختل-کند-هشدار/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/از-خرید-تا-برنامه-ریزی-سفر-هوش-مصنوعی-میوس-روی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-محقق-اخراج-شده-openai-خواستار-توقف-چند-دهه-ای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
