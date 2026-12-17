@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کنگره-آمریکا-وتوی-ترامپ-درباره-اسناد-اپستین-را-لغو-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آموریم-درباره-میلان-۲۰۲۷-می-خواهیم-تیم-قدرتمندی-بسازیم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مونته-نگرو-برای-عضویت-در-اتحادیه-اروپا-زبان-انگلیسی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/علاقه-کونته-به-بازگشت-به-یوونتوس-اما-مدیران-هنوز-تماسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-آمار-ایران-کوچک-شدن-۱۱-درصدی-اقتصاد-کشور-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-قبلا-یک-گروه-دوست-مادام-العمر-می-خواستم-الان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تشک-هیبریدی-glacier-summit-یک-رویای-دنج-برای-افراد-گرم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-قهوه-سازهای-تک-وعده-ای-که-طعم-و-کیفیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -586,22 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شما-می-توانید-دو-سال-proton-vpn-plus-را-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برنامه-جدید-google-finance-را-در-ios-برای-داده-های/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-بالاخره-تشک-شاکتی-خودم-را-گرفتم-و-خیلی-دردناک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنچه-افراد-باهوش-در-مورد-اعتراض-سنا-هاوارد-لوتنیک-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/lutnick-می-گوید-یک-قانون-kill-switch-در-راه-است/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-آویلا-۱-۳-رئال-مادرید-صعود-شاگردان-مورینیو-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تریلر-نارنیا-در-میان-انتقادات-مریل-استریپ-درخواست-دیگری-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-داخل-مستند-رسمی-جام-جهانی-هواداران-امباپه-و-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نتفلیکس-متعهد-می-شود-که-از-طریق-واچ-پارتی-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-قرارداد-جام-جهانی-مردان-فیفا-را-اعلام-کرد-مسابقات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برت-رایگان-تریلر-و-عکس-های-فصل-دوم-سریال-کمدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
