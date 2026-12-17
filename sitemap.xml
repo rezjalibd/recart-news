@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هشت-زندانی-سیاسی-اردکان-یزد-به-بیش-از-۱۱۵سال-حبس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سال-ها-ممانعت-از-درمان-مختار-آلبوشوکه-تحت-عمل-جراحی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هاوری-نعمتی-از-سکوهای-قهرمانی-کاراته-تا-بازداشت-و-مصادره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-هواشناسی-از-احتمال-وقوع-سیلاب-و-کولاک-در-۳۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -631,6 +631,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-برنامه-سریع-تر-سبک-تر-و-مبتنی-بر-rust/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/استراتژی-لوتنیک-در-مورد-چیپس-مقصر-دولت-بایدن-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-دسترسی-کاربران-خارج-از-حساب-به-نتایج-جست-وجو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فیلم-هفته-بخش-فرهنگ-یورونیوز-دونزدی-انتقام-جویان-روز-قیامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -881,6 +881,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/oklou-سفر-پشت-سر-موسیقی-متن-اصلی-in-waves-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nocturne-برای-فصل-2-در-apple-tv-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/55-بهترین-آلبوم-ایندی-راک-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -896,7 +906,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/nocturne-برای-فصل-2-در-apple-tv-تمدید-شد/</loc>
+    <loc>https://recart.ir/news/nocturne-برای-فصل-2-در-apple-tv-تمدید-شد-10b26f/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -936,11 +946,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/oklou-سفر-پشت-سر-موسیقی-متن-اصلی-in-waves-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هیلاری-داف-برای-از-دست-دادن-جینگ-بال-نشویل-عذرخواهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اودیسه-پیشتاز-نامزدهای-جایزه-فیلم-حلقه-منتقدان-لندن---فهرست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/همکاری-risingjoy-با-سوکت-ها-برای-تطبیق-داستان-های-ژاپنی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
