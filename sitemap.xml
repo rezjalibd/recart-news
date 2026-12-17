@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هراس-از-زمستان-در-ایران-و-خانه-هایی-که-با/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/همزمان-با-بحران-انرژی-در-کشور-پزشکیان-بزرگ-ترین-پارک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشتی-مروارید-دریا-با-نقص-فنی-و-اضافه-بار-به/</loc>
+    <loc>https://recart.ir/news/مدارس-روسیه-آموزش-دختران-مطابق-با-برنامه-تربیت-سنتی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-دقایقی-پیش-از-پایان-مهلت-قانونی-لایحه-انتشار-اسناد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دفتر-نخست-وزیری-اسرائیل-آیزنکوت-برای-دیدار-چندساعته-با-ترامپ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تصاویر-مادرید-با-سنت-ب-لن-اسپانیایی-به-دست-استاد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایران-محور-گفتگوی-رهبران-آمریکا-و-چین-ترامپ-شی-جین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بودجه-دفاعی-آمریکا-برای-نخستین-بار-در-۶۵-سال-اخیر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/وال-استریت-ژورنال-حملات-جمهوری-اسلامی-به-کشتی-ها-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -511,6 +511,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تنها-چیزی-که-مدیر-عامل-لینکدین-می-گوید-شما-باید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/20-هتل-در-ایالات-متحده-که-سالن-های-خود-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-دیزنی-می-تواند-از-روز-قیامت-پیشی-بگیرد-داستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ژنرال-زر-که-در-19-سالگی-یک-نانوایی-افتتاح-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نابغه-ریاضی-درونی-آنتروپیک-واقعا-دیگر-ریاضیدانان-را-آزار-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/32-میلیارد-دلار-cio-می-گوید-آخرین-تماس-برای-سهام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-و-همسرم-1-8-میلیون-دلار-از-تجارت-فیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/علی-مرزبان-مدیرعامل-دیجی-اکسپرس-شد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -566,41 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/در-اینجا-آمده-است-که-spacex-انتظار-دارد-چقدر-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-روپوش-برای-زنان-از-نخی-مجلل-تا-ابریشم-سبک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-تا-57-سالگی-تشخیص-اوتیسم-را-نگرفتم-اکنون-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-تلویزیون-های-qled-hisense-تا-50-تخفیف-در-بهترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-کدهای-تبلیغاتی-peacock-که-در-دسامبر-2026-آزمایش-کردیم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بهترین-تلویزیون-ها-برای-کیفیت-تصویر-در-سال-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/fintech-vc-ribbit-capital-به-1-5-میلیارد-دلار-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/یک-کهکشان-بکر-جدید-ایده-های-ستاره-شناسان-درباره-چگونگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شکارچی-غیرمنتظره-کرتاسه-دایناسوری-کوچک-احتمالا-در-زنجیره-غذایی-بالاتر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رئیس-متا-میوز-را-مسئول-لیست-کریسمس-دخترش-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-یک-استارت-آپ-ویدیویی-با-پشتیبانی-y-combinator-تلاش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-muse-متا-به-قابلیت-تولید-و-ویرایش-ویدیو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جمینای-تیتانیوم-معرفی-شد-مدل-هوش-مصنوعی-گوگل-برای-امنیت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کوپن-های-dermstore-25-تخفیف-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کدهای-تبلیغاتی-و-تخفیف-های-abt-برای-دسامبر-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-حلقه-عذاب-مرکز-تماس-گیر-کرده-اید-گاز-توسط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
