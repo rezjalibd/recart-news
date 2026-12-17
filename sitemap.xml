@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/به-بهانه-آماده-نبودن-زیرساخت-ها-دربی-اهواز-بدون-حضور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیش-و-پس-از-حمله-آنچه-از-مراکز-سرکوب-باقی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی-842550/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/طرح-سربریدن-اعضای-خانواده-سلطنتی-و-برافراشتن-پرچم-اسلام-مرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فارادی-فیوچر-کسب-و-کار-خودروهای-برقی-خود-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پرچمدار-سرخ-پوش-مدل-ویژه-آنر-مجیک-۹-پرو-مکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قاره-کهن-با-اسکانس-های-جدید-اون-ساید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/درخواست-ملاقات-با-کیمیش-مرد-نقاب-دار-از-دکل-زمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لئا-سیدوکس-بازیگران-سریال-محدود-موج-گرما-در-hulu/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تماشای-تسلط-فیبی-بریجرز-بر-استودیو-الکتریک-لیدی-برای-مجموعه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فاکس-نیوز-با-ترکیب-آخر-هفته-سریال-mysteries-after-dark/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
