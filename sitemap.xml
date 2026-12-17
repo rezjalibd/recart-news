@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نظرسنجی-گالوپ-در-ایران-کاهش-بی-سابقه-رضایت-از-حکومت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجمع-عمومی-سازمان-ملل-سرکوب-اعتراضات-دی-ماه-و-اعدام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکیان-در-وقایع-۱۸و-۱۹دی-مرتکب-اشتباهات-و-غافلگیری-هایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-مخالفت-برخی-نظامیان-آمریکایی-با-جنگ/</loc>
+    <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-به-لغو-وتوی-ترامپ-در-خصوص-لایحه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/آیا-می-توان-خسارت-های-قبلی-خانه-را-از-مبلغ/</loc>
+    <loc>https://recart.ir/news/نویدکیا-پس-از-شکست-سپاهان-باورم-نمی-شود-این-قدر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشته-شدن-۴-صلح-بان-سازمان-ملل-فشارها-برای-خروج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -396,21 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سرقت-مسلحانه-از-بانک-در-لیسبون-یک-مظنون-بازداشت-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تلگراف-بریتانیا-عملیاتی-با-هدف-ایجاد-اختلال-در-داخل-روسیه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/باتری-غول-پیکر-۷۲۶-کیلوگرمی-مشخصات-بی-ام-و-ix5/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-آمار-ایران-کوچک-شدن-۱۱-درصدی-اقتصاد-کشور-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tiktok-2-میلیارد-دلار-جریمه-شد-که-بزرگترین-جریمه-هنوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/صندوق-ثروت-حاکمیتی-جمهوری-آذربایجان-چگونه-پرتفوی-خود-را-می/</loc>
+    <loc>https://recart.ir/news/دیدگاه-گاردین-درباره-بریتانیای-اندی-برنهام-چالشی-رادیکال-برای-40/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mistral-فکر-می-کند-مدل-های-جدید-هوش-مصنوعی-وزن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افرادی-که-به-دنبال-طول-عمر-هستند-معمولا-افراد-بدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کنگره-لایحه-ممنوعیت-خودروهای-چینی-را-به-ترامپ-ارسال-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوتنیک-می-گوید-که-برای-آلیس-هوانگ-و-کانگ-وی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لوتنیک-بسنت-و-هر-کس-به-جز-خودش-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-فایل-های-صوتی-وارد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
