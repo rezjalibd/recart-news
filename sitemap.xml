@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هاوری-نعمتی-از-سکوهای-قهرمانی-کاراته-تا-بازداشت-و-مصادره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-هواشناسی-از-احتمال-وقوع-سیلاب-و-کولاک-در-۳۰/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چین-اسرائیل-و-روسیه-بزرگ-ترین-زندان-های-جهان-برای/</loc>
+    <loc>https://recart.ir/news/ترامپ-مصوبه-کنگره-برای-انتشار-اسناد-بیشتر-از-پرونده-اپستین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/درز-یادداشت-سفیر-بریتانیا-ترامپ-با-بن-بست-ایران-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/خشم-مورینیو-علیه-یک-مدیر-برنامه-اگر-به-اندریک-آرامش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هوش-مصنوعی-و-آخرالزمان-چرا-برخی-آن-را-دجال-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرکت-های-فناوری-در-پی-خوش-بینی-تازه-سرمایه-گذاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/muse-با-عینک-متا-هوش-مصنوعی-وارد-ایالات-متحده-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/استاد-دانشگاه-برکلی-پلتفرمی-را-راه-اندازی-کرد-تا-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
