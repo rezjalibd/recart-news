@@ -31,6 +31,26 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اختلال-شدید-اینترنت-ایران-در-آستانه-سالگرد-اعتراضات-دی-ماه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فرانسه-پس-از-شکست-در-دادگاه-قصد-دارد-از-آوریل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تراکتور-۱-۰-نساجی-فرار-تیم-نکونام-از-بحران-در-هوای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دادستان-سوئد-شواهد-تازه-ای-از-ارتباط-متهم-پرونده-تروریستی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -201,22 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سرگذشت-کاخ-سعدآباد-از-پیوند-باغ-های-شمیران-تا-شکل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-فرمانده-ارتش-پاکستان-تا-بازرگان-متهم-به-کلاهبرداری-آمریکا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اهالی-محله-ای-در-نیویورک-دلتنگ-جغدهای-مشهورشان-شدند-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سازمان-ملل-قطعنامه-پیشنهادی-کانادا-درباره-نقض-حقوق-بشر-در/</loc>
+    <loc>https://recart.ir/news/هتل-بوتیک-جدید-در-ساختمان-پاریسی-معمار-فروشگاه-پرنتام-افتتاح/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شب-درخشان-لوکا-دانچیچ-شکستن-رکورد-کوبی-برایانت-و-پیروزی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رهبران-اتحادیه-اروپا-انتصاب-پابلو-هرناندس-د-کوس-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ترامپ-می-گوید-در-حالی-که-مجلس-نمایندگان-به-سمت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رهبران-امنیت-سایبری-خوب-نیستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/hsbc-از-دسترسی-عوامل-هوش-مصنوعی-به-حساب-های-مشتریان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تلماسه-قسمت-سوم-یک-فن-تخیلی-است-و-این-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کشف-مقبره-۳۶۰۰-ساله-حاکم-مصر-باستان-در-دورانی-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/فیلم-هفته-بخش-فرهنگ-یورونیوز-دونزدی-انتقام-جویان-روز-قیامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -877,6 +877,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جاستین-ترودو-توضیح-می-دهد-که-چگونه-او-و-کیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-رابرت-پتینسون-یک-ستاره-راک-جیمز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوون-کوپر-نقش-اصلی-فیلم-جزیره-گنج-ریدلی-اسکات-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
