@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لوتنیک-می-گوید-که-برای-آلیس-هوانگ-به-خاطر-رسوایی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پلیس-تراشه-های-200-میلیون-دلاری-nvidia-را-در-تریلرهای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چرا-یک-قاشق-از-ماده-ستاره-ی-نوترونی-از-کل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/هدست-های-متا-کوئست-فیلم-های-سه-بعدی-بیشتری-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -802,6 +802,26 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جنیفر-دیلی-بازیگر-سریال-the-hunting-wives-با-تهیه-کنندگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-تماشای-جریانی-آنلاین-فینال-والیبال-زنان-ncaa-2026-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/از-استارت-آپ-های-هوش-مصنوعی-گرفته-تا-کاتالوگ-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رای-fcc-به-حذف-سقف-مالکیت-ایستگاه-های-تلویزیونی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جوایز-بین-المللی-موسیقی-رقص-دسته-های-جدید-هیئت-مشاوران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/26-بهترین-آلبوم-لاتین-2026-staff-picks/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/raye-brandi-carlile-muna-و-بیشتر-در-جوایز-resonator-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/telemundo-برای-اولین-بار-به-نشانگر-رتبه-بندی-ها-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/beabadoobee-من-مجبور-نبودم-بازی-احمقانه-ای-انجام-دهم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
