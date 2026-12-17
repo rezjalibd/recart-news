@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پس-از-هالووین-استفاده-از-تزئینات-کریسمس-نیز-در-کافه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فایننشال-تایمز-کشورهای-خلیج-فارس-به-مذاکره-با-تهران-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-یک-واسطه-تهران-و-واشینگتن-متهم-به-کلاهبرداری/</loc>
+    <loc>https://recart.ir/news/ترامپ-لایحه-ای-را-که-خواستار-انتشار-پرونده-های-بیشتری/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چین-مستر-دودل-از-بزرگ-ترین-اثر-هنری-فضای-باز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اکسیوس-تاجر-هندی-متهم-به-کلاهبرداری-و-واسطه-تهران-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اکسیوس-تاجر-هندی-تبار-مدعی-ارتباط-با-قالیباف-با-ونس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عفو-بین-الملل-ارتش-آمریکا-با-استقرار-برخی-از-نیروهایش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هاوارد-لوتنیک-با-کباب-کردن-سنا-درباره-انویدیا-و-جنسن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چگونه-کمپین-نفوذ-مخفی-و-پرفشار-nvidia-a-i-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مسابقه-تسلیحاتی-در-داخل-آزمایشگاه-ها-در-حال-تلاش-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-زوج-درمانگر-از-هوش-مصنوعی-برای-کمک-به-حل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/این-10-نمودار-نشان-می-دهد-که-چه-چیزی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کپی-اندرویدی-آیفون-۱۸-پرو-مکس-با-دو-فلاش-دوربین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -766,31 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/muse-اکنون-می-تواند-ویدیوهای-طولانی-تری-ایجاد-و-ویرایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سیتی-به-مشتریان-می-گوید-که-عوامل-هوش-مصنوعی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکایت-از-اوپن-ای-آی-همکاری-با-گوگل-استراتژی-متفاوت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تسلا-اقدامات-نظارتی-را-برای-آوردن-سرویس-روباتاکسی-به-کالیفرنیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-من-شروع-به-پیش-بینی-نیازهای-من/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/علیرضا-قربانی-هر-زنی-باید-بتواند-بخواند-و-بنوازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اوون-کوپر-نقش-اصلی-فیلم-جزیره-گنج-ریدلی-اسکات-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولین-نگاه-survivor-52-پس-از-پایان-فصل-51-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مستند-جدید-جنی-طرفداران-را-به-پشت-صحنه-جشنواره-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
