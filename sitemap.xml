@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بریتانیا-نسل-تازه-ستاره-های-هری-پاتر-در-لندن-معرفی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-پکن-خواهان-پایان-دادن-به-جنگ-با-ایران-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فراخوان-حزب-الله-برای-تجمع-در-مرکز-بیروت/</loc>
+    <loc>https://recart.ir/news/ادعای-تازه-در-پرونده-منیر-الحدادی-ردپای-ساشا-سبحانی-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/من-سال-ها-آشپز-بودم-همه-باید-دستور-من-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/من-در-ایام-تعطیلات-تمام-کارهای-آشپزی-و-نظافت-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بابا-یانکی-در-موزیک-ویدیوی-rosa-live-به-خانواده-اش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/25-بهترین-اجرای-فیلم-در-سال-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جیمی-کیمل-از-دونالد-ترامپ-برای-تمدید-تشکر-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجریان-نما-به-چارلز-بارکلی-می-گویند-که-همیشه-خوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/معشوق-خاویر-باردم-و-مینوتاور-برنده-جشنواره-کن-به-جشنواره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کارگردان-انتقام-جویان-روز-قیامت-می-گوید-این-فیلم-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
