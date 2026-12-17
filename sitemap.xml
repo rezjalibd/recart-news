@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/عفو-بین-الملل-ارتش-آمریکا-با-استقرار-برخی-از-نیروهایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-شی-جین-پینگ-خواهان-پایان-جنگ-ایران-است-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/املاک-مایکل-جکسون-درخواست-اعتماد-600-میلیون-دلاری-پاریس-جکسون/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جوآن-بائز-با-موزیسین-هایی-که-از-اعتراض-در-دوران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/muse-اکنون-می-تواند-ویدیوهای-طولانی-تری-ایجاد-و-ویرایش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سیتی-به-مشتریان-می-گوید-که-عوامل-هوش-مصنوعی-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/روسیه-از-ابزارهای-anthropic-openai-و-meta-برای-استخدام-خارجی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عملکرد-ناامیدکننده-رنو-توئینگو-در-تست-تصادف/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
