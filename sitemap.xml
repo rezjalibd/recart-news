@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/صیادان-بلوچ-به-کاهش-سهمیه-سوخت-لنج-های-صیادی-اعتراض/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/محکومیت-دو-ایرانی-در-بریتانیا-به-جرم-جاسوسی-از-روزنامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/جامعه-جهانی-بهائی-بیش-از-۶۰۰-مورد-نقض-حقوق-بهائیان/</loc>
+    <loc>https://recart.ir/news/اسرائیل-قرارداد-۴-۷-میلیارد-یورویی-فروش-موشک-به-آلمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مجارستان-مخالفت-خود-را-کنار-گذاشت-مسیر-مذاکرات-عضویت-اوکراین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-آمار-ایران-کوچک-شدن-۱۱-درصدی-اقتصاد-کشور-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جدیدترین-مک-بوک-ایر-اکنون-مانند-جمعه-سیاه-ارزان-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اما-واتس-با-پارامونت-پیکچرز-با-نگاه-اول-قرارداد-تولید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/7-لحظه-تعریف-از-یک-دهه-رشد-انفجاری-برای-صنعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -821,6 +821,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مایکل-دورل-درگذشت-بازیگر-بورلی-هیلز-90210-سانتا-باربارا-87/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برنارد-تلسی-و-آدام-کالدول-کارگردانان-بازیگری-being-heumann-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/متیو-مک-کانهی-بازگشت-rom-com-را-برای-بازی-رئیس-جمهور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیوید-مک-کنا-به-فیلم-ترسناک-a24-هیچ-کس-نمی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انتقام-جویان-روز-قیامت-به-فورتنایت-می-آید-خلاصه-اخبار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/vizio-با-rom-com-love-on-location-با-بازی-ونسا-مورگان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
