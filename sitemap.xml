@@ -221,6 +221,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رهبران-اتحادیه-اروپا-انتصاب-پابلو-هرناندس-د-کوس-را-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انریکه-پس-از-کسب-چهاردهمین-قهرمانی-با-پاری-سن-ژرمن/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کریسمس-امسال-برف-می-بارد-این-دو-کشور-اروپایی-شانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شناسایی-تومورهای-سرطانی-با-یک-آزمایش-خون-آنچه-باید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پارلمان-ایالت-زاکسن-آنهالت-آلمان-با-طرح-راست-افراطی-برای-خروج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-دوباره-قلعه-نویی-به-منتقدان-عده-ای-شرایط-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/kore-eda-hirokazu-imanaka-kohei-و-sunada-mami-پشت-سر-تور/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/حیوانات-maroon-5-به-کلوپ-میلیاردها-بازدید-یوتیوب-وارد-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آلن-کامینگ-و-نویسنده-رومی-و-میشل-2-با-ساخت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هاوارد-استانتون-سابق-فیلم-گفر-سابق-در-۹۵-سالگی-درگذشت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
