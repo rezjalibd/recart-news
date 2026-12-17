@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/از-فرمانده-ارتش-پاکستان-تا-بازرگان-متهم-به-کلاهبرداری-آمریکا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اهالی-محله-ای-در-نیویورک-دلتنگ-جغدهای-مشهورشان-شدند-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/وزیر-کشور-پیشین-اسپانیا-به-بیش-از-۱۲-سال-زندان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساعات-خاموشی-برق-خانگی-بیشتر-می-شود-معاون-وزیر-نیرو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -856,6 +856,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فیلم-بیوگرافی-فرد-آستر-اثر-تام-هالند-به-دلیل-فیلمنامه-9de5ee/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولین-نگاه-survivor-52-پس-از-پایان-فصل-51-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ژوزفین-فیلمنامه-ای-را-بخوانید-که-آسیب-دوران-کودکی-یک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شکایت-50-سنت-توسط-فلوید-می-ودر-جونیور-به-دلیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
