@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/۱۰۰۰هنرمند-خواستار-جلوگیری-از-اخراج-کلارا-بوکوچاوا-مدرس-پیانو-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -71,7 +76,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی/</loc>
+    <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی-842550/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سازمان-ملل-قطعنامه-پیشنهادی-کانادا-درباره-نقض-حقوق-بشر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجمع-عمومی-سازمان-ملل-قطعنامه-محکومیت-نقض-حقوق-بشر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بانک-مرکزی-اروپا-برای-سومین-بار-در-۲۰۲۶-نرخ-بهره/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بانک-مرکزی-انگلیس-به-طور-غافلگیرکننده-نرخ-بهره-۴-درصدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -531,6 +536,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/می-توانید-هم-اکنون-پیکسل-واچ-5-جدید-گوگل-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/tiktok-با-جریمه-2-میلیارد-دلاری-برای-طراحی-اعتیادآور-رکورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -591,16 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-و-همسرم-1-8-میلیون-دلار-از-تجارت-فیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علی-مرزبان-مدیرعامل-دیجی-اکسپرس-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/hsbc-از-دسترسی-عوامل-هوش-مصنوعی-به-حساب-های-مشتریان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چه-کسی-مسئول-کاری-است-که-یک-عامل-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانلود-سال-هوش-مصنوعی-در-10-نمودار-و-تسلط-چین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انتقال-پول-و-دریافت-کارت-بانکی-بدون-خرید-اشتراک-ایکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ایتالیا-شبکه-های-اجتماعی-را-برای-کودکان-زیر-۱۳-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فعالان-اقتصاد-دیجیتال-قطع-اینترنت-کسب-وکارهای-کوچک-را-نابود/</loc>
+    <loc>https://recart.ir/news/فیلم-هفته-بخش-فرهنگ-یورونیوز-دونزدی-انتقام-جویان-روز-قیامت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -872,6 +877,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فایل-های-cable-giant-optimum-برای-فصل-11-ورشکستگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-در-حال-روایت-مستند-درباره-رئیس-رائونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوون-کوپر-نقش-اصلی-فیلم-جزیره-گنج-ریدلی-اسکات-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکای-ایتالیا-فابریزیو-سالینی-رئیس-سابق-پخش-کننده-دولتی-rai/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درام-به-رهبری-دومینیک-کوپر-the-lightkeeper-پیش-از-efm/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریستوفر-نولان-درباره-فیلم-بریتانیایی-و-رابطه-اش-با-صنعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
