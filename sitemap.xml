@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تخلیه-اجباری-خوابگاه-در-کردستان-وسایل-دانشجویان-در-کیسه-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ایران-کشورهای-عربی-و-آمریکا-چه-کسی-باید-غرامت-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/انتقال-همراه-با-ضرب-وشتم-مرتضی-پروین-از-اوین-به/</loc>
+    <loc>https://recart.ir/news/کریسمس-امسال-برف-می-بارد-این-دو-کشور-اروپایی-شانس/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کشته-شدن-۴-نیروی-سازمان-ملل-بر-اثر-شلیک-اسرائیل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/حمله-دوباره-قلعه-نویی-به-منتقدان-عده-ای-شرایط-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخست-وزیر-ایتالیا-نقاشی-های-دخترش-را-به-رهبران-کره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ماکرون-در-پاسخ-به-ترامپ-اوکراین-تسلیم-نخواهد-شد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آینده-هدست-اپل-ویژن-پرو-در-هاله-ای-از-ابهام/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پیامک-قطع-گاز-ترفند-جدیدی-که-حساب-بانکی-را-خالی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/muse-شروع-به-استفاده-از-عینک-های-هوشمند-متا-کرده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شکست-قضایی-تازه-رئال-مادرید-در-نبرد-با-لالیگا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/حیوانات-maroon-5-به-کلوپ-میلیاردها-بازدید-یوتیوب-وارد-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هاوارد-استانتون-سابق-فیلم-گفر-سابق-در-۹۵-سالگی-درگذشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کلارک-گیبل-توسط-هوش-مصنوعی-احیا-شد-تا-در-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
