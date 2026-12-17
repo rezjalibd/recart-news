@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---نیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/قیمت-نفت-برای-دومین-روز-افزایش-یافت-حمله-به-نفتکش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-هزینه-130-دلار-عضویت-اجرایی-costco-را-پرداخت-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/موتور-جستجوی-کتابخانه-سایه-anna-s-archive-پس-از-یک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تلماسه-قسمت-سوم-یک-فن-تخیلی-است-و-این-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سرقت-باورنکردنی-اطلاعات-بانکی-حمله-سایبری-پیچیده-به-یکی-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/meta-s-muse-video-2-با-ارائه-کلیپ-های-30/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-برداری-سینمایی-با-گوشی-های-سامسونگ-قابلیت-جذاب-one/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
