@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رویترز-جمهوری-اسلامی-با-شدت-بخشیدن-به-حملات-در-۲۴/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تسلط-به-زبان-انگلیسی-مبنایی-برای-طرح-اتهام-جاسوسی-علیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ایران-کشورهای-عربی-و-آمریکا-چه-کسی-باید-غرامت-جنگ/</loc>
+    <loc>https://recart.ir/news/توسعه-شهرک-سازی-در-دوره-پسا-نتانیاهو-چراغ-سبز-دولت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برخورد-یک-شناور-مسافربری-با-صخره-در-ایتالیا-چهار-زخمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جودیت-سوزا-از-شناخته-شده-ترین-روزنامه-نگاران-پرتغال-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمریکا-نخستین-آزمایش-خون-برای-شناسایی-نشانه-های-بیش-از/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -391,22 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مدارس-روسیه-آموزش-دختران-مطابق-با-برنامه-تربیت-سنتی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-دقایقی-پیش-از-پایان-مهلت-قانونی-لایحه-انتشار-اسناد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دفتر-نخست-وزیری-اسرائیل-آیزنکوت-برای-دیدار-چندساعته-با-ترامپ/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تیک-تاک-با-جریمه-2-میلیارد-دلاری-رکورد-زد-زیرا/</loc>
+    <loc>https://recart.ir/news/لاگارد-از-افزایش-نرخ-بهره-بانک-مرکزی-اروپا-دفاع-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -467,6 +472,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/او-در-ماه-مارس-از-مورگان-استنلی-اخراج-شد-هفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فایل-های-بهینه-اپراتور-کابلی-برای-فصل-11-ورشکستگی-می/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -591,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-و-همسرم-1-8-میلیون-دلار-از-تجارت-فیل/</loc>
+    <loc>https://recart.ir/news/آزمایشگاه-های-مرزی-چت-ربات-های-هوش-مصنوعی-را-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وال-استریت-ژورنال-حملات-جمهوری-اسلامی-به-کشتی-ها-از/</loc>
+    <loc>https://recart.ir/news/رای-مجلس-نمایندگان-به-لغو-وتوی-ترامپ-در-مورد-لایحه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رباتی-دوست-داشتنی-که-با-رقصیدن-دل-انسان-ها-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کانتور-فیتزجرالد-از-رابطه-با-هوارد-لوتنیک-دفاع-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قانون-باید-هم-از-نوآوری-هوش-مصنوعی-و-هم-از-fceecf/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موج-گرما-می-تواند-تولید-اسپرم-را-مختل-کند-هشدار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فکر-می-کنم-پدرم-مورد-تجلیل-قرار-گیرد-پسر-کلارک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
