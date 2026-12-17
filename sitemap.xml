@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/meta-s-muse-video-2-با-ارائه-کلیپ-های-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/فیلم-برداری-سینمایی-با-گوشی-های-سامسونگ-قابلیت-جذاب-one/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پلیس-می-گوید-این-چیزی-است-که-200-میلیون-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دموکرات-های-مجلس-نمایندگان-منشور-حقوق-هوش-مصنوعی-را-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
