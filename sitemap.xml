@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/رصد-یک-افسر-سپاه-پاسداران-به-کشف-توطئه-ترور-خبرنگاران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نظرسنجی-گالوپ-در-ایران-کاهش-بی-سابقه-رضایت-از-حاکمان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/همزمان-با-بحران-انرژی-در-کشور-پزشکیان-بزرگ-ترین-پارک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افزایش-۱۰-برابری-کرایه-حمل-کانتینرهای-وارداتی-به-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,6 +451,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اپل-و-میکرون-قراردادی-8-5-میلیارد-دلاری-برای-حافظه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اگر-autofac-بتواند-آن-را-خودکار-کند-لوله-های-کوچک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بی-بی-سی-می-گوید-توقف-غیرمنتظره-بودجه-سال-آینده/</loc>
+    <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
+    <loc>https://recart.ir/news/لوتنیک-می-گوید-برای-آجر-کردن-تراشه-ها-و-پردازنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لوتنیک-می-گوید-که-برای-آلیس-هوانگ-به-خاطر-رسوایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/ویژگی-spin-جدید-سونو-به-کاربران-امکان-می-دهد-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-گوزن-شمالی-تنها-گوزنی-است-که-ماده-هایش-هم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/درخواست-ملاقات-با-کیمیش-مرد-نقاب-دار-از-دکل-زمین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -827,6 +827,36 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/25-بهترین-آلبوم-r-b-2026-staff-picks/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لیا-سیدوکس-در-سریال-محدود-hulu-heatwave-بازی-می-کند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/highways-lab-rideback-rise-رونمایی-مدیر-و-همکاران-برنامه-توسعه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انیمیشن-پارامونت-در-حال-توسعه-کتاب-های-کیت-دی-کامیلو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عینک-های-گرد-امضای-هری-پاتر-در-مجموعه-جدید-ray-ban/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مری-استینبرگن-برای-رهبری-هیلدا-خلبان-کمدی-در-نورها-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -947,36 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیلن-اوبراین-برای-به-روزرسانی-مدرن-فیلم-ترسناک-ventriloquist-dummy/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متیو-مک-کانهی-در-نقش-ستاره-سریال-امور-دولتی-نتفلیکس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اقتباس-اصلاحات-نتفلیکس-کری-کون-را-اضافه-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جک-بلک-با-سلین-دیون-به-دیدن-متالیکا-نرفت-اما/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساخته-شده-توسط-ما-استودیو-و-تیم-tiktok-در-سریال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/the-beast-in-me-جان-آلس-جولیا-چان-لو-دایموند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کری-کون-به-سریال-اصلاحات-نتفلیکس-می-پیوندد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
