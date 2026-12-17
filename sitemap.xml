@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ام-آی۵-چگونه-طرح-ترور-منتسب-به-ایران-را-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اعتراض-باشگاه-های-لیگ-برتری-به-احتمال-فعالیت-منچسترسیتی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/۱۰۰۰هنرمند-خواستار-جلوگیری-از-اخراج-کلارا-بوکوچاوا-مدرس-پیانو-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نرخ-بیکاری-جوانان-شهری-به-بیش-از-۲۱-درصد-رسید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -456,6 +456,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/خداحافظی-با-ترمز-هیدرولیکی-فناوری-پیشرفته-هواوی-به-خودرویی-نسبتا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-قبلا-یک-گروه-دوست-مادام-العمر-می-خواستم-الان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,12 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گیمرهای-اجاره-ای-جوانان-آفریقایی-برای-چینی-ها-بازی-می/</loc>
+    <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/سال-۲۰۲۶-در-آینه-واژه-ها-۵-اصطلاح-یا-عبارتی/</loc>
+    <loc>https://recart.ir/news/ابزاری-که-به-من-کمک-می-کند-مسافری-مینیمالیسم-شوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بن-افلک-می-گوید-هوش-مصنوعی-هوشیار-نیست-این-محاسبات/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-آویلا-۱-۳-رئال-مادرید-صعود-شاگردان-مورینیو-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +842,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ریحانا-تیراندازی-دلخراش-را-در-شهادت-هیئت-منصفه-بازگو-می/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/فیلم-های-انتقام-جویان-روز-قیامت-۱۴-قهرمان-شگفت-انگیز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کتاب-خاطرات-بریتنی-اسپیرز-در-صدر-جدول-بیوگرافی-های-موسیقی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چه-کسی-در-گروه-است-لوئیس-تاملینسون-مل-بی-ری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-متعهد-می-شود-که-از-طریق-واچ-پارتی-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
