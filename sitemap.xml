@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیش-و-پس-از-حمله-آنچه-از-مراکز-سرکوب-باقی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/عراقچی-بخش-خصوصی-در-دور-زدن-تحریم-ها-به-شدت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/طرح-سربریدن-اعضای-خانواده-سلطنتی-و-برافراشتن-پرچم-اسلام-مرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هراس-از-زمستان-در-ایران-و-خانه-هایی-که-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -456,6 +456,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیچ-گوشتی-pixeldrive-الکتریکی-hoto-با-کمترین-قیمت-خود-تا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/این-کیندل-ها-تا-41-درصد-تخفیف-دارند-و-قبل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوارد-لوتنیک-برای-دفاع-از-مدیریت-صادرات-تراشه-های-انویدیا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/او-در-ماه-مارس-از-مورگان-استنلی-اخراج-شد-هفته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -831,6 +831,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ج-ا-بایونا-کارگردانی-و-تهیه-کنندگی-سریال-manga-attack/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محل-تماشای-iheartradio-jingle-ball-2026-ویژه-تعطیلات-با-sombr/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اولیویا-رودریگو-هیلاری-داف-raye-و-بیشتر-توپ-جینگل-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فاکس-نیوز-با-ترکیب-آخر-هفته-سریال-mysteries-after-dark/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-the-thomas-crown-affair-مایکل-بی-جردن-در-حال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دیلن-اوبراین-دوباره-با-ارسال-کمک-هلمر-سام-ریمی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
