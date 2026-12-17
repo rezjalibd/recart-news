@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/هرآنچه-تاکنون-درباره-فیلم-راز-خدمتکار-می-دانیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انفجار-روز-قیامت-چگونه-استودیو-مارول-پس-از-بحث-خستگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مایکل-مک-کین-بازیگران-سریال-فاکس-کتی-گریوز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/mark-my-words-استراحتگاه-صدای-4-بعدی-کاستاریکا-نقطه-داغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
