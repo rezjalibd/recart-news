@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آموریم-درباره-میلان-۲۰۲۷-می-خواهیم-تیم-قدرتمندی-بسازیم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/با-قاطع-ترین-رای-کنگره-علیه-وتو-ترامپ-لایحه-دوم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مونته-نگرو-برای-عضویت-در-اتحادیه-اروپا-زبان-انگلیسی-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مونته-نگرو-برای-عضویت-در-اتحادیه-اروپا-به-جای-زبان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نتفلیکس-جام-جهانی-2030-و-2034-را-پخش-خواهد-کرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سقوط-تسلا-cybercab-در-تگزاس-در-بحبوحه-گسترش-روباتاکسی-رخ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/دیدگاه-گاردین-درباره-بریتانیای-اندی-برنهام-چالشی-رادیکال-برای-40/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/رئال-آویلا-۱-۳-رئال-مادرید-صعود-شاگردان-مورینیو-به-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -816,6 +816,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/dreame-به-دلیل-مشکلات-مالی-از-نمایشگاه-ces-2027-خارج/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دیوارهای-مرمر-نقاشی-های-دیواری-سقف-و-سالن-رقص-3200/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -837,6 +842,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دعوت-فیلمنامه-ویل-مک-کورمک-و-رشیدا-جونز-را-بخوانید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مردی-پس-از-استفاده-از-کنسرت-مورگان-والن-به-عنوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برت-رایگان-تریلر-و-عکس-های-فصل-دوم-سریال-کمدی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیمز-تیلور-در-مورد-از-دست-دادن-کل-خانه-ماساچوست/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سونیا-عمار-آشا-بنکس-شاک-بنجامین-الیور-ادیس-فرناندو-لیندز/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شراب-گازدار-غیر-الکلی-جدید-التون-جان-سبک-روشن-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
