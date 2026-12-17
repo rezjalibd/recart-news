@@ -221,6 +221,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایتا-ایرویز-راه-اندازی-پروازهای-جدید-از-میلان-مالپنسا-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سپاهان-۰-۱-آلومینیوم-پرسپولیس-بدون-بازی-هفته-شانزدهم-صدرنشین-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-از-برنامه-۱۰-ساله-خود-برای-تحول/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخست-وزیر-بریتانیا-احتمال-بازگشت-این-کشور-به-اتحادیه-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -306,6 +321,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مجلس-نمایندگان-آمریکا-وتوی-لایحه-قانونی-برای-انتشار-بیشتر-پرونده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تیک-تاک-با-جریمه-2-2-میلیارد-دلاری-اتحادیه-اروپا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -387,26 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راست-افراطی-آلمان-afd-اولین-گام-را-برای-برچیدن-سیستم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سرقت-مسلحانه-از-بانک-در-لیسبون-دو-نفر-در-گاوصندوق/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حضور-نمایندگان-حزب-راست-افراطی-اجتماع-ملی-در-مراسم-بزرگداشت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تشدید-فشار-بر-کتائب-حزب-الله-عراق-در-آستانه-رویارویی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شورای-امنیت-برای-یازدهمین-بار-در-انتخاب-جانشین-گوترش-ناکام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +601,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/لوتنیک-همه-را-مقصر-می-داند-که-چیپ-های-پیشرفته/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپلیکیشن-دوربین-halide-اکنون-در-گرفتن-عکس-سریعتر-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مانیتور-گیمینگ-جدید-45-اینچی-5k2k-oled-ال-جی-بنا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اپل-سود-سالانه-حساب-پس-انداز-کاربرانش-را-به-۳/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/مجلس-نمایندگان-وتوی-ترامپ-در-مورد-لایحه-اپشتین-را-لغو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -771,27 +791,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شرکت-science-corp-در-حال-ساخت-یک-ایمپلنت-مغزی-زنده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بررسی-honor-magic9-pro-max-یک-گوشی-پرچمدار-قدرتمند-که/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-ces-2027-چه-انتظاری-داریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چراغ-های-کریسمس-هوشمند-govee-شما-می-توانست-آدرس-خانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/تازه-واردان-r-b-و-soul-در-سریال-trending-up/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-استیوی-واندر-mlk-days-at-hulu/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آمازون-به-عنوان-مستند-آل-مایکلز-امتیاز-می-گیرد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اسب-جوان-و-تنبل-واقعی-آماده-تسخیر-جهان-هستند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چیس-اینفینیتی-دنی-بنتون-برای-رهبری-کنسرت-سود-ناتاشا-پیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/spartacus-house-of-ashur-به-عنوان-سفارشات-mgm-در-فصل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/spartacus-house-of-ashur-پس-از-لغو-بازی-starz-برای/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/jumanji-open-world-رویدادهای-دوگانه-fortnite-roblox-tie-in-را-با-سازنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -937,46 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فایل-های-cable-giant-optimum-برای-فصل-11-ورشکستگی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لئوناردو-دی-کاپریو-در-حال-روایت-مستند-درباره-رئیس-رائونی-063c4a/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رابین-رابرتز-به-سال-2026-با-پدرو-پاسکال-پل-آنتونی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیدی-گاگا-در-دنیای-ویچر-جزئیات-جدید-از-شخصیت-منفی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هیلاری-داف-برای-از-دست-دادن-جینگ-بال-نشویل-عذرخواهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/سم-آلتمن-داک-سریال-جنایی-کیوی-و-پرونده-سرد-کانادایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احکام-انضباطی-جدید-کنفدراسیون-فوتبال-آسیا-باشگاه-استقلال-و-مدافع/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هشدار-بی-بی-سی-به-کارکنان-یهودی-برای-به-اشتراک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اودیسه-و-دعوت-نامزدهای-جوایز-فیلم-حلقه-اصلی-منتقدان-لندن/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
