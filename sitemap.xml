@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/با-سازندگان-نیجریه-ای-آشنا-شوید-که-شایعات-جعلی-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/یک-کهکشان-بکر-جدید-ایده-های-ستاره-شناسان-درباره-چگونگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -782,11 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/هوش-مصنوعی-gpt-6-3-astra-اسناد-خردشده-جزیره-اپستین-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/هوش-مصنوعی-muse-متا-به-قابلیت-تولید-و-ویرایش-ویدیو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
