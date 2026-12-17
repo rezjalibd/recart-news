@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بحران-انرژی-در-ایران-مخالفت-برخی-نظامیان-آمریکایی-با-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آیا-می-توان-خسارت-های-قبلی-خانه-را-از-مبلغ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-یک-متهم-به-کلاهبرداری-و-واسطه-تهران-و/</loc>
+    <loc>https://recart.ir/news/غیبت-از-معاینه-اجباری-ارتش-آلمان-فقط-۵-یورو-جریمه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کانادا-ایران-را-به-تیراندازی-در-کنیسه-های-تورنتو-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/لیورپول-۴-۲-بورنموث-دبل-مونیوز-قرمزها-را-به-نیمه-نهایی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/علیرضا-قربانی-هر-زنی-باید-بتواند-بخواند-و-بنوازد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شکست-قضایی-تازه-رئال-مادرید-در-نبرد-با-لالیگا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -836,6 +841,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/مالک-چینی-tiktok-در-تلاش-است-تا-تخیل-هوش-مصنوعی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/به-لطف-این-دوربین-فیلمبرداری-مینی-ساختن-فیلم-های-خانگی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +857,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کریستوفر-نولان-درباره-فیلم-بریتانیایی-و-رابطه-اش-با-صنعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/بازمانده-همه-49-برنده-که-از-رقابت-خود-گول-زدند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فینال-فصل-51-بازمانده-اولین-برنده-دوره-اوپن-را-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجموعه-کلارک-گیبل-برای-اولین-نقش-در-صفحه-نمایش-پس/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجریان-نما-به-چارلز-بارکلی-می-گویند-که-همیشه-خوش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
