@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آمریکا-هشدار-بهداشتی-درباره-کوبا-را-پس-از-شناسایی-چند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اروپای-امروز-زلنسکی-به-دنبال-حمایت-اتحادیه-اروپا-در-اوج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/با-وجود-ترامپ-شوی-جنجالی-فولکس-واگن-با-ساخت-کارخانه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فعال-راست-افراطی-بریتانیا-به-دلیل-آزار-دو-خبرنگار-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/پیامک-قطع-گاز-ترفند-جدیدی-که-حساب-بانکی-را-خالی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آنر-از-گوشی-پاور-۳-با-فلاش-led-دوگانه-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-مدل-های-صوتی-جمینای-لایو-۱-و-جمینای-لایو/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/عقب-نشینی-گوگل-مدارس-می-توانند-از-نسخه-بدون-هوش/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چهار-ایالت-آمریکا-از-غول-های-هوش-مصنوعی-شکایت-کردند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -767,26 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/muse-شروع-به-استفاده-از-عینک-های-هوشمند-متا-کرده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ag-های-ایالتی-می-گویند-که-برای-مهار-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رسوایی-جنسن-هوانگ-آشکار-یک-جدول-زمانی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/متا-ویژگی-های-جدید-ایمنی-نوجوانان-را-پس-از-حل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عوامل-هوش-مصنوعی-من-شروع-به-پیش-بینی-نیازهای-من-a110eb/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
