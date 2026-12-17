@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرقت-مسلحانه-از-بانک-در-لیسبون-یک-مظنون-بازداشت-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تلگراف-بریتانیا-عملیاتی-با-هدف-ایجاد-اختلال-در-داخل-روسیه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/چین-مستر-دودل-از-بزرگ-ترین-اثر-هنری-فضای-باز/</loc>
+    <loc>https://recart.ir/news/مرکز-آمار-ایران-کوچک-شدن-۱۱-درصدی-اقتصاد-کشور-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-با-پرداخت-۹۳۵-میلیون-یورو-در-پرونده-حریم-خصوصی/</loc>
+    <loc>https://recart.ir/news/لوتنیک-در-مورد-تأخیر-megaspeed-شهادت-می-دهد-که-سناتورها/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/spotify-اکنون-به-کاربران-اجازه-می-دهد-تا-صدای-خود/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/من-از-کلود-برای-ساخت-ویجت-های-آیفون-که-همیشه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,17 +791,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/گوگل-دسترسی-کاربران-خارج-از-حساب-به-نتایج-جست-وجو/</loc>
+    <loc>https://recart.ir/news/هاروی-گلداسمیت-مروج-موسیقی-افسانه-ای-و-سازمان-دهنده-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/با-سازندگان-نیجریه-ای-آشنا-شوید-که-شایعات-جعلی-هوش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/یک-کهکشان-بکر-جدید-ایده-های-ستاره-شناسان-درباره-چگونگی/</loc>
+    <loc>https://recart.ir/news/هری-پاتر-خاطرات-یک-گزارشگر-از-یک-بازدید-حماسی-که/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اسکای-ایتالیا-فابریزیو-سالینی-رئیس-سابق-پخش-کننده-دولتی-rai/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/درام-به-رهبری-دومینیک-کوپر-the-lightkeeper-پیش-از-efm/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/علیرضا-قربانی-هر-زنی-باید-بتواند-بخواند-و-بنوازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
