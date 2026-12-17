@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/۱۰۰۰هنرمند-خواستار-جلوگیری-از-اخراج-کلارا-بوکوچاوا-مدرس-پیانو-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نرخ-بیکاری-جوانان-شهری-به-بیش-از-۲۱-درصد-رسید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نخستین-مرخصی-استعلاجی-جابر-آلبوشوکه-پس-از-۱۶-سال-حبس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجمع-عمومی-سازمان-ملل-قطعنامه-محکومیت-نقض-حقوق-بشر-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/واسطه-گری-تاجر-متهم-به-کلاهبرداری-میان-آمریکا-و-ایران/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-تهدید-سایبری-تا-تیراندازی-به-کنسولگری-آمریکا-در-تورنتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کنترل-های-صادراتی-مورد-بحث-در-شهادت-لوتنیک-چیست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/محصولات-و-خدمات-جدید-اپل-که-می-توانید-در-سال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/شرکت-science-corp-در-حال-ساخت-یک-ایمپلنت-مغزی-زنده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هاوارد-لوتنیک-با-کباب-کردن-سنا-درباره-انویدیا-و-جنسن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-کمپین-نفوذ-مخفی-و-پرفشار-nvidia-a-i-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/احکام-انضباطی-جدید-کنفدراسیون-فوتبال-آسیا-باشگاه-استقلال-و-مدافع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -872,6 +872,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/رابین-رابرتز-به-سال-2026-با-پدرو-پاسکال-پل-آنتونی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کریستوفر-نولان-درباره-فیلم-بریتانیایی-و-رابطه-اش-با-صنعت/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بابا-یانکی-در-موزیک-ویدیوی-rosa-live-به-خانواده-اش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
