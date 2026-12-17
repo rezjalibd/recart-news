@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/فایننشال-تایمز-کشورهای-خلیج-فارس-به-مذاکره-با-تهران-روی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بحران-انرژی-در-ایران-مخالفت-برخی-نظامیان-آمریکایی-با-جنگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فایننشال-تایمز-یک-واسطه-تهران-و-واشینگتن-متهم-به-کلاهبرداری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فایننشال-تایمز-بازرگان-متهم-به-کلاهبرداری-احتمالا-واسطه-قالیباف-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -861,6 +861,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اسکای-ایتالیا-فابریزیو-سالینی-رئیس-سابق-پخش-کننده-دولتی-rai/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/درام-به-رهبری-دومینیک-کوپر-the-lightkeeper-پیش-از-efm/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مستند-جدید-جنی-طرفداران-را-به-پشت-صحنه-جشنواره-2026/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تریلر-دوم-نارنیا-واکنش-های-شدیدی-را-نسبت-به-اصلان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
