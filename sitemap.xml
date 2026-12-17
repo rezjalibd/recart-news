@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ادعای-پیگرد-قضایی-۱۸۵-آمریکایی-و-اسرائیلی-توسط-قوه-قضاییه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آمریکا-فشار-اقتصادی-توان-جمهوری-اسلامی-برای-سرکوب-مردم-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/سفر-آفریقایی-عراقچی-تاکید-تهران-و-ائتلاف-کشورهای-ساحل-بر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/احضار-و-تهدید-خانواده-رها-بهلولی-پور-دانشجوی-جان-باخته/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -621,6 +621,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نشانه-های-زمان-چگونه-ابزارهای-هوش-مصنوعی-پوسترهای-غذای-آماده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/افزونه-claude-به-اوت-لوک-آمد-هوش-مصنوعی-آنتروپیک-حالا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-خرید-تا-برنامه-ریزی-سفر-هوش-مصنوعی-میوس-روی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/عکس-های-ماه-پول-و-ذهن-های-پشت-سر-بزرگترین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-شکایت-علیه-شرکت-های-هوش-مصنوعی-ادعا-می-کند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صدای-طبل-هشدارهای-حمله-سایبری-بانکی-بلندتر-می-شود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
