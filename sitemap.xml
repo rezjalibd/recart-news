@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ایران-کشورهای-عربی-و-آمریکا-چه-کسی-باید-غرامت-جنگ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تصویب-قطعنامه-ای-علیه-نقض-حقوق-بشر-در-ایران-توسط/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/قالیباف-جنگ-با-آمریکا-بر-سر-بود-و-نبود-جمهوری/</loc>
+    <loc>https://recart.ir/news/کشته-شدن-چند-نیروی-سازمان-ملل-بر-اثر-شلیک-اسرائیل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/انتقاد-عفو-بین-الملل-از-استقرار-نظامیان-آمریکا-در-هتل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ماکرون-در-پاسخ-به-ترامپ-اوکراین-تسلیم-نخواهد-شد-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دادستانی-اروپا-خواستار-لغو-مصونیت-پنج-نماینده-پارلمان-اروپا-شد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/با-وجود-ترامپ-شوی-جنجالی-فولکس-واگن-با-ساخت-کارخانه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
