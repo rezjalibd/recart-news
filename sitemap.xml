@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اهالی-محله-ای-در-نیویورک-دلتنگ-جغدهای-مشهورشان-شدند-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/سازمان-ملل-قطعنامه-پیشنهادی-کانادا-درباره-نقض-حقوق-بشر-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ساعات-خاموشی-برق-خانگی-بیشتر-می-شود-معاون-وزیر-نیرو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حباب-اعتراض-حقوق-ترنس-ها-در-کنار-فرش-قرمز-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اولین-نگاه-survivor-52-پس-از-پایان-فصل-51-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مستند-جدید-جنی-طرفداران-را-به-پشت-صحنه-جشنواره-2026/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تریلر-دوم-نارنیا-واکنش-های-شدیدی-را-نسبت-به-اصلان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جهلیل-تهیه-کننده-میک-میل-به-دلیل-پیشبرد-new-roc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-من-راکی-بازی-می-کنم-آپارتمان-و-ژاکت-نمادین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اولیویا-رودریگو-فاش-کرد-که-تقریبا-250-آهنگ-برای-آلبومش/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
