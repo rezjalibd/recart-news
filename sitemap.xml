@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/واسطه-گری-تاجر-متهم-به-کلاهبرداری-میان-آمریکا-و-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-تهدید-سایبری-تا-تیراندازی-به-کنسولگری-آمریکا-در-تورنتو/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نمی-خواهم-بخشی-از-این-ماجرا-باشم-افسر-نیروی-هوایی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/از-محرومیت-زنان-تا-تغییر-ورزشگاه-بازی-تراکتور-و-نساجی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,6 +451,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/در-اینجا-آمده-است-که-spacex-انتظار-دارد-چقدر-به/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بهترین-روپوش-برای-زنان-از-نخی-مجلل-تا-ابریشم-سبک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/من-تا-57-سالگی-تشخیص-اوتیسم-را-نگرفتم-اکنون-برای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/ارزش-ramp-در-6-ماه-با-افزایش-3-میلیارد-دلاری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-هنگام-خرید-هدایا-تاریخچه-مرور-آمازون-خود-را-حذف/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/در-اینجا-هدایای-مورد-علاقه-ما-در-حال-فروش-است/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/برنامه-اولیه-اجلاس-پایداری-موسیقی-2027-فاش-شد-آب-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آلن-کامینگ-و-نویسنده-رومی-و-میشل-2-با-ساخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کنسرت-سالانه-ائتلاف-متحدان-جک-آنتونوف-دیوید-برن-کلایرو-تری/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوینده-سابق-cnn-و-ms-اکنون-آنا-کابررا-به-kusa-tv/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
