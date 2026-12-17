@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/سرگذشت-کاخ-سعدآباد-از-پیوند-باغ-های-شمیران-تا-شکل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/از-فرمانده-ارتش-پاکستان-تا-بازرگان-متهم-به-کلاهبرداری-آمریکا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزیر-کشور-پیشین-اسپانیا-به-بیش-از-۱۲-سال-زندان/</loc>
+    <loc>https://recart.ir/news/تصاویر-مادرید-با-سنت-ب-لن-اسپانیایی-به-دست-استاد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/دیدگاه-گاردین-درباره-g20-ترامپ-یک-شبه-رویداد-به-جای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/افسانه-های-دور-از-دسترس-قوانین-شریعت-در-لندن-نامه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -606,6 +606,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/چگونه-هیگزفیلد-یک-کسب-و-کار-در-حال-رشد-سریع/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سرقت-باورنکردنی-اطلاعات-بانکی-حمله-سایبری-پیچیده-به-یکی-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/meta-s-muse-video-2-با-ارائه-کلیپ-های-30/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -781,16 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/15-بهترین-قاب-آیفون-18-پرو-انتخاب-های-برتر-آزمایش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پلیس-می-گوید-این-چیزی-است-که-200-میلیون-دلار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/شکست-قضایی-تازه-رئال-مادرید-در-نبرد-با-لالیگا/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -847,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/mirror-لیل-وین-و-برونو-مارس-1-میلیارد-بازدید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/jeezy-و-metro-boomin-تاریخ-انتشار-و-لیست-آهنگ-abominable/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ژوزفین-فیلمنامه-ای-را-بخوانید-که-آسیب-دوران-کودکی-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
