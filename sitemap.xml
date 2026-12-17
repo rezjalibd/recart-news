@@ -606,6 +606,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/گزارش-شده-است-که-openai-بلندگوی-هوشمند-را-به-تأخیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چرا-فدرال-رزرو-به-زندگی-جنسی-محققان-هوش-مصنوعی-اهمیت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/رای-گیری-سنا-برای-لغو-وتوی-ترامپ-بر-لایحه-اپشتین/</loc>
+    <loc>https://recart.ir/news/النصر-منتقدان-کریستیانو-رونالدو-را-به-اقدام-قضایی-تهدید-کرد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -827,6 +832,21 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/برت-رایگان-تریلر-و-عکس-های-فصل-دوم-سریال-کمدی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جیمز-تیلور-در-مورد-از-دست-دادن-کل-خانه-ماساچوست/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/سونیا-عمار-آشا-بنکس-شاک-بنجامین-الیور-ادیس-فرناندو-لیندز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -957,26 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مری-استینبرگن-برای-رهبری-هیلدا-خلبان-کمدی-در-نورها-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/الا-لنگلی-دالی-پارتون-دو-داستان-بزرگ-کشور-در-سال/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مری-استینبرگن-برای-تیتر-هیلدا-خلبان-کمدی-cbs-in-lights/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مبارزه-استیوی-واندر-برای-تثبیت-روز-مارتین-لوتر-کینگ-جونیور/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نقد-فریسکو-کینگ-ساموئل-ال-جکسون-اسپین-آف-تالسا-کینگ/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
