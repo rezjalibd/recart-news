@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آیا-می-توان-خسارت-های-قبلی-خانه-را-از-مبلغ/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتقال-امیرسالار-داودی-به-بند-عمومی-زندان-دستگرد-اصفهان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اعتراضات-دی-ماه-یک-معلم-هنگام-کمک-به-معترضان-مجروح/</loc>
+    <loc>https://recart.ir/news/خط-قطار-سریع-السیر-مادرید-اندلس-پس-از-سانحه-اوردا-با/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بنکسی-تأیید-کرد-نقاشی-دیواری-تازه-اش-بر-دیوار-مغازه/</loc>
+    <loc>https://recart.ir/news/گوگل-با-پرداخت-۹۳۵-میلیون-یورو-در-پرونده-حریم-خصوصی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-سال-ها-آشپز-بودم-همه-باید-دستور-من-برای/</loc>
+    <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -617,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-در-واکنش-به-اعتراض-والدین-از-تصمیم-جنجالی-خود/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,16 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/گوگل-تیتانیوم-اولین-مدل-اختصاصی-سایبری-مرزی-خود-را-راه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تگزاس-ماهیچه-های-تراشه-کامپیوتر-خود-را-با-توسعه-tsmc/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/عکس-های-ماه-پول-و-ذهن-های-پشت-سر-بزرگترین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
