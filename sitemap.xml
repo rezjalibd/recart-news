@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/دادگاه-آمریکا-حکم-داد-۲-میلیارد-دلار-از-اموال-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هشت-زندانی-سیاسی-اردکان-یزد-به-بیش-از-۱۱۵سال-حبس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/هاوری-نعمتی-از-سکوهای-قهرمانی-کاراته-تا-بازداشت-و-مصادره/</loc>
+    <loc>https://recart.ir/news/مجارستان-مخالفت-خود-را-کنار-گذاشت-مسیر-مذاکرات-عضویت-اوکراین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/آیا-gpt-6-3-واقعا-می-تواند-لب-خوانی-کند-نگاهی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ترامپ-لایحه-ای-را-که-خواستار-انتشار-پرونده-های-بیشتری/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/طرفداران-مشوق-فیلم-فدرال-به-سال-2027-نگاه-می-کنند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هاروی-گلداسمیت-مروج-موسیقی-افسانه-ای-و-سازمان-دهنده-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اوون-کوپر-نقش-اصلی-فیلم-جزیره-گنج-ریدلی-اسکات-با/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اسکای-ایتالیا-فابریزیو-سالینی-رئیس-سابق-پخش-کننده-دولتی-rai/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
