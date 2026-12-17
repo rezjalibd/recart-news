@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/اعتراض-باشگاه-های-لیگ-برتری-به-احتمال-فعالیت-منچسترسیتی-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/دادگاهی-در-بریتانیا-دو-مرد-ایرانی-را-به-جرم-جاسوسی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نرخ-بیکاری-جوانان-شهری-به-بیش-از-۲۱-درصد-رسید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نخستین-مرخصی-استعلاجی-جابر-آلبوشوکه-پس-از-۱۶-سال-حبس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -456,6 +456,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نیویورک-لایحه-ای-را-تصویب-کرد-که-کنترل-آمازون-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/بهترین-تلویزیون-های-oled-سال-2026/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -592,11 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/fitbit-air-و-fitbit-edge-هر-دو-برای-اولین-بار/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-روبات-های-مستقل-ممکن-است-تسلا-را-نجات-دهند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -841,6 +841,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/ست-روگن-می-خواهد-به-ساختن-نمایش-ماپت-ادامه-دهد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مردم-می-توانند-با-حقیقت-ارتباط-برقرار-کنند-مسیر-بلوز/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نحوه-تماشای-زنده-آنلاین-ویژه-جشن-جینگ-بال-iheartradio/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/چه-چیزی-یک-آهنگ-را-برای-انتشار-آماده-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -962,21 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اولیویا-رودریگو-برادران-جوناس-سامبر-و-هیلاری-داف-در-فیلم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کجا-می-توان-بلیط-اقامتگاه-eagles-sphere-را-خریداری-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-elsbeth-بن-پلات-سینتیا-نیکسون-و-جوئل-مک-هیل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جیسون-موموآ-و-جیمی-فالون-در-برنامه-the-tonight-show/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
