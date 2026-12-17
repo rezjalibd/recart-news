@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جدال-مقام-های-سیاسی-و-نظامی-بر-سر-اختیارات-فرماندهی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/با-وجود-حملات-ایران-بارگیری-نفت-عربستان-سعودی-به-بالاترین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/تخلیه-اجباری-خوابگاه-در-کردستان-وسایل-دانشجویان-در-کیسه-های/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -211,12 +221,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/بازداشت-چند-عضو-خانواده-های-دادخواه-در-استان-فارس-و/</loc>
+    <loc>https://recart.ir/news/فهرست-۲۵-مقصد-جزیره-ای-پرطرفدار-برای-۲۰۲۷-۱۰-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شایان-منشادی-شهروند-بهایی-در-کرمان-بازداشت-شد/</loc>
+    <loc>https://recart.ir/news/فضولات-پمپئی-کشفی-ارزشمند-برای-رازهای-رژیم-غذایی-مدیترانه-باستان/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/شب-درخشان-لوکا-دانچیچ-شکستن-رکورد-کوبی-برایانت-و-پیروزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,21 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-حمله-اسرائیل-به-موضع-سازمان-ملل-در-سوریه-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/صربستان-امدادگران-خانه-های-ویران-شده-را-پس-از-انفجارهای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/حمله-ارتش-اسرائیل-به-نیروهای-حافظ-صلح-سازمان-ملل-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شناسایی-تومورهای-سرطانی-با-یک-آزمایش-خون-آنچه-باید-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -851,6 +851,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازیگران-و-عوامل-فیلم-هیو-بونویل-tragedy-man-چهره-منتظر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/kore-eda-hirokazu-imanaka-kohei-و-sunada-mami-پشت-سر-تور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/برنامه-اولیه-اجلاس-پایداری-موسیقی-2027-فاش-شد-آب-و/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آلن-کامینگ-و-نویسنده-رومی-و-میشل-2-با-ساخت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
