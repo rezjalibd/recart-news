@@ -31,6 +31,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/زندانیان-سیاسی-اوین-از-تشدید-فشارها-به-بهانه-شرایط-جنگی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-شماری-از-سرمایه-گذاران-افغان-و-ایرانی-در-ترکیه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مشاور-امنیت-ملی-عراق-مذاکرات-با-تهران-بر-سر-کنترل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پایان-وظیفه-زناشویی-در-فرانسه-ازدواج-مجوز-تصرف-بدن-همسر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -206,17 +221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مقام-ارشد-حماس-دریافت-کمک-مالی-از-جمهوری-اسلامی-ادامه/</loc>
+    <loc>https://recart.ir/news/دمشق-حملات-اسرائیل-به-مقر-سازمان-ملل-در-سوریه-را/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تقابل-ستاد-کل-نیروهای-مسلح-با-قالیباف-برای-حملات-فقط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ردپای-سپاه-در-غرق-شدن-کشتی-مروارید-دریا-کشتی-با/</loc>
+    <loc>https://recart.ir/news/نفتکش-مرتبط-با-عربستان-در-خلیج-عدن-غرق-شد-هفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -397,16 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/رهبران-اتحادیه-اروپا-انتصاب-پابلو-هرناندس-د-کوس-را-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/انریکه-پس-از-کسب-چهاردهمین-قهرمانی-با-پاری-سن-ژرمن/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/کریسمس-امسال-برف-می-بارد-این-دو-کشور-اروپایی-شانس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شرکت-science-corp-در-حال-ساخت-یک-ایمپلنت-مغزی-زنده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بررسی-honor-magic9-pro-max-یک-گوشی-پرچمدار-قدرتمند-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/در-ces-2027-چه-انتظاری-داریم/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آخرین-استراتژی-لوتنیک-دولت-بایدن-را-سرزنش-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -772,21 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چگونه-کمپین-نفوذ-مخفی-و-پرفشار-nvidia-a-i-را/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مسابقه-تسلیحاتی-در-داخل-آزمایشگاه-ها-در-حال-تلاش-برای/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-زوج-درمانگر-از-هوش-مصنوعی-برای-کمک-به-حل/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-10-نمودار-نشان-می-دهد-که-چه-چیزی-در/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
