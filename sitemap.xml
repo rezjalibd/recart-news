@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بازداشت-ضرب-وجرح-و-تهدید-فشار-بر-خانواده-های-دادخواه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/پزشکیان-در-تخت-جمشید-از-خامنه-ای-و-هویت-اسلامی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/تیم-زیر-۲۳-سال-ایران-در-بصره-به-مصاف-عراق/</loc>
+    <loc>https://recart.ir/news/امدادگر-کوهستان-در-آلمان-برای-نجات-دیگران-جانمان-را-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,7 +411,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/کشته-شدن-چند-نیروی-سازمان-ملل-بر-اثر-شلیک-اسرائیل/</loc>
+    <loc>https://recart.ir/news/بانک-مرکزی-انگلیس-به-طور-غافلگیرکننده-نرخ-بهره-۴-درصدی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/لاو-روچ-می-گوید-وارد-کردن-زندایا-به-مک-کوئین/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/مجلس-نمایندگان-برای-لغو-وتوی-لحظه-آخری-ترامپ-در-مورد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,7 +791,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/نشانه-های-زمان-چگونه-ابزارهای-هوش-مصنوعی-پوسترهای-غذای-آماده/</loc>
+    <loc>https://recart.ir/news/احکام-انضباطی-جدید-کنفدراسیون-فوتبال-آسیا-باشگاه-استقلال-و-مدافع/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/نقد-زمین-عادت-نشده-فریدا-پینتو-درام-استادانه-ای-درباره/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-و-عوامل-فیلم-هیو-بونویل-tragedy-man-چهره-منتظر/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
