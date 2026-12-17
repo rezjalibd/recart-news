@@ -791,6 +791,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/شکست-قضایی-تازه-رئال-مادرید-در-نبرد-با-لالیگا/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ناپولی-۴-۱-۱-۵-فیورنتینا-شب-تاریک-آلگری-در-جام/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -842,6 +847,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/کلارک-گیبل-توسط-هوش-مصنوعی-احیا-شد-تا-در-فیلم/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/تیزر-کنسرت-ویدئویی-جدید-bts-fya-را-به-استادیوم-metlife-بیاورد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/برگزیدگان-جوایز-فیلم-پالم-اسپرینگز-ستاره-عشق-احتمالی-جئون-دو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/jimmy-kimmel-live-در-یک-سال-دیگر-در-abc-قفل/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
