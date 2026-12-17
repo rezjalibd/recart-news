@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/تصویب-قطعنامه-ای-علیه-نقض-حقوق-بشر-در-ایران-توسط/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/هاوری-نعمتی-از-سکوهای-قهرمانی-کاراته-تا-بازداشت-و-مصادره/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/محمدباقر-قالیباف-یهودی-ها-حضرت-موسی-را-خیلی-اذیت-کردند/</loc>
+    <loc>https://recart.ir/news/اروپای-امروز-زلنسکی-به-دنبال-حمایت-اتحادیه-اروپا-در-اوج/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/شلیک-توپخانه-ارتش-اسرائیل-به-تاسیسات-سازمان-ملل-در-سوریه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---بامدادی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -452,6 +452,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جواد-نکونام-رستوران-ندارم-سکه-و-ساعت-نمی-دهم-و/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/لاو-روچ-می-گوید-وارد-کردن-زندایا-به-مک-کوئین/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/stripe-می-گوید-که-می-خواهد-خریدار-اصلی-برای-بنیانگذاران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -587,16 +597,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-بازی-ویدیویی-مانند-castlevania-belmont-s-curse-که-باید/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/این-کتابخوان-های-الکترونیکی-بهترین-هدایا-را-می-دهند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چرا-مهندسان-هوانوردی-با-توپ-های-غول-پیکر-به-سمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
