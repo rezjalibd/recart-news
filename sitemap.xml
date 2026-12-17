@@ -31,6 +31,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/افزایش-۱۰-برابری-کرایه-حمل-کانتینرهای-وارداتی-به-ایران/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/آیا-فشار-اقتصادی-برای-تغییر-رژیم-در-ایران-کافی-است/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جامعه-جهانی-بهائی-بیش-از-۶۰۰-مورد-نقض-حقوق-بهائیان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -207,16 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/پاسخ-ای-اف-سی-به-تاج-هر-زمان-پروازها-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مدیریت-مصرف-گاز-پوششی-تازه-برای-تحمیل-پویش-جانفدا-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اوستون-ارونوف-نیم-فصل-را-از-دست-داد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/کشف-مقبره-۳۶۰۰-ساله-حاکم-مصر-باستان-در-دورانی-که/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/انتقال-پول-و-دریافت-کارت-بانکی-بدون-خرید-اشتراک-ایکس/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وزارت-دادگستری-در-یک-حمله-سایبری-مبتنی-بر-هوش-مصنوعی/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/علیرضا-قربانی-هر-زنی-باید-بتواند-بخواند-و-بنوازد/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -857,6 +857,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/قرارداد-انتشارات-جهانی-لاریسا-لمبرت-لندز-با-bmg/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/نتفلیکس-یک-موفقیت-بزرگ-سینمای-هلند-را-از-ناکجاآباد-اضافه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/mirror-لیل-وین-و-برونو-مارس-1-میلیارد-بازدید-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-بیوگرافی-فرد-آستر-اثر-تام-هالند-به-دلیل-فیلمنامه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-بیوگرافی-فرد-آستر-اثر-تام-هالند-به-دلیل-فیلمنامه-9de5ee/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
