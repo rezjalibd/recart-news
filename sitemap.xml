@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/نوجوانان-پرتغالی-کمتر-می-خوابند-و-بیشتر-از-داروهای-خواب/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/نوجوانان-پرتغالی-کمتر-می-خوابند-و-بیشتر-داروی-خواب-آور/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -406,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/من-در-40-سالگی-به-روستاهای-فرانسه-نقل-مکان-کردم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/مجله-خبری-۲۶-آذر-۱۴۰۵-۱۷-دسامبر-۲۰۲۶---شامگاهی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -442,6 +442,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مرکز-آمار-ایران-کوچک-شدن-۱۱-درصدی-اقتصاد-کشور-در/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/بسته-نینتندو-switch-2-sports-resort-50-دلار-برای-تعطیلات/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -596,7 +601,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/طراحی-متفاوت-جواب-داد-فروش-میلیونی-گوشی-تاشدنی-عریض-هواوی/</loc>
+    <loc>https://recart.ir/news/رای-گیری-سنا-در-مورد-لغو-وتوی-ترامپ-بر-لایحه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اکنون-می-توانید-از-claude-برای-دیکته-متن-در-سایر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دانشمندان-پارچه-ای-ساخته-اند-که-پوست-را-در-گرمای/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,21 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مانیتور-گیمینگ-جدید-45-اینچی-5k2k-oled-ال-جی-بنا/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/اپل-سود-سالانه-حساب-پس-انداز-کاربرانش-را-به-۳/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/مجلس-نمایندگان-وتوی-ترامپ-در-مورد-لایحه-اپشتین-را-لغو/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/نامه-وکیل-اندونگ-به-ای-اف-سی-برای-بررسی-مجوز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -807,6 +807,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/spotify-به-شما-امکان-می-دهد-موسیقی-و-فایل-های/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/اقتباس-اصلاحات-نتفلیکس-کری-کون-را-اضافه-می-کند/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,7 +851,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/اقتباس-اصلاحات-نتفلیکس-کری-کون-را-اضافه-می-کند/</loc>
+    <loc>https://recart.ir/news/اقتباس-اصلاحات-نتفلیکس-کری-کون-را-اضافه-می-کند-ea155d/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -972,11 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/چه-چیزی-جورج-مایکل-تور-ایمان-را-به-چنین-سند/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/ساندنس-فیلم-بازگشت-زحل-ساخته-گرگ-کودار-را-به-عنوان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
