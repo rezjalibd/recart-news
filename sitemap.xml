@@ -221,6 +221,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/بودجه-دفاعی-آمریکا-برای-نخستین-بار-در-۶۵-سال-اخیر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/کره-بادام-زمینی-به-حفظ-توان-عضلانی-در-سالمندی-کمک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/اتحادیه-اروپا-شرکت-ها-نباید-از-هوش-مصنوعی-برای-اخراج/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/تغییرات-اینستاگرام-برای-نوجوانان-در-آمریکا-استفاده-به-۲-ساعت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
