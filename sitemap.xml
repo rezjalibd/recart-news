@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/همزمان-با-بحران-انرژی-در-کشور-پزشکیان-بزرگ-ترین-پارک/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/افزایش-۱۰-برابری-کرایه-حمل-کانتینرهای-وارداتی-به-ایران/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -212,11 +217,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/کشتی-مروارید-دریا-با-نقص-فنی-و-اضافه-بار-به/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/پاسخ-ای-اف-سی-به-تاج-هر-زمان-پروازها-به/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -411,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/وال-استریت-ژورنال-حملات-جمهوری-اسلامی-به-کشتی-ها-از/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/آذربایجان-روابط-اقتصادی-خود-با-آمریکا-را-تقویت-کرد-و/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -596,11 +601,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/مهاجرت-بیت-کوین-ها-به-آدرس-های-امن-تر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/افزایش-۱۶-برابری-سیم-کارت-های-سفید-پس-از-آغاز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -622,6 +622,11 @@
   </url>
   <url>
     <loc>https://recart.ir/news/راهبه-هایی-که-به-مصاف-غول-های-فناوری-رفته-اند/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/گوگل-نتایج-جستجو-را-برای-کاربرانی-که-وارد-سیستم-نشده/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -786,11 +791,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/پرواز-۱۲-ثانیه-ای-برادران-رایت-۲۶-آذر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://recart.ir/news/لیونل-مسی-زندگی-همه-چیز-به-من-داد-هرگز-چنین/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -862,6 +862,16 @@
   </url>
   <url>
     <loc>https://recart.ir/news/10-نمایش-مانند-کوپرتینو-که-باید-در-ادامه-تماشا-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/همکاری-risingjoy-با-سوکت-ها-برای-تطبیق-داستان-های-ژاپنی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دکتر-فاستر-در-تریلر-فیلم-بازگشت-بی-بی-سی-هیجان/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -967,16 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/جاستین-ترودو-درباره-کیتی-پری-و-قرار-ملاقات-بعدی-در/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نمایش-گوپی-مامور-آدیوی-سش-در-دنباله-جاسوسی-g2-توسط/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گرتا-گرویگ-کارگردان-نارنیا-می-گوید-اصلان-مریل-استریپ-شگفت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
