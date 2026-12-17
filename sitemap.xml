@@ -31,6 +31,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/موج-تازه-حفاری-های-غیرمجاز-در-محوطه-های-باستانی-جیرفت/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/اختلال-شدید-اینترنت-ایران-در-آستانه-سالگرد-اعتراضات-دی-ماه/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -216,7 +221,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://recart.ir/news/وال-استریت-ژورنال-ایران-دامنه-حملات-را-به-کشتی-های/</loc>
+    <loc>https://recart.ir/news/متا-پس-از-توافق-های-حقوقی-در-آمریکا-محدودیت-زمانی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -402,11 +407,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/فضولات-پمپئی-کشفی-ارزشمند-برای-رازهای-رژیم-غذایی-مدیترانه-باستان/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/شب-درخشان-لوکا-دانچیچ-شکستن-رکورد-کوبی-برایانت-و-پیروزی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -626,6 +626,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/آخرین-استراتژی-لوتنیک-دولت-بایدن-را-سرزنش-کنید/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/ترامپ-در-آخرین-لحظه-وتوی-لایحه-اپشتین-را-دو-برابر/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/gta-vi-من-را-به-عکاسی-مجازی-علاقه-مند-کرده/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/چرا-یک-قاشق-از-ماده-ستاره-ی-نوترونی-از-کل/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/tsmc-ساخت-کارخانه-جدید-۲۲-۶-میلیارد-دلاری-تولید-تراشه/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/openai-می-خواهد-استفاده-از-ایجنت-های-هوش-مصنوعی-را/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/جمینای-نوت-بوک-حالا-می-تواند-با-موسیقی-و-۱۰/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/ترامپ-می-گوید-در-حالی-که-مجلس-نمایندگان-به-سمت/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -672,11 +707,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/در-ces-2027-چه-انتظاری-داریم/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/آخرین-استراتژی-لوتنیک-دولت-بایدن-را-سرزنش-کنید/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,36 +787,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/شکارچی-غیرمنتظره-کرتاسه-دایناسوری-کوچک-احتمالا-در-زنجیره-غذایی-بالاتر/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/رئیس-متا-میوز-را-مسئول-لیست-کریسمس-دخترش-کرد/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/چگونه-یک-استارت-آپ-ویدیویی-با-پشتیبانی-y-combinator-تلاش/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/گوگل-نتایج-جستجو-را-برای-کاربرانی-که-وارد-سیستم-نشده/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/dell-xps-13-در-مقابل-macbook-air-شبیه-تر-از/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/جنجال-بر-سر-بنچمارک-تلویزیون-های-ال-جی-کدهای-مشکوک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/موتور-جستجوی-کتابخانه-سایه-anna-s-archive-پس-از-یک/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -881,6 +881,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recart.ir/news/جیمی-جم-و-تری-لوئیس-توسط-سازندگان-و-مهندسان-آکادمی/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/nocturne-برای-فصل-2-در-apple-tv-تمدید-شد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/maxton-hall-60-میلیون-بیننده-دارد-و-پربیننده-ترین-سریال/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/میزگرد-کارگردانان-thr-کری-بارکر-دنیس-ویلنوو-و-اولیویا-وایلد/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recart.ir/news/دون-جانسون-و-آلیس-کریج-به-درام-خانوادگی-فراطبیعی-ارواح/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recart.ir/news/جاستین-ترودو-توضیح-می-دهد-که-چگونه-او-و-کیتی/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -952,31 +977,6 @@
   </url>
   <url>
     <loc>https://recart.ir/news/مجموعه-منتخب-بازار-برلیناله-سری-2027-به-رهبری-لین-نویک/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/فیلم-حس-خوب-بینندگان-نتفلیکس-را-تحت-تاثیر-قرار-می/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/بازیگران-زن-ناشناس-بزدل-در-میان-ستارگان-تیرانداز-اروپایی-2027/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/قرارداد-انتشارات-جهانی-لاریسا-لمبرت-لندز-با-bmg/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/نتفلیکس-یک-موفقیت-بزرگ-سینمای-هلند-را-از-ناکجاآباد-اضافه/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recart.ir/news/دنیس-ویلنوو-می-گوید-رابرت-پتینسون-یک-ستاره-راک-جیمز/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
